@@ -23,11 +23,27 @@ ENV/
 page*.xml
 review_*.txt
 
-# Document generation scripts & scratch files
+# =====================================================
+# AI-generated helper / scratch scripts (không cần thiết)
+# =====================================================
+build_docx_report.py
+check_final_doc.py
+create_drawio_diagrams.py
+execute_full_report_patch.py
+find_cf_mf_paragraphs.py
+find_zomato_paragraphs.py
+generate_academic_charts.py
+generate_report_charts.py
+inspect_experiments.py
+inspect_original.py
+inspect_tables.py
+inspect_tables_53_59.py
+patch_master_report.py
+
+# Old AI doc-generation scripts
 build_pcrs_doc.py
 generate_full_30p_docx.py
 generate_nhiemvu1_docx.py
-create_drawio_diagrams.py
 create_formula_sheet.py
 create_gnngcl_doc.py
 create_interconnected_visuals.py
@@ -62,16 +78,39 @@ check_exp2.py
 check_p8.py
 check_pages.py
 
-# Heavy datasets / temporary storage
+# =====================================================
+# Bản nháp báo cáo cũ (chỉ giữ Final.docx)
+# =====================================================
+BAO_CAO_TAI_CAU_TRUC.docx
+BAO_CAO_TAI_CAU_TRUC - Copy.docx
+BAO_CAO_TAI_CAU_TRUC_2_CHUONG.docx
+BAO_CAO_TAI_CAU_TRUC_2_CHUONG.md
+docs/
+
+# =====================================================
+# Runtime data (rebuild được khi chạy)
+# =====================================================
+chroma_db/
+chroma_db_test/
+
+# =====================================================
+# Dataset thừa / cũ (không dùng trong đề tài)
+# =====================================================
 food.com/
 foodcom_data/
 create_foodcom_data.py
-chroma_db_test/
+Zomato_Dataset/
+Amazon_Book_Dataset/
+Gowalla_Dataset/
+Netflix_Dataset/
+Taobao_Dataset/
+TripAdvisor_Dataset/
+Yelp_Dataset/
+hetrec2011-lastfm-2k/
+ml-latest-small/
+ml-1m/
 
-
-
-
-# Old duplicate folder (already reorganized in root src/ and drawio_diagrams/)
+# Old duplicate folder
 files_vua_sua/
 
 # IDE

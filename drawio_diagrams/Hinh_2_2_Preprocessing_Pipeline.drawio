@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-10-18T16:00:00.000Z" agent="Antigravity" version="21.0.0" type="device">
+  <diagram id="fig_2_2_prep" name="Preprocessing Pipeline">
+    <mxGraphModel dx="1200" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="HÌNH 2.2: LUỒNG TIỀN XỬ LÝ HỘI THOẠI VÀ TRÍCH XUẤT ĐẶC TRƯNG NGỮ NGHĨA" 
+          style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#1F4E79;fontFamily=Times New Roman;" vertex="1" parent="1">
+          <mxGeometry x="100" y="20" width="1200" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Step 1: Raw Query -->
+        <mxCell id="step1" value="1. Phát ngôn thô q_t&#xa;(Raw Dialogue Utterance)&#xa;&#xa;Ví dụ: &#39;Tôi muốn tìm món mì gà ít calo cho bữa tối!&#39;" 
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF1F5;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="60" y="100" width="260" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 1 -->
+        <mxCell id="arr1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F4E79;strokeWidth=2;" edge="1" parent="1" source="step1" target="step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 2: Normalization -->
+        <mxCell id="step2" value="2. Chuẩn hóa văn bản Norm(q_t)&#xa;• Chuyển chữ thường, xóa khoảng trắng thừa&#xa;• Loại bỏ ký tự đặc biệt, lọc stop-words&#xa;• Tách từ (Tokenization)" 
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="370" y="100" width="280" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 2A & 2B -->
+        <mxCell id="arr2a" value="Tách thực thể" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F4E79;strokeWidth=2;fontFamily=Times New Roman;fontSize=11;" edge="1" parent="1" source="step2" target="step3a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr2b" value="Mã hóa nhúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F4E79;strokeWidth=2;fontFamily=Times New Roman;fontSize=11;" edge="1" parent="1" source="step2" target="step3b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3A: Entity Extraction -->
+        <mxCell id="step3a" value="3A. Trích xuất thực thể E_t (NER)&#xa;• Món ăn / Item: &#39;mì gà&#39;&#xa;• Khẩu vị / Dinh dưỡng: &#39;ít calo&#39;&#xa;• Dịp / Thời gian: &#39;bữa tối&#39;" 
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E75B6;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="60" width="280" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Step 3B: Dense Embedding -->
+        <mxCell id="step3b" value="3B. Sinh Vector nhúng e_q&#xa;• Mô hình Bi-Encoder MiniLM (384-d)&#xa;• Vector ngữ nghĩa: e_q = Enc(q_t)&#xa;• Chuẩn hóa độ dài: ||e_q||_2 = 1" 
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E75B6;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="180" width="280" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow 3A & 3B to Output -->
+        <mxCell id="arr3a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F4E79;strokeWidth=2;" edge="1" parent="1" source="step3a" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr3b" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F4E79;strokeWidth=2;" edge="1" parent="1" source="step3b" target="step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Step 4: Output Context -->
+        <mxCell id="step4" value="4. Đầu ra chuẩn bị cho Module RAG &amp; Đồ thị&#xa;⟨e_q, E_t⟩&#xa;&#xa;👉 Sẵn sàng cho truy vấn HNSW ChromaDB&#xa;và lọc điều kiện dinh dưỡng trên đồ thị" 
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontFamily=Times New Roman;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="100" width="280" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

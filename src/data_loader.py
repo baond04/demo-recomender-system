@@ -26,7 +26,6 @@ try:
     from data_loader_yelp import DataLoaderYelp
     from data_loader_taobao import DataLoaderTaobao
     from data_loader_netflix import DataLoaderNetflix
-    from data_loader_zomato import DataLoaderZomato
 except ImportError:
     pass
 
