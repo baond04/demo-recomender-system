@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-10-21T18:00:00.000Z" agent="Antigravity" version="21.0.0" type="device">
+  <diagram id="page_2_2" name="Hình 2.2 - Tiền xử lý &amp; Trích xuất">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="HÌNH 2.2: LUỒNG TIỀN XỬ LÝ VÀ TRÍCH XUẤT ĐẶC TRƯNG HỘI THOẠI (MỤC 2.2)" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="100" y="20" width="1400" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&lt;b&gt;1. CÂU HỎI THÔ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Phát ngôn q&lt;sub&gt;t&lt;/sub&gt;:&lt;br/&gt;&amp;quot;Mình muốn ăn món thanh đạm,&lt;br/&gt;ít calo, không cay vào tối nay&amp;quot;&lt;br/&gt;&lt;br/&gt;+ user_id (u)&lt;br/&gt;+ Lịch sử hội thoại C&lt;sub&gt;t-1&lt;/sub&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="300" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&lt;b&gt;2. CHUẨN HÓA Norm(·)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Hạ chữ thường, lọc ký tự đặc biệt&lt;br/&gt;• Tách từ tiếng Việt / tiếng Anh&lt;br/&gt;• Lọc tương tác người dùng ≥ 5&lt;br/&gt;• Tính tần suất tương tác:&lt;br/&gt;  w&lt;sub&gt;ui&lt;/sub&gt; = count / max" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="410" y="100" width="300" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="&lt;b&gt;3. TRÍCH THỰC THỂ &amp;amp; MÃ HÓA&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Tập thực thể E&lt;sub&gt;t&lt;/sub&gt;:&lt;br/&gt;  - Item: &amp;quot;món thanh đạm&amp;quot;&lt;br/&gt;  - Calo: &amp;quot;&amp;lt; 500 calo&amp;quot;&lt;br/&gt;  - Khẩu vị: &amp;quot;không cay&amp;quot;&lt;br/&gt;&lt;br/&gt;• Vector ngữ nghĩa hội thoại:&lt;br/&gt;  e&lt;sub&gt;q&lt;/sub&gt; = Enc(q&lt;sub&gt;t&lt;/sub&gt;) ∈ ℝ&lt;sup&gt;384&lt;/sup&gt; (MiniLM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="780" y="100" width="320" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="&lt;b&gt;4. ĐẦU RA TIỀN XỬ LÝ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• Cho nhánh RAG: Vector e&lt;sub&gt;q&lt;/sub&gt;&lt;br/&gt;• Cho bộ lọc thực đơn: Tập E&lt;sub&gt;t&lt;/sub&gt;&lt;br/&gt;• Cho nhánh GNN: Ma trận tương tác R (w&lt;sub&gt;ui&lt;/sub&gt;)&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Chuyển tiếp sang Xây dựng đồ thị&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="100" width="320" height="400" as="geometry" />
+        </mxCell>
+
+        <!-- ARROWS WITH LABELS -->
+        <mxCell id="ap1" value="q&lt;sub&gt;t&lt;/sub&gt; thô" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ap2" value="q&lt;sub&gt;norm&lt;/sub&gt; = Norm(q&lt;sub&gt;t&lt;/sub&gt;)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p2" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ap3" value="e&lt;sub&gt;q&lt;/sub&gt;, E&lt;sub&gt;t&lt;/sub&gt;, w&lt;sub&gt;ui&lt;/sub&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p3" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

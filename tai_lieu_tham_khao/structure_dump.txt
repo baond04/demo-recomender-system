@@ -1,0 +1,286 @@
+0 | Normal |  [IMG: ['media/image1.jpeg']] | 
+1 | Normal |  | Để làm rõ bản chất vận hành của kiến trúc kết hợp GNN + GCL + RAG, phần này phân tích tường tận quá 
+2 | Normal |  | Bước 1: Tiếp nhận Dữ liệu đầu vào
+3 | Normal |  | Người dùng: user_id = 5 (trong tập dữ liệu MovieLens, người dùng này có 100% lịch sử tương tác gắn v
+4 | Normal |  | Mã phiên: session_id = "sess_demo_005". Câu hỏi tự nhiên của người dùng (qt): "Hôm nay tôi muốn đổi 
+5 | Normal |  | Bước 2: Kích hoạt và Xử lý đồng thời 2 Nhánh song song
+6 | Normal |  | Hệ thống không xử lý tuần tự mà phân tách thành 2 luồng tính toán độc lập chạy song song:
+7 | Normal |  | Nhánh 1A (RAG Context Retrieval):
+8 | Normal |  | (1) Mô hình Bi-Encoder all-MiniLM-L6-v2 mã hóa câu hỏi qt thành vector ngữ nghĩa eq thuộc R384.
+9 | Normal |  | (2) ChromaDB thực hiện tìm kiếm tương đồng Cosine trên chỉ mục HNSW.
+10 | Normal |  | (3) Thuật toán MMR (lambda=0.6) lọc bỏ các đoạn lặp ý, trích xuất 2 đoạn có độ tương quan cao nhất:
+11 | Normal |  | Đoạn 1 (78%): thảo luận về phim tội phạm trí tuệ đấu trí căng thẳng;
+12 | Normal |  | Đoạn 2 (74%): thảo luận về phim hành động giật gân hồi hộp.
+13 | Normal |  | Thời gian xử lý:15.4 ms.
+14 | Normal |  | Nhánh 1B (GNN+GCL — SimGCL Recommender):
+15 | Normal |  | (1) Trích xuất vector biểu diễn sở thích eu=5* thuộc R64 (vector nhúng tối ưu sau huấn luyện LightGC
+16 | Normal |  | (2) Tính điểm y_hat = eu=5* nhân EI*T cho tất cả 9.724 bộ phim.
+17 | Normal |  | (3) Áp dụng Train Masking: gán điểm âm vô cực cho phim đã xem.
+18 | Normal |  | (4) Top-5 phim chưa xem: (1) The Usual Suspects (1995) — 0.892; (2) Pulp Fiction (1994) — 0.865; (3)
+19 | Normal |  | Thời gian xử lý: 3.2 ms.
+20 | Normal |  | Bước 3: Lắp ráp Prompt có cấu trúc (Prompt Fusion)
+21 | Normal |  | Khối PromptBuilder thu thập dữ liệu từ Nhánh 1A (2 đoạn ngữ cảnh RAG) và Nhánh 1B (Top-5 phim từ Sim
+22 | Normal |  | Hệ thống tự động sinh ra văn bản câu nhắc có cấu trúc hoàn chỉnh gồm 1.842 ký tự (~450 tokens) đúng 
+23 | Normal |  | Bước 4: Mô hình ngôn ngữ lớn sinh phản hồi và Hậu kiểm ảo giác
+24 | Normal |  | Câu nhắc được gửi tới Google Gemini Flash. Mô hình phân tích nhu cầu và trả lời bằng tiếng Việt, gợi
+25 | Normal |  | Hậu kiểm khóa ảo giác: bộ điều phối dùng Regex bóc tách các tựa phim trong câu trả lời - cả 3 tựa đề
+26 | Normal |  | Bước 5: Lưu trữ phiên đối thoại
+27 | Normal |  | Lượt đàm thoại (câu hỏi, câu trả lời, danh sách phim gợi ý) được đóng gói thành đối tượng Conversati
+28 | Heading 1 |  | CHƯƠNG I: ĐẶT VẤN ĐỀ VÀ MỤC TIÊU NGHIÊN CỨU
+29 | Heading 2 |  | 1.1. Bối cảnh và động lực nghiên cứu
+30 | Normal |  | Trong kỷ nguyên bùng nổ thông tin số, người dùng ngày càng đối mặt với sự quá tải lựa chọn khi tiếp 
+31 | Normal |  | Sự xuất hiện của các mô hình ngôn ngữ lớn đã mở ra cuộc cách mạng mới về khả năng giao tiếp tự nhiên
+32 | Normal |  | Nhận thức sâu sắc được mâu thuẫn cốt lõi đó, nghiên cứu này đề xuất kiến trúc hệ thống gợi ý hội tho
+33 | Heading 2 |  | 1.2. Phạm vi dữ liệu và ngăn xếp công nghệ triển khai
+34 | Normal |  | Về dữ liệu, nghiên cứu thực hiện kiểm nghiệm thực tế trên bộ dữ liệu movielens latest-small (610 ngư
+35 | Normal |  | Về ngăn xếp công nghệ, toàn bộ giải pháp được hiện thực hóa trên nền tảng ngôn ngữ python 3.11, cơ s
+36 | Heading 1 |  | CHƯƠNG II: TỔNG QUAN BÀI TOÁN VÀ KHUNG KIẾN TRÚC TỔNG THỂ
+37 | Heading 2 |  | 2.1. Định nghĩa toán học bài toán PCRS
+38 | Normal |  | Không gian bài toán được mô hình hóa toán học thông qua các tập hợp cơ sở. Ký hiệu  là tập hợp gồm  
+39 | Normal |  | Tương tác hành vi lịch sử giữa người dùng và sản phẩm được biểu diễn bằng đồ thị lưỡng phân không hư
+40 | Normal |  | Hình 1: đồ thị lưỡng phân
+41 | Normal |  | Giải thích hình 1:
+42 | Normal |  | Hình 1 minh họa không gian biểu diễn cơ sở của hệ tư vấn PCRS dưới dạng một đồ thị hai phía không hư
+43 | Normal |  | Mỗi cạnh liên kết  trên sơ đồ đại diện cho một tương tác thực tế đã quan sát được trong lịch sử hệ t
+44 | Normal |  | Trong mô hình đề xuất, ma trận kề a được chuẩn hóa đối xứng theo công thức , trong đó d là ma trận đ
+45 | Normal |  | Kho lưu trữ hội thoại đa phiên được định nghĩa là tập hợp , trong đó  Là định danh phiên đàm thoại, 
+46 | Normal |  | Tại lượt đàm thoại thứ , người dùng  đưa ra câu hỏi ngôn ngữ tự nhiên . Mục tiêu của hệ thống PCRS l
+47 | Normal |  | 
+48 | Normal |  | Trong đó  đại diện cho lịch sử trao đổi trong phiên hiện tại.
+49 | Heading 2 |  | 2.2. So sánh toàn diện các thế hệ hệ tư vấn và ưu thế của kiến trúc đề xuất
+50 | Normal |  | Để làm rõ bước tiến vượt bậc của kiến trúc PCRS đề xuất, nghiên cứu thực hiện đối chiếu toàn diện gi
+51 | List Paragraph |  | Về bản chất dữ liệu khai thác: hệ tư vấn truyền thống chỉ thao tác trên ma trận tương tác tĩnh rất t
+52 | List Paragraph |  | Về khả năng đàm thoại hai chiều: cả hệ thống truyền thống và mạng đồ thị thuần túy đều hoàn toàn khô
+53 | Normal |  | Hình 2: cơ chế lan truyền tín hiệu cộng tác
+54 | Normal |  | Giải thích hình 2:
+55 | Normal |  | Hình 2 trực quan hóa bước tiến đột phá của mạng nơ-ron đồ thị trong việc khai thác tín hiệu cộng tác
+56 | Normal |  | Trong chuỗi liên kết này, người dùng u1 và người dùng u2 cùng chia sẻ một liên kết trực tiếp 1-hop t
+57 | Normal |  | Cơ chế này cho phép hệ thống vượt qua ranh giới chật hẹp của các tương tác 1-hop tĩnh, sâu vào các c
+58 | List Paragraph |  | Về độ chính xác và khả năng xử lý khởi động lạnh: hệ thống truyền thống suy giảm hiệu năng nghiêm tr
+59 | List Paragraph |  | Về độ trễ vận hành thực tế: trong khi chatbot gọi LLM độc lập mất từ 1 đến 3 giây, kiến trúc hai nhá
+60 | Heading 2 |  | 2.3. Khung kiến trúc tổng thể hai nhánh song song
+61 | Normal |  | Nhằm giải quyết đồng thời hai thách thức lớn nhất của hệ tư vấn hội thoại: khả năng suy luận sở thíc
+62 | Normal |  [IMG: ['media/image4.png']] | 
+63 | Normal |  | Hình 3: khung kiến trúc tổng thể PCRS
+64 | Normal |  | Giải thích hình 3:
+65 | Normal |  | Hình 3 mô tả toàn cảnh kiến trúc hai nhánh song song của hệ thống PCRS. Luồng xử lý được kích hoạt đ
+66 | Normal |  | Tại tầng xử lý song song, hệ thống phân tách thành hai luồng tính toán độc lập:
+67 | List Paragraph |  | Nhánh 1a (RAG context retrieval) sử dụng mô hình bi-encoder all-minilm-l6-v2 mã hóa câu hỏi thành ve
+68 | List Paragraph |  | Nhánh 1b (GNN+GCL recommender) trích xuất biểu diễn embedding đã huấn luyện qua LightGCN và SimGCL, 
+69 | Normal |  | Tại tầng hội tụ, khối hợp nhất prompt tiếp nhận dữ liệu từ cả hai nhánh, tích hợp cùng khối system p
+70 | Heading 1 |  | CHƯƠNG III: CÁC PHƯƠNG PHÁP VÀ THÀNH PHẦN CỐT LÕI
+71 | Heading 2 |  | 3.1. Nhánh 1a: truy xuất ngữ cảnh hội thoại qua csdl vector
+72 | Normal |  | Nhánh 1a chịu trách nhiệm định vị và thu thập các lượt hội thoại quá khứ có độ tương đồng ngữ nghĩa 
+73 | Normal |  | Vector nhúng của truy vấn  Được chuẩn hóa theo chuẩn euclid :
+74 | Normal |  | 
+75 | Normal |  | Độ tương đồng giữa truy vấn  Và đoạn hội thoại thứ  trong cơ sở dữ liệu vector được tính toán bằng t
+76 | Normal |  | 
+77 | Normal |  | Nhằm ngăn chặn hiện tượng các đoạn trích dẫn bị trùng lặp ý niệm (ví dụ người dùng hỏi về phim hành 
+78 | Normal |  | 
+79 | Normal |  | Trong đó  là tập hợp các ứng viên tiềm năng ban đầu,  là tập hợp các đoạn hội thoại đã được lựa chọn
+80 | Normal |  [IMG: ['media/image5.png']] | 
+81 | Normal |  | Hình 4: quy trình RAG context retrieval & tái xếp hạng MMR
+82 | Normal |  | Giải thích hình 4:
+83 | Normal |  | Hình 4 phân rã chi tiết quy trình 4 giai đoạn tuần tự của nhánh truy xuất ngữ cảnh hội thoại, minh h
+84 | List Paragraph |  | Giai đoạn 1 bắt đầu bằng việc nạp câu hỏi người dùng  Vào mạng nơ-ron bi-encoder sentence-transforme
+85 | List Paragraph |  | Giai đoạn 2 thực hiện truy vấn đối sánh tương đồng cosine trên chỉ mục hnsw của cơ sở dữ liệu chroma
+86 | List Paragraph |  | Giai đoạn 3 và 4 là điểm nhấn khoa học quan trọng: thay vì lấy thẳng các kết quả hàng đầu dễ dẫn tới
+87 | Heading 2 |  | 3.2. Nhánh 1b: mô hình đồ thị tương phản cá nhân hóa
+88 | Normal |  | Nhánh 1b hoạt động hoàn toàn song song và độc lập với nhánh 1a. Điểm cốt lõi của nhánh này là không 
+89 | Normal |  | Để làm sáng tỏ cơ chế vận hành nội tại, toàn bộ quy trình tính toán của nhánh 1b được phân rã rõ ràn
+90 | Normal |  | Bước 1: chuẩn bị cấu trúc đồ thị và khởi tạo ma trận nhúng
+91 | Normal |  | Hệ thống thiết lập đồ thị lưỡng phân tương tác . Ma trận kề  Và ma trận kề chuẩn hóa đối xứng  được 
+92 | Normal |  | 
+93 | Normal |  | Trong đó  Là ma trận tương tác người dùng - sản phẩm, và  là ma trận đường chéo bậc đỉnh với . Tại t
+94 | Normal |  | Bước 2: lan truyền thông điệp đồ thị tuyến tính đa tầng qua LightGCN
+95 | Normal |  | Khác với các kiến trúc GNN truyền thống áp dụng các phép biến đổi ma trận trọng số phi tuyến tính cồ
+96 | Normal |  | 
+97 | Normal |  | Trong đó  Và  Lần lượt là tập hợp các láng giềng kết nối trực tiếp của người dùng  và sản phẩm . Hệ 
+98 | Normal |  | Hình 5: kiến trúc message passing k=2 tầng LightGCN
+99 | Normal |  | Giải thích hình 5:
+100 | Normal |  | Hình 5 mô tả cơ chế lan truyền thông điệp tinh giản và hiệu quả cao của mô hình LightGCN qua k=2 tần
+101 | List Paragraph |  | Tại tầng 0, người dùng và sản phẩm được gán các vector nhúng khởi tạo ban đầu  Và .
+102 | List Paragraph |  | Vào tầng 1, mỗi nút gom tụ thông tin từ các láng giềng trực tiếp 1-hop của mình với hệ số chuẩn hóa 
+103 | List Paragraph |  | Tại tầng 2, thông điệp từ các nút lân cận gián tiếp 2-hop được tổng hợp, giúp nắm bắt tín hiệu cộng 
+104 | List Paragraph |  | Cuối cùng, sơ đồ thể hiện cơ chế tổng hợp đa tầng mean pooling: biểu diễn nhúng cuối cùng  Và  Được 
+105 | Normal |  | Bước 3: tổng hợp biểu diễn đa tầng bằng cơ chế mean pooling
+106 | Normal |  | Sau khi thực hiện lan truyền qua  tầng láng giềng (thu thập đầy đủ tín hiệu 1-hop trực tiếp và tín h
+107 | Normal |  | 
+108 | Normal |  | Cơ chế tổng hợp đa tầng này đóng vai trò quyết định giúp giải quyết hiện tượng làm mượt quá mức thườ
+109 | Normal |  | Bước 4: tăng cường dữ liệu tương phản trong không gian nhúng SimGCL
+110 | Normal |  | Nhằm nâng cao khả năng khái quát hóa mà không tốn chi phí biến đổi cấu trúc đồ thị, hệ thống ứng dụn
+111 | Normal |  | 
+112 | Normal |  | Trong đó  là các vector nhiễu ngẫu nhiên phân phối đều, và  là siêu tham số kiểm soát biên độ nhiễu.
+113 | Normal |  [IMG: ['media/image7.png']] | 
+114 | Normal |  | Hình 6: nguyên lý khung học tương phản đồ thị GCL
+115 | Normal |  | Giải thích hình 6:
+116 | Normal |  | Hình 6 trực quan hóa nguyên lý cốt lõi của khung học tương phản đồ thị theo mô thức tự giám sát. Điể
+117 | Normal |  | Trong không gian biểu diễn ẩn, hàm mất mát infonce thực thi cơ chế tối ưu hóa kép: đối với cùng một 
+118 | Normal |  | Cơ chế kéo dương - đẩy âm này đảm bảo không gian nhúng của hệ thống vừa có tính căn chỉnh cục bộ cao
+119 | Normal |  | Bước 5: tối ưu hóa hàm mất mát liên hợp
+120 | Normal |  | Hệ thống tối ưu hóa đồng thời hàm mất mát xếp hạng sở thích bpr và hàm mất mát học tương phản infonc
+121 | Normal |  | 
+122 | Normal |  | 
+123 | Normal |  | 
+124 | Normal |  | Trong đó  là tập mẫu huấn luyện ba ngôi (người dùng  ưa thích sản phẩm tích cực  hơn sản phẩm tiêu c
+125 | Normal |  [IMG: ['media/image8.png']] | 
+126 | Normal |  | Hình 7: kiến trúc SimGCL & tối ưu đa mục tiêu joint loss
+127 | Normal |  | Giải thích hình 7:
+128 | Normal |  | Hình 7 phân tích kiến trúc SimGCL– giải pháp đột phá thay thế các kỹ thuật biến đổi topo tốn kém như
+129 | Normal |  | Đặc biệt, sơ đồ thể hiện cơ chế chia sẻ trọng số: cả hai góc nhìn tăng cường và biểu diễn dự đoán đề
+130 | Normal |  | Hai nhánh này hội tụ tại khối tối ưu hóa liên hợp joint loss theo công thức:
+131 | Normal |  | 
+132 | Normal |  | Vòng lặp lan truyền ngược cập nhật đồng thời ma trận nhúng ban đầu , giúp mô hình đạt hiệu năng hội 
+133 | Normal |  | Bước 6: dự báo điểm số và trích xuất danh mục top-n gợi ý
+134 | Normal |  | Tại thời điểm suy luận cho người dùng , điểm số dự báo mức độ ưa thích đối với sản phẩm  được tính b
+135 | Normal |  | 
+136 | Normal |  | Để không gợi ý lại những sản phẩm mà người dùng đã xem trong quá khứ, hệ thống áp dụng cơ chế mặt nạ
+137 | Normal |  | Danh sách  sản phẩm có điểm số cao nhất kèm siêu dữ liệu (tên phim, thể loại, thuộc tính) được trích
+138 | Normal |  | Ví dụ: tính toán số học minh họa cụ thể cho nhánh 1b
+139 | Normal |  | Giả định người dùng  có vector sở thích tổng hợp cuối cùng là , và ba sản phẩm ứng viên có vector đặ
+140 | Normal |  | 1. Sản phẩm  (thể loại hành động / tội phạm):  → điểm dự đoán: .
+141 | Normal |  | 2. Sản phẩm  (thể loại hài hước / lãng mạn):  → điểm dự đoán: .
+142 | Normal |  | 3. Sản phẩm  (thể loại khoa học viễn tưởng):  → điểm dự đoán: .
+143 | Normal |  | Kết quả xếp hạng: sản phẩm 1 và sản phẩm 3 cùng đạt điểm số cao nhất (0.70) và được xếp vào danh sác
+144 | Heading 2 |  | 3.3. Khối hợp nhất dữ liệu và xây dựng prompt có cấu trúc
+145 | Normal |  | Khối hợp nhất prompt đóng vai trò là tầng tích hợp dữ liệu trung tâm của toàn bộ hệ thống PCRS. Nhiệ
+146 | Normal |  | Chi tiết 3 thành phần của prompt template chuẩn hóa:
+147 | List Paragraph |  | Thành phần 1 - ngữ cảnh hội thoại liên quan : cung cấp các đoạn trao đổi trong quá khứ có độ tương đ
+148 | List Paragraph |  | Thành phần 2 - danh mục gợi ý cá nhân hóa : cung cấp danh sách chính xác top-n sản phẩm kèm theo mã 
+149 | List Paragraph |  | Thành phần 3 - tóm tắt câu hỏi và ý định mới nhất của người dùng: phân giải câu hỏi hiện tại, bóc tá
+150 | Normal |  | Cơ chế ba tầng phòng vệ chống ảo giác thông tin
+151 | Normal |  | Để bảo đảm tính trung thực tuyệt đối của câu trả lời, hệ thống thiết lập hàng rào bảo vệ ba tầng liê
+152 | List Paragraph |  | Tầng bảo vệ thứ nhất: ràng buộc cứng ở cấp độ chỉ thị hệ thống. Prompt quy định rõ quy tắc bất khả x
+153 | List Paragraph |  | Tầng bảo vệ thứ hai: cô lập không gian tri thức. Toàn bộ thực thể sản phẩm (tên, id, thể loại) được 
+154 | List Paragraph |  | Tầng bảo vệ thứ ba: kiểm chứng hậu xử lý. Sau khi LLM sinh phản hồi, bộ điều phối hệ thống đối chiếu
+155 | Normal |  | Hình 8: cấu trúc template prompt 3 thành phần & khóa ảo giác
+156 | Normal |  | Giải thích hình 8:
+157 | Normal |  | Hình 8 trực quan hóa cấu trúc bản mẫu prompt kỹ thuật phân tầng được chuẩn hóa nghiêm ngặt nhằm kiểm
+158 | List Paragraph |  | Phần system instruction thiết lập persona chuyên gia tư vấn công tâm, định hình phong cách giao tiếp
+159 | List Paragraph |  | Thành phần 1 chứa các đoạn hội thoại lịch sử đa phiên được truy xuất từ chromadb qua giải thuật MMR;
+160 | List Paragraph |  | Thành phần 2 chứa danh sách top-n sản phẩm gợi ý cá nhân hóa kèm mã id, tiêu đề, thể loại và điểm tư
+161 | List Paragraph |  | Thành phần 3 là tóm tắt câu hỏi cùng ý định mới nhất của người dùng.
+162 | Normal |  | Sơ đồ làm nổi bật cơ chế khóa ảo giác 3 tầng: tầng 1 cấm tuyệt đối việc LLM tự ý bịa đặt hoặc giới t
+163 | Normal |  | A. Cấu trúc 5 khối kỹ thuật của Prompt Builder trong mã nguồn
+164 | Normal |  | Trong hệ thống PCRS (tệp tin src/rag_conversational/prompt_builder.py), khối tạo câu nhắc không ghép
+165 | Normal |  | Khối 1 - System Persona & Chỉ thị cấm ảo giác: Thiết lập vai trò chuyên gia tư vấn phim ảnh/sản phẩm
+166 | Normal |  | Khối 2 - Lịch sử đối thoại gần nhất của người dùng: Trích xuất tối đa 3 câu hỏi gần nhất của người d
+167 | Normal |  | Khối 3 - Ngữ cảnh đàm thoại liên quan từ RAG : Chứa các đoạn hội thoại tiền lệ có độ tương đồng ngữ 
+168 | Normal |  | Khối 4 - Danh sách gợi ý cá nhân hóa từ GNN+GCL: Chứa danh sách Top-N sản phẩm ứng viên có điểm số c
+169 | Normal |  | Khối 5 - Truy vấn hiện tại và Nhiệm vụ bắt buộc: Đặt câu hỏi mới nhất của người dùng trong dấu ngoặc
+170 | Normal |  | B. Bản Prompt thô nguyên văn gửi tới Google Gemini
+171 | Normal |  | Dưới đây là ví dụ minh họa khung bản mẫu câu nhắc có cấu trúc được hệ thống PCRS thực tế gửi cho LLM
+172 | Normal |  [IMG: ['media/image10.png']] | 
+173 | Heading 2 |  | 3.4. Mô hình sinh phản hồi tự nhiên và cơ chế phục hồi dự phòng
+174 | Normal |  | Sau khi tiếp nhận bản mẫu câu nhắc có cấu trúc hoàn chỉnh, mô hình ngôn ngữ lớn tiến hành quá trình 
+175 | Normal |  | 
+176 | Normal |  | Hệ thống thiết lập cơ chế phục hồi dự phòng hai cấp nhằm bảo đảm tính sẵn sàng cao: ở chế độ sản phẩ
+177 | Heading 1 |  | CHƯƠNG IV: CÀI ĐẶT HỆ THỐNG VÀ KIẾN TRÚC MÃ NGUỒN
+178 | Heading 2 |  | 4.1. Kiến trúc module phần mềm và phân rã trách nhiệm
+179 | Normal |  | Hệ thống PCRS được thiết kế theo nguyên lý kiến trúc hướng đối tượng tách rời linh hoạt. Mỗi module 
+180 | Normal |  | 1. Module conversationstore: đóng gói toàn bộ logic tương tác với chromadb, quản lý chỉ mục hnsw trê
+181 | Normal |  | 2. Module GNNGCLadapter: đóng vai trò cầu nối với mô hình LightGCN và SimGCL, quản lý kho siêu dữ li
+182 | Normal |  | 3. Module RAGretriever: điều phối việc truy vấn vector, thiết lập các bộ lọc metadata theo người dùn
+183 | Normal |  | 4. Module promptbuilder: thực thi quy trình 4 bước đóng gói prompt có cấu trúc ba thành phần và cơ c
+184 | Normal |  | 5. Module conversationalrecommender: bộ điều phối trung tâm quản lý toàn bộ vòng đời phiên hội thoại
+185 | Normal |  [IMG: ['media/image11.png']] | 
+186 | Normal |  | Hình 9: sơ đồ thiết kế lớp chi tiết toàn hệ thống
+187 | Normal |  | Giải thích hình 9:
+188 | Normal |  | Hình 9 mô tả thiết kế hướng đối tượng chi tiết của toàn bộ hệ thống PCRS, thể hiện rõ nguyên lý phân
+189 | Normal |  | Lớp trung tâm conversationalrecommender đóng vai trò controller điều phối toàn bộ vòng đời ứng dụng,
+190 | Normal |  | Cấu trúc thiết kế lớp tách rời này đảm bảo hệ thống có khả năng bảo trì cao, cho phép hoán đổi hoặc 
+191 | Heading 2 |  | 4.2. Luồng thực thi pipeline hai nhánh song song
+192 | Normal |  | Quy trình xử lý một lượt hội thoại hoàn chỉnh diễn ra qua 5 giai đoạn tuần tự:
+193 | Normal |  | Giai đoạn 1: tiếp nhận và phân giải. Người dùng gửi câu hỏi qt kèm định danh user_id và session_id. 
+194 | Normal |  | Giai đoạn 2a: câu hỏi được mã hóa thành vector 384 chiều, tìm kiếm trên chromadb và lọc MMR để thu v
+195 | Normal |  | Giai đoạn 2b: hệ thống trích xuất vector biểu diễn đồ thị eu*, tính tích vô hướng với kho sản phẩm v
+196 | Normal |  | Giai đoạn 3: hợp nhất dữ liệu. Khối prompt builder ghép 3 thành phần thông tin theo cấu trúc chuẩn h
+197 | Normal |  | Giai đoạn 4: sinh phản hồi ngôn ngữ. LLM generator sinh lời giải thích tự nhiên, sau đó qua bộ lọc k
+198 | Normal |  | Giai đoạn 5: lưu trữ và trả lời. Hệ thống lưu lượt tương tác mới vào kho vector chromadb để cập nhật
+199 | Normal |  [IMG: ['media/image12.png']] | 
+200 | Normal |  | Hình 10: sơ đồ luồng thực thi pipeline điều phối end-to-end
+201 | Heading 1 |  | CHƯƠNG V: THỰC NGHIỆM VÀ ĐÁNH GIÁ HIỆU NĂNG
+202 | Heading 2 |  | 5.1. Kết quả đo lường độ trễ và hiệu năng từng bước
+203 | Normal |  | Kết quả kiểm thử thực nghiệm trên 100 lượt tương tác liên tục được tổng hợp chi tiết bằng văn bản dư
+204 | Normal |  | 1. Thành phần mã hóa vector: thời gian mã hóa câu hỏi tự nhiên thành vector 384 chiều qua mô hình bi
+205 | Normal |  | 2. Thành phần tìm kiếm không gian vector: quá trình truy vấn 5 đoạn hội thoại gần nhất trên tập dữ l
+206 | Normal |  | 3. Thành phần tái xếp hạng đa dạng: thuật toán MMR thực hiện tính toán độ tương quan chéo và khử trù
+207 | Normal |  | 4. Thành phần suy luận đồ thị: nhờ cơ chế bộ nhớ đệm ma trận điểm _score_cache và tối ưu hóa lan tru
+208 | Normal |  | 5. Thành phần đóng gói prompt: quá trình kết nối dữ liệu và áp dụng hàng rào chống ảo giác diễn ra t
+209 | Normal |  | 6. Thành phần sinh phản hồi ngôn ngữ: ở chế độ kiểm thử ngoại tuyến sử dụng mock generator, thời gia
+210 | Normal |  [IMG: ['media/image13.png']] | 
+211 | Normal |  | Hình 11: biểu đồ phân rã độ trễ thực thi
+212 | Normal |  | Bảng 5.1: Phân rã thời gian đáp ứng chi tiết (Latency Breakdown) của hệ thống PCRS, đo lường trung b
+213 | Normal |  | Nhận xét: Tổng thời gian xử lý nội bộ (Offline) chỉ đạt 20.5 ms trung bình, hoàn toàn đáp ứng yêu cầ
+214 | Heading 2 |  | 5.2. Kết quả thử nghiệm bộ 10 truy vấn đại diện trên dữ liệu movielens
+215 | Normal |  | Nhằm đánh giá toàn diện năng lực truy xuất ngữ nghĩa của nhánh RAG trong các tình huống thực tế, ngh
+216 | Normal |  | Ca thử nghiệm 1: truy vấn phim thể loại hành động
+217 | Normal |  | • câu hỏi đầu vào của người dùng: "tôi muốn xem phim hành động hay, bạn có thể gợi ý không?"
+• kết q
+218 | Normal |  | Ca thử nghiệm 2: truy vấn phim thể loại hài hước
+219 | Normal |  | • câu hỏi đầu vào của người dùng: "gợi ý cho tôi phim comedy để xem cuối tuần này"
+• kết quả truy xu
+220 | Normal |  | Ca thử nghiệm 3: truy vấn tác phẩm tương đồng phim the dark knight
+221 | Normal |  | • câu hỏi đầu vào của người dùng: "tôi thích phim như the dark knight, có tác phẩm nào phong cách tư
+222 | Normal |  | Ca thử nghiệm 4: truy vấn phim thể loại tình cảm lãng mạn
+223 | Normal |  | • câu hỏi đầu vào của người dùng: "có phim tình cảm lãng mạn nào đáng xem không bạn?"
+• kết quả truy
+224 | Normal |  | Ca thử nghiệm 5: truy vấn phim khoa học viễn tưởng
+225 | Normal |  | • câu hỏi đầu vào của người dùng: "gợi ý phim khoa học viễn tưởng du hành vũ trụ"
+• kết quả truy xuấ
+226 | Normal |  | Ca thử nghiệm 6: truy vấn phim kinh dị rùng rợn
+227 | Normal |  | • câu hỏi đầu vào của người dùng: "tôi muốn thử cảm giác sợ hãi với phim kinh dị rùng rợn"
+• kết quả
+228 | Normal |  | Ca thử nghiệm 7: truy vấn phim hoạt hình gia đình
+229 | Normal |  | • câu hỏi đầu vào của người dùng: "phim hoạt hình phù hợp cho cả gia đình cùng xem"
+• kết quả truy x
+230 | Normal |  | Ca thử nghiệm 8: truy vấn phim giật gân bí ẩn
+231 | Normal |  | • câu hỏi đầu vào của người dùng: "tìm cho tôi phim trinh thám điều tra phá án bất ngờ"
+• kết quả tr
+232 | Normal |  | Ca thử nghiệm 9: truy vấn phim tài liệu lịch sử
+233 | Normal |  | • câu hỏi đầu vào của người dùng: "có phim tài liệu lịch sử nào hay và sâu sắc không?"
+• kết quả tru
+234 | Normal |  | Ca thử nghiệm 10: truy vấn tâm trạng giải trí nhẹ nhàng
+235 | Normal |  | • câu hỏi đầu vào của người dùng: "hôm nay tôi mệt mỏi quá, muốn xem gì đó nhẹ nhàng thư giãn"
+• kết
+236 | Heading 2 |  | 5.3. Phân tích chi tiết quy trình xử lý một ca thử nghiệm mẫu
+237 | Normal |  | Để làm rõ bản chất vận hành của kiến trúc kết hợp GNN + GCL + RAG, phần này phân tích tường tận quá 
+238 | Normal |  | Bước 1: Tiếp nhận Dữ liệu đầu vào
+239 | Normal |  | Người dùng: user_id = 5 (trong tập dữ liệu MovieLens, người dùng này có 100% lịch sử tương tác gắn v
+240 | Normal |  | Bước 2: Kích hoạt và xử lý đồng thời 2 nhánh song song
+241 | Normal |  | Hệ thống không xử lý tuần tự mà phân tách thành 2 luồng tính toán độc lập chạy song song:
+242 | Normal |  | Nhánh 1A (RAG Context Retrieval):
+243 | List Paragraph |  | Mô hình Bi-Encoder all-MiniLM-L6-v2 mã hóa câu hỏi qt thành vector ngữ nghĩa eq thuộc R384.
+244 | List Paragraph |  | ChromaDB thực hiện tìm kiếm tương đồng Cosine trên chỉ mục HNSW.
+245 | List Paragraph |  | Thuật toán MMR (lambda=0.6) lọc bỏ các đoạn lặp ý, trích xuất 2 đoạn có độ tương quan cao nhất: Đoạn
+246 | Normal |  | Nhánh 1B (GNN+GCL — SimGCL Recommender):
+247 | List Paragraph |  | Trích xuất vector biểu diễn sở thích eu=5* thuộc R64 (vector nhúng tối ưu sau huấn luyện LightGCN và
+248 | List Paragraph |  | Tính điểm yhat = eu=5* nhân Ei*T cho tất cả 9.724 bộ phim.
+249 | List Paragraph |  | Áp dụng Train Masking: gán điểm âm vô cực cho phim đã xem.
+250 | List Paragraph |  | Top-5 phim chưa xem: The Usual Suspects (1995) — 0.892; Pulp Fiction (1994) — 0.865; Fargo (1996) — 
+251 | Normal |  | Bước 3: Lắp ráp Prompt có cấu trúc
+252 | Normal |  | Khối PromptBuilder thu thập dữ liệu từ Nhánh 1A (2 đoạn ngữ cảnh RAG) và Nhánh 1B (Top-5 phim từ Sim
+253 | Normal |  | Bước 4: Mô hình ngôn ngữ lớn sinh phản hồi và Hậu kiểm ảo giác
+254 | Normal |  | Câu nhắc được gửi tới Google Gemini Flash. Mô hình phân tích nhu cầu và trả lời bằng tiếng Việt, gợi
+255 | Normal |  | Bước 5: Lưu trữ phiên đối thoại
+256 | Normal |  | Lượt đàm thoại (câu hỏi, câu trả lời, danh sách phim gợi ý) được đóng gói thành đối tượng Conversati
+257 | Heading 2 |  | 5.4. Đánh giá thực nghiệm cơ chế cá nhân hóa dựa trên lịch sử đàm thoại
+258 | Normal |  | Để chứng minh một cách khoa học tính ưu việt của cơ chế gợi ý cá nhân hóa dựa trên lịch sử, nghiên c
+259 | Normal |  | Quy trình thực nghiệm đưa ra ba câu hỏi mở không chứa bất kỳ từ khóa thể loại nào, nhằm kiểm tra xem
+260 | Normal |  | Kết quả truy vấn mở 1: "gợi ý cho tôi phim tương tự những phim tôi thích"
+261 | Normal |  | • câu truy vấn mở của người dùng: "gợi ý cho tôi phim tương tự những phim tôi thích"
+• kết quả cơ ch
+262 | Normal |  | Kết quả truy vấn mở 2: "có bộ phim nào tôi chưa xem mà bạn nghĩ tôi sẽ thích?"
+263 | Normal |  | • câu truy vấn mở của người dùng: "có bộ phim nào tôi chưa xem mà bạn nghĩ tôi sẽ thích?"
+• kết quả 
+264 | Normal |  | Kết quả truy vấn mở 3: "tôi muốn xem gì tiếp theo phù hợp với gu của mình?"
+265 | Normal |  | • câu truy vấn mở của người dùng: "tôi muốn xem gì tiếp theo phù hợp với gu của mình?"
+• kết quả cơ 
+266 | Normal |  | Ý nghĩa khoa học của thử nghiệm cá nhân hóa
+267 | Normal |  | Kết quả thực nghiệm trên mang lại phát hiện khoa học vô cùng sâu sắc: nếu chỉ dựa vào tìm kiếm ngữ n
+268 | Normal |  | 5.4.3. Phân tích thực nghiệm đóng góp của từng thành phần (Ablation Analysis)
+269 | Normal |  | Nghiên cứu tiến hành đánh giá so sánh giữa 3 biến thể kiến trúc để chứng minh tính tất yếu của việc 
+270 | Normal |  | Cấu hình 1 — Chỉ dùng RAG (Không có GNN+GCL): Khi người dùng hỏi chung chung ("Gợi ý phim hay cuối t
+271 | Normal |  | Cấu hình 2 — Chỉ dùng GNN+GCL (Không có RAG): GNN+GCL xuất ra danh sách Top-N phim rất chuẩn xác the
+272 | Normal |  | Cấu hình 3 — Đầy đủ GNN + GCL + RAG (PCRS): Ưu thế vượt trội: Nhánh GNN+GCL đóng vai trò "mỏ neo sở 
+273 | Normal |  | Kết luận Ablation: Ba cấu hình trên khẳng định tính tất yếu của kiến trúc kết hợp — không có thành p

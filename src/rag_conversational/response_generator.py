@@ -96,10 +96,16 @@ class ResponseGenerator:
     def _init_gemini(self, api_key: Optional[str]):
         """Khởi tạo Gemini API client."""
         try:
+            from dotenv import load_dotenv
+            load_dotenv()
+        except ImportError:
+            pass
+
+        try:
             import google.genai as genai
             import os
 
-            key = api_key or os.environ.get('GOOGLE_API_KEY', '')
+            key = api_key or os.environ.get('GOOGLE_API_KEY', '') or os.environ.get('GEMINI_API_KEY', '')
             if not key:
                 logger.warning(
                     "GOOGLE_API_KEY chưa được set. "
@@ -120,7 +126,7 @@ class ResponseGenerator:
                 import warnings
                 warnings.filterwarnings('ignore', category=FutureWarning)
 
-                key = api_key or os.environ.get('GOOGLE_API_KEY', '')
+                key = api_key or os.environ.get('GOOGLE_API_KEY', '') or os.environ.get('GEMINI_API_KEY', '')
                 if not key:
                     logger.warning("GOOGLE_API_KEY chưa được set. Dùng mock generator.")
                     return

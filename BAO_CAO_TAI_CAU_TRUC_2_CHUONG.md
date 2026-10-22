@@ -33,7 +33,7 @@
 | $\hat{\mathcal{I}}_K$ | Danh sách Top-$K$ món ăn được khuyến nghị | $K$ món ăn có điểm số dự đoán $\hat{y}_{u,i}$ cao nhất sau khi lọc |
 | $\mathcal{D}_{ctx}$ | Ngữ cảnh hội thoại và tri thức trích xuất từ RAG | Tài liệu ngữ nghĩa trích xuất từ ChromaDB qua thuật toán MMR |
 | $r_t$ | Phản hồi ngôn ngữ tự nhiên của Trợ lý AI | Do LLM sinh ra có kiểm soát trong khuôn khổ tri thức thực đơn |
-| $\mathcal{S}_{action}$ | Tác vụ hành động hệ thống (System Action) | Xác nhận đặt bàn, chốt gọi món, xin thông tin làm rõ, xử lý khiếu nại |
+| $\mathcal{S}_{action}$ | Tác vụ hành động hệ thống (System Action) | Gợi ý món ăn, tra cứu thông tin dinh dưỡng, xin làm rõ, xử lý khiếu nại |
 | $\mathcal{L}_{BPR}$ | Hàm mất mát Bayesian Personalized Ranking | Tối ưu hóa thứ tự xếp hạng cặp món ưa thích vs chưa tương tác |
 | $\mathcal{L}_{cl}$ | Hàm mất mát học tương phản đồ thị (InfoNCE Loss) | Tối đa hóa tính tương đồng góc nhìn và tính phân tán không gian (Uniformity) |
 | $\mathcal{L}_{\text{total}}$ | Hàm mất mát liên hợp đa nhiệm (Joint Multi-task Loss) | $\mathcal{L}_{\text{total}} = \mathcal{L}_{BPR} + \lambda \mathcal{L}_{cl} + \beta \|\Theta\|_2^2$ |
@@ -63,7 +63,7 @@ Xu hướng tất yếu và mang tính đột phá là phát triển **Hệ th�
 - Năng lực khai phá cấu trúc sở thích dài hạn thông qua học biểu diễn trên đồ thị tương tác lịch sử.
 - Cơ chế khóa tri thức đóng nghiêm ngặt, đảm bảo 100% câu trả lời tuân thủ thực đơn và trạng thái thời gian thực của nhà hàng.
 
-### 1.1.2. Nhu cầu cá nhân hóa gợi ý món ăn và quản lý đặt bàn
+### 1.1.2. Nhu cầu cá nhân hóa gợi ý món ăn và nâng cao trải nghiệm ẩm thực
 
 Khảo sát người tiêu dùng của McKinsey (2023) chỉ ra rằng 71% khách hàng kỳ vọng doanh nghiệp cung cấp trải nghiệm được cá nhân hóa, và 76% cảm thấy thất vọng khi trải nghiệm chỉ mang tính đại trà. Trong lĩnh vực nhà hàng và dịch vụ ăn uống, yêu cầu cá nhân hóa được cấu thành từ ba trục nghiệp vụ trọng tâm:
 
@@ -155,31 +155,12 @@ $$r_t \sim P_{\text{LLM}}\!\left(r_t \mid \mathcal{P}_{prompt}\right) \tag{1.9}$
 $$\mathcal{Y} = \langle r_t,\; \hat{\mathcal{I}}_K,\; \mathcal{S}_{action} \rangle \tag{1.10}$$
 gồm câu phản hồi tự nhiên $r_t$, danh sách Top-$K$ món ăn $\hat{\mathcal{I}}_K$ kèm điểm số tin cậy, và hành động hệ thống $\mathcal{S}_{action} \in \{\text{CONFIRM\_BOOKING}, \text{ORDER\_ITEM}, \text{ASK\_CLARIFICATION}, \text{CHATTING}, \text{HANDLE\_COMPLAINT}\}$.
 
-```
-╔═══════════════════════════════════════════════════════════════════════════╗
-║          MÔ HÌNH HÓA TOÁN HỌC BÀI TOÁN PCRS TRONG NGÀNH ẨM THỰC          ║
-╠═══════════════════════════════════════════════════════════════════════════╣
-║  INPUT X = ⟨u, q_t, C_{t-1}, G, M⟩                                       ║
-║  ┌─────────────────────────────────────────────────────────────────────┐  ║
-║  │             QUÁ TRÌNH XỬ LÝ LAI HAI NHÁNH SONG SONG                 │  ║
-║  │  ┌─────────────────────────────┐   ┌─────────────────────────────┐  │  ║
-║  │  │  NHÁNH NGỮ NGHĨA (RAG)      │   │  NHÁNH CẤU TRÚC (GNN+GCL)   │  │  ║
-║  │  │  D_ctx = Top-M(CosSim)      │   │  z_u, z_i từ SimGCL         │  │  ║
-║  │  │  Tra cứu ngữ cảnh, khẩu vị  │   │  Î_K = argTop-K(z_u · z_i)  │  │  ║
-║  │  └──────────────┬──────────────┘   └──────────────┬──────────────┘  │  ║
-║  │                 └──────────────┬──────────────────┘                 │  ║
-║  │                    [HỢP NHẤT PROMPT CẤU TRÚC]                       │  ║
-║  │           P_prompt = Template(D_ctx, Î_K, C_{t-1}, q_t)             │  ║
-║  │                    [SINH PHẢN HỒI KIỂM SOÁT LLM]                    │  ║
-║  │           r_t ~ P_LLM(r_t | P_prompt, Ràng buộc thực đơn)           │  ║
-║  └─────────────────────────────────────────────────────────────────────┘  ║
-║  OUTPUT Y = ⟨r_t, Î_K, S_action⟩                                         ║
-╚═══════════════════════════════════════════════════════════════════════════╝
-```
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 1.1: Sơ đồ mô hình hóa luồng xử lý Input – Process – Output của Trợ lý hội thoại AI nhà hàng.**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/Hinh_1_1_Input_Process_Output.drawio`)*
+
+![Hình 1.1: Mô hình hóa luồng xử lý Input - Process - Output của hệ thống PCRS](bao_cao/hinh_anh_moi/Hinh_1_1_Input_Process_Output.png)
+
+> **Hình 1.1: Mô hình hóa luồng xử lý Input – Process – Output của hệ thống PCRS.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_1_1_Input_Process_Output.drawio` và Tab 1 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 ---
 
@@ -316,9 +297,10 @@ Quy trình xử lý một lượt đối thoại diễn ra tuần tự qua 5 bư
                - Ghi nhận tương tác mới vào ChromaDB
 ```
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 2.1: Sơ đồ kiến trúc tổng thể mô hình lai GNN – GCL – RAG (PCRS) cho Trợ lý hội thoại AI nhà hàng.**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/PCRS_Architecture.drawio`)*
+![Hình 2.1: Kiến trúc tổng quát hệ thống PCRS (GNN + GCL + RAG) - 4 khối xử lý tuần tự](bao_cao/hinh_anh_moi/Hinh_2_1_Kien_truc_tong_quat_PCRS.png)
+
+> **Hình 2.1: Kiến trúc tổng quát hệ thống PCRS (GNN + GCL + RAG) gồm 4 khối xử lý tuần tự.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/PCRS_Architecture.drawio` và Tab 2 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 **Bảng tóm tắt chức năng 4 khối module chính:**
 
@@ -332,6 +314,12 @@ Quy trình xử lý một lượt đối thoại diễn ra tuần tự qua 5 bư
 ---
 
 ## 2.2. Tiền xử lý và trích xuất đặc trưng
+
+![Hình 2.2: Quy trình tiền xử lý dữ liệu và trích xuất đặc trưng](bao_cao/hinh_anh_moi/Hinh_2_2_Tien_xu_ly_va_Trich_xuat.png)
+
+> **Hình 2.2: Quy trình tiền xử lý hội thoại và trích xuất đặc trưng đa phương thức.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_2_2_Tien_xu_ly_va_Trich_xuat.drawio` và Tab 3 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
 
 ### 2.2.1. Chuẩn hóa dữ liệu ẩm thực và hội thoại
 
@@ -417,9 +405,15 @@ với $\alpha = 0.7$, phản ánh nguyên lý thực nghiệm: hành vi tiêu d�
 $$\mathcal{V} = \mathcal{U} \cup \mathcal{I} \tag{2.8}$$
 với $M$ đỉnh khách hàng và $N$ đỉnh món ăn (hoặc địa điểm ẩm thực).
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 2.2: Mô hình đồ thị hai phía Khách hàng – Món ăn (Bipartite User-Item Graph) và các liên kết tương tác.**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/Hinh_1_1_Bipartite_Graph.drawio`)*
+![Hình 2.3: Mô hình đồ thị quan hệ Khách hàng - Món ăn - Thuộc tính](bao_cao/hinh_anh_moi/Hinh_2_3_Do_thi_quan_he_U_I_A.png)
+
+> **Hình 2.3: Mô hình đồ thị quan hệ Khách hàng – Món ăn – Thuộc tính (U-I-A) và cấu trúc ma trận kề khối.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_2_3_Do_thi_quan_he_U_I_A.drawio` và Tab 4 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
+![Hình 2.8: Phân bố tương tác dài đuôi (Long-tail Distribution) trên bộ dữ liệu Food.com](bao_cao/hinh_anh_moi/Hinh_2_8_Long_tail_distribution.png)
+
+> **Hình 2.8: Phân bố tương tác dài đuôi (Long-tail Distribution) trên bộ dữ liệu ẩm thực Food.com.**  
+> *(Sơ đồ phân tích gốc lưu tại: `drawio_diagrams/Hinh_2_8_Long_tail_distribution.drawio` và Tab 18 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 Ma trận kề tương tác hai phía $\mathbf{A} \in \{0, 1\}^{(M+N) \times (M+N)}$ có cấu trúc khối:
 $$\mathbf{A} = \begin{pmatrix} \mathbf{0} & \mathbf{R} \\ \mathbf{R}^\top & \mathbf{0} \end{pmatrix} \tag{2.9}$$
@@ -476,9 +470,10 @@ Cơ chế truyền thông điệp qua đồ thị hai phía tạo nên sức m�
 - **Lan truyền 2-hop ($u \to i \to v$ hoặc $i \to u \to j$):** Kết nối hai khách hàng có chung sở thích món ăn ($u_1 \to i_2 \to u_2$), hoặc kết nối hai món ăn thường được cùng một nhóm khách lựa chọn ($i_1 \to u_1 \to i_2$).
 - **Lan truyền 3-hop ($u_1 \to i_2 \to u_2 \to i_3$):** Khám phá món ăn tiềm năng $i_3$ mà khách $u_1$ chưa từng thử, nhưng được ưa chuộng bởi khách $u_2$ (người có cùng gu ăn uống món $i_2$ với $u_1$).
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 2.3: Cơ chế lan truyền tín hiệu cộng tác 2-hop và 3-hop trên đồ thị ẩm thực.**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/Hinh_2_1_Collaborative_Signal_2hop.drawio`)*
+![Hình 2.4: Khai thác tín hiệu cộng tác đa bước (Multi-hop 2-hop signal)](bao_cao/hinh_anh_moi/Hinh_2_4_Multi_hop_2hop_signal.png)
+
+> **Hình 2.4: Khai thác tín hiệu cộng tác đa bước (2-hop Collaborative Signal) trên đồ thị ẩm thực.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_2_1_Collaborative_Signal_2hop.drawio` và Tab 5 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 ---
 
@@ -507,9 +502,10 @@ Cụ thể, với mô hình $K = 2$ tầng lan truyền (tương ứng với c�
 $$\mathbf{e}_u^* = \frac{1}{3} \left(\mathbf{e}_u^{(0)} + \mathbf{e}_u^{(1)} + \mathbf{e}_u^{(2)}\right), \quad \mathbf{e}_i^* = \frac{1}{3} \left(\mathbf{e}_i^{(0)} + \mathbf{e}_i^{(1)} + \mathbf{e}_i^{(2)}\right)$$
 Cơ chế Readout đảm bảo giữ lại cả đặc trưng cá nhân khởi tạo (tầng 0), sở thích trực tiếp (tầng 1) và tín hiệu cộng tác bậc cao (tầng 2, 3), đồng thời triệt tiêu hiện tượng làm mịn quá mức (Over-smoothing) khi tăng độ sâu mạng.
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 2.4: Kiến trúc gom tụ láng giềng đa tầng và hàm kết hợp Readout của LightGCN.**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/Hinh_2_2_LightGCN_Architecture.drawio`)*
+![Hình 2.5: Kiến trúc gom tụ láng giềng đa tầng và hàm kết hợp Readout của LightGCN](bao_cao/hinh_anh_moi/Hinh_2_5_LightGCN_Architecture.png)
+
+> **Hình 2.5: Kiến trúc gom tụ láng giềng đa tầng $K=2$ và hàm kết hợp Readout của LightGCN.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_2_2_LightGCN_Architecture.drawio` và Tab 6 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 #### 3. Dự đoán điểm ưa thích và trích xuất Top-N:
 $$\hat{y}_{u,i} = (\mathbf{e}_u^*)^\top \mathbf{e}_i^* = \mathbf{z}_u^\top \mathbf{z}_i \tag{2.17}$$
@@ -562,9 +558,7 @@ Vector nhiễu được sinh theo quy tắc:
 $$\Delta = \epsilon \cdot \frac{\boldsymbol{\delta}}{\|\boldsymbol{\delta}\|_2}, \quad \boldsymbol{\delta} \sim \mathcal{U}(-1, 1)^d \tag{2.21}$$
 với $\epsilon = 0.1$ là biên độ nhiễu kiểm soát; $\boldsymbol{\delta}$ là vector phân phối đều trong $(-1, 1)^d$; phép chuẩn hóa chia cho $\|\boldsymbol{\delta}\|_2$ đảm bảo vector nhiễu nằm chính xác trên mặt cầu bán kính $\epsilon$.
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 2.5: Khung nguyên lý học tương phản đồ thị (Graph Contrastive Learning Framework).**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/Hinh_3_1_GCL_Framework_Principle.drawio`)*
+
 
 #### 2. Hàm mất mát tương phản InfoNCE:
 Với cùng một người dùng $u$, hai biểu diễn $\mathbf{z}_u'$ và $\mathbf{z}_u''$ tạo thành **cặp dương tính (Positive Pair)** cần kéo lại gần nhau. Tất cả các người dùng khác $v \neq u$ trong cùng batch tạo thành **cặp âm tính (Negative Pairs)** cần đẩy xa nhau:
@@ -608,9 +602,10 @@ trong đó $\mathcal{O} = \{(u, i, j) \mid (u, i) \in \mathcal{R}^+,\, (u, j) \n
 $$\mathcal{L}_{\text{total}} = \mathcal{L}_{BPR} + \lambda \mathcal{L}_{cl} + \beta \|\Theta\|_2^2 \tag{2.24}$$
 trong đó $\lambda = 0.5$ là trọng số cân bằng nhiệm vụ học tương phản; $\beta = 10^{-4}$ là hệ số điều chuẩn $L_2$; $\Theta$ là ma trận trọng số nhúng của mô hình.
 
-> 📷 **[VỊ TRÍ CHÈN SƠ ĐỒ]**  
-> **Hình 2.6: Kiến trúc huấn luyện liên hợp Joint Multi-Task Loss của mô hình SimGCL.**  
-> *(Nguồn sơ đồ vector gốc: `drawio_diagrams/Hinh_3_2_SimGCL_JointLoss_Architecture.drawio`)*
+![Hình 2.6: Cơ chế bơm nhiễu không gian nhúng SimGCL và hàm mất mát InfoNCE](bao_cao/hinh_anh_moi/Hinh_2_6_SimGCL_Noise_Augmentation.png)
+
+> **Hình 2.6: Cơ chế bơm nhiễu không gian nhúng SimGCL và tối ưu hóa hàm mất mát liên hợp (Joint Multi-Task Loss).**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_3_2_SimGCL_JointLoss_Architecture.drawio` và Tab 7 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 ---
 
@@ -693,7 +688,7 @@ trong đó $\mathcal{C}$ là tập ứng viên thô được ChromaDB trả về
 
 Được huấn luyện và chuẩn hóa dựa trên tập ngữ liệu Zomato Reviews (hơn 41.300 câu nhận xét ngắn), module đóng vai trò là "Bộ tiền lọc định tuyến" giúp hệ thống hiểu rõ mục đích thực sự của thực khách trước khi gọi RAG:
 
-#### 1. Bảng 7 Nhóm Ý định Người dùng (Customer Intent):
+#### 1. Bảng 6 Nhóm Ý định Người dùng (Customer Intent - Không có chức năng đặt bàn):
 
 | Nhóm Ý định | Nhãn Intent | Tỷ lệ trích xuất | Ví dụ câu ngắn thực tế từ Zomato | Hành động định tuyến (Routing Action) |
 |:---|:---|:---:|:---|:---|
@@ -743,6 +738,11 @@ Nhiệm vụ:
 3. Nếu khách phàn nàn, xin lỗi chân thành và hỗ trợ xử lý sự cố.
 4. Đề xuất khách chọn số thứ tự [1]..[5] hoặc ID món để xác nhận gọi món.
 ```
+
+![Hình 2.7: Luồng xử lý truy xuất ngữ cảnh RAG và sinh phản hồi LLM](bao_cao/hinh_anh_moi/Hinh_2_7_RAG_Pipeline.png)
+
+> **Hình 2.7: Luồng xử lý truy xuất tri thức thực đơn qua RAG và sinh phản hồi có kiểm soát của LLM.**  
+> *(Sơ đồ vector học thuật gốc lưu tại: `drawio_diagrams/Hinh_2_7_RAG_Pipeline.drawio` và Tab 8 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 #### 🛡️ Cơ chế khóa ảo giác 3 tầng (Three-tier Anti-Hallucination Mechanism):
 - **Tầng 1 — Ràng buộc chỉ thị:** Prompt quy định tường minh quy tắc cấm bịa đặt món ăn ngoài thực đơn niêm yết.
@@ -937,6 +937,21 @@ Food.com là thử nghiệm khắt khe nhất đối với hệ gợi ý do đ�
 1. **Khắc phục độ thưa dữ liệu cực đoan:** Với hơn 160.000 món ăn và độ thưa lên tới 99.9827%, các mô hình Content-Based thuần túy hầu như không thể tìm ra đúng món người dùng thích do không có tín hiệu cộng tác (Recall@20 = 0.0001). Matrix Factorization (MF) cải thiện lên Recall@20 = 0.0225. LightGCN nhờ lan truyền thông điệp đồ thị đạt Recall@20 = **0.0369** (tăng +64.0% so với MF).
 2. **Vai trò của SimGCL và PCRS trong độ bao phủ thực đơn:** LightGCN thuần túy có Coverage@20 chỉ đạt **2.79%** do bị thiên kiến nghiêm trọng vào các món bán chạy (Popularity Bias). SimGCL đưa Coverage lên **5.21%** (+86.7%), và khi kết hợp cơ chế ngữ nghĩa RAG trong mô hình PCRS hoàn chỉnh, độ bao phủ thực đơn đạt đỉnh **20.47%** (tức khai phá thành công hơn 1/5 kho thực đơn phong phú của Food.com).
 
+![Biểu đồ 2.1: So sánh hiệu năng Recall@20 và NDCG@20 trên bộ dữ liệu Food.com](bao_cao/hinh_anh_moi/Bieu_do_1_Food_Recall_NDCG_cot.png)
+
+> **Biểu đồ 2.1: Đối sánh chỉ số Recall@20 và NDCG@20 giữa các mô hình trên Food.com (Dữ liệu từ Bảng 2.1).**  
+> *(Biểu đồ cột trực quan hóa mức độ hồi tưởng và chất lượng xếp hạng. File gốc: `drawio_diagrams/Bieu_do_1_Food_Recall_NDCG_cot.drawio` và Tab 9 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
+![Biểu đồ 2.2: Đối sánh tỷ lệ trúng HitRate@20 và độ bao phủ thực đơn Coverage@20 trên Food.com](bao_cao/hinh_anh_moi/Bieu_do_2_Food_HitRate_Coverage_cot.png)
+
+> **Biểu đồ 2.2: Đánh đổi giữa tỷ lệ trúng HitRate@20 và độ bao phủ thực đơn Coverage@20 trên Food.com (Dữ liệu từ Bảng 2.1).**  
+> *(Minh chứng cho việc phá vỡ Popularity Bias: LightGCN Coverage chỉ 2.79%, PCRS đạt đỉnh 20.47%. File gốc: `drawio_diagrams/Bieu_do_2_Food_HitRate_Coverage_cot.drawio` và Tab 10 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
+![Biểu đồ 2.3: Đường xu hướng tăng trưởng Recall@K theo K trên bộ dữ liệu Food.com](bao_cao/hinh_anh_moi/Bieu_do_3_Food_Recall_theo_K_duong.png)
+
+> **Biểu đồ 2.3: Đường xu hướng phân tích độ nhạy Recall@K ($K \in \{5, 10, 15, 20\}$) trên bộ dữ liệu Food.com.**  
+> *(Biểu đồ đường phân tích xu thế tăng trưởng khi mở rộng danh sách khuyến nghị Top-K. File gốc: `drawio_diagrams/Bieu_do_3_Food_Recall_theo_K_duong.drawio` và Tab 11 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
 ---
 
 #### B. Kết quả thực nghiệm trên bộ dữ liệu Zomato Dataset
@@ -959,28 +974,47 @@ Zomato Dataset cung cấp môi trường kiểm thử tương tác nhà hàng v�
 - PCRS và các mô hình đồ thị đạt **HitRate@20 = 21.50%** đến **21.66%**, và độ bao phủ thực đơn đạt **100.0%** trên tập nhà hàng Zomato.
 - Tốc độ hội tụ và độ ổn định của SimGCL và PCRS vượt trội so với các phương pháp Content-Based truyền thống, chứng minh năng lực kết hợp giữa biểu diễn đồ thị và tri thức dịch vụ nhà hàng.
 
+![Biểu đồ 2.4: Đối sánh các chỉ số gợi ý Top-10 trên bộ dữ liệu Zomato](bao_cao/hinh_anh_moi/Bieu_do_4_Zomato_Top10_Metrics_cot.png)
+
+> **Biểu đồ 2.4: Hiệu năng gợi ý Top-10 (Precision, Recall, NDCG, HitRate) trên Zomato Dataset (Dữ liệu từ Bảng 2.2).**  
+> *(Biểu đồ cột so sánh các chỉ số gợi ý Top-10. File gốc: `drawio_diagrams/Bieu_do_4_Zomato_Top10_Metrics_cot.drawio` và Tab 12 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
+![Biểu đồ 2.5: Đối sánh các chỉ số gợi ý Top-20 trên bộ dữ liệu Zomato](bao_cao/hinh_anh_moi/Bieu_do_5_Zomato_Top20_Metrics_cot.png)
+
+> **Biểu đồ 2.5: Hiệu năng gợi ý Top-20 trên bộ dữ liệu Zomato Dataset (Dữ liệu từ Bảng 2.2).**  
+> *(Biểu đồ cột so sánh hiệu năng gợi ý Top-20; Coverage@20 đạt tuyệt đối 100%. File gốc: `drawio_diagrams/Bieu_do_5_Zomato_Top20_Metrics_cot.drawio` và Tab 13 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
+![Biểu đồ 2.6: Đường xu hướng tăng trưởng các chỉ số theo K trên bộ dữ liệu Zomato](bao_cao/hinh_anh_moi/Bieu_do_6_Zomato_Metrics_theo_K_duong.png)
+
+> **Biểu đồ 2.6: Đường xu hướng tăng trưởng các chỉ số theo $K$ ($K \in \{5, 10, 15, 20\}$) trên Zomato Dataset.**  
+> *(Biểu đồ đường phân tích xu thế tăng trưởng của Recall@K và HitRate@K theo K. File gốc: `drawio_diagrams/Bieu_do_6_Zomato_Metrics_theo_K_duong.drawio` và Tab 14 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
 ---
 
 #### C. Đánh giá Module Phân loại Ý định (Intent) và Cảm xúc (Sentiment Routing) trên Zomato
 
 Được kiểm nghiệm trên tập dữ liệu $5.000$ câu nhận xét ngắn trích xuất từ Zomato Reviews:
 
-**Bảng 2.3: Hiệu năng phân loại 7 nhóm Ý định và 3 mức Cảm xúc thực tế**
+**Bảng 2.3: Hiệu năng phân loại 6 nhóm Ý định và 3 mức Cảm xúc thực tế (Không có chức năng đặt bàn)**
 
 | Nhiệm vụ phân loại | Nhãn lớp (Class Label) | Tỷ lệ mẫu | Precision | Recall | F1-Score | Hành động kích hoạt hệ thống |
 |:---|:---|:---:|:---:|:---:|:---:|:---|
-| **Ý định (Customer Intent)** | `Ambience_Vibe` | 23.1% (306 câu) | 0.9547 | 0.8954 | **0.9241** | Lọc không gian lãng mạn/view rooftop |
-| | `Complain_Negative` | 3.8% (51 câu) | 0.8793 | 1.0000 | **0.9358** | **Chặn luồng gợi ý món**, xin lỗi & Service Recovery |
+| **Ý định (Customer Intent)** | `Ambience_Vibe` | 23.2% (306 câu) | 0.9547 | 0.8954 | **0.9241** | Lọc không gian lãng mạn/view rooftop |
+| | `Complain_Negative` | 3.9% (51 câu) | 0.8793 | 1.0000 | **0.9358** | **Chặn luồng gợi ý món**, xin lỗi & Service Recovery |
 | | `Pricing_Value` | 4.7% (62 câu) | 0.8841 | 0.9839 | **0.9313** | Lọc theo `cost for two` phân khúc tiết kiệm |
-| | `Food_Taste` | 48.9% (648 câu) | 0.8762 | 0.6883 | **0.7710** | Gọi RAG tra cứu calo & công thức Food.com |
+| | `Food_Taste` | 49.1% (648 câu) | 0.8762 | 0.6883 | **0.7710** | Gọi RAG tra cứu calo & công thức món ăn |
 | | `Recommend_Positive` | 13.6% (180 câu) | 0.5451 | 0.7056 | **0.6150** | Ưu tiên các món có tag `dish_liked` $\geq 4.5\star$ |
-| | `Service_Staff` | 5.4% (72 câu) | 0.4083 | 0.9583 | **0.5726** | Báo thời gian chờ & thái độ phục vụ |
-| | `Reservation_Booking` | 0.5% (7 câu) | 1.0000 | 0.1429 | **0.2500** | Kích hoạt tác vụ `CONFIRM_BOOKING` |
-| **Tổng thể Intent** | **Accuracy (Độ chính xác)** | **100% (1.326 câu)** | — | — | **—** | **Accuracy = 77.60% (F1-macro = 0.7143)** |
-| **Cảm xúc (Sentiment)** | Positive | 76.7% (1.017 câu) | 0.9190 | 0.5693 | 0.7031 | Giữ văn phong hào hứng, gợi ý đồ uống kèm |
+| | `Service_Staff` | 5.5% (72 câu) | 0.4083 | 0.9583 | **0.5726** | Báo thời gian chờ & thái độ phục vụ |
+| **Tổng thể Intent** | **Accuracy (Độ chính xác)** | **100% (1.319 câu)** | — | — | **—** | **Accuracy = 77.86% (F1-macro = 0.7916)** |
+| **Cảm xúc (Sentiment)** | Positive | 76.7% (1.017 câu) | 0.9190 | 0.5693 | 0.7031 | Giữ văn phong hào hứng, gợi ý món kèm |
 | | Neutral | 10.1% (134 câu) | 0.1433 | 0.6567 | 0.2353 | Cung cấp thông tin dinh dưỡng khách quan |
 | | Negative | 13.2% (175 câu) | 0.5732 | 0.2686 | 0.3658 | Khởi động quy trình phục hồi dịch vụ |
 | **Tổng thể Cảm xúc** | **Accuracy (Độ chính xác)** | **100% (1.326 câu)** | — | — | **—** | **Accuracy = 53.85% (F1-macro = 0.4347)** |
+
+![Biểu đồ 2.7: Hiệu năng F1-Score phân loại 6 nhóm ý định khách hàng trên Zomato](bao_cao/hinh_anh_moi/Bieu_do_9_Zomato_Intent_Classification_cot.png)
+
+> **Biểu đồ 2.7: Điểm số F1-Score phân loại 6 nhóm Ý định khách hàng trên Zomato (Dữ liệu từ Bảng 2.3, không có chức năng đặt bàn).**  
+> *(Biểu đồ cột làm nổi bật độ chính xác rất cao của các nhóm ý định: Complain_Negative 93.58%, Pricing_Value 93.13%, Ambience_Vibe 92.41%. File gốc: `drawio_diagrams/Bieu_do_9_Zomato_Intent_Classification_cot.drawio` và Tab 17 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 ---
 
@@ -1001,6 +1035,16 @@ Thực nghiệm bóc tách chứng minh vai trò không thể thay thế của t
 Khi kết hợp cả GNN+GCL và RAG, mức tăng trưởng hiệu năng thỏa mãn:
 $$\text{Gain}(\text{PCRS}) > \text{Gain}(\text{SimGCL}) + \text{Gain}(\text{RAG})$$
 Chứng minh rằng đồ thị tương tác cấu trúc và truy xuất ngữ nghĩa RAG là hai nguồn tri thức tương hỗ mạnh mẽ, giải quyết trọn vẹn cả sở thích dài hạn lẫn nhu cầu ngữ cảnh tức thời của thực khách.
+
+![Biểu đồ 2.8: Đột phá độ bao phủ thực đơn Coverage@20 qua 4 cấu hình Ablation Study trên Food.com](bao_cao/hinh_anh_moi/Bieu_do_7_Ablation_Coverage_cot.png)
+
+> **Biểu đồ 2.8: Đột phá độ bao phủ thực đơn Coverage@20 qua 4 cấu hình Ablation Study trên Food.com (Dữ liệu từ Bảng 2.4).**  
+> *(Biểu đồ cột trực quan hóa sự nhảy vọt của độ phủ danh mục từ 2.79% ở LightGCN lên 5.21% ở SimGCL và đạt đỉnh 20.47% ở PCRS. File gốc: `drawio_diagrams/Bieu_do_7_Ablation_Coverage_cot.drawio` và Tab 15 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
+
+![Biểu đồ 2.9: Đối sánh độ bao phủ danh mục Coverage@20 liên bộ dữ liệu Food.com vs Zomato](bao_cao/hinh_anh_moi/Bieu_do_8_So_sanh_Coverage_2_Dataset_cot.png)
+
+> **Biểu đồ 2.9: Đối sánh độ bao phủ danh mục Coverage@20 giữa hai bộ dữ liệu Food.com và Zomato.**  
+> *(So sánh độ bao phủ danh mục giữa môi trường siêu thưa Food.com (20.47%) và Zomato (100.0%). File gốc: `drawio_diagrams/Bieu_do_8_So_sanh_Coverage_2_Dataset_cot.drawio` và Tab 16 trong `drawio_diagrams/Tong_Hop_Tat_Ca_Hinh_Ve_PCRS.drawio`)*
 
 ---
 

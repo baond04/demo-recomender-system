@@ -78,3 +78,7 @@ files_vua_sua/
 .vscode/
 .idea/
 *.swp
+
+# Editor backups
+*.bak
+
