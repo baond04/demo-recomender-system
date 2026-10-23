@@ -13,11 +13,43 @@ Chức năng:
   - estimate_cost()     : Ước tính chi phí token
 """
 
+import os
 import re
 import time
 import logging
+from pathlib import Path
 from typing import Optional
 from dataclasses import dataclass, field
+
+# Tự động nạp .env nếu có
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+    _root_env = Path(__file__).resolve().parent.parent.parent / '.env'
+    if _root_env.exists():
+        load_dotenv(str(_root_env))
+except ImportError:
+    pass
+
+# Fallback parser nếu chưa cài python-dotenv
+if not os.environ.get('GOOGLE_API_KEY'):
+    for _env_path in [
+        Path('.env'),
+        Path(__file__).resolve().parent.parent.parent / '.env',
+        Path(__file__).resolve().parent.parent / '.env'
+    ]:
+        if _env_path.exists():
+            try:
+                with open(_env_path, 'r', encoding='utf-8') as _f:
+                    for _l in _f:
+                        _l = _l.strip()
+                        if _l and not _l.startswith('#') and '=' in _l:
+                            _k, _v = _l.split('=', 1)
+                            if _k.strip() == 'GOOGLE_API_KEY':
+                                os.environ['GOOGLE_API_KEY'] = _v.strip().strip('"').strip("'")
+            except Exception:
+                pass
+            break
 
 logger = logging.getLogger(__name__)
 
@@ -69,15 +101,15 @@ class ResponseGenerator:
     """
 
     GEMINI_MODELS = [
-        'gemini-1.5-flash',      # Nhanh, rẻ — Khuyến nghị cho demo
-        'gemini-1.5-pro',        # Chất lượng cao hơn, chậm hơn
-        'gemini-2.0-flash-exp',  # Mới nhất, thử nghiệm
+        'gemini-3.8-flash',         # Ưu tiên 1: Gemini 3.8 Flash
+        'gemini-3.5-flash-lite',    # Dự phòng 1: Gemini 3.5 Flash Lite
+        'gemini-3-flash-preview',   # Dự phòng 2: Gemini 3 Flash
     ]
 
     def __init__(
         self,
         api_key: Optional[str] = None,
-        model_name: str = 'gemini-flash-latest',
+        model_name: str = 'gemini-3.8-flash',
         temperature: float = 0.7,
         max_tokens: int = 1024,
         retry_count: int = 2,
@@ -166,9 +198,11 @@ class ResponseGenerator:
         if self._client is None and self._model is None:
             return self._mock_response(prompt, start_ms)
 
-        candidate_models = [self._model_name_final, 'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-3.6-flash', 'gemini-1.5-flash']
-        # Unique preserve order
-        candidate_models = list(dict.fromkeys(candidate_models))
+        candidate_models = [
+            'gemini-3.8-flash',         # Ưu tiên 1: Gemini 3.8 Flash
+            'gemini-3.5-flash-lite',    # Dự phòng 1: Gemini 3.5 Flash Lite
+            'gemini-3-flash-preview',   # Dự phòng 2: Gemini 3 Flash
+        ]
 
         last_error = None
         for model_cand in candidate_models:
@@ -342,4 +376,8 @@ class ResponseGenerator:
             f"backend={backend}, "
             f"temp={self.temperature})"
         )
+
+
+# Alias tương thích ngược
+GeminiResponseGenerator = ResponseGenerator
 

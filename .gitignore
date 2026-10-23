@@ -7,6 +7,7 @@ __pycache__/
 # Environment variables & API keys
 .env
 .env.*
+!.env.example
 
 # Virtual environments
 .venv/
@@ -117,3 +118,7 @@ files_vua_sua/
 .vscode/
 .idea/
 *.swp
+
+# Sơ đồ & Biểu đồ dự án (không đưa lên GitHub theo yêu cầu)
+drawio_diagrams/
+report_charts/

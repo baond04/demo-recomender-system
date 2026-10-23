@@ -8,6 +8,7 @@ Dữ liệu: Food.com Recipes & Nutrition
 
 import os
 import sys
+import re
 import time
 import argparse
 import logging
@@ -15,6 +16,32 @@ from pathlib import Path
 from collections import defaultdict
 import pandas as pd
 import numpy as np
+
+# Tự động nạp .env
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+    _root_env = Path(__file__).resolve().parent.parent / '.env'
+    if _root_env.exists():
+        load_dotenv(str(_root_env))
+except ImportError:
+    pass
+
+# Fallback parser nếu chưa cài python-dotenv
+if not os.environ.get('GOOGLE_API_KEY'):
+    for _p in [Path('.env'), Path(__file__).resolve().parent.parent / '.env', Path(__file__).resolve().parent / '.env']:
+        if _p.exists():
+            try:
+                with open(_p, 'r', encoding='utf-8') as _f:
+                    for _l in _f:
+                        _l = _l.strip()
+                        if _l and not _l.startswith('#') and '=' in _l:
+                            _k, _v = _l.split('=', 1)
+                            if _k.strip() == 'GOOGLE_API_KEY':
+                                os.environ['GOOGLE_API_KEY'] = _v.strip().strip('"').strip("'")
+            except Exception:
+                pass
+            break
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
@@ -90,26 +117,63 @@ class FoodMetadataCatalog:
 
 
 class ChromaFoodRAGIndex:
-    """Đánh chỉ mục thực đơn Food.com vào ChromaDB phục vụ Semantic Retrieval."""
+    """Đánh chỉ mục thực đơn Food.com vào ChromaDB phục vụ Semantic Retrieval (có fallback bộ nhớ nhẹ)."""
     def __init__(self, persist_dir: str = "./chroma_db", collection_name: str = "food_recipes_chroma"):
-        import chromadb
-        from sentence_transformers import SentenceTransformer
-        
-        self.encoder = SentenceTransformer("all-MiniLM-L6-v2")
-        self.client = chromadb.PersistentClient(path=persist_dir)
-        self.collection = self.client.get_or_create_collection(
-            name=collection_name,
-            metadata={"hnsw:space": "cosine"}
-        )
+        self.has_chroma = False
+        try:
+            import chromadb
+            from sentence_transformers import SentenceTransformer
+            self.encoder = SentenceTransformer("all-MiniLM-L6-v2")
+            self.client = chromadb.PersistentClient(path=persist_dir)
+            self.collection = self.client.get_or_create_collection(
+                name=collection_name,
+                metadata={"hnsw:space": "cosine"}
+            )
+            self.has_chroma = True
+        except ImportError:
+            self.encoder = None
+            self.collection = None
+            self.fallback_docs = []
 
     def build_index(self, catalog: FoodMetadataCatalog):
-        count = self.collection.count()
-        if count == 0:
-            print("  ⚡ Đang đánh chỉ mục tri thức Food.com vào ChromaDB...")
-            docs = []
-            metas = []
-            ids = []
-            
+        if self.has_chroma:
+            count = self.collection.count()
+            if count == 0:
+                print("  ⚡ Đang đánh chỉ mục tri thức Food.com vào ChromaDB...")
+                docs = []
+                metas = []
+                ids = []
+                
+                for rid, info in list(catalog.recipes.items())[:300]:
+                    text = (
+                        f"Món ăn: {info['name']}. "
+                        f"Danh mục: {info['category']}. "
+                        f"Hàm lượng calo: {info['calories']} kcal. "
+                        f"Nguyên liệu chính: {info['ingredients']}."
+                    )
+                    docs.append(text)
+                    metas.append({
+                        "recipe_id": rid,
+                        "name": info['name'],
+                        "category": info['category'],
+                        "calories": float(info['calories']),
+                        "type": "food_recipe"
+                    })
+                    ids.append(f"recipe_{rid}")
+
+                embs = self.encoder.encode(docs, batch_size=64, show_progress_bar=False)
+                self.collection.add(
+                    documents=docs,
+                    embeddings=embs.tolist(),
+                    metadatas=metas,
+                    ids=ids
+                )
+                print(f"  ✓ Đã nạp thành công {self.collection.count()} tài liệu tri thức vào ChromaDB.")
+            else:
+                print(f"  ✓ ChromaDB đã có sẵn {count} tài liệu tri thức Food.com.")
+        else:
+            print("  ℹ️ Chưa cài chromadb/sentence-transformers. Đang kích hoạt RAG Indexing chế độ In-memory...")
+            self.fallback_docs = []
             for rid, info in list(catalog.recipes.items())[:300]:
                 text = (
                     f"Món ăn: {info['name']}. "
@@ -117,42 +181,45 @@ class ChromaFoodRAGIndex:
                     f"Hàm lượng calo: {info['calories']} kcal. "
                     f"Nguyên liệu chính: {info['ingredients']}."
                 )
-                docs.append(text)
-                metas.append({
-                    "recipe_id": rid,
-                    "name": info['name'],
-                    "category": info['category'],
-                    "calories": float(info['calories']),
-                    "type": "food_recipe"
+                self.fallback_docs.append({
+                    'document': text,
+                    'metadata': {
+                        "recipe_id": rid,
+                        "name": info['name'],
+                        "category": info['category'],
+                        "calories": float(info['calories']),
+                        "type": "food_recipe"
+                    }
                 })
-                ids.append(f"recipe_{rid}")
-
-            embs = self.encoder.encode(docs, batch_size=64, show_progress_bar=False)
-            self.collection.add(
-                documents=docs,
-                embeddings=embs.tolist(),
-                metadatas=metas,
-                ids=ids
-            )
-            print(f"  ✓ Đã nạp thành công {self.collection.count()} tài liệu tri thức vào ChromaDB.")
-        else:
-            print(f"  ✓ ChromaDB đã có sẵn {count} tài liệu tri thức Food.com.")
+            print(f"  ✓ Đã nạp {len(self.fallback_docs)} tài liệu thực đơn Food.com vào bộ nhớ truy xuất RAG.")
 
     def search(self, query: str, top_k: int = 4):
-        q_emb = self.encoder.encode([query])[0].tolist()
-        res = self.collection.query(query_embeddings=[q_emb], n_results=top_k)
-        docs = res.get('documents', [[]])[0]
-        metas = res.get('metadatas', [[]])[0]
-        distances = res.get('distances', [[]])[0]
-        
-        results = []
-        for d, m, dist in zip(docs, metas, distances):
-            results.append({
-                'document': d,
-                'metadata': m,
-                'score': 1.0 - float(dist) if dist is not None else 0.8
-            })
-        return results
+        if self.has_chroma:
+            q_emb = self.encoder.encode([query])[0].tolist()
+            res = self.collection.query(query_embeddings=[q_emb], n_results=top_k)
+            docs = res.get('documents', [[]])[0]
+            metas = res.get('metadatas', [[]])[0]
+            distances = res.get('distances', [[]])[0]
+            
+            results = []
+            for d, m, dist in zip(docs, metas, distances):
+                results.append({
+                    'document': d,
+                    'metadata': m,
+                    'score': 1.0 - float(dist) if dist is not None else 0.8
+                })
+            return results
+        else:
+            query_words = set(re.findall(r'\w+', query.lower()))
+            scored = []
+            for item in self.fallback_docs:
+                doc_text = item['document'].lower()
+                doc_words = set(re.findall(r'\w+', doc_text))
+                overlap = len(query_words & doc_words)
+                score = 0.5 + (0.5 * overlap / max(1, len(query_words)))
+                scored.append((score, item))
+            scored.sort(key=lambda x: -x[0])
+            return [{'document': it['document'], 'metadata': it['metadata'], 'score': sc} for sc, it in scored[:top_k]]
 
 
 class FoodSimGCLAdapter:
@@ -208,17 +275,31 @@ Quy tắc phản hồi:
 """
     # Nếu có Gemini API key
     key = api_key or os.environ.get("GOOGLE_API_KEY", "")
-    if key:
+    if key and key != "your_gemini_api_key_here":
         try:
             import google.genai as genai
             client = genai.Client(api_key=key)
-            resp = client.models.generate_content(
-                model='gemini-flash-latest',
-                contents=prompt
-            )
-            return resp.text.strip(), "Online Gemini Flash"
+            last_err = None
+            candidate_models = [
+                'gemini-3.8-flash',         # Ưu tiên 1: Gemini 3.8 Flash
+                'gemini-3.5-flash-lite',    # Dự phòng 1: Gemini 3.5 Flash Lite
+                'gemini-3-flash-preview',   # Dự phòng 2: Gemini 3 Flash
+            ]
+            for m in candidate_models:
+                try:
+                    resp = client.models.generate_content(
+                        model=m,
+                        contents=prompt
+                    )
+                    if resp and resp.text:
+                        return resp.text.strip(), f"Online Gemini ({m})"
+                except Exception as ex:
+                    last_err = ex
+                    continue
+            if last_err:
+                logger.warning(f"Lỗi gọi Gemini ({last_err}), chuyển sang Offline Generator.")
         except Exception as e:
-            logger.warning(f"Lỗi gọi Gemini ({e}), chuyển sang Offline Generator.")
+            logger.warning(f"Lỗi khởi tạo Gemini ({e}), chuyển sang Offline Generator.")
 
     # Offline Generator chuẩn
     response = (
