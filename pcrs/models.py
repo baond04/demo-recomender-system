@@ -75,7 +75,7 @@ class LightGCN(BPRMF):
     def __init__(self, ds, dim=64, n_layers=3, **_):
         super().__init__(ds, dim)
         self.n_layers = n_layers
-        self.register_buffer("adj", normalized_adjacency(ds.train_u, ds.train_i, ds.n_users, ds.n_items))
+        self.register_buffer("adj", normalized_adjacency(ds.train_u, ds.train_i, ds.n_users, ds.n_items), persistent=False)
 
     def layers(self, adj=None, eps: float = 0.0) -> list[torch.Tensor]:
         adj = self.adj if adj is None else adj

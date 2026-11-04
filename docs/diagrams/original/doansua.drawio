@@ -1,0 +1,323 @@
+<mxfile host="app.diagrams.net" pages="8">
+  <diagram name="Hình 1.2.2 - Input Process Output" id="s3aYEvRrO_RBpFXNJcMz">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="MÔ HÌNH HÓA LUỒNG XỬ LÝ INPUT - PROCESS - OUTPUT CỦA HỆ THỐNG PCRS" vertex="1">
+          <mxGeometry height="35" width="1400" x="50" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="box_in" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=15;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;1. ĐẦU VÀO HỆ THỐNG (INPUT X)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• &lt;b&gt;u&lt;/b&gt;: Khách hàng (user_id, lịch sử tương tác)&lt;br&gt;• &lt;b&gt;q&lt;sub&gt;t&lt;/sub&gt;&lt;/b&gt;: Phát ngôn hội thoại tại lượt thứ t&lt;br&gt;• &lt;b&gt;C&lt;sub&gt;t-1&lt;/sub&gt;&lt;/b&gt;: Ngữ cảnh lịch sử đa lượt&lt;br&gt;• &lt;b&gt;G = (V, E)&lt;/b&gt;: Đồ thị tri thức (Food.com 698K, Zomato 31K)&lt;br&gt;• &lt;b&gt;M&lt;/b&gt;: CSDL thực đơn &amp;amp; đánh giá chi tiết&lt;br&gt;&lt;br&gt;&lt;b&gt;X = (u, q&lt;sub&gt;t&lt;/sub&gt;, C&lt;sub&gt;t-1&lt;/sub&gt;, G, M)&lt;/b&gt;&lt;br&gt;&lt;i&gt;* Lưu ý: Hệ thống không có chức năng đặt bàn&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="250" width="350" x="20" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="box_proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=15;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" value="&lt;b&gt;2. QUÁ TRÌNH XỬ LÝ (PROCESS)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;(a) Nhánh RAG (Truy xuất tri thức):&lt;/b&gt;&lt;br/&gt;• Mã hóa: e&lt;sub&gt;q&lt;/sub&gt; = Enc(q&lt;sub&gt;t&lt;/sub&gt;) ∈ ℝ&lt;sup&gt;384&lt;/sup&gt; (MiniLM-L6-v2)&lt;br/&gt;• ChromaDB + Rerank MMR → Ngữ cảnh thực đơn D&lt;sub&gt;ctx&lt;/sub&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;(b) Nhánh GNN / GCL (Gợi ý cá nhân hóa):&lt;/b&gt;&lt;br/&gt;• LightGCN 2 tầng + SimGCL (nhiễu đồng đều ε = 0.1)&lt;br/&gt;• Dự đoán điểm &amp;amp; sinh Top-K món ăn / nhà hàng: I&lt;sub&gt;K&lt;/sub&gt;&lt;br/&gt;&lt;br/&gt;&lt;b&gt;(c) Prompt Builder:&lt;/b&gt;&lt;br/&gt;• P = Template(D&lt;sub&gt;ctx&lt;/sub&gt;, I&lt;sub&gt;K&lt;/sub&gt;, C&lt;sub&gt;t-1&lt;/sub&gt;, q&lt;sub&gt;t&lt;/sub&gt;)&lt;br/&gt;&lt;br/&gt;&lt;b&gt;(d) LLM Generator:&lt;/b&gt;&lt;br/&gt;• Khóa tri thức đóng, sinh phản hồi tự nhiên r&lt;sub&gt;t&lt;/sub&gt;" vertex="1">
+          <mxGeometry height="240" width="460" x="500" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="box_out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=15;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;3. KẾT QUẢ ĐẦU RA (OUTPUT Y)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• &lt;b&gt;r&lt;sub&gt;t&lt;/sub&gt;&lt;/b&gt;: Phản hồi ngôn ngữ tự nhiên chuẩn xác,&lt;br&gt;  giải thích hàm lượng dinh dưỡng, calo &amp;amp; hương vị&lt;br&gt;&lt;br&gt;• &lt;b&gt;I&lt;sub&gt;K&lt;/sub&gt;&lt;/b&gt;: Danh sách Top-K món ăn / nhà hàng cá nhân hóa&lt;br&gt;  (Triệt tiêu thiên lệch phổ biến, Coverage = 20.47%)&lt;br&gt;&lt;br&gt;&lt;b&gt;Y = (r&lt;sub&gt;t&lt;/sub&gt;, I&lt;sub&gt;K&lt;/sub&gt;)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="240" width="350" x="1060" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="box_in" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="box_proc" value="Đầu vào X&lt;br/&gt;(u, q&lt;sub&gt;t&lt;/sub&gt;, C&lt;sub&gt;t-1&lt;/sub&gt;, G, M)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="box_proc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="box_out" value="Đầu ra Y&lt;br/&gt;(r&lt;sub&gt;t&lt;/sub&gt;, I&lt;sub&gt;K&lt;/sub&gt;)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.1 - Kiến trúc tổng quát PCRS" id="FTSol5WYXENmLGe4gfT-">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="KIẾN TRÚC TỔNG QUÁT HỆ THỐNG PCRS (GNN + GCL + RAG) - 4 KHỐI XỬ LÝ TUẦN TỰ" vertex="1">
+          <mxGeometry height="35" width="1400" x="60" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;KHỐI 1: TIỀN XỬ LÝ&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Chuẩn hóa: Norm(q&lt;sub&gt;t&lt;/sub&gt;)&lt;br&gt;• Trích xuất thực thể: E&lt;sub&gt;t&lt;/sub&gt;&lt;br&gt;• Vector hóa: e&lt;sub&gt;q&lt;/sub&gt; = Enc(q&lt;sub&gt;t&lt;/sub&gt;) ∈ ℝ&lt;sup&gt;384&lt;/sup&gt;&lt;br&gt;• Lọc tương tác người dùng ≥ 5&lt;br&gt;• Tính tần suất w&lt;sub&gt;ui&lt;/sub&gt; = count / max&lt;br&gt;&lt;br&gt;&lt;b&gt;Đầu ra: e&lt;sub&gt;q&lt;/sub&gt;, E&lt;sub&gt;t&lt;/sub&gt;, R (w&lt;sub&gt;ui&lt;/sub&gt;)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="260" width="210" x="40" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;KHỐI 2: XÂY ĐỒ THỊ&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Đồ thị 3 phía: V = U ∪ I ∪ A&lt;br&gt;• Trọng số (u, i): w&lt;sub&gt;ui&lt;/sub&gt; = count / max&lt;br&gt;• Trọng số (i, a): w&lt;sub&gt;ia&lt;/sub&gt; = cos(e&lt;sub&gt;i&lt;/sub&gt;, e&lt;sub&gt;a&lt;/sub&gt;)&lt;br&gt;• Ma trận kề chuẩn hóa:&lt;br&gt;  Â = D&lt;sup&gt;-1/2&lt;/sup&gt; A D&lt;sup&gt;-1/2&lt;/sup&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Đầu ra: Đồ thị G, Ma trận Â&lt;/b&gt;" vertex="1">
+          <mxGeometry height="260" width="240" x="420" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;KHỐI 3: GNN + GCL&lt;/b&gt;&lt;br&gt;&lt;br&gt;• LightGCN 2 tầng: E&lt;sup&gt;(k+1)&lt;/sup&gt; = Â E&lt;sup&gt;(k)&lt;/sup&gt;&lt;br&gt;• SimGCL: z&#39; = z + ε · sign(Δz)&lt;br&gt;• Hàm mất mát tương phản InfoNCE&lt;br&gt;• Tổng hàm mất mát:&lt;br&gt;  L = L&lt;sub&gt;CE&lt;/sub&gt; + λ·L&lt;sub&gt;cl&lt;/sub&gt; + β||Θ||&lt;sup&gt;2&lt;/sup&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Đầu ra: Vector nhúng z*, Top-K I&lt;sub&gt;K&lt;/sub&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="260" width="230" x="800" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;KHỐI 4: RAG &amp;amp; LLM&lt;/b&gt;&lt;br&gt;&lt;br&gt;• ChromaDB tra cứu: D&lt;sub&gt;ctx&lt;/sub&gt; (Top-M)&lt;br&gt;• Rerank đa dạng hóa bằng MMR&lt;br&gt;• Prompt Builder:&lt;br&gt;  P = Template(D&lt;sub&gt;ctx&lt;/sub&gt;, I&lt;sub&gt;K&lt;/sub&gt;, C&lt;sub&gt;t-1&lt;/sub&gt;, q&lt;sub&gt;t&lt;/sub&gt;)&lt;br&gt;• Sinh phản hồi: r&lt;sub&gt;t&lt;/sub&gt; = LLM(P)&lt;br&gt;&lt;br&gt;&lt;b&gt;Đầu ra: Y = (r&lt;sub&gt;t&lt;/sub&gt;, I&lt;sub&gt;K&lt;/sub&gt;)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="260" width="250" x="1200" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="b1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="b2" value="e&lt;sub&gt;q&lt;/sub&gt;, E&lt;sub&gt;t&lt;/sub&gt;, R">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="b2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="b3" value="G = (V, E), Â">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="b3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="b4" value="Top-K gợi ý I&lt;sub&gt;K&lt;/sub&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.2 - Tiền xử lý &amp; Trích xuất" id="fOskWgWbl5mPkjNhvXsL">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="HÌNH 2.2: LUỒNG TIỀN XỬ LÝ VÀ TRÍCH XUẤT ĐẶC TRƯNG HỘI THOẠI (MỤC 2.2)" vertex="1">
+          <mxGeometry height="35" width="1400" x="100" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;1. CÂU HỎI THÔ&lt;/b&gt;&lt;br&gt;&lt;br&gt;Phát ngôn q&lt;sub&gt;t&lt;/sub&gt;:&lt;br&gt;&quot;Mình muốn ăn món thanh đạm,&lt;br&gt;ít calo, không cay vào tối nay&quot;&lt;br&gt;&lt;br&gt;+ user_id (u)&lt;br&gt;+ Lịch sử hội thoại C&lt;sub&gt;t-1&lt;/sub&gt;" vertex="1">
+          <mxGeometry height="220" width="300" x="20" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;2. CHUẨN HÓA Norm(·)&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Hạ chữ thường, lọc ký tự đặc biệt&lt;br&gt;• Tách từ tiếng Việt / tiếng Anh&lt;br&gt;• Lọc tương tác người dùng ≥ 5&lt;br&gt;• Tính tần suất tương tác:&lt;br&gt;  w&lt;sub&gt;ui&lt;/sub&gt; = count / max" vertex="1">
+          <mxGeometry height="220" width="300" x="400" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;3. TRÍCH THỰC THỂ &amp;amp; MÃ HÓA&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Tập thực thể E&lt;sub&gt;t&lt;/sub&gt;:&lt;br&gt;  - Item: &quot;món thanh đạm&quot;&lt;br&gt;  - Calo: &quot;&amp;lt; 500 calo&quot;&lt;br&gt;  - Khẩu vị: &quot;không cay&quot;&lt;br&gt;&lt;br&gt;• Vector ngữ nghĩa hội thoại:&lt;br&gt;  e&lt;sub&gt;q&lt;/sub&gt; = Enc(q&lt;sub&gt;t&lt;/sub&gt;) ∈ ℝ&lt;sup&gt;384&lt;/sup&gt; (MiniLM)" vertex="1">
+          <mxGeometry height="220" width="320" x="827" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;4. ĐẦU RA TIỀN XỬ LÝ&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Cho nhánh RAG: Vector e&lt;sub&gt;q&lt;/sub&gt;&lt;br&gt;• Cho bộ lọc thực đơn: Tập E&lt;sub&gt;t&lt;/sub&gt;&lt;br&gt;• Cho nhánh GNN: Ma trận tương tác R (w&lt;sub&gt;ui&lt;/sub&gt;)&lt;br&gt;&lt;br&gt;&lt;b&gt;Chuyển tiếp sang Xây dựng đồ thị&lt;/b&gt;" vertex="1">
+          <mxGeometry height="220" width="320" x="1230" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ap1" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="p2" value="q&lt;sub&gt;t&lt;/sub&gt; thô">
+          <mxGeometry relative="1" x="-0.25" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ap2" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="p3" value="q&lt;sub&gt;norm&lt;/sub&gt; = Norm(q&lt;sub&gt;t&lt;/sub&gt;)">
+          <mxGeometry relative="1" x="-0.0909" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ap3" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="p4" value="e&lt;sub&gt;q&lt;/sub&gt;, E&lt;sub&gt;t&lt;/sub&gt;, w&lt;sub&gt;ui&lt;/sub&gt;">
+          <mxGeometry relative="1" x="-0.2048" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.3 - Đồ thị quan hệ U-I-A" id="YIGBuFKFMraB7kcpHwLG">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="HÌNH 2.3: ĐỒ THỊ TRI-PARTITE KHÁCH HÀNG - MÓN ĂN - THUỘC TÍNH (FOOD.COM)" vertex="1">
+          <mxGeometry height="35" width="1400" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="u&lt;sub&gt;1&lt;/sub&gt; (User 1)" vertex="1">
+          <mxGeometry height="65" width="120" x="330" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="u&lt;sub&gt;2&lt;/sub&gt; (User 2)" vertex="1">
+          <mxGeometry height="65" width="120" x="330" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="u3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="u&lt;sub&gt;3&lt;/sub&gt; (User 3)" vertex="1">
+          <mxGeometry height="65" width="120" x="330" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="i&lt;sub&gt;1&lt;/sub&gt; (Phở bò)" vertex="1">
+          <mxGeometry height="55" width="130" x="680" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="i&lt;sub&gt;2&lt;/sub&gt; (Bún bò)" vertex="1">
+          <mxGeometry height="55" width="130" x="680" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="i&lt;sub&gt;3&lt;/sub&gt; (Bánh mì)" vertex="1">
+          <mxGeometry height="55" width="130" x="680" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="i&lt;sub&gt;4&lt;/sub&gt; (Gà nướng)" vertex="1">
+          <mxGeometry height="55" width="130" x="680" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="a&lt;sub&gt;1&lt;/sub&gt; (Protein cao)" vertex="1">
+          <mxGeometry height="55" width="140" x="1060" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="a&lt;sub&gt;2&lt;/sub&gt; (Ít calo)" vertex="1">
+          <mxGeometry height="55" width="140" x="1060" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="a&lt;sub&gt;3&lt;/sub&gt; (Nhiều rau)" vertex="1">
+          <mxGeometry height="55" width="140" x="1060" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u1_i1" edge="1" parent="1" source="u1" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i1" value="w = 0.82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u1_i2" edge="1" parent="1" source="u1" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i2" value="w = 0.61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u2_i2" edge="1" parent="1" source="u2" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i2" value="w = 0.74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u2_i3" edge="1" parent="1" source="u2" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i3" value="w = 0.90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u3_i3" edge="1" parent="1" source="u3" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i3" value="w = 0.55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u3_i4" edge="1" parent="1" source="u3" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i4" value="w = 0.88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i1_a1" edge="1" parent="1" source="i1" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;dashed=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="a1" value="cos = 0.91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i2_a1" edge="1" parent="1" source="i2" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;dashed=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="a1" value="cos = 0.84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i2_a2" edge="1" parent="1" source="i2" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;dashed=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="a2" value="cos = 0.78">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i3_a2" edge="1" parent="1" source="i3" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;dashed=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="a2" value="cos = 0.82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_i4_a3" edge="1" parent="1" source="i4" style="endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.5;dashed=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="a3" value="cos = 0.65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.4 - Collaborative Signal (2-hop)" id="DTCl4IF5FWtjumLARGy5">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="HÌNH 2.4: MINH HỌA LAN TRUYỀN TÍN HIỆU CỘNG TÁC MULTI-HOP (2-HOP)" vertex="1">
+          <mxGeometry height="35" width="1400" x="20" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;" value="u&lt;sub&gt;1&lt;/sub&gt;&lt;br/&gt;(Hop 0)" vertex="1">
+          <mxGeometry height="90" width="130" x="100" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;" value="i&lt;sub&gt;2&lt;/sub&gt; (Bún bò)&lt;br/&gt;(Hop 1)" vertex="1">
+          <mxGeometry height="90" width="160" x="450" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;" value="u&lt;sub&gt;2&lt;/sub&gt;&lt;br/&gt;(Hop 2)" vertex="1">
+          <mxGeometry height="90" width="130" x="830" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;" value="i&lt;sub&gt;3&lt;/sub&gt; (Bánh mì)&lt;br/&gt;&lt;b&gt;Gợi ý cho u&lt;sub&gt;1&lt;/sub&gt;!&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="1170" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ar1" edge="1" parent="1" source="u1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=11;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i2" value="u&lt;sub&gt;1&lt;/sub&gt; đặt món (w = 0.8)&lt;br/&gt;[Hop 1]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ar2" edge="1" parent="1" source="i2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=11;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="u2" value="u&lt;sub&gt;2&lt;/sub&gt; cùng đặt món&lt;br/&gt;[Hop 2]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ar3" edge="1" parent="1" source="u2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=2;fontStyle=1;fontSize=11;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="i3" value="u&lt;sub&gt;2&lt;/sub&gt; thích i&lt;sub&gt;3&lt;/sub&gt;&lt;br/&gt;(u&lt;sub&gt;1&lt;/sub&gt; chưa từng tương tác)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.5 - LightGCN K=2 &amp; Readout" id="7I4lE4m6iCzlwGJf_ikA">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="HÌNH 2.5: CƠ CHẾ LAN TRUYỀN TUYẾN TÍNH ĐA TẦNG VÀ READOUT CỦA LIGHTGCN (K = 2)" vertex="1">
+          <mxGeometry height="35" width="1400" x="127" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;TẦNG 0: KHỞI TẠO&lt;/b&gt;&lt;br&gt;&lt;br&gt;• e&lt;sub&gt;u&lt;/sub&gt;&lt;sup&gt;(0)&lt;/sup&gt; ∈ ℝ&lt;sup&gt;d&lt;/sup&gt; (d = 64)&lt;br&gt;• e&lt;sub&gt;i&lt;/sub&gt;&lt;sup&gt;(0)&lt;/sup&gt; ∈ ℝ&lt;sup&gt;d&lt;/sup&gt;&lt;br&gt;&lt;br&gt;- Nhúng ngẫu nhiên ban đầu&lt;br&gt;- Chưa có thông tin cấu trúc đồ thị" vertex="1">
+          <mxGeometry height="200" width="280" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;TẦNG 1: 1-HOP&lt;/b&gt;&lt;br&gt;&lt;br&gt;• E&lt;sup&gt;(1)&lt;/sup&gt; = Â · E&lt;sup&gt;(0)&lt;/sup&gt;&lt;br&gt;&lt;br&gt;- Thu thập thông tin láng giềng trực tiếp&lt;br&gt;- Khách hàng ↔ Món ăn đã tương tác" vertex="1">
+          <mxGeometry height="200" width="290" x="460" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;TẦNG 2: 2-HOP&lt;/b&gt;&lt;br&gt;&lt;br&gt;• E&lt;sup&gt;(2)&lt;/sup&gt; = Â · E&lt;sup&gt;(1)&lt;/sup&gt;&lt;br&gt;&lt;br&gt;- Bắt tín hiệu sở thích gián tiếp (2-hop)&lt;br&gt;- K = 2 tối ưu, tránh Over-smoothing" vertex="1">
+          <mxGeometry height="200" width="290" x="840" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ro" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=12;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;READOUT &amp;amp; DỰ ĐOÁN&lt;/b&gt;&lt;br&gt;&lt;br&gt;• z = (1/3) · (E&lt;sup&gt;(0)&lt;/sup&gt; + E&lt;sup&gt;(1)&lt;/sup&gt; + E&lt;sup&gt;(2)&lt;/sup&gt;)&lt;br&gt;&lt;br&gt;• Dự đoán điểm tương tác:&lt;br&gt;  ŷ&lt;sub&gt;ui&lt;/sub&gt; = z&lt;sub&gt;u&lt;/sub&gt;&lt;sup&gt;T&lt;/sup&gt; · z&lt;sub&gt;i&lt;/sub&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sắp xếp giảm dần → Top-K gợi ý I&lt;sub&gt;K&lt;/sub&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="200" width="290" x="1220" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="el1" edge="1" parent="1" source="l0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="l1" value="E&lt;sup&gt;(1)&lt;/sup&gt; = Â · E&lt;sup&gt;(0)&lt;/sup&gt;">
+          <mxGeometry relative="1" x="-0.1111" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="el2" edge="1" parent="1" source="l1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="l2" value="E&lt;sup&gt;(2)&lt;/sup&gt; = Â · E&lt;sup&gt;(1)&lt;/sup&gt;">
+          <mxGeometry relative="1" x="0.1111" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="el3" edge="1" parent="1" source="l2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;" target="ro" value="Readout z*">
+          <mxGeometry relative="1" x="0.1111" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.6 - SimGCL &amp; InfoNCE Loss" id="5bgCmCDbkowEUApQDKVe">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="HÌNH 2.6: HỌC TƯƠNG PHẢN SIMGCL VỚI NHIỄU ĐỒNG ĐỀU VÀ INFONCE LOSS" vertex="1">
+          <mxGeometry height="35" width="1400" x="60" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="zgoc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;VECTOR NHÚNG GỐC&lt;/b&gt;&lt;br&gt;&lt;br&gt;z = LightGCN(G) ∈ ℝ&lt;sup&gt;64&lt;/sup&gt;&lt;br&gt;&lt;br&gt;• Hệ số nhiễu: ε = 0.1&lt;br&gt;• Nhiệt độ: τ = 0.2" vertex="1">
+          <mxGeometry height="180" width="250" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;VIEW 1 (Nhiễu #1)&lt;/b&gt;&lt;br&gt;&lt;br&gt;z&#39; = z + ε · sign(Δz)&lt;br&gt;Δz ~ U(0, 1)" vertex="1">
+          <mxGeometry height="110" width="280" x="440" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;VIEW 2 (Nhiễu #2)&lt;/b&gt;&lt;br&gt;&lt;br&gt;z&#39;&#39; = z + ε · sign(Δz&#39;)&lt;br&gt;Δz&#39; ~ U(0, 1)" vertex="1">
+          <mxGeometry height="110" width="280" x="440" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="loss" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=left;spacingLeft=15;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;HÀM MẤT MÁT TƯƠNG PHẢN INFONCE&lt;/b&gt;&lt;br&gt;&lt;br&gt;L&lt;sub&gt;cl&lt;/sub&gt; = -∑ log [ exp(sim(z&#39;, z&#39;&#39;) / τ) / ∑ exp(sim(z&#39;, z&lt;sub&gt;neg&lt;/sub&gt;&#39;&#39;) / τ) ]&lt;br&gt;&lt;br&gt;&lt;b&gt;TÁC DỤNG CỐT LÕI:&lt;/b&gt;&lt;br&gt;• Phân bố đồng đều các vector nhúng trên không gian siêu cầu&lt;br&gt;• &lt;b&gt;TRIỆT TIÊU THIÊN LỆCH PHỔ BIẾN (POPULARITY BIAS)&lt;/b&gt;&lt;br&gt;• Tăng Coverage@20 từ 2.79% (LightGCN) lên 20.47% (PCRS)&lt;br&gt;&lt;br&gt;&lt;b&gt;Hàm mất mát tổng thể:&lt;/b&gt;&lt;br&gt;L = L&lt;sub&gt;CE&lt;/sub&gt; + λ·L&lt;sub&gt;cl&lt;/sub&gt; + β||Θ||&lt;sup&gt;2&lt;/sup&gt;" vertex="1">
+          <mxGeometry height="350" width="550" x="850" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="av1" edge="1" parent="1" source="zgoc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="v1" value="+ ε · sign(Δz)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="av2" edge="1" parent="1" source="zgoc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="v2" value="+ ε · sign(Δz&#39;)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="al1" edge="1" parent="1" source="v1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="loss" value="Cặp mẫu (z&#39;, z&#39;&#39;)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="al2" edge="1" parent="1" source="v2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="loss" value="InfoNCE Loss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Hình 2.7 - Luồng RAG &amp; LLM" id="qLecfU4EykYwbf9quMWd">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;" value="HÌNH 2.7: LUỒNG XỬ LÝ TRUY XUẤT NGỮ CẢNH RAG VÀ SINH PHẢN HỒI" vertex="1">
+          <mxGeometry height="35" width="1400" x="100" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;1. CÂU HỎI q&lt;sub&gt;t&lt;/sub&gt;&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Ngữ cảnh C&lt;sub&gt;t-1&lt;/sub&gt;&lt;br&gt;• Ý định người dùng:&lt;br&gt;&quot;Món ít calo, thanh đạm&quot;" vertex="1">
+          <mxGeometry height="190" width="200" x="45" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;2. VECTOR ENCODER&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Mô hình: MiniLM-L6-v2&lt;br&gt;• e&lt;sub&gt;q&lt;/sub&gt; = Enc(q&lt;sub&gt;t&lt;/sub&gt;) ∈ ℝ&lt;sup&gt;384&lt;/sup&gt;" vertex="1">
+          <mxGeometry height="190" width="210" x="320" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;3. CHROMADB + MMR&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Chỉ mục HNSW tra cứu&lt;br&gt;• Thuật toán MMR đa dạng hóa&lt;br&gt;&lt;br&gt;&lt;b&gt;Ngữ cảnh: D&lt;sub&gt;ctx&lt;/sub&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="190" width="240" x="633" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;4. PROMPT BUILDER&lt;/b&gt;&lt;br&gt;&lt;br&gt;P = Template(&lt;br&gt;  D&lt;sub&gt;ctx&lt;/sub&gt;, I&lt;sub&gt;K&lt;/sub&gt;, C&lt;sub&gt;t-1&lt;/sub&gt;, q&lt;sub&gt;t&lt;/sub&gt;&lt;br&gt;)&lt;br&gt;&lt;br&gt;Khóa chặt tri thức thực đơn đóng" vertex="1">
+          <mxGeometry height="190" width="250" x="970" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;align=center;fontFamily=Times New Roman;fontSize=15;fontColor=#000000;" value="&lt;b&gt;5. LLM RESPONSE&lt;/b&gt;&lt;br&gt;&lt;br&gt;r&lt;sub&gt;t&lt;/sub&gt; = LLM(P)&lt;br&gt;&lt;br&gt;&lt;b&gt;Đầu ra cuối:&lt;/b&gt;&lt;br&gt;• Phản hồi tự nhiên r&lt;sub&gt;t&lt;/sub&gt;&lt;br&gt;• Top-K gợi ý I&lt;sub&gt;K&lt;/sub&gt;" vertex="1">
+          <mxGeometry height="190" width="240" x="1340" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ra1" edge="1" parent="1" source="r1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="r2" value="q&lt;sub&gt;t&lt;/sub&gt;">
+          <mxGeometry relative="1" x="-0.1" y="15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ra2" edge="1" parent="1" source="r2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="r3" value="e&lt;sub&gt;q&lt;/sub&gt; ∈ ℝ&lt;sup&gt;384&lt;/sup&gt;">
+          <mxGeometry relative="1" y="15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ra3" edge="1" parent="1" source="r3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="r4" value="Ngữ cảnh D&lt;sub&gt;ctx&lt;/sub&gt;">
+          <mxGeometry relative="1" y="15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ra4" edge="1" parent="1" source="r4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontStyle=1;fontFamily=Times New Roman;fontColor=#000000;labelBackgroundColor=#FFFFFF;fontSize=13;" target="r5" value="Prompt P&lt;br&gt;(+ I&lt;sub&gt;K&lt;/sub&gt; từ GNN)">
+          <mxGeometry relative="1" y="25" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

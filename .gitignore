@@ -139,3 +139,6 @@ chroma_store/
 results/redial/cache/
 # Báo cáo chính thức nằm trong docs/
 !docs/*.docx
+
+results/smoke/
+results/logs/*smoke*
