@@ -196,51 +196,65 @@ def parse_output(text: str) -> tuple[str, list[str]]:
     return re.sub(r"^\s*\**REPLY\**\s*:\s*\**", "", reply.strip(), flags=re.I).strip(" *"), movies
 
 
-def choose_model(client, wanted: str | None) -> tuple[str, list[str]]:
-    names = [m.name.split("/")[-1] for m in client.models.list() if "generateContent" in (m.supported_actions or [])]
-    order = [wanted] if wanted else ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]
-    for n in order:
-        if n in names:
-            return n, names
-    raise SystemExit(f"Không có model Gemini phù hợp; danh sách API: {names}")
+def llm_config(model: str):
+    from google.genai import types
+
+    cfg = types.GenerateContentConfig(temperature=0.2, max_output_tokens=800)
+    # Tắt bớt suy luận nội bộ để token đầu ra dành cho câu trả lời; mức hỗ trợ khác nhau theo model
+    cfg.thinking_config = types.ThinkingConfig(thinking_level="minimal" if "3.5" in model else "low")
+    return cfg
+
+
+def choose_model(client, wanted: str | None) -> str:
+    """Danh sách của API có thể còn model đã ngừng phục vụ, nên phải gọi thử mới biết model dùng được."""
+    order = [wanted] if wanted else ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"]
+    tried = {}
+    for name in order:
+        try:
+            if client.models.generate_content(model=name, contents="Say OK.", config=llm_config(name)).text:
+                return name
+            tried[name] = "empty"
+        except Exception as e:  # noqa: BLE001 - chỉ để báo model nào không dùng được
+            tried[name] = str(e)[:100]
+    raise SystemExit(f"Không gọi được model Gemini nào: {tried}")
 
 
 def call_llm(client, model: str, prompt: str, retries: int = 6):
-    """Trả về (text, giây, lỗi). Hết quota ngày thì báo để dừng, không tạo câu trả lời giả."""
-    from google.genai import errors, types
+    """Trả về (text, giây, lỗi, phiên bản). Hết quota ngày thì báo để dừng, không tạo câu trả lời giả."""
+    from google.genai import errors
 
-    cfg = types.GenerateContentConfig(temperature=0.2, max_output_tokens=400)
-    if "2.5" in model:
-        cfg.thinking_config = types.ThinkingConfig(thinking_budget=0)
     wait = 15.0
     last = ""
     for _ in range(retries):
         t0 = time.perf_counter()
         try:
-            r = client.models.generate_content(model=model, contents=prompt, config=cfg)
+            r = client.models.generate_content(model=model, contents=prompt, config=llm_config(model))
             if r.text:
-                return r.text, time.perf_counter() - t0, None
+                return r.text, time.perf_counter() - t0, None, r.model_version
             last = "empty response"
         except errors.APIError as e:
             last = f"{e.code}: {str(e.message)[:160]}"
             if e.code == 429 and "per day" in str(e).lower():
-                return None, 0.0, "DAILY_QUOTA " + last
+                return None, 0.0, "DAILY_QUOTA " + last, None
             if e.code not in (429, 500, 502, 503, 504):
-                return None, 0.0, last
+                return None, 0.0, last, None
+        except Exception as e:  # noqa: BLE001 - lỗi mạng hoặc hết thời gian chờ thì thử lại
+            last = f"{type(e).__name__}: {str(e)[:120]}"
         time.sleep(wait)
         wait = min(wait * 1.6, 120)
-    return None, 0.0, last
+    return None, 0.0, last, None
 
 
 def cmd_generate(args) -> None:
     from google import genai
+    from google.genai import types
 
     log = get_logger("redial_generate")
     key = load_api_key()
     if not key:
         raise SystemExit("Thiếu GOOGLE_API_KEY trong .env; không sinh phản hồi và không có số liệu hội thoại.")
-    client = genai.Client(api_key=key)
-    model_name, available = choose_model(client, args.llm)
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=120000))
+    model_name = choose_model(client, args.llm)
     log.info("Dùng model %s", model_name)
     RESPONSES.mkdir(parents=True, exist_ok=True)
 
@@ -261,7 +275,7 @@ def cmd_generate(args) -> None:
         return [items[j] for j in torch.topk(s, TOP_N).indices.tolist()]
 
     (OUT / "generate_meta.json").write_text(json.dumps({
-        "llm": model_name, "temperature": 0.2, "n_requested": args.n, "gnn": args.gnn, "gnn_seed": args.gnn_seed,
+        "llm": model_name, "temperature": 0.2, "max_output_tokens": 800, "n_requested": args.n, "gnn": args.gnn, "gnn_seed": args.gnn_seed,
         "top_n": TOP_N, "rag": {"candidates": 20, "selected": 3, "mmr_lambda": 0.7}, "sample_seed": 2026,
     }, indent=2), encoding="utf-8")
 
@@ -281,11 +295,11 @@ def cmd_generate(args) -> None:
                 keys = top_movies(inst) if system == "GNN+GCL+RAG" else None
                 topn = [titles.get(k, k) for k in keys] if keys else None
                 prompt = build_prompt(system, inst, docs, topn)
-                text, sec, err = call_llm(client, model_name, prompt)
+                text, sec, err, version = call_llm(client, model_name, prompt)
                 if err and err.startswith("DAILY_QUOTA"):
                     log.info("Hết quota ngày tại %s lượt %d: %s. Chạy lại lệnh này để tiếp tục.", system, j, err)
                     return
-                rec = {"iid": inst.iid, "system": system, "output": text, "seconds": sec, "error": err, "topn": keys,
+                rec = {"iid": inst.iid, "system": system, "output": text, "seconds": sec, "error": err, "model_version": version, "topn": keys,
                        "prompt_chars": len(prompt)}
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 f.flush()
@@ -387,7 +401,7 @@ def main() -> None:
     ap.add_argument("--gnn", default=PROPOSED)
     ap.add_argument("--gnn-seed", type=int, default=0)
     ap.add_argument("--llm", default=None, help="tên model Gemini; mặc định tự chọn model còn hợp lệ")
-    ap.add_argument("--delay", type=float, default=7.0, help="giây chờ giữa hai lần gọi, tránh vượt giới hạn phút")
+    ap.add_argument("--delay", type=float, default=5.0, help="giây chờ giữa hai lần gọi, tránh vượt giới hạn phút")
     args = ap.parse_args()
     {"stats": cmd_stats, "train": cmd_train, "offline": cmd_offline, "generate": cmd_generate, "evaluate": cmd_evaluate}[args.command](args)
 

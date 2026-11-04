@@ -199,7 +199,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg) -> None:
     r.h("2.5. Tích hợp RAG cho hội thoại")
     r.p("**Input:** $q_{t}$, $H_{t-1}$, kho $D$, biểu diễn Item. **Process:** truy xuất, đa dạng hóa, gợi ý, ghép prompt, sinh phản hồi. **Output:** $(r_{t}, L_{t})$. Hình 2.8 là toàn bộ luồng.", keep=True)
     r.fig(fig_dir / "hinh_2_8_rag.png", "Luồng RAG và sinh phản hồi")
-    r.p("**Truy xuất.** Truy vấn gồm 3 lượt gần nhất để giữ ngữ cảnh của các câu như \"phim đó thì sao\". Truy vấn được mã hóa thành $v_{q}$ rồi tìm trong ChromaDB (chỉ mục HNSW [12]) $m$ = 20 đoạn có cosine cao nhất với công thức (2.4) đã chuẩn hóa độ dài.")
+    r.p("**Truy xuất.** Truy vấn gồm 3 lượt gần nhất để giữ ngữ cảnh của các câu như \"phim đó thì sao\". Truy vấn được mã hóa thành $v_{q}$ rồi tìm trong ChromaDB (chỉ mục HNSW [12]) $m$ = 20 đoạn có cosine cao nhất, các vector đã chuẩn hóa độ dài theo (2.2).")
     r.p("**Đa dạng hóa MMR.** Nếu chỉ lấy theo cosine, các đoạn đầu thường gần giống nhau. MMR [13] chọn lần lượt đoạn cân bằng giữa độ liên quan và độ khác so với các đoạn đã chọn $S$:", keep=True)
     r.eq("d^{*} = \\text{arg max}_{d∉S} [ λ_{m} \\text{sim}(v_{q}, v_{d}) - (1 - λ_{m}) \\text{max}_{d'∈S} \\text{sim}(v_{d}, v_{d'}) ]")
     r.p(f"__Ví dụ số__ ($λ_{{m}}$ = 0,7). Đã chọn $d_{{1}}$. Ứng viên $d_{{2}}$ có độ liên quan 0,90 nhưng giống $d_{{1}}$ tới 0,95, được {n(0.7*0.9-0.3*0.95)}. Ứng viên $d_{{3}}$ có độ liên quan 0,70 và giống $d_{{1}}$ 0,30, được {n(0.7*0.7-0.3*0.3)}. MMR chọn $d_{{3}}$ dù độ liên quan thấp hơn.")

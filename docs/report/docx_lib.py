@@ -123,6 +123,8 @@ class Report:
             h.element.rPr.rFonts.set(qn("w:eastAsia"), FONT)
             h.element.rPr.rFonts.set(qn("w:ascii"), FONT)
             h.element.rPr.rFonts.set(qn("w:hAnsi"), FONT)
+            for attr in ("w:asciiTheme", "w:hAnsiTheme", "w:eastAsiaTheme", "w:cstheme"):
+                h.element.rPr.rFonts.attrib.pop(qn(attr), None)
             h.paragraph_format.space_before, h.paragraph_format.space_after = Pt(before), Pt(after)
             h.paragraph_format.keep_with_next = True
             if align is not None:
