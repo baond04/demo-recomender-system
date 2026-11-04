@@ -1,0 +1,30 @@
+{
+  "dataset": "Food.com",
+  "k_core": 5,
+  "min_rating": 4.0,
+  "split_seed": 2026,
+  "raw": {
+    "users": 25076,
+    "items": 160901,
+    "interactions": 698901
+  },
+  "after_rating_filter": {
+    "users": 24846,
+    "items": 153630,
+    "interactions": 645970
+  },
+  "kcore_rounds": 7,
+  "n_users": 12359,
+  "n_items": 30475,
+  "n_interactions": 396295,
+  "n_train": 313747,
+  "n_val": 41274,
+  "n_test": 41274,
+  "density_percent": 0.10521836438073147,
+  "sparsity_percent": 99.89478163561927,
+  "avg_user_degree": 32.06529654502791,
+  "avg_item_degree": 13.003937653814603,
+  "items_without_train_edge": 3,
+  "n_attributes": 37,
+  "items_with_metadata": 125
+}

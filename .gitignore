@@ -131,3 +131,11 @@ experiment_results.json
 teacher_request.txt
 
 !docs/
+
+# Sinh lại được từ pcrs.data và pcrs.redial
+data_processed/
+checkpoints/
+chroma_store/
+results/redial/cache/
+# Báo cáo chính thức nằm trong docs/
+!docs/*.docx

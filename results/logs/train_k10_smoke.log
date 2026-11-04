@@ -1,0 +1,4 @@
+2026-11-05 02:34:24,686 KQ Popularity seed=0 epoch*=0 0s 0.00s/epoch VRAM=9MB R@20=0.0550 N@20=0.0292 Cov@20=0.0070
+2026-11-05 02:34:27,127 BPR-MF seed=0 epoch=3 rec=0.6823 cl=0.0000 val_recall@20=0.0471
+2026-11-05 02:34:27,318 KQ BPR-MF seed=0 epoch*=3 2s 0.48s/epoch VRAM=162MB R@20=0.0506 N@20=0.0266 Cov@20=0.4841
+2026-11-05 02:34:30,351 LightGCN seed=0 epoch=3 rec=0.5467 cl=0.0000 val_recall@20=0.0527
