@@ -122,3 +122,12 @@ files_vua_sua/
 # Sơ đồ & Biểu đồ dự án (không đưa lên GitHub theo yêu cầu)
 drawio_diagrams/
 report_charts/
+
+# Báo cáo và file nháp địa phương
+*.docx
+*.pdf
+doc_dump.txt
+experiment_results.json
+teacher_request.txt
+
+!docs/
