@@ -1,0 +1,23 @@
+{
+  "n_conversations": 2002,
+  "n_items": 2755,
+  "n_edges": 9998,
+  "n_train_edges": 8022,
+  "n_val_edges": 1976,
+  "dropped_disliked_pairs": 477,
+  "density_percent": 0.18127063499114315,
+  "tuned": {
+    "SGL": {
+      "cl_weight": 0.05
+    },
+    "SimGCL": {
+      "cl_weight": 0.1,
+      "eps": 0.2
+    },
+    "GNN+GCL (CE)": {
+      "cl_weight": 0.1,
+      "eps": 0.2,
+      "negatives": 20
+    }
+  }
+}
