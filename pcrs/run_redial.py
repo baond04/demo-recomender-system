@@ -207,7 +207,7 @@ def llm_config(model: str):
 
 def choose_model(client, wanted: str | None) -> str:
     """Danh sách của API có thể còn model đã ngừng phục vụ, nên phải gọi thử mới biết model dùng được."""
-    order = [wanted] if wanted else ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"]
+    order = [wanted] if wanted else ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.5-flash"]
     tried = {}
     for name in order:
         try:
@@ -233,11 +233,17 @@ def call_llm(client, model: str, prompt: str, retries: int = 6):
                 return r.text, time.perf_counter() - t0, None, r.model_version
             last = "empty response"
         except errors.APIError as e:
-            last = f"{e.code}: {str(e.message)[:160]}"
-            if e.code == 429 and "per day" in str(e).lower():
+            text = str(e)
+            ids = sorted(set(re.findall(r"quotaId': '([^']+)", text)))
+            last = f"{e.code}: {str(e.message)[:120]} {ids}"
+            if e.code == 429 and ids and all("PerDay" in x for x in ids):
                 return None, 0.0, "DAILY_QUOTA " + last, None
             if e.code not in (429, 500, 502, 503, 504):
                 return None, 0.0, last, None
+            delay = re.search(r"retryDelay': '(\d+)", text)
+            if delay:
+                time.sleep(int(delay.group(1)) + 1)
+                continue
         except Exception as e:  # noqa: BLE001 - lỗi mạng hoặc hết thời gian chờ thì thử lại
             last = f"{type(e).__name__}: {str(e)[:120]}"
         time.sleep(wait)
@@ -401,7 +407,7 @@ def main() -> None:
     ap.add_argument("--gnn", default=PROPOSED)
     ap.add_argument("--gnn-seed", type=int, default=0)
     ap.add_argument("--llm", default=None, help="tên model Gemini; mặc định tự chọn model còn hợp lệ")
-    ap.add_argument("--delay", type=float, default=5.0, help="giây chờ giữa hai lần gọi, tránh vượt giới hạn phút")
+    ap.add_argument("--delay", type=float, default=7.0, help="giây chờ giữa hai lần gọi, tránh vượt giới hạn phút")
     args = ap.parse_args()
     {"stats": cmd_stats, "train": cmd_train, "offline": cmd_offline, "generate": cmd_generate, "evaluate": cmd_evaluate}[args.command](args)
 

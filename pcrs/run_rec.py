@@ -35,12 +35,16 @@ START = {
     "SimGCL": {"reg": 1e-4, "cl_weight": 0.5, "eps": 0.1},
     PROPOSED: {"reg": 1e-4, "cl_weight": 0.5, "eps": 0.1, "negatives": 50},
 }
+# Lưới dò: lần đầu theo giá trị thường dùng trong bài báo; giá trị tốt nhất nằm ở biên nên mở rộng về phía đó.
 GRID = {
     "BPR-MF": {"reg": [1e-5, 1e-4, 1e-3]},
-    "LightGCN": {"reg": [1e-5, 1e-4, 1e-3]},
-    "SGL": {"cl_weight": [0.05, 0.1, 0.5]},
-    "SimGCL": {"cl_weight": [0.1, 0.5, 1.0], "eps": [0.05, 0.1, 0.2]},
-    PROPOSED: {"cl_weight": [0.1, 0.5], "negatives": [10, 50]},
+    "LightGCN": {"reg": [1e-5, 1e-4, 1e-3, 1e-2]},
+    "SGL": {"cl_weight": [0.005, 0.01, 0.02, 0.05, 0.1, 0.5]},
+    "SimGCL": [{"cl_weight": c, "eps": e} for c in (0.1, 0.5, 1.0) for e in (0.05, 0.1, 0.2)]
+    + [{"cl_weight": c, "eps": e} for c in (0.005, 0.01, 0.02, 0.05) for e in (0.1, 0.2)]
+    + [{"cl_weight": 0.01, "eps": e} for e in (0.4,)],
+    PROPOSED: [{"cl_weight": c, "negatives": m} for c in (0.1, 0.5) for m in (10, 50)]
+    + [{"cl_weight": c, "negatives": m, "eps": 0.2} for c in (0.005, 0.01, 0.02, 0.05) for m in (10, 50)],
 }
 KS = (5, 10, 20)
 METRICS = ["precision", "recall", "ndcg", "mrr", "hit", "coverage", "novelty", "diversity"]
@@ -71,27 +75,42 @@ def load_configs(k: int) -> dict:
     return cfg
 
 
+def expand_grid(grid) -> list[dict]:
+    if isinstance(grid, list):
+        return grid
+    return [dict(zip(grid, v)) for v in itertools.product(*grid.values())]
+
+
 def tune(args) -> None:
-    log = get_logger(f"tune_k{args.k}")
+    log = get_logger(f"tune_k{args.k}" + ("_smoke" if args.smoke else ""))
     ds = load_dataset(args.k, args.device)
-    trials, best = [], {}
+    path = tuning_path(args.k)
+    trials = json.loads(path.read_text(encoding="utf-8"))["trials"] if path.exists() and not args.smoke else []
+    done = {(t["model"], json.dumps(t["params"], sort_keys=True)) for t in trials}
+
+    def write() -> None:
+        best = {}
+        for model in GRID:
+            cand = [t for t in trials if t["model"] == model]
+            if cand:
+                best[model] = max(cand, key=lambda t: t["val_recall@20"])["params"]
+        if not args.smoke:
+            path.write_text(json.dumps({"criterion": "val recall@20, seed 0", "best": best, "trials": trials}, indent=2), encoding="utf-8")
+        return best
+
     for model, grid in GRID.items():
-        best_score = -1.0
-        for values in itertools.product(*grid.values()):
-            over = {**START[model], **dict(zip(grid, values)), "patience": 5}
+        for params in expand_grid(grid):
+            if (model, json.dumps(params, sort_keys=True)) in done:
+                continue
+            over = {**START[model], **params, "patience": 5}
             if args.smoke:
                 over["max_epochs"] = 2
             r = run(BASE[model], ds, seed=0, overrides=over, label=model, log=log, test=False)
-            score = r["val"]["recall@20"]
-            trials.append({"model": model, "params": dict(zip(grid, values)), "val_recall@20": score,
+            trials.append({"model": model, "params": params, "val_recall@20": r["val"]["recall@20"],
                            "val_ndcg@20": r["val"]["ndcg@20"], "epochs": r["epochs_run"], "seconds": r["train_seconds"]})
-            log.info("TUNE %s %s -> val_recall@20=%.4f (%.0fs)", model, dict(zip(grid, values)), score, r["train_seconds"])
-            if score > best_score:
-                best_score, best[model] = score, dict(zip(grid, values))
-    if not args.smoke:
-        out = {"criterion": "val recall@20, seed 0", "grid": GRID, "best": best, "trials": trials}
-        tuning_path(args.k).write_text(json.dumps(out, indent=2), encoding="utf-8")
-    log.info("Tốt nhất: %s", best)
+            log.info("TUNE %s %s -> val_recall@20=%.4f (%.0fs)", model, params, r["val"]["recall@20"], r["train_seconds"])
+            write()
+    log.info("Tốt nhất: %s", write())
 
 
 def train(args) -> None:
