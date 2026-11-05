@@ -55,6 +55,10 @@ run_all.bat smoke
 ```
 
 ```bash
+.venv\Scripts\python -m pcrs.run_rec ablation --k 10
+```
+
+```bash
 .venv\Scripts\python -m pcrs.run_rec report --k 10
 ```
 

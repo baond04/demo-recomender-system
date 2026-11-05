@@ -3,6 +3,7 @@
 Chạy:
     python -m pcrs.run_rec tune   --k 10
     python -m pcrs.run_rec train  --k 10 --seeds 0 1 2 3 4
+    python -m pcrs.run_rec ablation --k 10
     python -m pcrs.run_rec report --k 10
 Thêm --smoke để chạy thử vài epoch (kết quả ghi vào results/smoke/).
 """
@@ -39,12 +40,14 @@ START = {
 GRID = {
     "BPR-MF": {"reg": [1e-5, 1e-4, 1e-3]},
     "LightGCN": {"reg": [1e-5, 1e-4, 1e-3, 1e-2]},
-    "SGL": {"cl_weight": [0.005, 0.01, 0.02, 0.05, 0.1, 0.5]},
+    "SGL": {"cl_weight": [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.5]},
     "SimGCL": [{"cl_weight": c, "eps": e} for c in (0.1, 0.5, 1.0) for e in (0.05, 0.1, 0.2)]
     + [{"cl_weight": c, "eps": e} for c in (0.005, 0.01, 0.02, 0.05) for e in (0.1, 0.2)]
-    + [{"cl_weight": 0.01, "eps": e} for e in (0.4,)],
+    + [{"cl_weight": 0.01, "eps": e} for e in (0.4,)]
+    + [{"cl_weight": c, "eps": 0.2} for c in (0.001, 0.002)],
     PROPOSED: [{"cl_weight": c, "negatives": m} for c in (0.1, 0.5) for m in (10, 50)]
-    + [{"cl_weight": c, "negatives": m, "eps": 0.2} for c in (0.005, 0.01, 0.02, 0.05) for m in (10, 50)],
+    + [{"cl_weight": c, "negatives": m, "eps": 0.2} for c in (0.005, 0.01, 0.02, 0.05) for m in (10, 50)]
+    + [{"cl_weight": c, "negatives": 10, "eps": 0.2} for c in (0.001, 0.002)],
 }
 KS = (5, 10, 20)
 METRICS = ["precision", "recall", "ndcg", "mrr", "hit", "coverage", "novelty", "diversity"]
@@ -141,6 +144,38 @@ def train(args) -> None:
                      t["recall@20"], t["ndcg@20"], t["coverage@20"])
 
 
+def ablation(args) -> None:
+    """Tắt InfoNCE (λ=0), giữ mọi tham số khác: đo riêng đóng góp của thành phần tương phản."""
+    log = get_logger(f"ablation_k{args.k}" + ("_smoke" if args.smoke else ""))
+    ds = load_dataset(args.k, args.device)
+    cfgs = load_configs(args.k)
+    sub = "smoke" if args.smoke else f"ablation_k{args.k}"
+    out: dict = {}
+    for name, target in (("SimGCL (λ=0)", "SimGCL"), (f"{PROPOSED} (λ=0)", PROPOSED)):
+        rows, ndcg = [], []
+        for seed in args.seeds:
+            over = {**cfgs[target], "cl_weight": 0.0}
+            if args.smoke:
+                over["max_epochs"] = 3
+            r = run(BASE[target], ds, seed=seed, overrides=over, label=name, log=log, per_user=True)
+            ndcg.append(r["_per_user"]["_ndcg"])
+            save_result(r, sub)
+            rows.append(r)
+        res = {f"{m}@20": mean_std([r["test"][f"{m}@20"] for r in rows]) for m in METRICS}
+        res["epochs_run"] = mean_std([r["epochs_run"] for r in rows])
+        res["seconds_per_epoch"] = mean_std([r["seconds_per_epoch"] for r in rows])
+        res["config"] = rows[0]["config"]
+        res["seeds"] = args.seeds
+        if not args.smoke:
+            full = np.mean([x["ndcg"] for x in per_user_arrays(args.k, target, args.seeds).values()], axis=0)
+            t = stats.wilcoxon(full, np.mean(ndcg, axis=0))
+            res["wilcoxon_vs_with_cl"] = {"with_cl": target, "statistic": float(t.statistic), "p_value": float(t.pvalue)}
+        out[name] = res
+        log.info("ABLATION %s R@20=%.4f N@20=%.4f", name, res["recall@20"]["mean"], res["ndcg@20"]["mean"])
+    if not args.smoke:
+        (RESULTS / f"ablation_foodcom_k{args.k}.json").write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
 def load_runs(k: int) -> dict[str, list[dict]]:
     runs: dict[str, list[dict]] = {}
     for path in sorted((RESULTS / f"foodcom_k{k}").glob("*_seed*.json")):
@@ -219,6 +254,7 @@ def error_analysis(k: int, runs: dict) -> dict:
     out = {
         "user_group_edges": edges.tolist(),
         "user_group_sizes": np.bincount(user_group, minlength=4).tolist(),
+        "avg_test_items_by_user_group": [float(np.bincount(test_u, minlength=n_u)[user_group == g].mean()) for g in range(4)],
         "test_interaction_share_by_item_group": dict(zip(names_i, test_share.tolist())),
         "train_interaction_share_by_item_group": dict(zip(names_i, (np.bincount(item_group[i[s == 0]], weights=None, minlength=3) / (s == 0).sum()).tolist())),
         "models": {},
@@ -316,7 +352,7 @@ def report(args) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["tune", "train", "report"])
+    ap.add_argument("command", choices=["tune", "train", "ablation", "report"])
     ap.add_argument("--k", type=int, default=10)
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2, 3, 4])
     ap.add_argument("--models", nargs="+")
@@ -324,7 +360,7 @@ def main() -> None:
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--force", action="store_true", help="chạy lại cả seed đã có kết quả")
     args = ap.parse_args()
-    {"tune": tune, "train": train, "report": report}[args.command](args)
+    {"tune": tune, "train": train, "ablation": ablation, "report": report}[args.command](args)
 
 
 if __name__ == "__main__":

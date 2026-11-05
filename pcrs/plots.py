@@ -12,6 +12,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.ticker import FuncFormatter
 
 from .train import RESULTS
 
@@ -20,11 +21,15 @@ plt.rcParams.update({"font.family": "Times New Roman", "font.size": 11, "axes.sp
                      "axes.spines.right": False, "svg.fonttype": "none", "hatch.linewidth": 0.6})
 HATCH = ["", "///", "...", "xxx", "\\\\\\", "++", "oo"]
 GRAY = ["#d9d9d9", "#bdbdbd", "#969696", "#737373", "#525252", "#252525", "#f0f0f0"]
+MARKS = ["", "s", "^", "v", "D", "o", "x"]
 ORDER = ["Popularity", "BPR-MF", "LightGCN", "SGL", "SimGCL", "GNN+GCL (CE)"]
 
 
 def save(fig, name: str) -> None:
     FIG.mkdir(parents=True, exist_ok=True)
+    for ax in fig.axes:  # báo cáo tiếng Việt: dấu phẩy thập phân
+        if ax.get_yscale() == "linear":
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
     fig.tight_layout()
     fig.savefig(FIG / f"{name}.png", dpi=220)
     fig.savefig(FIG / f"{name}.svg")
@@ -63,19 +68,39 @@ def single_panel_bars(summary: dict, metrics: list[tuple[str, str]], name: str) 
 
 def curves(k: int) -> None:
     fig, ax = plt.subplots(figsize=(6.8, 3.4))
-    styles = ["-", "--", ":", "-.", (0, (3, 1, 1, 1)), (0, (5, 1))]
+    styles = ["-", "--", ":", "-.", (0, (3, 1, 1, 1)), "-"]
     for j, m in enumerate(ORDER):
         path = RESULTS / f"foodcom_k{k}" / f"{m.replace('+', '_').replace(' ', '_').replace('(', '').replace(')', '')}_seed0.json"
         if not path.exists():
             continue
         c = json.loads(path.read_text(encoding="utf-8"))["curve"]
         if c:
-            ax.plot([p["epoch"] for p in c], [p["val_recall@20"] for p in c], label=m, color="black", linestyle=styles[j], linewidth=1.1)
+            ax.plot([p["epoch"] for p in c], [p["val_recall@20"] for p in c], label=m, color="black", linestyle=styles[j], linewidth=1.1,
+                    marker=MARKS[j], markersize=4, markevery=2, markerfacecolor="white")
     ax.set_xlabel("Epoch")
     ax.set_ylabel("Recall@20 trên tập validation")
     ax.set_xscale("log")
     ax.legend(frameon=False, fontsize=9)
     save(fig, "foodcom_val_curve")
+
+
+def lambda_curve(k: int) -> None:
+    """Độ nhạy theo λ trên val, seed 0, lấy từ các lần dò tham số thật. Cả 3 đường dùng cùng ε=0,2 (SGL không có ε)."""
+    p = RESULTS / f"tuning_foodcom_k{k}.json"
+    if not p.exists():
+        return
+    trials = json.loads(p.read_text(encoding="utf-8"))["trials"]
+    series = {"SGL": lambda t: True, "SimGCL": lambda t: t.get("eps") == 0.2,
+              "GNN+GCL (CE)": lambda t: t.get("eps") == 0.2 and t.get("negatives") == 10}
+    fig, ax = plt.subplots(figsize=(6.8, 3.2))
+    for (m, keep), mark, style in zip(series.items(), ["v", "D", "o"], ["-.", "--", "-"]):
+        pts = sorted((t["params"]["cl_weight"], t["val_recall@20"]) for t in trials if t["model"] == m and keep(t["params"]))
+        ax.plot(*zip(*pts), label=m, color="black", linestyle=style, marker=mark, markersize=4.5, markerfacecolor="white", linewidth=1)
+    ax.set_xscale("log")
+    ax.set_xlabel("Trọng số tương phản λ (thang log)")
+    ax.set_ylabel("Recall@20 trên tập validation")
+    ax.legend(frameon=False, fontsize=9)
+    save(fig, "foodcom_lambda")
 
 
 def foodcom(k: int) -> None:
@@ -90,6 +115,7 @@ def foodcom(k: int) -> None:
     single_panel_bars(s, [("coverage@20", "Coverage@20"), ("novelty@20", "Novelty@20"), ("diversity@20", "Diversity@20")], "foodcom_beyond")
     single_panel_bars(s, [("seconds_per_epoch", "Giây / epoch"), ("train_seconds", "Tổng thời gian train (giây)"), ("peak_gpu_mb", "VRAM đỉnh (MB)")], "foodcom_cost")
     curves(k)
+    lambda_curve(k)
     e = d["error_analysis"]
     models = [m for m in ORDER if m in e["models"]]
     fig, ax = plt.subplots(figsize=(6.8, 3.2))
@@ -123,14 +149,17 @@ def redial() -> None:
         d = json.loads(p.read_text(encoding="utf-8"))
         ks = [1, 5, 10, 20, 50]
         fig, ax = plt.subplots(figsize=(6.8, 3.3))
-        styles = ["-", "--", ":", "-.", (0, (3, 1, 1, 1)), (0, (5, 1)), (0, (1, 1))]
+        marks = ["x", "+", "s", "^", "v", "D", "o"]
         for j, (m, r) in enumerate(d["models"].items()):
-            ax.plot(ks, [r[f"recall@{k}"]["mean"] for k in ks], marker="o", markersize=3, color="black", linestyle=styles[j % 7], linewidth=1, label=m)
-        ax.axhline(d["recall_ceiling_gold_in_catalog"], color="gray", linewidth=0.8)
+            ax.plot(ks, [r[f"recall@{k}"]["mean"] for k in ks], marker=marks[j % 7], markersize=4.5, markerfacecolor="white",
+                    color="black", linewidth=0.8, label=m)
         ax.set_xscale("log")
+        ax.set_yscale("log")
         ax.set_xticks(ks, ks)
+        ax.set_yticks([0.02, 0.05, 0.1, 0.2, 0.3], ["0,02", "0,05", "0,1", "0,2", "0,3"])
+        ax.minorticks_off()
         ax.set_xlabel("K")
-        ax.set_ylabel("Recall@K")
+        ax.set_ylabel("Recall@K (thang log)")
         ax.legend(frameon=False, fontsize=8, ncol=2)
         save(fig, "redial_recall_curve")
     p = RESULTS / "redial" / "conversation_metrics.json"

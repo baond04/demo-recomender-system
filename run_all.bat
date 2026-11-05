@@ -34,6 +34,7 @@ if not exist "results\tuning_foodcom_k10.json" "%PY%" -u -m pcrs.run_rec tune --
 
 echo [5/8] Huan luyen va danh gia Food.com, nhieu seed
 "%PY%" -u -m pcrs.run_rec train --k 10 --seeds 0 1 2 3 4 || exit /b 1
+"%PY%" -u -m pcrs.run_rec ablation --k 10 --seeds 0 1 2 3 4 || exit /b 1
 "%PY%" -m pcrs.run_rec report --k 10 || exit /b 1
 
 echo [6/8] ReDial: do thi hoi thoai-phim va Recall@K khong dung LLM
