@@ -93,6 +93,10 @@ def v(t, nd=3):
     return "(" + "; ".join(f"{float(x):.{nd}f}".replace(".", ",") for x in t) + ")"
 
 
+def dot(x):
+    return f"{x:,}".replace(",", ".")
+
+
 def n(x, nd=3):
     return f"{float(x):.{nd}f}".replace(".", ",")
 
@@ -125,7 +129,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg) -> None:
     r.p("**Trọng số cạnh.** Trọng số được chuẩn hóa theo bậc hai đầu cạnh, để đỉnh có nhiều cạnh không lấn át khi truyền tin:", keep=True)
     r.eq("\\hat{A} = D^{-1/2} A D^{-1/2},    \\hat{A}_{ui} = \\frac{1}{\\sqrt{d(u) d(i)}}")
     r.p("với $d(v)$ là số cạnh của đỉnh $v$. __Ví dụ:__ trong Hình 2.3, $d(u_{1}) = 2$, $d(i_{1}) = 1$, $d(i_{2}) = 2$. Do đó $\\hat{A}(u_{1}, i_{1}) = 1/\\sqrt{2} ≈ 0,707$ và $\\hat{A}(u_{1}, i_{2}) = 1/\\sqrt{4} = 0,5$. Item $i_{2}$ được hai user chọn nên mỗi cạnh của nó có trọng số nhỏ hơn.")
-    r.p(f"**Vì sao chưa có nút thuộc tính.** Khung đề xuất có nút thuộc tính Item và cạnh theo độ tương đồng. Báo cáo này chỉ dùng đồ thị user-Item vì file recipes.csv hiện có bị lỗi: chỉ có {ds_food['recipes_csv_unique_ids']:,} mã công thức khác nhau trong {ds_food['recipes_csv_rows']:,} dòng, và chỉ {ds_food['items_found_in_recipes_csv']} trong {ds_food['n_items']:,} Item sau lọc có thông tin. Thêm thuộc tính là hướng phát triển khi có dữ liệu đầy đủ.".replace(",", "."))
+    r.p(f"**Vì sao chưa có nút thuộc tính.** Khung đề xuất có nút thuộc tính Item và cạnh theo độ tương đồng. Báo cáo này chỉ dùng đồ thị user-Item vì file recipes.csv hiện có bị lỗi: chỉ có {dot(ds_food['recipes_csv_unique_ids'])} mã công thức khác nhau trong {dot(ds_food['recipes_csv_rows'])} dòng, và chỉ {ds_food['items_found_in_recipes_csv']} trong {dot(ds_food['n_items'])} Item sau lọc có thông tin. Thêm thuộc tính là hướng phát triển khi có dữ liệu đầy đủ.")
     r.p("**Biểu diễn đồ thị.** Với đồ thị lớn, ma trận đặc không dùng được, nên $\\hat{A}$ lưu dạng thưa CSR bằng PyTorch thay vì dùng DGL hay NetworkX. Ma trận chỉ tính một lần trước khi huấn luyện. Nhóm đã đo: trên dữ liệu này, CSR nhanh hơn COO gần 2 lần khi nhân với ma trận đặc (tests/bench_sparse.py).")
 
     r.h("2.4. Thiết kế mô hình GNN+GCL")
@@ -189,7 +193,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg) -> None:
         ["Tốc độ học, thuật toán", "$η$", "0,001; Adam", "Theo các bài báo gốc"],
         ["Hệ số điều chuẩn", "$β$", str(cfg["reg"]).replace(".", ","), "Giữ theo bài báo gốc"],
         ["Trọng số tương phản", "$λ$", str(cfg["cl_weight"]).replace(".", ","), "Dò trên tập val"],
-        ["Độ lớn nhiễu", "$ε$", str(cfg["eps"]).replace(".", ","), "Giữ giá trị mặc định khi dò $λ$, $M_{n}$"],
+        ["Độ lớn nhiễu", "$ε$", str(cfg["eps"]).replace(".", ","), "Dò trên tập val"],
         ["Nhiệt độ", "$τ$", str(cfg["tau"]).replace(".", ","), "Theo bài báo gốc"],
         ["Số mẫu âm", "$M_{n}$", cfg["negatives"], "Dò trên tập val"],
         ["Dừng sớm", "", f"{cfg['patience']} lần đánh giá, mỗi {cfg['eval_every']} epoch", "Theo Recall@20 trên val"],
@@ -219,7 +223,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg) -> None:
     r.h("2.6. Kiểm thử phương pháp đề xuất")
     r.h("2.6.1. Dữ liệu thực nghiệm", 3)
     r.p("Thực nghiệm dùng hai bộ dữ liệu công khai, mỗi bộ cho một thành phần, vì không có bộ công khai nào vừa có hội thoại nhà hàng vừa có lịch sử tương tác đủ lớn.")
-    r.p(f"**Food.com** [17] gồm các đánh giá công thức nấu ăn từ năm 2000 đến 2018. Item là công thức. Bộ này dùng cho thành phần gợi ý. Dữ liệu gốc có {ds_food['raw']['users']:,} user, {ds_food['raw']['items']:,} Item, {ds_food['raw']['interactions']:,} tương tác. Bộ này không có hội thoại, và recipes.csv trong kho dữ liệu bị lỗi như đã nêu ở mục 2.3 nên phần nội dung Item chưa được khai thác.".replace(",", "."))
+    r.p(f"**Food.com** [17] gồm các đánh giá công thức nấu ăn từ năm 2000 đến 2018. Item là công thức. Bộ này dùng cho thành phần gợi ý. Dữ liệu gốc có {dot(ds_food['raw']['users'])} user, {dot(ds_food['raw']['items'])} Item, {dot(ds_food['raw']['interactions'])} tương tác. Bộ này không có hội thoại, và recipes.csv trong kho dữ liệu bị lỗi như đã nêu ở mục 2.3 nên phần nội dung Item chưa được khai thác.")
     t = ds_redial["test"]
     w = ds_redial["valid"]
     r.p(f"**ReDial** [3] gồm hội thoại tiếng Anh giữa người tìm phim (Seeker) và người tư vấn (Recommender), thu thập trên Amazon Mechanical Turk. Item là **phim**, đây không phải dữ liệu nhà hàng và được dùng cho thành phần hội thoại. Bản công bố có hơn 10.000 hội thoại, nhưng kho dữ liệu của nhóm chỉ có hai file: valid.jsonl và test.jsonl, **không có file train**. Vì vậy valid.jsonl được dùng làm kho tri thức và đồ thị, test.jsonl chỉ dùng để đánh giá. Hai file không chung hội thoại nào.")
@@ -248,7 +252,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg) -> None:
     r.h("2.6.2.2. Chia dữ liệu và thiết lập siêu tham số", 4)
     r.p("Hình 2.9 thể hiện cách chia dữ liệu và đánh giá trên cả hai bộ.", keep=True)
     r.fig(fig_dir / "hinh_2_9_danh_gia.png", "Luồng chia dữ liệu và đánh giá")
-    r.p(f"**Food.com:** với từng user, tương tác được chia ngẫu nhiên 80% train, 10% val, 10% test, với seed cố định {ds_food['split_seed']}; kết quả có {fmt(ds_food['n_train'])} / {fmt(ds_food['n_val'])} / {fmt(ds_food['n_test'])} tương tác. Chia theo từng user để ai cũng có dữ liệu ở cả ba tập. Cách này không phải chia theo thời gian, nên kết quả chưa phản ánh việc dự đoán tương lai. Mỗi mô hình chạy nhiều seed khởi tạo trên cùng một phép chia, báo cáo trung bình ± độ lệch chuẩn. Tham số được dò trên val với seed 0; tập test chỉ dùng một lần ở cuối.")
+    r.p(f"**Food.com:** với từng user, tương tác được chia ngẫu nhiên 80% train, 10% val, 10% test, với seed cố định {ds_food['split_seed']}; kết quả có {fmt(ds_food['n_train'])} / {fmt(ds_food['n_val'])} / {fmt(ds_food['n_test'])} tương tác. Chia theo từng user để ai cũng có dữ liệu ở cả ba tập. Cách này không phải chia theo thời gian, nên kết quả chưa phản ánh việc dự đoán tương lai. Mỗi mô hình chạy nhiều seed khởi tạo trên cùng một phép chia, báo cáo trung bình ± độ lệch chuẩn. Tham số được dò trên val với seed 0, gồm $β$ của BPR-MF và LightGCN, $λ$ của SGL, $λ$ và $ε$ của SimGCL, $λ$, $ε$ và $M_{{n}}$ của GNN+GCL (CE); tập test chỉ dùng một lần ở cuối. Giá trị đã chọn nằm trong results/tuning_foodcom_k10.json.")
     r.p("**Đánh giá xếp hạng:** mỗi user được xếp hạng trên **toàn bộ Item** chứ không lấy mẫu ứng viên, sau khi loại Item đã thấy (khi đánh giá val thì loại train, khi đánh giá test thì loại train và val).")
     r.p("**ReDial:** đồ thị hội thoại-phim dựng từ valid.jsonl, cạnh là phim được nhắc và không bị người dùng chê. Mỗi lượt gợi ý trong test là một mẫu: đầu vào là ngữ cảnh trước đó, đáp án là câu trả lời thật và các phim mới được gợi ý ở lượt đó. Xếp hạng gợi ý đo trên tất cả các lượt, còn sinh phản hồi bằng Gemini lấy ngẫu nhiên 100 lượt, mỗi hội thoại tối đa 1 lượt, seed 2026.")
 

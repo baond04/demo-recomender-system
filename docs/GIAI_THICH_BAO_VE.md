@@ -85,7 +85,23 @@ Nói thẳng nếu cô hỏi:
 - Chưa có tiếng Việt và menu nhà hàng thật. Thực nghiệm hội thoại là tiếng Anh về phim.
 - Đặt bàn chưa được cài đặt.
 
-## 11. Thay đổi so với bản báo cáo cũ
+## 11. Kết quả chính và câu cô có thể hỏi
+
+Số lấy từ `results/summary_foodcom_k10.json`, `results/ablation_foodcom_k10.json`, `results/redial/*.json`.
+
+**Food.com, 5 seed, Recall@20:** Popularity 0,0550; BPR-MF 0,0542; LightGCN 0,0620; SGL 0,0640; SimGCL 0,0668; GNN+GCL (CE) 0,0672.
+
+- **"Mô hình của em có tốt hơn SimGCL không?"** Không kết luận được. NDCG@20 chênh 0,13%, Wilcoxon p = 0,538. Tốt hơn LightGCN thì có (Recall@20 +8,4%, p < 0,001).
+- **"Contrastive có tác dụng thật không?"** Có, nhưng chỉ khoảng một nửa. LightGCN 0,0620 → bỏ tầng 0, λ = 0: 0,0646 → thêm InfoNCE: 0,0668. Phép so có và không có InfoNCE có p < 0,001.
+- **"Vì sao λ = 0,005, nhỏ hơn bài báo nhiều?"** Dò trên validation. λ = 0,1 đến 1 làm Recall giảm mạnh, vì InfoNCE lấn át mất mát gợi ý trên dữ liệu thưa này. Lần đầu λ tốt nhất nằm ở biên lưới nên đã mở rộng đến khi có đỉnh ở giữa (λ = 0,001 và 0,002 đều thấp hơn).
+- **"Vì sao M = 10 chứ không phải 50?"** Chọn trên validation, Recall@20 của M = 10 cao hơn. M tăng không phải lúc nào cũng tốt.
+- **"Vì sao Popularity hơn BPR-MF?"** 35% tương tác test thuộc 10% Item phổ biến nhất và chia ngẫu nhiên giữ nguyên phân bố đó. BPR-MF không lan truyền nên quá khớp rất sớm.
+- **"Điểm yếu lớn nhất?"** Thiên lệch phổ biến: 93,3% Top-20 thuộc 10% Item phổ biến nhất; 82,8% user không trúng Item nào. Coverage thấp hơn LightGCN 42%.
+- **"Vì sao SimGCL tốn 3,1 lần LightGCN mỗi epoch?"** Mỗi batch lan truyền 3 lần: 1 cho gợi ý, 2 cho hai góc nhìn.
+- **"RAG và GNN có làm câu trả lời tốt hơn không?"** Trên 100 lượt thì chưa thấy rõ: khoảng tin cậy của ROUGE-L, Recall@10 chồng lấn. Khác biệt rõ là độ bám danh mục: 99,9% so với 92,5%.
+- **"Sao GNN hơn RAG-only trên ReDial mà hội thoại lại không hơn?"** Xếp hạng đo trên 3.201 lượt, không có LLM. Hội thoại chỉ 100 lượt và LLM còn tự chọn, sắp lại phim. Hai phép đo khác nhau nên không mâu thuẫn.
+
+## 12. Thay đổi so với bản báo cáo cũ
 
 | Bản cũ | Bản mới |
 |---|---|

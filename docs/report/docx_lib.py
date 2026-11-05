@@ -235,6 +235,8 @@ class Report:
             for row in t.rows:
                 for j, w in enumerate(widths):
                     row.cells[j].width = Cm(w)
+        for row in t.rows:  # không để một hàng bị cắt qua hai trang
+            row._tr.get_or_add_trPr().append(parse_xml(f'<w:cantSplit {nsdecls("w")}/>'))
         tr = t.rows[0]._tr.get_or_add_trPr()
         tr.append(parse_xml(f'<w:tblHeader {nsdecls("w")}/>'))
         self.doc.add_paragraph().paragraph_format.space_after = Pt(2)

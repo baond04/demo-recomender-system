@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -18,7 +19,7 @@ from docx_lib import Report  # noqa: E402
 
 RES = ROOT / "results"
 FIG = ROOT / "docs" / "diagrams"
-OUT = ROOT / "docs" / "BAO_CAO_DEMO_TRO_LY_HOI_THOAI_AI.docx"
+OUT = Path(os.environ["REPORT_OUT"]) if os.environ.get("REPORT_OUT") else ROOT / "docs" / "BAO_CAO_DEMO_TRO_LY_HOI_THOAI_AI.docx"
 REPO_URL = "https://github.com/baond04/demo-recomender-system/tree/revise/pcrs-gpu"
 DRAWIO_URL = "docs/diagrams/pcrs_diagrams.drawio"
 
@@ -91,6 +92,7 @@ def appendix(r: Report) -> None:
         ["Tiền xử lý (2.2)", "-m pcrs.data --k 10", "data_processed/, results/dataset_foodcom_k10.json"],
         ["Dò tham số (2.4)", "-m pcrs.run_rec tune --k 10", "results/tuning_foodcom_k10.json"],
         ["Huấn luyện (2.4)", "-m pcrs.run_rec train --k 10 --seeds 0 1 2 3 4", "results/foodcom_k10/*.json"],
+        ["Tắt InfoNCE (2.6.2.5)", "-m pcrs.run_rec ablation --k 10", "results/ablation_foodcom_k10.json"],
         ["Tổng hợp (2.6.2.5)", "-m pcrs.run_rec report --k 10", "results/summary_foodcom_k10.json"],
         ["Đồ thị hội thoại (2.5)", "-m pcrs.run_redial train", "results/redial/graph/"],
         ["Xếp hạng phim", "-m pcrs.run_redial offline", "results/redial/offline_recommendation.json"],
@@ -121,6 +123,7 @@ def main() -> None:
     conv = load("redial/conversation_metrics.json")
     graph = load("redial/graph_meta.json")
     tuning = load("tuning_foodcom_k10.json")
+    ablation = load("ablation_foodcom_k10.json")
     from pcrs.train import DEFAULTS
     cfg = dict(DEFAULTS)
     if summary:
@@ -136,7 +139,7 @@ def main() -> None:
     r.page_break()
     chapter1(r, FIG)
     chapter2_method(r, FIG, ds_food, ds_redial, cfg)
-    results_section(r, RES / "figures", summary, offline, conv, graph, tuning, ds_food)
+    results_section(r, RES / "figures", summary, offline, conv, graph, tuning, ds_food, ablation)
     appendix(r)
     r.save(OUT)
     print("Đã ghi", OUT)
