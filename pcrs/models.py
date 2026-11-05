@@ -138,4 +138,59 @@ class SimGCL(LightGCN):
         return info_nce(u1[users], u2[users], self.tau) + info_nce(i1[items], i2[items], self.tau)
 
 
-MODELS = {"Popularity": Popularity, "BPR-MF": BPRMF, "LightGCN": LightGCN, "SGL": SGL, "SimGCL": SimGCL}
+def weighted_adjacency(n: int, rows: torch.Tensor, cols: torch.Tensor, w: torch.Tensor) -> torch.Tensor:
+    """D^(-1/2) W D^(-1/2) cho đồ thị vô hướng có trọng số; (rows, cols, w) đã chứa cả hai chiều."""
+    degree = torch.zeros(n, device=w.device).scatter_add_(0, rows, w)
+    values = w * degree[rows].clamp(min=1e-12).pow(-0.5) * degree[cols].clamp(min=1e-12).pow(-0.5)
+    return torch.sparse_coo_tensor(torch.stack([rows, cols]), values, (n, n)).coalesce().to_sparse_csr()
+
+
+class SimGCLGraph(SimGCL):
+    """SimGCL trên đồ thị User–Item–Thuộc tính (nguyên liệu, thẻ) và cạnh Item–Item tương đồng khẩu vị.
+
+    Node: M user, N Item, K thuộc tính. Cạnh: User–Item (trọng số 1), Item–thuộc tính (idf * attr_w),
+    Item–Item (cosine của embedding văn bản * sim_w). Nhiễu và InfoNCE giữ nguyên như SimGCL, chỉ tính InfoNCE trên User và Item.
+    """
+
+    def __init__(self, ds, dim=64, n_layers=3, tau=0.2, eps=0.1, graph="attr", attr_w=1.0, sim_w=1.0, **_):
+        super().__init__(ds, dim, n_layers, tau, eps)
+        g = ds.graph
+        dev = ds.device
+        self.n_attr = g["n_attr"]
+        self.attr = nn.Embedding(self.n_attr, dim)
+        nn.init.xavier_uniform_(self.attr.weight)
+        m, n = ds.n_users, ds.n_items
+        rows = [ds.train_u, ds.train_i + m]
+        cols = [ds.train_i + m, ds.train_u]
+        vals = [torch.ones(2 * len(ds.train_u), device=dev)]
+        if graph in ("attr", "attr+sim"):
+            ai, an, aw = g["attr_item"] + m, g["attr_node"] + m + n, g["attr_weight"] * attr_w
+            rows += [ai, an]
+            cols += [an, ai]
+            vals += [aw, aw]
+        if graph in ("sim", "attr+sim"):
+            si, sj, sw = g["sim_i"] + m, g["sim_j"] + m, g["sim_w"] * sim_w
+            rows += [si, sj]
+            cols += [sj, si]
+            vals += [sw, sw]
+        adj = weighted_adjacency(m + n + self.n_attr, torch.cat(rows), torch.cat(cols), torch.cat(vals))
+        self.register_buffer("adj", adj, persistent=False)
+
+    def layers(self, adj=None, eps: float = 0.0):
+        adj = self.adj if adj is None else adj
+        e = torch.cat([self.user.weight, self.item.weight, self.attr.weight])
+        out = [e]
+        for _ in range(self.n_layers):
+            e = adj @ e
+            if eps > 0:
+                e = e + simgcl_noise(e, eps)
+            out.append(e)
+        return out
+
+    def split(self, e: torch.Tensor):
+        m, n = self.ds.n_users, self.ds.n_items
+        return e[:m], e[m : m + n]
+
+
+MODELS = {"Popularity": Popularity, "BPR-MF": BPRMF, "LightGCN": LightGCN, "SGL": SGL, "SimGCL": SimGCL,
+          "SimGCL-Graph": SimGCLGraph}

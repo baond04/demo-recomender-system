@@ -11,7 +11,8 @@ import torch
 
 from pcrs.data import kcore, split_per_user
 from pcrs.metrics import ranking_metrics, rows_to_mask
-from pcrs.models import info_nce, normalized_adjacency, simgcl_noise
+from pcrs.entities import Extractor, normalize
+from pcrs.models import SimGCLGraph, info_nce, normalized_adjacency, simgcl_noise, weighted_adjacency
 from pcrs.train import rec_loss
 
 
@@ -78,6 +79,40 @@ def test_split_and_kcore():
     df = pd.DataFrame({"user_id": [0, 0, 1, 1, 2], "recipe_id": [0, 1, 0, 1, 0]})
     out, _ = kcore(df, 2)
     assert len(out) == 4
+
+
+def test_weighted_adjacency():
+    # u1 - i1 (1), i1 - a1 (w): bậc u1 = 1, i1 = 1 + w, a1 = w
+    w = math.log(5)
+    a = weighted_adjacency(3, torch.tensor([0, 1, 1, 2]), torch.tensor([1, 0, 2, 1]), torch.tensor([1.0, 1.0, w, w])).to_dense()
+    assert close(a[0, 1], 1 / math.sqrt(1 + w))
+    assert close(a[1, 2], w / math.sqrt((1 + w) * w))
+    assert close(a[1, 0], a[0, 1]) and close(a[2, 1], a[1, 2])
+
+
+def test_graph_model_shapes_and_attr_effect():
+    from types import SimpleNamespace
+
+    dev = torch.device("cpu")
+    graph = {"n_attr": 2, "attr_item": torch.tensor([0, 1]), "attr_node": torch.tensor([0, 0]),
+             "attr_weight": torch.tensor([1.0, 1.0]), "sim_i": torch.tensor([0]), "sim_j": torch.tensor([1]), "sim_w": torch.tensor([0.9])}
+    ds = SimpleNamespace(n_users=2, n_items=3, train_u=torch.tensor([0, 1]), train_i=torch.tensor([0, 2]), device=dev, graph=graph)
+    m = SimGCLGraph(ds, dim=8, n_layers=2, graph="attr+sim")
+    U, I = m.encode()
+    assert U.shape == (2, 8) and I.shape == (3, 8)
+    # Item 0 và 1 chung nút thuộc tính 0 nên biểu diễn Item 1 (không có cạnh người dùng) vẫn nhận tín hiệu từ người dùng 0
+    only_ui = SimGCLGraph(ds, dim=8, n_layers=2, graph="none")
+    only_ui.load_state_dict({k: v for k, v in m.state_dict().items() if k in only_ui.state_dict()}, strict=False)
+    _, I0 = only_ui.encode()
+    assert not torch.allclose(I[1], I0[1])
+
+
+def test_entities():
+    ex = Extractor(["chicken", "saffron"], ["chicken salad for sandwiches"])
+    out = ex("I made this spicy chicken salad for sandwiches at Christmas, ready in 30 minutes!")
+    assert "chicken" in out["ingredient"] and "spicy" in out["taste"] and "christmas" in out["occasion"]
+    assert out["time_minutes"] == [30] and out["dish"] == ["chicken salad for sandwiches"]
+    assert normalize("<b>Hello</b>  WORLD!! http://x.y") == "hello world"
 
 
 if __name__ == "__main__":

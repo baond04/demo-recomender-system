@@ -1,7 +1,7 @@
 """Thực nghiệm hội thoại trên ReDial.
 
     python -m pcrs.run_redial stats      # thống kê dữ liệu thật
-    python -m pcrs.run_redial train      # GNN+GCL trên đồ thị hội thoại-phim của valid.jsonl
+    python -m pcrs.run_redial train      # GNN+GCL trên đồ thị hội thoại-phim của train_data.jsonl
     python -m pcrs.run_redial offline    # Recall@K trên toàn bộ lượt gợi ý của test.jsonl, không gọi LLM
     python -m pcrs.run_redial generate   # 100 lượt x 3 hệ thống bằng Gemini; có cache, chạy lại được
     python -m pcrs.run_redial evaluate   # BLEU, ROUGE-L, Distinct-n, Recall@K từ phản hồi đã lưu
@@ -23,20 +23,20 @@ from .metrics import ranking_metrics
 from .rag import Retriever, load_api_key, query_text
 from .redial import (build_graph, build_instances, catalog_titles, dataset_stats, fold_in, load_conversations, norm_title,
                      sample_instances)
-from .run_rec import BASE, PROPOSED, get_logger, mean_std
+from .run_rec import BASE, CE, get_logger, mean_std
 from .train import RESULTS, run, save_result, slug
 
 OUT = RESULTS / "redial"
 EMB = OUT_DIR / "redial"
 RESPONSES = OUT / "responses"
 SYSTEMS = ["Vanilla LLM", "Vanilla RAG", "GNN+GCL+RAG"]
-GRAPH_MODELS = ["BPR-MF", "LightGCN", "SGL", "SimGCL", PROPOSED]
+GRAPH_MODELS = ["BPR-MF", "LightGCN", "SGL", "SimGCL", CE]   # ReDial không có thuộc tính Item nên dùng bản CE, không dùng bản đồ thị thuộc tính
 GRAPH_CFG = {"batch_size": 512, "eval_every": 5, "patience": 10, "max_epochs": 500, "reg": 1e-4}
 GRAPH_START = {"BPR-MF": {}, "LightGCN": {}, "SGL": {"cl_weight": 0.1}, "SimGCL": {"cl_weight": 0.5},
-               PROPOSED: {"cl_weight": 0.5, "negatives": 20}}
+               CE: {"cl_weight": 0.5, "negatives": 20}}
 GRAPH_GRID = {"SGL": [{"cl_weight": x} for x in (0.05, 0.1, 0.5)],
               "SimGCL": [{"cl_weight": x, "eps": e} for x in (0.1, 0.5) for e in (0.1, 0.2)],
-              PROPOSED: [{"cl_weight": x, "eps": e, "negatives": 20} for x in (0.1, 0.5) for e in (0.1, 0.2)]}
+              CE: [{"cl_weight": x, "eps": e, "negatives": 20} for x in (0.1, 0.5) for e in (0.1, 0.2)]}
 KS = (1, 5, 10, 20, 50)
 TOP_N = 10
 
@@ -123,7 +123,7 @@ def cmd_offline(args) -> None:
 
     # Chỉ truy xuất: phim trong các đoạn hội thoại gần nhất, cộng dồn độ tương đồng; còn lại xếp theo độ phổ biến
     retriever = Retriever(args.device)
-    n_docs = retriever.build(load_conversations("valid"))
+    n_docs = retriever.build(load_conversations("train"))
     res["rag_documents"] = n_docs
     queries = [query_text(x.history) for x in inst]
     rag = torch.zeros(len(inst), len(items), dtype=torch.float32)
@@ -269,7 +269,7 @@ def cmd_generate(args) -> None:
     index = {m: j for j, m in enumerate(items)}
     sample = sample_instances(build_instances(load_conversations("test")), args.n)
     retriever = Retriever(args.device)
-    retriever.build(load_conversations("valid"))
+    retriever.build(load_conversations("train"))
     I = torch.load(EMB / f"{slug(args.gnn)}_seed{args.gnn_seed}_items.pt", weights_only=True).to(device)
     pop_t = torch.as_tensor(pop, dtype=torch.float32, device=device)
 
@@ -404,7 +404,7 @@ def main() -> None:
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2, 3, 4])
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     ap.add_argument("--n", type=int, default=100)
-    ap.add_argument("--gnn", default=PROPOSED)
+    ap.add_argument("--gnn", default=CE)
     ap.add_argument("--gnn-seed", type=int, default=0)
     ap.add_argument("--llm", default=None, help="tên model Gemini; mặc định tự chọn model còn hợp lệ")
     ap.add_argument("--delay", type=float, default=7.0, help="giây chờ giữa hai lần gọi, tránh vượt giới hạn phút")

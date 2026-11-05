@@ -22,7 +22,7 @@ plt.rcParams.update({"font.family": "Times New Roman", "font.size": 11, "axes.sp
 HATCH = ["", "///", "...", "xxx", "\\\\\\", "++", "oo"]
 GRAY = ["#d9d9d9", "#bdbdbd", "#969696", "#737373", "#525252", "#252525", "#f0f0f0"]
 MARKS = ["", "s", "^", "v", "D", "o", "x"]
-ORDER = ["Popularity", "BPR-MF", "LightGCN", "SGL", "SimGCL", "GNN+GCL (CE)"]
+ORDER = ["Popularity", "BPR-MF", "LightGCN", "SGL", "SimGCL", "GNN+GCL (CE)", "GNN+GCL+Graph"]
 
 
 def save(fig, name: str) -> None:

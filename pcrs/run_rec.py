@@ -24,9 +24,10 @@ from scipy import sparse, stats
 from .data import load_dataset
 from .train import RESULTS, run, save_result, slug
 
-PROPOSED = "GNN+GCL (CE)"
+CE = "GNN+GCL (CE)"            # SimGCL + cross-entropy nhiều mẫu âm, đồ thị chỉ User–Item
+PROPOSED = "GNN+GCL+Graph"     # như CE nhưng đồ thị có thêm nút nguyên liệu, thẻ và cạnh Item–Item tương đồng
 BASE = {"Popularity": "Popularity", "BPR-MF": "BPR-MF", "LightGCN": "LightGCN", "SGL": "SGL", "SimGCL": "SimGCL",
-        PROPOSED: "SimGCL"}
+        CE: "SimGCL", PROPOSED: "SimGCL-Graph"}
 # Giá trị khởi đầu theo các bài báo gốc; bản chính thức lấy từ results/tuning_*.json
 START = {
     "Popularity": {},
@@ -34,20 +35,20 @@ START = {
     "LightGCN": {"reg": 1e-4},
     "SGL": {"reg": 1e-4, "cl_weight": 0.1, "edge_drop": 0.1},
     "SimGCL": {"reg": 1e-4, "cl_weight": 0.5, "eps": 0.1},
-    PROPOSED: {"reg": 1e-4, "cl_weight": 0.5, "eps": 0.1, "negatives": 50},
+    CE: {"reg": 1e-4, "cl_weight": 0.5, "eps": 0.1, "negatives": 10},
+    PROPOSED: {"reg": 1e-4, "cl_weight": 0.5, "eps": 0.1, "negatives": 10, "graph": "attr+sim", "attr_w": 1.0, "sim_w": 1.0},
 }
-# Lưới dò: lần đầu theo giá trị thường dùng trong bài báo; giá trị tốt nhất nằm ở biên nên mở rộng về phía đó.
+# Mọi mô hình có tham số học được dò trên cùng tập val, cùng seed 0, cùng tiêu chí Recall@20.
+# Lưới dựa trên kết quả dò sơ bộ ở bản dữ liệu mẫu nhỏ trước đó: mở quanh vùng tốt, không mở rộng thêm cho riêng mô hình nào.
+REGS = (1e-4, 1e-3)
 GRID = {
     "BPR-MF": {"reg": [1e-5, 1e-4, 1e-3]},
-    "LightGCN": {"reg": [1e-5, 1e-4, 1e-3, 1e-2]},
-    "SGL": {"cl_weight": [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.5]},
-    "SimGCL": [{"cl_weight": c, "eps": e} for c in (0.1, 0.5, 1.0) for e in (0.05, 0.1, 0.2)]
-    + [{"cl_weight": c, "eps": e} for c in (0.005, 0.01, 0.02, 0.05) for e in (0.1, 0.2)]
-    + [{"cl_weight": 0.01, "eps": e} for e in (0.4,)]
-    + [{"cl_weight": c, "eps": 0.2} for c in (0.001, 0.002)],
-    PROPOSED: [{"cl_weight": c, "negatives": m} for c in (0.1, 0.5) for m in (10, 50)]
-    + [{"cl_weight": c, "negatives": m, "eps": 0.2} for c in (0.005, 0.01, 0.02, 0.05) for m in (10, 50)]
-    + [{"cl_weight": c, "negatives": 10, "eps": 0.2} for c in (0.001, 0.002)],
+    "LightGCN": {"reg": [1e-4, 1e-3, 1e-2]},
+    "SGL": {"cl_weight": [0.002, 0.005, 0.01, 0.05], "reg": list(REGS)},
+    "SimGCL": {"cl_weight": [0.005, 0.02, 0.1], "eps": [0.1, 0.2], "reg": list(REGS)},
+    CE: {"cl_weight": [0.005, 0.02, 0.1], "negatives": [10, 50], "reg": list(REGS)},
+    PROPOSED: [{"cl_weight": c, "graph": g, "attr_w": w, "reg": r} for c in (0.005, 0.02) for g in ("attr", "attr+sim")
+               for w in (0.5, 1.0) for r in REGS],
 }
 KS = (5, 10, 20)
 METRICS = ["precision", "recall", "ndcg", "mrr", "hit", "coverage", "novelty", "diversity"]
@@ -102,6 +103,8 @@ def tune(args) -> None:
         return best
 
     for model, grid in GRID.items():
+        if args.models and model not in args.models:
+            continue
         for params in expand_grid(grid):
             if (model, json.dumps(params, sort_keys=True)) in done:
                 continue
@@ -136,7 +139,7 @@ def train(args) -> None:
             per = r["_per_user"]
             np.savez_compressed(arrays / f"{slug(model)}_seed{seed}.npz", users=per["_users"], ndcg=per["_ndcg"],
                                 recall=per["_recall"], top=per["_top"])
-            if model == PROPOSED:
+            if model == PROPOSED and seed == args.seeds[0]:
                 torch.save({"U": r["_emb"][0], "I": r["_emb"][1]}, arrays / f"{slug(model)}_seed{seed}_emb.pt")
             t = r["test"]
             log.info("KQ %s seed=%d epoch*=%d %.0fs %.2fs/epoch VRAM=%.0fMB R@20=%.4f N@20=%.4f Cov@20=%.4f", model, seed,
@@ -151,10 +154,15 @@ def ablation(args) -> None:
     cfgs = load_configs(args.k)
     sub = "smoke" if args.smoke else f"ablation_k{args.k}"
     out: dict = {}
-    for name, target in (("SimGCL (λ=0)", "SimGCL"), (f"{PROPOSED} (λ=0)", PROPOSED)):
+    cases = [("SimGCL (λ=0)", "SimGCL", {"cl_weight": 0.0}), (f"{CE} (λ=0)", CE, {"cl_weight": 0.0}),
+             (f"{PROPOSED} (λ=0)", PROPOSED, {"cl_weight": 0.0}),
+             (f"{PROPOSED}: chỉ nút thuộc tính", PROPOSED, {"graph": "attr"}),
+             (f"{PROPOSED}: chỉ cạnh Item–Item", PROPOSED, {"graph": "sim"}),
+             (f"{PROPOSED}: thuộc tính + Item–Item", PROPOSED, {"graph": "attr+sim"})]
+    for name, target, change in cases:
         rows, ndcg = [], []
         for seed in args.seeds:
-            over = {**cfgs[target], "cl_weight": 0.0}
+            over = {**cfgs[target], **change}
             if args.smoke:
                 over["max_epochs"] = 3
             r = run(BASE[target], ds, seed=seed, overrides=over, label=name, log=log, per_user=True)
@@ -168,8 +176,10 @@ def ablation(args) -> None:
         res["seeds"] = args.seeds
         if not args.smoke:
             full = np.mean([x["ndcg"] for x in per_user_arrays(args.k, target, args.seeds).values()], axis=0)
-            t = stats.wilcoxon(full, np.mean(ndcg, axis=0))
-            res["wilcoxon_vs_with_cl"] = {"with_cl": target, "statistic": float(t.statistic), "p_value": float(t.pvalue)}
+            diff = full - np.mean(ndcg, axis=0)
+            if np.any(diff != 0):
+                t = stats.wilcoxon(full, np.mean(ndcg, axis=0))
+                res["wilcoxon_vs_full_model"] = {"full_model": target, "statistic": float(t.statistic), "p_value": float(t.pvalue)}
         out[name] = res
         log.info("ABLATION %s R@20=%.4f N@20=%.4f", name, res["recall@20"]["mean"], res["ndcg@20"]["mean"])
     if not args.smoke:
@@ -329,11 +339,12 @@ def report(args) -> None:
         "dataset": json.loads((RESULTS / f"dataset_foodcom_k{args.k}.json").read_text(encoding="utf-8")),
         "summary": summary,
     }
-    for target in (PROPOSED, "SimGCL"):
+    for target in (PROPOSED, CE, "SimGCL"):
         if target in summary:
             out[f"improvement_of_{target}"] = improvement(summary, target)
     tests = []
-    for a, b in ((PROPOSED, "LightGCN"), (PROPOSED, "SimGCL"), ("SimGCL", "LightGCN"), ("LightGCN", "BPR-MF")):
+    for a, b in ((PROPOSED, "LightGCN"), (PROPOSED, "SimGCL"), (PROPOSED, CE), (CE, "SimGCL"), ("SimGCL", "LightGCN"),
+                 ("LightGCN", "BPR-MF")):
         if a in runs and b in runs:
             tests.append(significance(args.k, runs, a, b))
     out["wilcoxon_ndcg@20"] = tests

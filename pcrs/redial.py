@@ -1,8 +1,8 @@
 """Dữ liệu ReDial (hội thoại gợi ý phim, tiếng Anh).
 
-Repo chỉ có valid.jsonl và test.jsonl, không có train. Vì vậy:
-- valid.jsonl: kho tri thức của RAG + đồ thị hội thoại-phim để huấn luyện GNN+GCL.
-- test.jsonl: chỉ để đánh giá; seeker của test không xuất hiện ở valid nên biểu diễn người dùng
+Nguồn: bản chính thức redial_dataset.zip (redialdata.github.io/website, CC BY 4.0), đặt ở data_raw/redial_official/.
+- train_data.jsonl (10.006 hội thoại): kho tri thức của RAG + đồ thị hội thoại-phim để huấn luyện GNN+GCL.
+- test_data.jsonl (1.342 hội thoại): chỉ để đánh giá; người dùng ở test không có trong train nên biểu diễn người dùng
   được suy ra từ các phim đã nhắc trong ngữ cảnh (fold-in), không tra bảng.
 """
 from __future__ import annotations
@@ -18,7 +18,8 @@ import torch
 
 from .data import OUT_DIR, RESULTS_DIR, ROOT, make_dataset
 
-RAW = ROOT / "ReDial_Dataset"
+RAW = ROOT / "data_raw" / "redial_official"
+FILES = {"train": "train_data.jsonl", "test": "test_data.jsonl"}
 MENTION = re.compile(r"@(\d+)")
 
 
@@ -30,18 +31,17 @@ def norm_title(title: str) -> str:
 
 
 def load_catalog() -> dict[int, str]:
-    m = pd.read_csv(RAW / "movies_merged.csv")
-    return {int(a): str(b).strip() for a, b in zip(m["databaseId"], m["movieName"]) if isinstance(b, str)}
+    m = pd.read_csv(RAW / "movies_with_mentions.csv")
+    return {int(a): str(b).strip() for a, b in zip(m["movieId"], m["movieName"]) if isinstance(b, str)}
 
 
 def catalog_titles() -> set[str]:
-    """Mọi tên phim trong movies_merged.csv, kể cả dòng không có databaseId."""
-    m = pd.read_csv(RAW / "movies_merged.csv")
-    return {norm_title(t) for t in m["movieName"] if isinstance(t, str)} - {""}
+    """Mọi tên phim trong movies_with_mentions.csv (danh mục phim được nhắc đến trong ReDial)."""
+    return {norm_title(t) for t in load_catalog().values()} - {""}
 
 
 def load_jsonl(split: str) -> list[dict]:
-    with open(RAW / f"{split}.jsonl", encoding="utf-8") as f:
+    with open(RAW / FILES[split], encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
 
 
@@ -146,8 +146,8 @@ def sample_instances(instances: list[Instance], n: int, seed: int = 2026) -> lis
 
 
 def build_graph(device: str = "cuda", seed: int = 2026):
-    """Đồ thị hai phía hội thoại-phim từ valid.jsonl; cạnh = phim được nhắc và không bị chê (liked != 0)."""
-    convs = load_conversations("valid")
+    """Đồ thị hai phía hội thoại-phim từ train_data.jsonl; cạnh = phim được nhắc và không bị chê (liked != 0)."""
+    convs = load_conversations("train")
     items = sorted({m for c in convs for t in c.turns for m in t.movies})
     index = {m: j for j, m in enumerate(items)}
     titles: dict[str, str] = {}
@@ -170,7 +170,7 @@ def build_graph(device: str = "cuda", seed: int = 2026):
         where = np.nonzero(u == cu)[0]
         if len(where) >= 3:
             split[rng.choice(where)] = 1
-    ds = make_dataset("redial_valid_graph", len(convs), len(items), u, i, split, device)
+    ds = make_dataset("redial_train_graph", len(convs), len(items), u, i, split, device)
     pop = np.bincount(i[split == 0], minlength=len(items))
     meta = {
         "n_conversations": len(convs), "n_items": len(items), "n_edges": len(u),
@@ -183,12 +183,10 @@ def build_graph(device: str = "cuda", seed: int = 2026):
 
 def dataset_stats() -> dict:
     catalog = load_catalog()
-    out = {"catalog_rows_movies_merged": int(len(pd.read_csv(RAW / "movies_merged.csv"))),
-           "catalog_rows_with_database_id": len(catalog), "catalog_unique_titles": len(catalog_titles())}
-    train_file = (RAW / "train.jsonl").exists() or (RAW / "train_data.jsonl").exists()
-    out["train_file_present"] = train_file
-    valid_items = set()
-    for split in ("valid", "test"):
+    out = {"source": "redial_dataset.zip, https://redialdata.github.io/website (CC BY 4.0)",
+           "catalog_rows_movies_with_mentions": len(catalog), "catalog_unique_titles": len(catalog_titles())}
+    train_items = set()
+    for split in ("train", "test"):
         raw = load_jsonl(split)
         convs = [parse_conversation(r, catalog) for r in raw]
         inst = build_instances(convs)
@@ -201,12 +199,12 @@ def dataset_stats() -> dict:
             "recommendation_turns": len(inst), "avg_gold_per_turn": float(np.mean([len(x.gold) for x in inst])),
             "turns_without_context_movie": sum(1 for x in inst if not x.context_movies),
         }
-        if split == "valid":
-            valid_items, valid_seekers = items, {c.seeker for c in convs}
+        if split == "train":
+            train_items, train_seekers = items, {c.seeker for c in convs}
         else:
-            out["test"]["movies_also_in_valid_pct"] = 100 * len(items & valid_items) / len(items)
-            out["test"]["gold_also_in_valid_pct"] = 100 * float(np.mean([g in valid_items for g in gold]))
-            out["test"]["seekers_also_in_valid"] = len({c.seeker for c in convs} & valid_seekers)
+            out["test"]["movies_also_in_train_pct"] = 100 * len(items & train_items) / len(items)
+            out["test"]["gold_also_in_train_pct"] = 100 * float(np.mean([g in train_items for g in gold]))
+            out["test"]["seekers_also_in_train"] = len({c.seeker for c in convs} & train_seekers)
     RESULTS_DIR.mkdir(exist_ok=True)
     (RESULTS_DIR / "dataset_redial.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     return out

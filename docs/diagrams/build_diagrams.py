@@ -197,7 +197,7 @@ class Figure:
 
 def fig_ipo() -> Figure:
     f = Figure("hinh_1_1_ipo", "Hình 1.1 - Input Process Output", 1000, 300)
-    f.box("in", 10, 50, 250, 200, "INPUT", "x_{t} = (u, q_{t}, H_{t-1}, G, D)\nu: định danh người dùng\nq_{t}: câu hỏi ở lượt t\nH_{t-1}: lịch sử hội thoại\nG: đồ thị user-Item\nD: kho hội thoại đã có", align="left")
+    f.box("in", 10, 50, 250, 200, "INPUT", "x_{t} = (u, q_{t}, H_{t-1}, M, G, D)\nu: người dùng; q_{t}: câu hỏi\nH_{t-1}: lịch sử hội thoại\nM: dữ liệu thực đơn (món, thuộc tính)\nG: đồ thị người dùng - món - thuộc tính\nD: kho hội thoại đã có", align="left")
     f.box("rag", 340, 30, 320, 95, "Truy xuất ngữ cảnh", "C_{t} = Retrieve(q_{t}, H_{t-1}; D)\ncác đoạn hội thoại liên quan nhất")
     f.box("rec", 340, 175, 320, 95, "Gợi ý cá nhân hóa", "I_{t} = Top-N(s(u, i) | i ∈ I)\nđiểm s học bằng GNN + GCL")
     f.box("out", 740, 50, 250, 200, "OUTPUT", "y_{t} = (r_{t}, L_{t})\nr_{t}: phản hồi tự nhiên\nL_{t}: danh sách Item gợi ý\ntrong phản hồi", align="left")
@@ -212,10 +212,10 @@ def fig_ipo() -> Figure:
 def fig_arch() -> Figure:
     f = Figure("hinh_2_1_kien_truc", "Hình 2.1 - Kiến trúc tổng quát", 1140, 560)
     f.group(10, 10, 1120, 225, "PHA NGOẠI TUYẾN: học biểu diễn và lập chỉ mục")
-    f.box("d1", 25, 50, 180, 70, "Dữ liệu tương tác", "(user, Item, đánh giá)")
+    f.box("d1", 25, 50, 180, 70, "Dữ liệu tương tác, thực đơn", "(user, Item, đánh giá;\nnguyên liệu, thẻ)")
     f.box("d2", 25, 145, 180, 70, "Kho hội thoại", "(các lượt thoại đã có)")
-    f.box("p", 265, 95, 180, 90, "2.2 Tiền xử lý", "lọc, k-core, chia dữ liệu;\nchuẩn hóa, cắt đoạn thoại")
-    f.box("g", 505, 50, 170, 70, "2.3 Đồ thị", "G = (U ∪ I, E), Â")
+    f.box("p", 265, 95, 180, 90, "2.2 Tiền xử lý", "lọc, k-core, chia dữ liệu;\nchuẩn hóa, trích thực thể,\ncắt đoạn thoại")
+    f.box("g", 505, 50, 170, 70, "2.3 Đồ thị", "G = (U ∪ I ∪ A, E, W), Â")
     f.box("t", 735, 50, 170, 70, "2.4 GNN + GCL", "L = L_{CE} + λL_{CL} + βL_{reg}")
     f.box("e", 960, 50, 155, 70, "Embedding", "Z_{U}, Z_{I}")
     f.box("v", 505, 145, 400, 70, "2.5 Mã hóa SBERT + lập chỉ mục ChromaDB", "mỗi đoạn thoại d → v_{d} ∈ R^{384}")
@@ -250,13 +250,13 @@ def fig_preprocess() -> Figure:
     f = Figure("hinh_2_2_tien_xu_ly", "Hình 2.2 - Tiền xử lý", 1100, 400)
     f.group(10, 10, 1080, 180, "A. Dữ liệu tương tác")
     a = [("a0", "Bộ (u, i, r)", "tương tác gốc"), ("a1", "Phản hồi ngầm", "giữ cạnh r ≥ 4"), ("a2", "Lọc k-core", "lặp đến khi mọi user\nvà Item có ≥ k cạnh"),
-         ("a3", "Đánh lại chỉ số", "u ∈ [0, M)\ni ∈ [0, N)"), ("a4", "Chia theo từng user", "80 / 10 / 10\nseed cố định")]
+         ("a3", "Thuộc tính món", "nguyên liệu, thẻ (idf)\ncạnh Item-Item (cosine)"), ("a4", "Chia theo từng user", "80 / 10 / 10\nseed cố định")]
     for j, (k, t, b) in enumerate(a):
         f.box(k, 25 + j * 212, 60, 180, 110, t, b)
     for j in range(4):
         f.arrow(a[j][0], "r", a[j + 1][0], "l")
     f.group(10, 205, 1080, 185, "B. Dữ liệu hội thoại")
-    b = [("b0", "Tin nhắn thô", "có mã @id Item"), ("b1", "Chuẩn hóa", "@id → tên Item\ngộp tin cùng người gửi"), ("b2", "Trích Item", "tên Item → khóa chuẩn\nbỏ năm, dấu câu"),
+    b = [("b0", "Tin nhắn thô", "có mã @id Item"), ("b1", "Chuẩn hóa", "@id → tên Item\ngộp tin cùng người gửi"), ("b2", "Trích thực thể", "món, nguyên liệu, khẩu vị,\ndịp ăn, thời gian"),
          ("b3", "Cắt đoạn trượt", "4 lượt, bước 2"), ("b4", "Sinh embedding", "SBERT MiniLM\nv ∈ R^{384}, ‖v‖_{2} = 1")]
     for j, (k, t, c) in enumerate(b):
         f.box(k, 25 + j * 212, 255, 180, 115, t, c)
@@ -266,8 +266,8 @@ def fig_preprocess() -> Figure:
 
 
 def fig_graph() -> Figure:
-    f = Figure("hinh_2_3_do_thi", "Hình 2.3 - Đồ thị hai phía và ma trận kề", 1000, 360)
-    f.text(60, 15, 330, 28, "Đồ thị hai phía G = (U ∪ I, E)", bold=True, size=14)
+    f = Figure("hinh_2_3_do_thi", "Hình 2.3 - Đồ thị và ma trận kề", 1000, 360)
+    f.text(60, 15, 330, 28, "Đồ thị G = (U ∪ I ∪ A, E, W)", bold=True, size=14)
     us = {"u1": 110, "u2": 240}
     for k, y in us.items():
         f.box(k, 90, y - 28, 56, 56, "", f"u_{{{k[1]}}}", shape="ellipse", size=15)
@@ -276,9 +276,13 @@ def fig_graph() -> Figure:
         f.box(k, 300, y - 26, 56, 52, "", f"i_{{{k[1]}}}", shape="plain", size=15)
     for a, b in (("u1", "i1"), ("u1", "i2"), ("u2", "i2"), ("u2", "i3")):
         f.arrow(a, "r", b, "l", head=False)
-    f.text(45, 318, 360, 28, "Cạnh (u, i) ∈ E khi R_{ui} = 1 trong tập train", size=12)
+    f.box("a1", 395, 95, 46, 46, "", "a_{1}", shape="ellipse", size=13, dash=True)
+    f.box("a2", 395, 225, 46, 46, "", "a_{2}", shape="ellipse", size=13, dash=True)
+    for a, b in (("i1", "a1"), ("i2", "a1"), ("i3", "a2")):
+        f.arrow(a, "r", b, "l", head=False, dash=True)
+    f.text(35, 310, 380, 44, "Nét liền: R_{ui} = 1. Nét đứt: Item - thuộc tính a (idf).\nCác bậc và ví dụ bên phải chỉ tính phần người dùng - món.", size=12)
     f.text(450, 15, 530, 28, "Ma trận kề và chuẩn hóa đối xứng", bold=True, size=14)
-    f.box("A", 450, 55, 240, 140, "Ma trận kề A", "A = [ 0      R ]\n       [ R^{T}   0 ]\nkích thước (M + N) × (M + N)")
+    f.box("A", 450, 55, 240, 140, "Ma trận kề A", "A = [ 0, R, 0 ; R^{T}, W_{II}, W_{IA} ; 0, W_{IA}^{T}, 0 ]\nkích thước (M + N + K) × (M + N + K)")
     f.box("D", 740, 55, 240, 140, "Ma trận bậc D", "D_{ii} = số cạnh của đỉnh i\nd(u_{1}) = 2, d(i_{2}) = 2\nd(i_{1}) = 1")
     f.box("N", 450, 225, 530, 110, "Â = D^{-1/2} A D^{-1/2}", "Â_{ui} = 1 / √(d(u) · d(i))\nVí dụ: Â(u_{1}, i_{1}) = 1/√2 ≈ 0,707 ; Â(u_{1}, i_{2}) = 1/√4 = 0,5\nLưu dạng thưa CSR trên GPU: chỉ tốn bộ nhớ theo số cạnh")
     f.arrow("A", "b", "N", "t0.226")

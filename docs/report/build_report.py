@@ -40,10 +40,13 @@ REFERENCES = [
     "PAR Technology. Khảo sát người tiêu dùng về AI trong nhà hàng, 2026 (khảo sát do doanh nghiệp thực hiện). https://www.qsrmagazine.com/news/par-technology-releases-industry-report-on-ai-in-restaurants/",
     "HungerRush. New HungerRush Data Reveals Diners Want AI to Enhance, Not Replace, the Human Touch, 2025 (khảo sát do doanh nghiệp thực hiện). https://www.businesswire.com/news/home/20251105341079/en",
     "Trường ĐH CNTT và Truyền thông Việt - Hàn, kho tài liệu số: khóa luận về website nhà hàng tích hợp gợi ý món ăn và chatbot. https://elib.vku.udn.vn/handle/123456789/6524",
-    "B. P. Majumder, S. Li, J. Ni, J. McAuley. Generating Personalized Recipes from Historical User Preferences. EMNLP 2019 (bộ dữ liệu Food.com).",
+    "B. P. Majumder, S. Li, J. Ni, J. McAuley. Generating Personalized Recipes from Historical User Preferences. EMNLP 2019 (bộ dữ liệu Food.com). Dữ liệu: https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions",
     "K. Papineni, S. Roukos, T. Ward, W.-J. Zhu. BLEU: a Method for Automatic Evaluation of Machine Translation. ACL 2002.",
     "C.-Y. Lin. ROUGE: A Package for Automatic Evaluation of Summaries. Text Summarization Branches Out, 2004.",
     "J. Li, M. Galley, C. Brockett, J. Gao, B. Dolan. A Diversity-Promoting Objective Function for Neural Conversation Models. NAACL 2016.",
+    "Nguyễn Thái Nghe, Đoàn Hồ Hạnh Nguyên, Trần Trần Quốc Toanh, Nguyễn Hữu Hòa. Một giải pháp ứng dụng trí tuệ nhân tạo trong gợi ý món ăn cho các nhà hàng. Tạp chí Khoa học Trường Đại học Cần Thơ, tập 60, số SDMD, 2024, tr. 17-24. DOI: 10.22144/ctujos.2024.433.",
+    "A. Tran, T. Dang, H. Dang, T. Huynh. A New Dataset and Empirical Evaluation for Vietnamese Food Recommendation System. PACLIC 38, 2024, tr. 35-45. https://aclanthology.org/2024.paclic-1.4/",
+    "ReDial: bản chính thức redial_dataset.zip, https://redialdata.github.io/website (giấy phép CC BY 4.0).",
 ]
 
 
@@ -122,12 +125,14 @@ def main() -> None:
     offline = load("redial/offline_recommendation.json")
     conv = load("redial/conversation_metrics.json")
     graph = load("redial/graph_meta.json")
+    ents = load("entities_demo.json")
+    gstats = load("graph_stats_foodcom_k10.json")
     tuning = load("tuning_foodcom_k10.json")
     ablation = load("ablation_foodcom_k10.json")
     from pcrs.train import DEFAULTS
     cfg = dict(DEFAULTS)
     if summary:
-        cfg = summary["summary"]["GNN+GCL (CE)"]["config"]
+        cfg = summary["summary"]["GNN+GCL+Graph"]["config"]
 
     r = Report()
     cover(r)
@@ -138,7 +143,7 @@ def main() -> None:
     r.toc()
     r.page_break()
     chapter1(r, FIG)
-    chapter2_method(r, FIG, ds_food, ds_redial, cfg)
+    chapter2_method(r, FIG, ds_food, ds_redial, cfg, ents, gstats)
     results_section(r, RES / "figures", summary, offline, conv, graph, tuning, ds_food, ablation)
     appendix(r)
     r.save(OUT)

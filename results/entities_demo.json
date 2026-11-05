@@ -1,0 +1,271 @@
+{
+  "source": "RAW_interactions.csv, cột review",
+  "n_reviews": 20000,
+  "seed": 2026,
+  "share_of_reviews_with_entity_pct": {
+    "dish": 5.565,
+    "ingredient": 76.02,
+    "taste": 23.11,
+    "occasion": 17.06,
+    "time_minutes": 8.16
+  },
+  "top_entities": {
+    "ingredient": [
+      [
+        "chicken",
+        1633
+      ],
+      [
+        "cheese",
+        1441
+      ],
+      [
+        "sugar",
+        1253
+      ],
+      [
+        "cream",
+        1247
+      ],
+      [
+        "garlic",
+        1212
+      ],
+      [
+        "butter",
+        1087
+      ],
+      [
+        "bread",
+        1010
+      ],
+      [
+        "pepper",
+        993
+      ]
+    ],
+    "taste": [
+      [
+        "spicy",
+        1284
+      ],
+      [
+        "sweet",
+        1068
+      ],
+      [
+        "mild",
+        860
+      ],
+      [
+        "creamy",
+        713
+      ],
+      [
+        "sour",
+        578
+      ],
+      [
+        "crispy",
+        523
+      ],
+      [
+        "salty",
+        264
+      ],
+      [
+        "smoky",
+        243
+      ]
+    ],
+    "dish": [
+      [
+        "chili powder",
+        93
+      ],
+      [
+        "italian seasoning",
+        57
+      ],
+      [
+        "italian sausage",
+        55
+      ],
+      [
+        "evaporated milk",
+        44
+      ],
+      [
+        "roasted garlic",
+        33
+      ],
+      [
+        "garlic bread",
+        33
+      ],
+      [
+        "corn tortillas",
+        27
+      ],
+      [
+        "cajun seasoning",
+        24
+      ]
+    ],
+    "occasion": [
+      [
+        "dinner",
+        1063
+      ],
+      [
+        "kids",
+        761
+      ],
+      [
+        "party",
+        428
+      ],
+      [
+        "lunch",
+        360
+      ],
+      [
+        "breakfast",
+        341
+      ],
+      [
+        "christmas",
+        266
+      ],
+      [
+        "picnic",
+        235
+      ],
+      [
+        "thanksgiving",
+        167
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Great little bites of nothing LOL\r\nLove the herby onion taste of these.\r\nI made these to go with a beef roast. YUMMY\r\nVery nice change from a dinner roll.Will make again\r\nMade for Alphabet Soup Tag Jan 2009",
+      "entities": {
+        "dish": [
+          "beef roast"
+        ],
+        "ingredient": [
+          "beef",
+          "beef roast",
+          "onion",
+          "roast"
+        ],
+        "taste": [],
+        "occasion": [
+          "dinner"
+        ],
+        "time_minutes": []
+      }
+    },
+    {
+      "text": "Pale Rose...you are officially my new best friend..especially as my former best pals (Ben and Jerry) don't seem to be available over here...and I miss them terribly.<br/>This ice cream really is amazing...like Deantini, ",
+      "entities": {
+        "dish": [],
+        "ingredient": [
+          "cream",
+          "ice",
+          "ice cream"
+        ],
+        "taste": [
+          "sweet",
+          "creamy"
+        ],
+        "occasion": [
+          "kids"
+        ],
+        "time_minutes": []
+      }
+    },
+    {
+      "text": "This is soooooo Yummy! Very simple and easy to make. Its a chocolate caramel lovers delight dessert. Easy enough for kids to make even. Thanks for posting this sweet dessert. ",
+      "entities": {
+        "dish": [],
+        "ingredient": [
+          "chocolate"
+        ],
+        "taste": [
+          "sweet"
+        ],
+        "occasion": [
+          "kids"
+        ],
+        "time_minutes": []
+      }
+    },
+    {
+      "text": "I can't believe how easy this is.  I hated boiling corn because of pulling off the silk and then using such a big pot of water just to fit them in.  This way has no prep work; you just pop it in.  Now it's so much easier",
+      "entities": {
+        "dish": [],
+        "ingredient": [
+          "corn",
+          "water"
+        ],
+        "taste": [
+          "spicy"
+        ],
+        "occasion": [
+          "party"
+        ],
+        "time_minutes": []
+      }
+    },
+    {
+      "text": "This recipe is from AllRecipes and is a 10-star recipes!  There's a million people on AllRecipes that have given feedback on this and with their changes, I don't think you'll find a better stuffing!  I use white bread in",
+      "entities": {
+        "dish": [],
+        "ingredient": [
+          "apple",
+          "bread",
+          "broth",
+          "fresh sage",
+          "granny smith apple",
+          "ground turkey",
+          "rosemary",
+          "sage",
+          "sausage",
+          "sausages",
+          "spices",
+          "stock",
+          "thyme",
+          "turkey",
+          "turkey broth",
+          "white bread"
+        ],
+        "taste": [
+          "spicy",
+          "sour"
+        ],
+        "occasion": [
+          "breakfast"
+        ],
+        "time_minutes": []
+      }
+    },
+    {
+      "text": " UPDATED!!  Made this to take on the boat this weekend and unfortunately forgot in the refridgerator.  So, my fellow workers were in for a special treat.  After sitting in the fridge and having the flavors merge together",
+      "entities": {
+        "dish": [],
+        "ingredient": [
+          "garlic"
+        ],
+        "taste": [],
+        "occasion": [
+          "party"
+        ],
+        "time_minutes": [
+          120
+        ]
+      }
+    }
+  ]
+}

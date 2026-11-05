@@ -1,31 +1,34 @@
 {
-  "dataset": "Food.com",
+  "dataset": "Food.com (Majumder et al., 2019)",
   "k_core": 10,
   "min_rating": 4.0,
   "split_seed": 2026,
   "raw": {
-    "users": 25076,
-    "items": 160901,
-    "interactions": 698901
+    "users": 226570,
+    "items": 231637,
+    "interactions": 1132367
   },
   "after_rating_filter": {
-    "users": 24846,
-    "items": 153630,
-    "interactions": 645970
+    "users": 180310,
+    "items": 217565,
+    "interactions": 1003724
   },
-  "kcore_rounds": 14,
-  "n_users": 5645,
-  "n_items": 9347,
-  "n_interactions": 218916,
-  "n_train": 175234,
-  "n_val": 21841,
-  "n_test": 21841,
-  "density_percent": 0.4148979750611285,
-  "sparsity_percent": 99.58510202493888,
-  "avg_user_degree": 38.78051372896368,
-  "avg_item_degree": 23.420990692200707,
+  "kcore_rounds": 10,
+  "n_users": 6707,
+  "n_items": 11607,
+  "n_interactions": 273915,
+  "n_train": 219263,
+  "n_val": 27326,
+  "n_test": 27326,
+  "density_percent": 0.35185807693385235,
+  "sparsity_percent": 99.64814192306615,
+  "avg_user_degree": 40.84016698971224,
+  "avg_item_degree": 23.599121219953478,
   "items_without_train_edge": 0,
-  "recipes_csv_rows": 1048543,
-  "recipes_csv_unique_ids": 1228,
-  "items_found_in_recipes_csv": 48
+  "items_found_in_recipes": 11607,
+  "n_ingredient_nodes": 1688,
+  "n_tag_nodes": 388,
+  "n_item_attribute_edges": 235980,
+  "n_item_item_edges": 116070,
+  "source": "Kaggle shuyangli94/food-com-recipes-and-user-interactions (RAW_interactions.csv, RAW_recipes.csv)"
 }

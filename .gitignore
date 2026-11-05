@@ -142,3 +142,6 @@ results/redial/cache/
 
 results/smoke/
 results/logs/*smoke*
+
+# raw downloaded datasets
+data_raw/

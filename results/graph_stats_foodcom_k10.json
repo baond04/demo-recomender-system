@@ -1,0 +1,26 @@
+{
+  "nodes": 20390,
+  "edges": 542799,
+  "node_kinds": {
+    "ingredient": 1688,
+    "tag": 388,
+    "item": 11607,
+    "user": 6707
+  },
+  "edge_kinds": {
+    "has": 235980,
+    "order": 219263,
+    "similar": 87556
+  },
+  "connected_components": 1,
+  "largest_component_nodes": 20390,
+  "example": {
+    "user": 2992,
+    "items": [
+      "chicken salad for sandwiches",
+      "dry oatmeal mix",
+      "homemade microwave popcorn",
+      "easy double chocolate chip brownies"
+    ]
+  }
+}

@@ -1,18 +1,17 @@
 {
-  "catalog_rows_movies_merged": 59946,
-  "catalog_rows_with_database_id": 6925,
-  "catalog_unique_titles": 55454,
-  "train_file_present": false,
-  "valid": {
-    "conversations": 2002,
-    "seekers": 354,
-    "messages": 36388,
-    "merged_turns": 24798,
-    "avg_turns": 12.386613386613387,
-    "movies": 2755,
-    "recommendation_turns": 5435,
-    "avg_gold_per_turn": 1.2743330266789328,
-    "turns_without_context_movie": 912
+  "source": "redial_dataset.zip, https://redialdata.github.io/website (CC BY 4.0)",
+  "catalog_rows_movies_with_mentions": 6924,
+  "catalog_unique_titles": 6384,
+  "train": {
+    "conversations": 10006,
+    "seekers": 667,
+    "messages": 182150,
+    "merged_turns": 123853,
+    "avg_turns": 12.377873276034379,
+    "movies": 5747,
+    "recommendation_turns": 26992,
+    "avg_gold_per_turn": 1.2725992886781268,
+    "turns_without_context_movie": 4582
   },
   "test": {
     "conversations": 1342,
@@ -24,8 +23,8 @@
     "recommendation_turns": 3201,
     "avg_gold_per_turn": 1.309590752889722,
     "turns_without_context_movie": 557,
-    "movies_also_in_valid_pct": 61.46547179757512,
-    "gold_also_in_valid_pct": 85.20992366412213,
-    "seekers_also_in_valid": 0
+    "movies_also_in_train_pct": 80.23194517659462,
+    "gold_also_in_train_pct": 93.05820610687023,
+    "seekers_also_in_train": 0
   }
 }

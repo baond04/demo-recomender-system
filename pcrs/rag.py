@@ -43,7 +43,7 @@ class Retriever:
 
         self.encoder = SentenceTransformer(MODEL_NAME, device=device)
         self.client = chromadb.PersistentClient(path=str(STORE))
-        self.col = self.client.get_or_create_collection("redial_valid", metadata={"hnsw:space": "cosine"})
+        self.col = self.client.get_or_create_collection("redial_train", metadata={"hnsw:space": "cosine"})
 
     def encode(self, texts: list[str], batch_size: int = 256) -> np.ndarray:
         return self.encoder.encode(texts, batch_size=batch_size, normalize_embeddings=True,
