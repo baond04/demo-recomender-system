@@ -64,11 +64,11 @@ Do đó các mô hình cơ sở dùng M = 1, đúng bài báo gốc. Mô hình �
 
 ## 8. Vì sao hai bộ dữ liệu, và ReDial là phim?
 
-- **Food.com** có tương tác nhưng không có hội thoại. **ReDial** có hội thoại nhưng về **phim**, tiếng Anh. Không có bộ công khai nào có cả hai cho nhà hàng.
+- **Food.com** (Kaggle, Majumder và cộng sự, EMNLP 2019) có tương tác và thuộc tính món (nguyên liệu, thẻ) nhưng không có hội thoại. **ReDial** (bản chính thức, CC BY 4.0) có hội thoại nhưng về **phim**, tiếng Anh. Không có bộ công khai nào có cả hai cho nhà hàng.
 - Phương pháp viết với Item tổng quát, nên áp dụng được cho cả hai.
-- **Hai đồ thị riêng:** mô hình học trên Food.com không thể gợi ý phim, vì Item khác nhau. Trên ReDial, nhóm huấn luyện một đồ thị riêng hội thoại-phim từ `valid.jsonl`.
-- **Fold-in:** người dùng ở test không có trong valid, nên không có sẵn z_u. Hệ thống suy ra bằng cách lấy trung bình biểu diễn các phim đã nhắc.
-- Bộ dữ liệu của nhóm không có file train, chỉ có valid (2.002 hội thoại) và test (1.342 hội thoại).
+- **Hai đồ thị riêng:** mô hình học trên Food.com không thể gợi ý phim, vì Item khác nhau. Trên ReDial, nhóm huấn luyện một đồ thị hội thoại-phim từ tập train chính thức (10.006 hội thoại, 5.747 phim); tập test có 1.342 hội thoại.
+- **Fold-in:** người dùng ở test không có trong train (không seeker nào trùng), nên không có sẵn z_u. Hệ thống suy ra bằng cách lấy trung bình biểu diễn các phim đã nhắc.
+- ReDial không có thuộc tính phim, nên trên ReDial chỉ dùng bản đồ thị U–I của mô hình đề xuất.
 
 ## 9. Vì sao BLEU, ROUGE thấp?
 
@@ -78,28 +78,31 @@ Hai độ đo này so khớp từ với **một** câu tham chiếu. Câu trả 
 
 Nói thẳng nếu cô hỏi:
 
-- Không có nút thuộc tính Item trong đồ thị, vì `recipes.csv` bị lỗi.
-- Không có phân loại ý định, cảm xúc, hay trích khẩu vị và dịp ăn uống.
-- Không có bước kiểm tra sau khi LLM sinh câu trả lời, nên LLM vẫn có thể nhắc Item ngoài danh sách. Báo cáo đo tỷ lệ này.
-- Không có đánh giá của con người. Bảng trong bản cũ không có dữ liệu gốc nên đã bỏ.
-- Chưa có tiếng Việt và menu nhà hàng thật. Thực nghiệm hội thoại là tiếng Anh về phim.
+- Không có phân loại ý định hay cảm xúc. Trích thực thể (nguyên liệu, khẩu vị, dịp, thời gian) có trong `pcrs/entities.py` nhưng bằng từ điển và quy tắc, chưa phải mô hình học.
+- Không có bước kiểm tra sau khi LLM sinh câu trả lời. Báo cáo chỉ đo tỉ lệ tên phim nằm trong danh mục.
+- **Không có đánh giá của con người.** Phiếu chấm mù đã tạo (docs/human_eval/, 100 lượt) nhưng chưa có người chấm, nên không có số liệu.
+- Chưa có tiếng Việt và thực đơn nhà hàng thật. Thực nghiệm hội thoại là tiếng Anh về phim.
 - Đặt bàn chưa được cài đặt.
+- Đồ thị thuộc tính chỉ có nguyên liệu và thẻ (1.688 và 388 nút), không có khẩu vị hay dịp ăn vì dữ liệu không có.
 
 ## 11. Kết quả chính và câu cô có thể hỏi
 
 Số lấy từ `results/summary_foodcom_k10.json`, `results/ablation_foodcom_k10.json`, `results/redial/*.json`.
 
-**Food.com, 5 seed, Recall@20:** Popularity 0,0550; BPR-MF 0,0542; LightGCN 0,0620; SGL 0,0640; SimGCL 0,0668; GNN+GCL (CE) 0,0672.
+**Food.com, 5 seed, Recall@20:** Popularity 0,0488; BPR-MF 0,0531; LightGCN 0,0601; SGL 0,0610; SimGCL 0,0634; GNN+GCL đồ thị U–I 0,0623; GNN+GCL đồ thị thuộc tính (mô hình đề xuất) 0,0630.
 
-- **"Mô hình của em có tốt hơn SimGCL không?"** Không kết luận được. NDCG@20 chênh 0,13%, Wilcoxon p = 0,538. Tốt hơn LightGCN thì có (Recall@20 +8,4%, p < 0,001).
-- **"Contrastive có tác dụng thật không?"** Có, nhưng chỉ khoảng một nửa. LightGCN 0,0620 → bỏ tầng 0, λ = 0: 0,0646 → thêm InfoNCE: 0,0668. Phép so có và không có InfoNCE có p < 0,001.
-- **"Vì sao λ = 0,005, nhỏ hơn bài báo nhiều?"** Dò trên validation. λ = 0,1 đến 1 làm Recall giảm mạnh, vì InfoNCE lấn át mất mát gợi ý trên dữ liệu thưa này. Lần đầu λ tốt nhất nằm ở biên lưới nên đã mở rộng đến khi có đỉnh ở giữa (λ = 0,001 và 0,002 đều thấp hơn).
-- **"Vì sao M = 10 chứ không phải 50?"** Chọn trên validation, Recall@20 của M = 10 cao hơn. M tăng không phải lúc nào cũng tốt.
-- **"Vì sao Popularity hơn BPR-MF?"** 35% tương tác test thuộc 10% Item phổ biến nhất và chia ngẫu nhiên giữ nguyên phân bố đó. BPR-MF không lan truyền nên quá khớp rất sớm.
-- **"Điểm yếu lớn nhất?"** Thiên lệch phổ biến: 93,3% Top-20 thuộc 10% Item phổ biến nhất; 82,8% user không trúng Item nào. Coverage thấp hơn LightGCN 42%.
-- **"Vì sao SimGCL tốn 3,1 lần LightGCN mỗi epoch?"** Mỗi batch lan truyền 3 lần: 1 cho gợi ý, 2 cho hai góc nhìn.
-- **"RAG và GNN có làm câu trả lời tốt hơn không?"** Trên 100 lượt thì chưa thấy rõ: khoảng tin cậy của ROUGE-L, Recall@10 chồng lấn. Khác biệt rõ là độ bám danh mục: 99,9% so với 92,5%.
-- **"Sao GNN hơn RAG-only trên ReDial mà hội thoại lại không hơn?"** Xếp hạng đo trên 3.201 lượt, không có LLM. Hội thoại chỉ 100 lượt và LLM còn tự chọn, sắp lại phim. Hai phép đo khác nhau nên không mâu thuẫn.
+- **"Mô hình của em có tốt hơn SimGCL không?"** Không kết luận được. NDCG@20 chênh 0,15%, Wilcoxon p = 0,96. Tốt hơn LightGCN thì có (Recall@20 +4,9%, NDCG@20 +6,7%, p < 0,001).
+- **"Contrastive có tác dụng thật không?"** Có. LightGCN 0,0601, SimGCL với λ = 0 (chỉ bỏ tầng 0) 0,0603, SimGCL có InfoNCE 0,0634. Tức khoảng 92% mức tăng so với LightGCN đến từ InfoNCE. Tắt InfoNCE làm cả ba mô hình giảm, p < 0,01. (Kết quả này khác nhận định cũ trên dữ liệu mẫu là "một nửa"; dùng số mới.)
+- **"Đồ thị thuộc tính có giúp không?"** Chưa chứng minh được. So với đồ thị U–I, NDCG@20 không khác biệt có ý nghĩa (p = 0,24). Biến thể "nút thuộc tính + cạnh Item–Item" đạt 0,0668, cao nhất, nhưng chỉ được thấy sau khi chạy test, không được chọn bằng validation, nên chỉ là kết quả ablation, cần kiểm lại. Chạy lại đúng cấu hình đề xuất cho 0,0631 so với 0,0630 (p = 0,029): đây là nhiễu giữa các lần chạy trên GPU, nên chênh cỡ 0,001 không có ý nghĩa.
+- **"Vì sao λ nhỏ (0,005), khác bài báo?"** Dò trên validation: với mô hình U–I, λ = 0,005 cho 0,0642, λ = 0,02 cho 0,0641, λ = 0,1 cho 0,0630. Chênh nhỏ, giảm dần khi λ lớn. Lưới dừng ở 0,1 nên chưa thử λ lớn hơn.
+- **"Vì sao M = 10 chứ không phải 50?"** Chọn trên validation: 0,0642 so với 0,0638. Chênh rất nhỏ, gần mức nhiễu, nên không khẳng định M = 10 vượt trội.
+- **"Vì sao Popularity gần BPR-MF?"** 36,2% tương tác test thuộc 10% Item phổ biến nhất và chia ngẫu nhiên giữ nguyên phân bố đó. BPR-MF không lan truyền nên chỉ học từ cạnh trực tiếp.
+- **"Điểm yếu lớn nhất?"** Thiên lệch phổ biến: 94,0% Top-20 thuộc 10% Item phổ biến nhất; 83,1% user không trúng Item nào. Coverage thấp hơn LightGCN khoảng 39%.
+- **"Vì sao SimGCL tốn 3,05 lần LightGCN mỗi epoch?"** Mỗi batch lan truyền 3 lần: 1 cho gợi ý, 2 cho hai góc nhìn.
+- **"Xếp hạng phim trên ReDial?"** 3.201 lượt, không LLM, Recall@10: Popularity 0,0596; RAG-only 0,1251; BPR-MF 0,1565; LightGCN 0,1672; SGL 0,1742; SimGCL 0,1743; GNN+GCL 0,1746. Ba mô hình GCL gần như bằng nhau.
+- **"RAG và GNN có làm câu trả lời tốt hơn không?"** Trên 200 lượt Gemini thì chưa có bằng chứng. Recall@10: Vanilla LLM 0,168; Vanilla RAG 0,166; GNN+GCL+RAG 0,155 (danh sách GNN thuần 0,148). ROUGE-L 0,084 / 0,091 / 0,094. Khoảng tin cậy chồng lấn hoàn toàn. Khác biệt rõ duy nhất là độ bám danh mục: 99,9% tên phim thuộc danh mục so với khoảng 89%, tức ít tên phim bịa hơn. Không được nói hệ đầy đủ cải thiện độ chính xác gợi ý trong hội thoại.
+- **"Sao GNN hơn RAG-only trên ReDial mà hội thoại lại không hơn?"** Xếp hạng đo trên 3.201 lượt, không có LLM. Hội thoại chỉ 200 lượt và LLM còn tự chọn, sắp lại phim. Hai phép đo khác nhau nên không mâu thuẫn.
+- **"Một lần chạy trước cho 0,180 trên 97 lượt?"** Đó là mẫu nhỏ chưa đủ lượt, đã bỏ; số đúng là 200 lượt ở trên.
 
 ## 12. Thay đổi so với bản báo cáo cũ
 
@@ -110,6 +113,7 @@ Số lấy từ `results/summary_foodcom_k10.json`, `results/ablation_foodcom_k1
 | Recall@20 của PCRS là 0,0382 ở Bảng 2.1 nhưng 0,0002 ở Bảng 2.4 | Bỏ. Số mới lấy từ JSON |
 | Human evaluation, tỷ lệ Intent, 10 ca đối thoại, bảng độ trễ | Bỏ vì không có code hay dữ liệu chứng minh |
 | "Triệt tiêu hoàn toàn ảo giác", "vượt trội" | Bỏ. Chỉ nói điều đo được |
-| LightGCN 2 tầng ở hình, 3 tầng ở bảng; đồ thị 3 phía | Thống nhất L = 3, đồ thị hai phía |
+| LightGCN 2 tầng ở hình, 3 tầng ở bảng; đồ thị 3 phía | Thống nhất L = 3, đồ thị hai phía (U–I) và bản mở rộng có nút thuộc tính |
 | Tài liệu [2] ghi sai tên tác giả | Đã sửa theo arXiv: Yudi Zhang, Jiaying Zhou |
 | Số liệu thị trường Grand View, McKinsey không có nguồn kiểm tra | Thay bằng khảo sát có nguồn, ghi rõ giới hạn |
+| Dữ liệu mẫu tự dựng | Dữ liệu chính thức: Food.com (Kaggle), ReDial (redialdata.github.io) |
