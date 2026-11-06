@@ -42,8 +42,8 @@ if not exist "results\redial\graph\SimGCL_seed4.json" "%PY%" -u -m pcrs.run_redi
 "%PY%" -u -m pcrs.run_redial offline --seeds 0 1 2 3 4 || exit /b 1
 
 echo [7/8] ReDial: sinh phan hoi Gemini (can GOOGLE_API_KEY trong .env; co cache, chay lai se tiep tuc)
-"%PY%" -u -m pcrs.run_redial generate --n 100
-"%PY%" -m pcrs.run_redial evaluate --n 100 || exit /b 1
+"%PY%" -u -m pcrs.run_redial generate --n 200
+"%PY%" -m pcrs.run_redial evaluate --n 200 || exit /b 1
 
 echo [8/8] Ve bieu do vao results\figures\
 "%PY%" -m pcrs.plots --k 10 || exit /b 1

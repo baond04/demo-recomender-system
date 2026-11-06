@@ -23,6 +23,8 @@ HATCH = ["", "///", "...", "xxx", "\\\\\\", "++", "oo"]
 GRAY = ["#d9d9d9", "#bdbdbd", "#969696", "#737373", "#525252", "#252525", "#f0f0f0"]
 MARKS = ["", "s", "^", "v", "D", "o", "x"]
 ORDER = ["Popularity", "BPR-MF", "LightGCN", "SGL", "SimGCL", "GNN+GCL (CE)", "GNN+GCL+Graph"]
+# Tên hiển thị trên hình; khóa trong JSON giữ nguyên
+DISP = {"GNN+GCL (CE)": "GNN+GCL (U–I)", "GNN+GCL+Graph": "GNN+GCL (thuộc tính)"}
 
 
 def save(fig, name: str) -> None:
@@ -45,7 +47,7 @@ def grouped_bars(summary: dict, metrics: list[str], labels: list[str], name: str
     for j, m in enumerate(models):
         means = [summary[m][k]["mean"] for k in metrics]
         stds = [summary[m][k]["std"] for k in metrics]
-        ax.bar(x + (j - (len(models) - 1) / 2) * w, means, w, yerr=stds, label=m, color="white" if j == 0 else GRAY[j],
+        ax.bar(x + (j - (len(models) - 1) / 2) * w, means, w, yerr=stds, label=DISP.get(m, m), color="white" if j == 0 else GRAY[j],
                edgecolor="black", linewidth=0.7, hatch=HATCH[j], capsize=2, error_kw={"linewidth": 0.7})
     ax.set_xticks(x, labels)
     ax.set_ylabel(ylabel)
@@ -68,14 +70,14 @@ def single_panel_bars(summary: dict, metrics: list[tuple[str, str]], name: str) 
 
 def curves(k: int) -> None:
     fig, ax = plt.subplots(figsize=(6.8, 3.4))
-    styles = ["-", "--", ":", "-.", (0, (3, 1, 1, 1)), "-"]
+    styles = ["-", "--", ":", "-.", (0, (3, 1, 1, 1)), "-", (0, (5, 1))]
     for j, m in enumerate(ORDER):
         path = RESULTS / f"foodcom_k{k}" / f"{m.replace('+', '_').replace(' ', '_').replace('(', '').replace(')', '')}_seed0.json"
         if not path.exists():
             continue
         c = json.loads(path.read_text(encoding="utf-8"))["curve"]
         if c:
-            ax.plot([p["epoch"] for p in c], [p["val_recall@20"] for p in c], label=m, color="black", linestyle=styles[j], linewidth=1.1,
+            ax.plot([p["epoch"] for p in c], [p["val_recall@20"] for p in c], label=DISP.get(m, m), color="black", linestyle=styles[j], linewidth=1.1,
                     marker=MARKS[j], markersize=4, markevery=2, markerfacecolor="white")
     ax.set_xlabel("Epoch")
     ax.set_ylabel("Recall@20 trên tập validation")
@@ -85,22 +87,49 @@ def curves(k: int) -> None:
 
 
 def lambda_curve(k: int) -> None:
-    """Độ nhạy theo λ trên val, seed 0, lấy từ các lần dò tham số thật. Cả 3 đường dùng cùng ε=0,2 (SGL không có ε)."""
+    """Độ nhạy theo λ trên val, seed 0, lấy từ các lần dò tham số thật. Mỗi điểm là giá trị tốt nhất trên các tham số còn lại của lưới."""
     p = RESULTS / f"tuning_foodcom_k{k}.json"
     if not p.exists():
         return
     trials = json.loads(p.read_text(encoding="utf-8"))["trials"]
-    series = {"SGL": lambda t: True, "SimGCL": lambda t: t.get("eps") == 0.2,
-              "GNN+GCL (CE)": lambda t: t.get("eps") == 0.2 and t.get("negatives") == 10}
     fig, ax = plt.subplots(figsize=(6.8, 3.2))
-    for (m, keep), mark, style in zip(series.items(), ["v", "D", "o"], ["-.", "--", "-"]):
-        pts = sorted((t["params"]["cl_weight"], t["val_recall@20"]) for t in trials if t["model"] == m and keep(t["params"]))
-        ax.plot(*zip(*pts), label=m, color="black", linestyle=style, marker=mark, markersize=4.5, markerfacecolor="white", linewidth=1)
+    for m, mark, style in zip(["SGL", "SimGCL", "GNN+GCL (CE)", "GNN+GCL+Graph"], ["v", "D", "o", "s"], ["-.", "--", ":", "-"]):
+        best = {}
+        for t in trials:
+            if t["model"] == m:
+                lam = t["params"]["cl_weight"]
+                best[lam] = max(best.get(lam, 0.0), t["val_recall@20"])
+        if best:
+            pts = sorted(best.items())
+            ax.plot(*zip(*pts), label=DISP.get(m, m), color="black", linestyle=style, marker=mark, markersize=4.5, markerfacecolor="white", linewidth=1)
     ax.set_xscale("log")
     ax.set_xlabel("Trọng số tương phản λ (thang log)")
     ax.set_ylabel("Recall@20 trên tập validation")
     ax.legend(frameon=False, fontsize=9)
     save(fig, "foodcom_lambda")
+
+
+def ablation_fig(k: int) -> None:
+    """Các biến thể của mô hình đề xuất: tắt InfoNCE và đổi loại cạnh. Mọi số lấy từ ablation_*.json và summary_*.json."""
+    pa, ps = RESULTS / f"ablation_foodcom_k{k}.json", RESULTS / f"summary_foodcom_k{k}.json"
+    if not (pa.exists() and ps.exists()):
+        return
+    ab = json.loads(pa.read_text(encoding="utf-8"))
+    sm = json.loads(ps.read_text(encoding="utf-8"))["summary"]
+    items = [("LightGCN", sm["LightGCN"]), ("SimGCL, λ=0", ab["SimGCL (λ=0)"]), ("SimGCL", sm["SimGCL"]),
+             ("U–I, λ=0", ab["GNN+GCL (CE) (λ=0)"]), ("U–I", sm["GNN+GCL (CE)"]),
+             ("Thuộc tính, λ=0", ab["GNN+GCL+Graph (λ=0)"]), ("Chỉ thuộc tính", ab["GNN+GCL+Graph: chỉ nút thuộc tính"]),
+             ("Chỉ Item–Item", ab["GNN+GCL+Graph: chỉ cạnh Item–Item"]), ("Thuộc tính + Item–Item", ab["GNN+GCL+Graph: thuộc tính + Item–Item"]),
+             ("Mô hình đề xuất", sm["GNN+GCL+Graph"])]
+    fig, ax = plt.subplots(figsize=(7.2, 3.4))
+    means = [v["recall@20"]["mean"] for _, v in items]
+    stds = [v["recall@20"]["std"] for _, v in items]
+    ax.bar(range(len(items)), means, yerr=stds, color=["white"] + ["#bdbdbd"] * (len(items) - 2) + ["#525252"], edgecolor="black", linewidth=0.7, capsize=2)
+    ax.set_xticks(range(len(items)), [n for n, _ in items], rotation=40, ha="right", fontsize=8)
+    ax.set_ylabel("Recall@20")
+    lo = min(means) - 3 * max(stds)
+    ax.set_ylim(max(0, lo), max(means) + 3 * max(stds))
+    save(fig, "foodcom_ablation")
 
 
 def foodcom(k: int) -> None:
@@ -116,6 +145,7 @@ def foodcom(k: int) -> None:
     single_panel_bars(s, [("seconds_per_epoch", "Giây / epoch"), ("train_seconds", "Tổng thời gian train (giây)"), ("peak_gpu_mb", "VRAM đỉnh (MB)")], "foodcom_cost")
     curves(k)
     lambda_curve(k)
+    ablation_fig(k)
     e = d["error_analysis"]
     models = [m for m in ORDER if m in e["models"]]
     fig, ax = plt.subplots(figsize=(6.8, 3.2))
@@ -123,7 +153,7 @@ def foodcom(k: int) -> None:
     labels = [f"≤{edges[0]:.0f}", f"{edges[0]:.0f}–{edges[1]:.0f}", f"{edges[1]:.0f}–{edges[2]:.0f}", f">{edges[2]:.0f}"]
     w = 0.8 / len(models)
     for j, m in enumerate(models):
-        ax.bar(np.arange(4) + (j - (len(models) - 1) / 2) * w, e["models"][m]["recall@20_by_user_quartile"], w, label=m,
+        ax.bar(np.arange(4) + (j - (len(models) - 1) / 2) * w, e["models"][m]["recall@20_by_user_quartile"], w, label=DISP.get(m, m),
                color="white" if j == 0 else GRAY[j], edgecolor="black", linewidth=0.7, hatch=HATCH[j])
     ax.set_xticks(range(4), labels)
     ax.set_xlabel("Số tương tác train của user")
@@ -135,7 +165,7 @@ def foodcom(k: int) -> None:
     show = ["Top 10%", "10–50%", "Dưới 50%"]
     for ax, key, title in ((axes[0], "rec_share_by_item_group", "Tỷ trọng trong danh sách Top-20"), (axes[1], "recall@20_by_item_group", "Recall@20 theo nhóm Item")):
         for j, m in enumerate(models):
-            ax.bar(np.arange(3) + (j - (len(models) - 1) / 2) * w, [e["models"][m][key][n] for n in names], w, label=m,
+            ax.bar(np.arange(3) + (j - (len(models) - 1) / 2) * w, [e["models"][m][key][n] for n in names], w, label=DISP.get(m, m),
                    color="white" if j == 0 else GRAY[j], edgecolor="black", linewidth=0.7, hatch=HATCH[j])
         ax.set_xticks(range(3), show)
         ax.set_title(title, fontsize=10)
@@ -152,7 +182,7 @@ def redial() -> None:
         marks = ["x", "+", "s", "^", "v", "D", "o"]
         for j, (m, r) in enumerate(d["models"].items()):
             ax.plot(ks, [r[f"recall@{k}"]["mean"] for k in ks], marker=marks[j % 7], markersize=4.5, markerfacecolor="white",
-                    color="black", linewidth=0.8, label=m)
+                    color="black", linewidth=0.8, label=DISP.get(m, m))
         ax.set_xscale("log")
         ax.set_yscale("log")
         ax.set_xticks(ks, ks)

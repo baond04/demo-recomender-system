@@ -71,11 +71,11 @@ run_all.bat smoke
 ```
 
 ```bash
-.venv\Scripts\python -m pcrs.run_redial generate --n 100
+.venv\Scripts\python -m pcrs.run_redial generate --n 200
 ```
 
 ```bash
-.venv\Scripts\python -m pcrs.run_redial evaluate --n 100
+.venv\Scripts\python -m pcrs.run_redial evaluate --n 200
 ```
 
 ```bash

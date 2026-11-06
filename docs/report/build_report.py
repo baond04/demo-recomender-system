@@ -99,8 +99,8 @@ def appendix(r: Report) -> None:
         ["Tổng hợp (2.6.2.5)", "-m pcrs.run_rec report --k 10", "results/summary_foodcom_k10.json"],
         ["Đồ thị hội thoại (2.5)", "-m pcrs.run_redial train", "results/redial/graph/"],
         ["Xếp hạng phim", "-m pcrs.run_redial offline", "results/redial/offline_recommendation.json"],
-        ["Sinh phản hồi (2.5)", "-m pcrs.run_redial generate --n 100", "results/redial/responses/"],
-        ["Đánh giá hội thoại", "-m pcrs.run_redial evaluate --n 100", "results/redial/conversation_metrics.json"],
+        ["Sinh phản hồi (2.5)", "-m pcrs.run_redial generate --n 200", "results/redial/responses/"],
+        ["Đánh giá hội thoại", "-m pcrs.run_redial evaluate --n 200", "results/redial/conversation_metrics.json"],
         ["Biểu đồ", "-m pcrs.plots --k 10", "results/figures/"],
         ["Sơ đồ", "docs/diagrams/build_diagrams.py", "docs/diagrams/*.drawio, *.svg, *.png"],
     ], "Các bước thực nghiệm và file kết quả", widths=[3.6, 6.8, 5.6], size=10)

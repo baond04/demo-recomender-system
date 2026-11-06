@@ -197,7 +197,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg, ents, gstats) -> None:
         ["Hệ số cạnh thuộc tính", "", f(cfg.get("attr_w", "")), "Dò trên tập val"],
         ["Dừng sớm", "", f"{cfg['patience']} lần đánh giá, mỗi {cfg['eval_every']} epoch", "Theo Recall@20 trên val"],
     ]
-    r.table(["Tham số", "Ký hiệu", "Giá trị của GNN+GCL+Graph", "Cách chọn"], rows, "Thông số huấn luyện của mô hình đề xuất", widths=[4.6, 1.6, 4.8, 5])
+    r.table(["Tham số", "Ký hiệu", "Giá trị của GNN+GCL (đồ thị thuộc tính)", "Cách chọn"], rows, "Thông số huấn luyện của mô hình đề xuất", widths=[4.6, 1.6, 4.8, 5])
 
     r.h("2.5. Tích hợp RAG cho hội thoại")
     r.p("Đầu vào là $q_{t}$, $H_{t-1}$, kho $\\mathcal{D}$ và biểu diễn Item. Xử lý gồm truy xuất, đa dạng hóa, gợi ý, ghép prompt và sinh phản hồi. Đầu ra là $(r_{t}, L_{t})$. Hình 2.9 là toàn bộ luồng.", keep=True)
@@ -260,7 +260,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg, ents, gstats) -> None:
     r.fig(fig_dir / "hinh_2_9_danh_gia.png", "Luồng chia dữ liệu và đánh giá")
     r.p(f"Với Food.com, tương tác của từng người dùng được chia ngẫu nhiên 80% train, 10% val, 10% test, seed cố định {ds_food['split_seed']}, cho {fmt(ds_food['n_train'])} / {fmt(ds_food['n_val'])} / {fmt(ds_food['n_test'])} tương tác. Chia theo từng người dùng để ai cũng có dữ liệu ở cả ba tập. Đây không phải chia theo thời gian, nên kết quả chưa phản ánh việc dự đoán tương lai. Mỗi mô hình chạy nhiều seed khởi tạo trên cùng một phép chia và báo cáo trung bình ± độ lệch chuẩn. Siêu tham số được dò trên val với seed 0 cho mọi mô hình bằng cùng tiêu chí (Recall@20), trên các lưới ghi trong results/tuning_foodcom_k10.json. Tập test chỉ dùng một lần ở cuối.")
     r.p("Khi đánh giá, mỗi người dùng được xếp hạng trên toàn bộ Item chứ không lấy mẫu ứng viên, sau khi loại Item đã thấy (loại train khi đánh giá val, loại train và val khi đánh giá test). Cách này khó hơn giao thức 100 ứng viên của GraphRAG-IRL [2], nên số liệu của hai bên không đặt cạnh nhau được.")
-    r.p("Với ReDial, đồ thị hội thoại – phim dựng từ train_data.jsonl, cạnh là phim được nhắc và không bị người dùng chê. Mỗi lượt gợi ý trong test là một mẫu: đầu vào là ngữ cảnh trước đó, đáp án là câu trả lời thật và các phim mới được gợi ý ở lượt đó. Xếp hạng gợi ý đo trên mọi lượt của test, còn sinh phản hồi bằng Gemini lấy ngẫu nhiên 100 lượt, mỗi hội thoại tối đa một lượt, seed 2026.")
+    r.p("Với ReDial, đồ thị hội thoại – phim dựng từ train_data.jsonl, cạnh là phim được nhắc và không bị người dùng chê. Mỗi lượt gợi ý trong test là một mẫu: đầu vào là ngữ cảnh trước đó, đáp án là câu trả lời thật và các phim mới được gợi ý ở lượt đó. Xếp hạng gợi ý đo trên mọi lượt của test, còn sinh phản hồi bằng Gemini lấy ngẫu nhiên 200 lượt dự định (thực tế đánh giá chung được 97 lượt do hết hạn mức API, xem mục 2.6.2.5), mỗi hội thoại tối đa một lượt, seed 2026.")
 
     r.h("2.6.2.3. Độ đo thực nghiệm", 4)
     r.p("Về độ chính xác gợi ý, gọi $T_{u}$ là tập Item đúng của $u$ trong test và $L_{u}^{K}$ là danh sách Top-K. Các độ đo lấy trung bình trên người dùng:", keep=True)
@@ -290,7 +290,7 @@ def chapter2_method(r, fig_dir, ds_food, ds_redial, cfg, ents, gstats) -> None:
         ["LightGCN [8]", "GNN", "Mục 2.4.1, $M_{n}$ = 1", "GNN không có học tương phản"],
         ["SGL [10]", "GNN+GCL", "Góc nhìn bằng xóa cạnh, $M_{n}$ = 1", "Cách tạo góc nhìn khác"],
         ["SimGCL [9]", "GNN+GCL", "Mục 2.4.2, $M_{n}$ = 1", "Đúng bài báo gốc"],
-        ["GNN+GCL (CE)", "Biến thể", "SimGCL với $L_{CE}$ nhiều mẫu âm, đồ thị chỉ người dùng – Item", "Tác dụng của cross-entropy"],
-        ["GNN+GCL+Graph", "Đề xuất", "Như trên, đồ thị có thêm nút nguyên liệu, thẻ và cạnh tương đồng", "Tác dụng của đồ thị thuộc tính"],
+        ["GNN+GCL (đồ thị U–I)", "Biến thể", "SimGCL với $L_{CE}$ nhiều mẫu âm, đồ thị chỉ người dùng – Item", "Tác dụng của cross-entropy"],
+        ["GNN+GCL (đồ thị thuộc tính)", "Đề xuất (khối xếp hạng của GNN+GCL+RAG)", "Như trên, đồ thị có thêm nút nguyên liệu và thẻ; cấu hình chọn trên validation không dùng cạnh Item–Item", "Tác dụng của đồ thị thuộc tính"],
     ], "Các phương pháp gợi ý trên Food.com", widths=[3.2, 2.8, 6, 4])
     r.p("Trên ReDial, ba hệ thống hội thoại dùng cùng một model Gemini và chỉ khác prompt: Vanilla LLM (khối 1, 2, 5), Vanilla RAG (khối 1, 2, 3, 5) và GNN+GCL+RAG (đủ 5 khối). Vanilla LLM cho biết LLM không có tri thức ngoài làm được gì, Vanilla RAG đo tác dụng của ngữ cảnh truy xuất, còn hệ thống đầy đủ đo thêm tác dụng của Top-N từ đồ thị.")

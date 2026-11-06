@@ -1,0 +1,677 @@
+{
+  "criterion": "val recall@20, seed 0",
+  "best": {
+    "BPR-MF": {
+      "reg": 0.001
+    },
+    "LightGCN": {
+      "reg": 0.001
+    },
+    "SGL": {
+      "cl_weight": 0.002,
+      "reg": 0.001
+    },
+    "SimGCL": {
+      "cl_weight": 0.02,
+      "eps": 0.1,
+      "reg": 0.001
+    },
+    "GNN+GCL (CE)": {
+      "cl_weight": 0.005,
+      "negatives": 10,
+      "reg": 0.0001
+    },
+    "GNN+GCL+Graph": {
+      "cl_weight": 0.005,
+      "graph": "attr",
+      "attr_w": 0.5,
+      "reg": 0.0001
+    }
+  },
+  "trials": [
+    {
+      "model": "BPR-MF",
+      "params": {
+        "reg": 1e-05
+      },
+      "val_recall@20": 0.051771122136307274,
+      "val_ndcg@20": 0.027824441384536883,
+      "epochs": 60,
+      "seconds": 20.614220999996178
+    },
+    {
+      "model": "BPR-MF",
+      "params": {
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.05178603227330122,
+      "val_ndcg@20": 0.027848410218914096,
+      "epochs": 60,
+      "seconds": 19.582708100002492
+    },
+    {
+      "model": "BPR-MF",
+      "params": {
+        "reg": 0.001
+      },
+      "val_recall@20": 0.05185684390656013,
+      "val_ndcg@20": 0.027798534772675847,
+      "epochs": 60,
+      "seconds": 19.250924099993426
+    },
+    {
+      "model": "LightGCN",
+      "params": {
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.0596936767496223,
+      "val_ndcg@20": 0.03290066705547041,
+      "epochs": 160,
+      "seconds": 193.8914334999863
+    },
+    {
+      "model": "LightGCN",
+      "params": {
+        "reg": 0.001
+      },
+      "val_recall@20": 0.060972287968763104,
+      "val_ndcg@20": 0.03398057275865656,
+      "epochs": 170,
+      "seconds": 207.68200150001212
+    },
+    {
+      "model": "LightGCN",
+      "params": {
+        "reg": 0.01
+      },
+      "val_recall@20": 0.059894392844797764,
+      "val_ndcg@20": 0.03272033971237927,
+      "epochs": 220,
+      "seconds": 268.7737844999938
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.002,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06244167272710793,
+      "val_ndcg@20": 0.034144124704625155,
+      "epochs": 110,
+      "seconds": 384.16485410000314
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.002,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06289155504219006,
+      "val_ndcg@20": 0.034809818668800584,
+      "epochs": 100,
+      "seconds": 337.07631120001315
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.005,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06181479801412878,
+      "val_ndcg@20": 0.03445874594248619,
+      "epochs": 90,
+      "seconds": 303.00124620000133
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.005,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06210551411913247,
+      "val_ndcg@20": 0.03466306003600701,
+      "epochs": 100,
+      "seconds": 337.16760459999205
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.01,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06087743981826211,
+      "val_ndcg@20": 0.0335718188748659,
+      "epochs": 90,
+      "seconds": 303.2273540000024
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.01,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06124366497485137,
+      "val_ndcg@20": 0.03391824366528426,
+      "epochs": 90,
+      "seconds": 303.71195490000537
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.05,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.0486198329740689,
+      "val_ndcg@20": 0.028053776240658083,
+      "epochs": 100,
+      "seconds": 336.7647603000223
+    },
+    {
+      "model": "SGL",
+      "params": {
+        "cl_weight": 0.05,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.04823107795493514,
+      "val_ndcg@20": 0.027905821498076286,
+      "epochs": 100,
+      "seconds": 336.8446428999887
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06212970420253851,
+      "val_ndcg@20": 0.03517390669627465,
+      "epochs": 120,
+      "seconds": 457.8135891999991
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06296668984734641,
+      "val_ndcg@20": 0.03521338429130348,
+      "epochs": 190,
+      "seconds": 750.2616225000238
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.2,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.0619426748339174,
+      "val_ndcg@20": 0.034151483367696966,
+      "epochs": 80,
+      "seconds": 308.6921001999872
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.2,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06223161867163621,
+      "val_ndcg@20": 0.034870404786211874,
+      "epochs": 160,
+      "seconds": 610.4034744999954
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06294886820963638,
+      "val_ndcg@20": 0.034744611062999274,
+      "epochs": 90,
+      "seconds": 343.1309966999979
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06361369367184005,
+      "val_ndcg@20": 0.034940177004046176,
+      "epochs": 90,
+      "seconds": 343.76940330001526
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.2,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06342260788143596,
+      "val_ndcg@20": 0.034864793080446065,
+      "epochs": 80,
+      "seconds": 305.3457000000053
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.2,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06321012008664717,
+      "val_ndcg@20": 0.034977288542622796,
+      "epochs": 90,
+      "seconds": 343.1967785000161
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.050669357142825944,
+      "val_ndcg@20": 0.030357741911435813,
+      "epochs": 110,
+      "seconds": 420.9002260999987
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.05122109250054019,
+      "val_ndcg@20": 0.03045304166021158,
+      "epochs": 110,
+      "seconds": 420.1154203999904
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.2,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.05342791164722958,
+      "val_ndcg@20": 0.031356365328416645,
+      "epochs": 90,
+      "seconds": 343.12720449999324
+    },
+    {
+      "model": "SimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.2,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.0533577068847001,
+      "val_ndcg@20": 0.031349339676415205,
+      "epochs": 100,
+      "seconds": 382.2801116000046
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.005,
+        "negatives": 10,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06419860330231592,
+      "val_ndcg@20": 0.03545752975079383,
+      "epochs": 100,
+      "seconds": 394.8382288000139
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.005,
+        "negatives": 10,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06321288712141641,
+      "val_ndcg@20": 0.0352195158469725,
+      "epochs": 130,
+      "seconds": 513.5138605000102
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.005,
+        "negatives": 50,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06265402401863987,
+      "val_ndcg@20": 0.03462630255275287,
+      "epochs": 110,
+      "seconds": 474.8093140000128
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.005,
+        "negatives": 50,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.0627075065634406,
+      "val_ndcg@20": 0.03448980469914828,
+      "epochs": 170,
+      "seconds": 733.4993950999924
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.02,
+        "negatives": 10,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06414526806727987,
+      "val_ndcg@20": 0.03538558115915799,
+      "epochs": 80,
+      "seconds": 315.7075531000155
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.02,
+        "negatives": 10,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.0641164835117534,
+      "val_ndcg@20": 0.03555759175694325,
+      "epochs": 100,
+      "seconds": 394.9983007000119
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.02,
+        "negatives": 50,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06384715917339015,
+      "val_ndcg@20": 0.03494008145176637,
+      "epochs": 90,
+      "seconds": 387.80959390001954
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.02,
+        "negatives": 50,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06348407871058077,
+      "val_ndcg@20": 0.035126889855740445,
+      "epochs": 130,
+      "seconds": 561.3432172999892
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.1,
+        "negatives": 10,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06164133195036727,
+      "val_ndcg@20": 0.03422101243910499,
+      "epochs": 90,
+      "seconds": 354.9332941999892
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.1,
+        "negatives": 10,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06158936516048124,
+      "val_ndcg@20": 0.03451221711201552,
+      "epochs": 90,
+      "seconds": 355.41605090000667
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.1,
+        "negatives": 50,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06166575238301926,
+      "val_ndcg@20": 0.034112517375499564,
+      "epochs": 90,
+      "seconds": 388.16206289999536
+    },
+    {
+      "model": "GNN+GCL (CE)",
+      "params": {
+        "cl_weight": 0.1,
+        "negatives": 50,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06297129228215682,
+      "val_ndcg@20": 0.03477385262005443,
+      "epochs": 110,
+      "seconds": 474.8423713000084
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr",
+        "attr_w": 0.5,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06367152668918959,
+      "val_ndcg@20": 0.03534362204867218,
+      "epochs": 130,
+      "seconds": 847.2376967000018
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr",
+        "attr_w": 0.5,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06253971164123799,
+      "val_ndcg@20": 0.0348478115065293,
+      "epochs": 190,
+      "seconds": 1268.405908900022
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr",
+        "attr_w": 1.0,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06336003023838346,
+      "val_ndcg@20": 0.03509292187341656,
+      "epochs": 160,
+      "seconds": 1049.7182406999927
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr",
+        "attr_w": 1.0,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06094040422054238,
+      "val_ndcg@20": 0.03298012531690596,
+      "epochs": 120,
+      "seconds": 787.3236279000121
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr+sim",
+        "attr_w": 0.5,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06285827611693152,
+      "val_ndcg@20": 0.03549989126150559,
+      "epochs": 130,
+      "seconds": 983.5931306999992
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr+sim",
+        "attr_w": 0.5,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.061956244395176274,
+      "val_ndcg@20": 0.03451080856903381,
+      "epochs": 150,
+      "seconds": 1136.5195897000085
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr+sim",
+        "attr_w": 1.0,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06309252708097213,
+      "val_ndcg@20": 0.03527432986729117,
+      "epochs": 150,
+      "seconds": 1137.2974363999965
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.005,
+        "graph": "attr+sim",
+        "attr_w": 1.0,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.061905073874288584,
+      "val_ndcg@20": 0.03373907631549462,
+      "epochs": 210,
+      "seconds": 1603.5331796999963
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr",
+        "attr_w": 0.5,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.0629184495963726,
+      "val_ndcg@20": 0.035222433035324276,
+      "epochs": 110,
+      "seconds": 735.4264729999995
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr",
+        "attr_w": 0.5,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06349443191384992,
+      "val_ndcg@20": 0.03544919196123584,
+      "epochs": 190,
+      "seconds": 1283.4780192000035
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr",
+        "attr_w": 1.0,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06265063475652478,
+      "val_ndcg@20": 0.03482657302167104,
+      "epochs": 100,
+      "seconds": 681.6753683999996
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr",
+        "attr_w": 1.0,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06295332276591854,
+      "val_ndcg@20": 0.03464810667298173,
+      "epochs": 170,
+      "seconds": 1108.36515160001
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr+sim",
+        "attr_w": 0.5,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06316127125865321,
+      "val_ndcg@20": 0.035329030703659364,
+      "epochs": 140,
+      "seconds": 1202.7949303999776
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr+sim",
+        "attr_w": 0.5,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06336079579414901,
+      "val_ndcg@20": 0.035413460811844204,
+      "epochs": 160,
+      "seconds": 1243.0456425999873
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr+sim",
+        "attr_w": 1.0,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06293575252170656,
+      "val_ndcg@20": 0.03578714473389363,
+      "epochs": 140,
+      "seconds": 1127.7202477999963
+    },
+    {
+      "model": "GNN+GCL+Graph",
+      "params": {
+        "cl_weight": 0.02,
+        "graph": "attr+sim",
+        "attr_w": 1.0,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06219162947377594,
+      "val_ndcg@20": 0.03422228277253913,
+      "epochs": 120,
+      "seconds": 1032.088974000013
+    }
+  ]
+}

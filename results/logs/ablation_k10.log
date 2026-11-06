@@ -273,3 +273,650 @@
 2026-11-05 09:09:39,815 GNN+GCL (CE) (λ=0) seed=4 epoch=220 rec=0.5982 cl=0.0000 val_recall@20=0.0591
 2026-11-05 09:09:39,815 GNN+GCL (CE) (λ=0) seed=4 dừng sớm tại epoch 220 (tốt nhất 120)
 2026-11-05 09:09:39,926 ABLATION GNN+GCL (CE) (λ=0) R@20=0.0658 N@20=0.0369
+2026-11-06 17:23:01,601 SimGCL (λ=0) seed=0 epoch=10 rec=0.5007 cl=0.0000 val_recall@20=0.0532
+2026-11-06 17:23:13,814 SimGCL (λ=0) seed=0 epoch=20 rec=0.4898 cl=0.0000 val_recall@20=0.0530
+2026-11-06 17:23:26,265 SimGCL (λ=0) seed=0 epoch=30 rec=0.4774 cl=0.0000 val_recall@20=0.0531
+2026-11-06 17:23:38,694 SimGCL (λ=0) seed=0 epoch=40 rec=0.4511 cl=0.0000 val_recall@20=0.0543
+2026-11-06 17:23:51,151 SimGCL (λ=0) seed=0 epoch=50 rec=0.4247 cl=0.0000 val_recall@20=0.0583
+2026-11-06 17:24:03,588 SimGCL (λ=0) seed=0 epoch=60 rec=0.4046 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:24:16,013 SimGCL (λ=0) seed=0 epoch=70 rec=0.3919 cl=0.0000 val_recall@20=0.0587
+2026-11-06 17:24:28,391 SimGCL (λ=0) seed=0 epoch=80 rec=0.3822 cl=0.0000 val_recall@20=0.0592
+2026-11-06 17:24:40,661 SimGCL (λ=0) seed=0 epoch=90 rec=0.3722 cl=0.0000 val_recall@20=0.0594
+2026-11-06 17:24:52,697 SimGCL (λ=0) seed=0 epoch=100 rec=0.3657 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:25:04,702 SimGCL (λ=0) seed=0 epoch=110 rec=0.3556 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:25:16,873 SimGCL (λ=0) seed=0 epoch=120 rec=0.3488 cl=0.0000 val_recall@20=0.0598
+2026-11-06 17:25:31,522 SimGCL (λ=0) seed=0 epoch=130 rec=0.3429 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:25:49,585 SimGCL (λ=0) seed=0 epoch=140 rec=0.3365 cl=0.0000 val_recall@20=0.0599
+2026-11-06 17:26:06,666 SimGCL (λ=0) seed=0 epoch=150 rec=0.3297 cl=0.0000 val_recall@20=0.0599
+2026-11-06 17:26:23,462 SimGCL (λ=0) seed=0 epoch=160 rec=0.3258 cl=0.0000 val_recall@20=0.0592
+2026-11-06 17:26:23,462 SimGCL (λ=0) seed=0 dừng sớm tại epoch 160 (tốt nhất 60)
+2026-11-06 17:26:39,342 SimGCL (λ=0) seed=1 epoch=10 rec=0.5034 cl=0.0000 val_recall@20=0.0532
+2026-11-06 17:26:53,372 SimGCL (λ=0) seed=1 epoch=20 rec=0.4902 cl=0.0000 val_recall@20=0.0532
+2026-11-06 17:27:07,170 SimGCL (λ=0) seed=1 epoch=30 rec=0.4754 cl=0.0000 val_recall@20=0.0531
+2026-11-06 17:27:20,783 SimGCL (λ=0) seed=1 epoch=40 rec=0.4488 cl=0.0000 val_recall@20=0.0547
+2026-11-06 17:27:35,573 SimGCL (λ=0) seed=1 epoch=50 rec=0.4222 cl=0.0000 val_recall@20=0.0575
+2026-11-06 17:27:51,061 SimGCL (λ=0) seed=1 epoch=60 rec=0.4045 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:28:06,072 SimGCL (λ=0) seed=1 epoch=70 rec=0.3938 cl=0.0000 val_recall@20=0.0604
+2026-11-06 17:28:21,925 SimGCL (λ=0) seed=1 epoch=80 rec=0.3827 cl=0.0000 val_recall@20=0.0599
+2026-11-06 17:28:36,766 SimGCL (λ=0) seed=1 epoch=90 rec=0.3725 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:28:53,529 SimGCL (λ=0) seed=1 epoch=100 rec=0.3637 cl=0.0000 val_recall@20=0.0605
+2026-11-06 17:29:09,313 SimGCL (λ=0) seed=1 epoch=110 rec=0.3550 cl=0.0000 val_recall@20=0.0606
+2026-11-06 17:29:24,502 SimGCL (λ=0) seed=1 epoch=120 rec=0.3496 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:29:40,349 SimGCL (λ=0) seed=1 epoch=130 rec=0.3424 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:29:56,978 SimGCL (λ=0) seed=1 epoch=140 rec=0.3378 cl=0.0000 val_recall@20=0.0594
+2026-11-06 17:30:13,538 SimGCL (λ=0) seed=1 epoch=150 rec=0.3313 cl=0.0000 val_recall@20=0.0596
+2026-11-06 17:30:31,103 SimGCL (λ=0) seed=1 epoch=160 rec=0.3242 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:30:46,607 SimGCL (λ=0) seed=1 epoch=170 rec=0.3187 cl=0.0000 val_recall@20=0.0595
+2026-11-06 17:31:02,901 SimGCL (λ=0) seed=1 epoch=180 rec=0.3131 cl=0.0000 val_recall@20=0.0598
+2026-11-06 17:31:17,448 SimGCL (λ=0) seed=1 epoch=190 rec=0.3062 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:31:31,973 SimGCL (λ=0) seed=1 epoch=200 rec=0.3013 cl=0.0000 val_recall@20=0.0600
+2026-11-06 17:31:46,496 SimGCL (λ=0) seed=1 epoch=210 rec=0.2955 cl=0.0000 val_recall@20=0.0593
+2026-11-06 17:31:46,496 SimGCL (λ=0) seed=1 dừng sớm tại epoch 210 (tốt nhất 110)
+2026-11-06 17:32:01,284 SimGCL (λ=0) seed=2 epoch=10 rec=0.5017 cl=0.0000 val_recall@20=0.0532
+2026-11-06 17:32:16,340 SimGCL (λ=0) seed=2 epoch=20 rec=0.4893 cl=0.0000 val_recall@20=0.0530
+2026-11-06 17:32:31,454 SimGCL (λ=0) seed=2 epoch=30 rec=0.4741 cl=0.0000 val_recall@20=0.0533
+2026-11-06 17:32:46,150 SimGCL (λ=0) seed=2 epoch=40 rec=0.4488 cl=0.0000 val_recall@20=0.0554
+2026-11-06 17:33:01,045 SimGCL (λ=0) seed=2 epoch=50 rec=0.4250 cl=0.0000 val_recall@20=0.0580
+2026-11-06 17:33:15,180 SimGCL (λ=0) seed=2 epoch=60 rec=0.4065 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:33:29,215 SimGCL (λ=0) seed=2 epoch=70 rec=0.3978 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:33:43,695 SimGCL (λ=0) seed=2 epoch=80 rec=0.3886 cl=0.0000 val_recall@20=0.0599
+2026-11-06 17:33:59,131 SimGCL (λ=0) seed=2 epoch=90 rec=0.3783 cl=0.0000 val_recall@20=0.0592
+2026-11-06 17:34:15,793 SimGCL (λ=0) seed=2 epoch=100 rec=0.3668 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:34:32,052 SimGCL (λ=0) seed=2 epoch=110 rec=0.3589 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:34:48,666 SimGCL (λ=0) seed=2 epoch=120 rec=0.3508 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:35:05,237 SimGCL (λ=0) seed=2 epoch=130 rec=0.3443 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:35:21,814 SimGCL (λ=0) seed=2 epoch=140 rec=0.3368 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:35:38,609 SimGCL (λ=0) seed=2 epoch=150 rec=0.3323 cl=0.0000 val_recall@20=0.0608
+2026-11-06 17:35:54,738 SimGCL (λ=0) seed=2 epoch=160 rec=0.3243 cl=0.0000 val_recall@20=0.0604
+2026-11-06 17:36:10,697 SimGCL (λ=0) seed=2 epoch=170 rec=0.3172 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:36:25,332 SimGCL (λ=0) seed=2 epoch=180 rec=0.3113 cl=0.0000 val_recall@20=0.0599
+2026-11-06 17:36:40,633 SimGCL (λ=0) seed=2 epoch=190 rec=0.3060 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:36:56,331 SimGCL (λ=0) seed=2 epoch=200 rec=0.3007 cl=0.0000 val_recall@20=0.0600
+2026-11-06 17:37:10,895 SimGCL (λ=0) seed=2 epoch=210 rec=0.2939 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:37:24,791 SimGCL (λ=0) seed=2 epoch=220 rec=0.2892 cl=0.0000 val_recall@20=0.0607
+2026-11-06 17:37:38,483 SimGCL (λ=0) seed=2 epoch=230 rec=0.2838 cl=0.0000 val_recall@20=0.0604
+2026-11-06 17:37:52,345 SimGCL (λ=0) seed=2 epoch=240 rec=0.2765 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:38:07,955 SimGCL (λ=0) seed=2 epoch=250 rec=0.2734 cl=0.0000 val_recall@20=0.0606
+2026-11-06 17:38:07,955 SimGCL (λ=0) seed=2 dừng sớm tại epoch 250 (tốt nhất 150)
+2026-11-06 17:38:23,509 SimGCL (λ=0) seed=3 epoch=10 rec=0.5010 cl=0.0000 val_recall@20=0.0531
+2026-11-06 17:38:38,548 SimGCL (λ=0) seed=3 epoch=20 rec=0.4885 cl=0.0000 val_recall@20=0.0528
+2026-11-06 17:38:53,731 SimGCL (λ=0) seed=3 epoch=30 rec=0.4772 cl=0.0000 val_recall@20=0.0534
+2026-11-06 17:39:08,717 SimGCL (λ=0) seed=3 epoch=40 rec=0.4532 cl=0.0000 val_recall@20=0.0547
+2026-11-06 17:39:23,882 SimGCL (λ=0) seed=3 epoch=50 rec=0.4258 cl=0.0000 val_recall@20=0.0580
+2026-11-06 17:39:39,022 SimGCL (λ=0) seed=3 epoch=60 rec=0.4077 cl=0.0000 val_recall@20=0.0596
+2026-11-06 17:39:54,182 SimGCL (λ=0) seed=3 epoch=70 rec=0.3940 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:40:08,692 SimGCL (λ=0) seed=3 epoch=80 rec=0.3837 cl=0.0000 val_recall@20=0.0600
+2026-11-06 17:40:22,166 SimGCL (λ=0) seed=3 epoch=90 rec=0.3731 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:40:34,672 SimGCL (λ=0) seed=3 epoch=100 rec=0.3663 cl=0.0000 val_recall@20=0.0608
+2026-11-06 17:40:49,195 SimGCL (λ=0) seed=3 epoch=110 rec=0.3578 cl=0.0000 val_recall@20=0.0594
+2026-11-06 17:41:03,578 SimGCL (λ=0) seed=3 epoch=120 rec=0.3493 cl=0.0000 val_recall@20=0.0596
+2026-11-06 17:41:17,324 SimGCL (λ=0) seed=3 epoch=130 rec=0.3448 cl=0.0000 val_recall@20=0.0599
+2026-11-06 17:41:31,389 SimGCL (λ=0) seed=3 epoch=140 rec=0.3362 cl=0.0000 val_recall@20=0.0596
+2026-11-06 17:41:45,630 SimGCL (λ=0) seed=3 epoch=150 rec=0.3315 cl=0.0000 val_recall@20=0.0588
+2026-11-06 17:42:00,918 SimGCL (λ=0) seed=3 epoch=160 rec=0.3268 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:42:16,120 SimGCL (λ=0) seed=3 epoch=170 rec=0.3190 cl=0.0000 val_recall@20=0.0594
+2026-11-06 17:42:32,108 SimGCL (λ=0) seed=3 epoch=180 rec=0.3134 cl=0.0000 val_recall@20=0.0595
+2026-11-06 17:42:48,099 SimGCL (λ=0) seed=3 epoch=190 rec=0.3072 cl=0.0000 val_recall@20=0.0598
+2026-11-06 17:43:04,211 SimGCL (λ=0) seed=3 epoch=200 rec=0.3005 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:43:04,212 SimGCL (λ=0) seed=3 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-06 17:43:21,043 SimGCL (λ=0) seed=4 epoch=10 rec=0.5034 cl=0.0000 val_recall@20=0.0533
+2026-11-06 17:43:37,149 SimGCL (λ=0) seed=4 epoch=20 rec=0.4927 cl=0.0000 val_recall@20=0.0533
+2026-11-06 17:43:53,359 SimGCL (λ=0) seed=4 epoch=30 rec=0.4768 cl=0.0000 val_recall@20=0.0534
+2026-11-06 17:44:09,699 SimGCL (λ=0) seed=4 epoch=40 rec=0.4511 cl=0.0000 val_recall@20=0.0552
+2026-11-06 17:44:25,594 SimGCL (λ=0) seed=4 epoch=50 rec=0.4264 cl=0.0000 val_recall@20=0.0574
+2026-11-06 17:44:40,566 SimGCL (λ=0) seed=4 epoch=60 rec=0.4060 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:44:54,362 SimGCL (λ=0) seed=4 epoch=70 rec=0.3945 cl=0.0000 val_recall@20=0.0593
+2026-11-06 17:45:07,997 SimGCL (λ=0) seed=4 epoch=80 rec=0.3835 cl=0.0000 val_recall@20=0.0592
+2026-11-06 17:45:21,774 SimGCL (λ=0) seed=4 epoch=90 rec=0.3752 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:45:35,435 SimGCL (λ=0) seed=4 epoch=100 rec=0.3688 cl=0.0000 val_recall@20=0.0605
+2026-11-06 17:45:49,118 SimGCL (λ=0) seed=4 epoch=110 rec=0.3603 cl=0.0000 val_recall@20=0.0605
+2026-11-06 17:46:02,892 SimGCL (λ=0) seed=4 epoch=120 rec=0.3525 cl=0.0000 val_recall@20=0.0593
+2026-11-06 17:46:16,537 SimGCL (λ=0) seed=4 epoch=130 rec=0.3454 cl=0.0000 val_recall@20=0.0595
+2026-11-06 17:46:30,282 SimGCL (λ=0) seed=4 epoch=140 rec=0.3394 cl=0.0000 val_recall@20=0.0589
+2026-11-06 17:46:43,973 SimGCL (λ=0) seed=4 epoch=150 rec=0.3315 cl=0.0000 val_recall@20=0.0586
+2026-11-06 17:46:57,703 SimGCL (λ=0) seed=4 epoch=160 rec=0.3255 cl=0.0000 val_recall@20=0.0596
+2026-11-06 17:47:11,375 SimGCL (λ=0) seed=4 epoch=170 rec=0.3183 cl=0.0000 val_recall@20=0.0590
+2026-11-06 17:47:25,141 SimGCL (λ=0) seed=4 epoch=180 rec=0.3117 cl=0.0000 val_recall@20=0.0594
+2026-11-06 17:47:38,694 SimGCL (λ=0) seed=4 epoch=190 rec=0.3076 cl=0.0000 val_recall@20=0.0594
+2026-11-06 17:47:52,447 SimGCL (λ=0) seed=4 epoch=200 rec=0.3008 cl=0.0000 val_recall@20=0.0598
+2026-11-06 17:48:06,083 SimGCL (λ=0) seed=4 epoch=210 rec=0.2952 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:48:06,084 SimGCL (λ=0) seed=4 dừng sớm tại epoch 210 (tốt nhất 110)
+2026-11-06 17:48:06,296 ABLATION SimGCL (λ=0) R@20=0.0603 N@20=0.0336
+2026-11-06 17:48:21,141 GNN+GCL (CE) (λ=0) seed=0 epoch=10 rec=1.9709 cl=0.0000 val_recall@20=0.0530
+2026-11-06 17:48:35,830 GNN+GCL (CE) (λ=0) seed=0 epoch=20 rec=1.8997 cl=0.0000 val_recall@20=0.0533
+2026-11-06 17:48:50,533 GNN+GCL (CE) (λ=0) seed=0 epoch=30 rec=1.8021 cl=0.0000 val_recall@20=0.0569
+2026-11-06 17:49:05,215 GNN+GCL (CE) (λ=0) seed=0 epoch=40 rec=1.7058 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:49:19,918 GNN+GCL (CE) (λ=0) seed=0 epoch=50 rec=1.6396 cl=0.0000 val_recall@20=0.0597
+2026-11-06 17:49:34,858 GNN+GCL (CE) (λ=0) seed=0 epoch=60 rec=1.5806 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:49:49,568 GNN+GCL (CE) (λ=0) seed=0 epoch=70 rec=1.5244 cl=0.0000 val_recall@20=0.0612
+2026-11-06 17:50:04,352 GNN+GCL (CE) (λ=0) seed=0 epoch=80 rec=1.4685 cl=0.0000 val_recall@20=0.0610
+2026-11-06 17:50:18,987 GNN+GCL (CE) (λ=0) seed=0 epoch=90 rec=1.4111 cl=0.0000 val_recall@20=0.0617
+2026-11-06 17:50:33,850 GNN+GCL (CE) (λ=0) seed=0 epoch=100 rec=1.3506 cl=0.0000 val_recall@20=0.0619
+2026-11-06 17:50:50,140 GNN+GCL (CE) (λ=0) seed=0 epoch=110 rec=1.2897 cl=0.0000 val_recall@20=0.0618
+2026-11-06 17:51:05,658 GNN+GCL (CE) (λ=0) seed=0 epoch=120 rec=1.2248 cl=0.0000 val_recall@20=0.0608
+2026-11-06 17:51:21,666 GNN+GCL (CE) (λ=0) seed=0 epoch=130 rec=1.1569 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:51:36,313 GNN+GCL (CE) (λ=0) seed=0 epoch=140 rec=1.0859 cl=0.0000 val_recall@20=0.0592
+2026-11-06 17:51:51,068 GNN+GCL (CE) (λ=0) seed=0 epoch=150 rec=1.0139 cl=0.0000 val_recall@20=0.0588
+2026-11-06 17:52:06,187 GNN+GCL (CE) (λ=0) seed=0 epoch=160 rec=0.9444 cl=0.0000 val_recall@20=0.0587
+2026-11-06 17:52:21,005 GNN+GCL (CE) (λ=0) seed=0 epoch=170 rec=0.8711 cl=0.0000 val_recall@20=0.0587
+2026-11-06 17:52:35,847 GNN+GCL (CE) (λ=0) seed=0 epoch=180 rec=0.8070 cl=0.0000 val_recall@20=0.0590
+2026-11-06 17:52:50,469 GNN+GCL (CE) (λ=0) seed=0 epoch=190 rec=0.7425 cl=0.0000 val_recall@20=0.0580
+2026-11-06 17:53:05,018 GNN+GCL (CE) (λ=0) seed=0 epoch=200 rec=0.6892 cl=0.0000 val_recall@20=0.0571
+2026-11-06 17:53:05,019 GNN+GCL (CE) (λ=0) seed=0 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-06 17:53:19,747 GNN+GCL (CE) (λ=0) seed=1 epoch=10 rec=1.9745 cl=0.0000 val_recall@20=0.0530
+2026-11-06 17:53:34,416 GNN+GCL (CE) (λ=0) seed=1 epoch=20 rec=1.8961 cl=0.0000 val_recall@20=0.0539
+2026-11-06 17:53:49,056 GNN+GCL (CE) (λ=0) seed=1 epoch=30 rec=1.8002 cl=0.0000 val_recall@20=0.0566
+2026-11-06 17:54:03,678 GNN+GCL (CE) (λ=0) seed=1 epoch=40 rec=1.7090 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:54:18,275 GNN+GCL (CE) (λ=0) seed=1 epoch=50 rec=1.6382 cl=0.0000 val_recall@20=0.0598
+2026-11-06 17:54:32,914 GNN+GCL (CE) (λ=0) seed=1 epoch=60 rec=1.5750 cl=0.0000 val_recall@20=0.0609
+2026-11-06 17:54:47,416 GNN+GCL (CE) (λ=0) seed=1 epoch=70 rec=1.5212 cl=0.0000 val_recall@20=0.0612
+2026-11-06 17:55:02,040 GNN+GCL (CE) (λ=0) seed=1 epoch=80 rec=1.4677 cl=0.0000 val_recall@20=0.0620
+2026-11-06 17:55:16,560 GNN+GCL (CE) (λ=0) seed=1 epoch=90 rec=1.4130 cl=0.0000 val_recall@20=0.0624
+2026-11-06 17:55:31,193 GNN+GCL (CE) (λ=0) seed=1 epoch=100 rec=1.3548 cl=0.0000 val_recall@20=0.0617
+2026-11-06 17:55:45,734 GNN+GCL (CE) (λ=0) seed=1 epoch=110 rec=1.2922 cl=0.0000 val_recall@20=0.0623
+2026-11-06 17:56:00,284 GNN+GCL (CE) (λ=0) seed=1 epoch=120 rec=1.2275 cl=0.0000 val_recall@20=0.0608
+2026-11-06 17:56:14,856 GNN+GCL (CE) (λ=0) seed=1 epoch=130 rec=1.1576 cl=0.0000 val_recall@20=0.0603
+2026-11-06 17:56:29,507 GNN+GCL (CE) (λ=0) seed=1 epoch=140 rec=1.0846 cl=0.0000 val_recall@20=0.0605
+2026-11-06 17:56:43,996 GNN+GCL (CE) (λ=0) seed=1 epoch=150 rec=1.0124 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:56:58,600 GNN+GCL (CE) (λ=0) seed=1 epoch=160 rec=0.9402 cl=0.0000 val_recall@20=0.0598
+2026-11-06 17:57:13,133 GNN+GCL (CE) (λ=0) seed=1 epoch=170 rec=0.8662 cl=0.0000 val_recall@20=0.0602
+2026-11-06 17:57:27,963 GNN+GCL (CE) (λ=0) seed=1 epoch=180 rec=0.7995 cl=0.0000 val_recall@20=0.0595
+2026-11-06 17:57:42,773 GNN+GCL (CE) (λ=0) seed=1 epoch=190 rec=0.7395 cl=0.0000 val_recall@20=0.0578
+2026-11-06 17:57:42,773 GNN+GCL (CE) (λ=0) seed=1 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 17:57:57,688 GNN+GCL (CE) (λ=0) seed=2 epoch=10 rec=1.9711 cl=0.0000 val_recall@20=0.0526
+2026-11-06 17:58:12,225 GNN+GCL (CE) (λ=0) seed=2 epoch=20 rec=1.8934 cl=0.0000 val_recall@20=0.0534
+2026-11-06 17:58:26,883 GNN+GCL (CE) (λ=0) seed=2 epoch=30 rec=1.7995 cl=0.0000 val_recall@20=0.0571
+2026-11-06 17:58:41,504 GNN+GCL (CE) (λ=0) seed=2 epoch=40 rec=1.7110 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:58:56,088 GNN+GCL (CE) (λ=0) seed=2 epoch=50 rec=1.6379 cl=0.0000 val_recall@20=0.0604
+2026-11-06 17:59:10,663 GNN+GCL (CE) (λ=0) seed=2 epoch=60 rec=1.5812 cl=0.0000 val_recall@20=0.0600
+2026-11-06 17:59:25,317 GNN+GCL (CE) (λ=0) seed=2 epoch=70 rec=1.5223 cl=0.0000 val_recall@20=0.0601
+2026-11-06 17:59:39,814 GNN+GCL (CE) (λ=0) seed=2 epoch=80 rec=1.4661 cl=0.0000 val_recall@20=0.0612
+2026-11-06 17:59:54,627 GNN+GCL (CE) (λ=0) seed=2 epoch=90 rec=1.4089 cl=0.0000 val_recall@20=0.0618
+2026-11-06 18:00:11,208 GNN+GCL (CE) (λ=0) seed=2 epoch=100 rec=1.3492 cl=0.0000 val_recall@20=0.0612
+2026-11-06 18:00:27,501 GNN+GCL (CE) (λ=0) seed=2 epoch=110 rec=1.2834 cl=0.0000 val_recall@20=0.0606
+2026-11-06 18:00:43,272 GNN+GCL (CE) (λ=0) seed=2 epoch=120 rec=1.2199 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:00:59,553 GNN+GCL (CE) (λ=0) seed=2 epoch=130 rec=1.1494 cl=0.0000 val_recall@20=0.0591
+2026-11-06 18:01:15,890 GNN+GCL (CE) (λ=0) seed=2 epoch=140 rec=1.0750 cl=0.0000 val_recall@20=0.0584
+2026-11-06 18:01:33,521 GNN+GCL (CE) (λ=0) seed=2 epoch=150 rec=0.9990 cl=0.0000 val_recall@20=0.0591
+2026-11-06 18:01:51,965 GNN+GCL (CE) (λ=0) seed=2 epoch=160 rec=0.9252 cl=0.0000 val_recall@20=0.0580
+2026-11-06 18:02:09,212 GNN+GCL (CE) (λ=0) seed=2 epoch=170 rec=0.8528 cl=0.0000 val_recall@20=0.0583
+2026-11-06 18:02:24,798 GNN+GCL (CE) (λ=0) seed=2 epoch=180 rec=0.7897 cl=0.0000 val_recall@20=0.0580
+2026-11-06 18:02:40,775 GNN+GCL (CE) (λ=0) seed=2 epoch=190 rec=0.7244 cl=0.0000 val_recall@20=0.0570
+2026-11-06 18:02:40,775 GNN+GCL (CE) (λ=0) seed=2 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 18:02:56,776 GNN+GCL (CE) (λ=0) seed=3 epoch=10 rec=1.9732 cl=0.0000 val_recall@20=0.0531
+2026-11-06 18:03:13,009 GNN+GCL (CE) (λ=0) seed=3 epoch=20 rec=1.8987 cl=0.0000 val_recall@20=0.0537
+2026-11-06 18:03:29,714 GNN+GCL (CE) (λ=0) seed=3 epoch=30 rec=1.8056 cl=0.0000 val_recall@20=0.0563
+2026-11-06 18:03:45,674 GNN+GCL (CE) (λ=0) seed=3 epoch=40 rec=1.7158 cl=0.0000 val_recall@20=0.0600
+2026-11-06 18:04:01,886 GNN+GCL (CE) (λ=0) seed=3 epoch=50 rec=1.6477 cl=0.0000 val_recall@20=0.0606
+2026-11-06 18:04:17,984 GNN+GCL (CE) (λ=0) seed=3 epoch=60 rec=1.5860 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:04:34,181 GNN+GCL (CE) (λ=0) seed=3 epoch=70 rec=1.5318 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:04:50,199 GNN+GCL (CE) (λ=0) seed=3 epoch=80 rec=1.4783 cl=0.0000 val_recall@20=0.0610
+2026-11-06 18:05:06,233 GNN+GCL (CE) (λ=0) seed=3 epoch=90 rec=1.4186 cl=0.0000 val_recall@20=0.0616
+2026-11-06 18:05:22,271 GNN+GCL (CE) (λ=0) seed=3 epoch=100 rec=1.3578 cl=0.0000 val_recall@20=0.0610
+2026-11-06 18:05:38,410 GNN+GCL (CE) (λ=0) seed=3 epoch=110 rec=1.2927 cl=0.0000 val_recall@20=0.0607
+2026-11-06 18:05:55,453 GNN+GCL (CE) (λ=0) seed=3 epoch=120 rec=1.2287 cl=0.0000 val_recall@20=0.0604
+2026-11-06 18:06:11,848 GNN+GCL (CE) (λ=0) seed=3 epoch=130 rec=1.1582 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:06:27,055 GNN+GCL (CE) (λ=0) seed=3 epoch=140 rec=1.0871 cl=0.0000 val_recall@20=0.0589
+2026-11-06 18:06:41,863 GNN+GCL (CE) (λ=0) seed=3 epoch=150 rec=1.0119 cl=0.0000 val_recall@20=0.0586
+2026-11-06 18:06:56,349 GNN+GCL (CE) (λ=0) seed=3 epoch=160 rec=0.9405 cl=0.0000 val_recall@20=0.0591
+2026-11-06 18:07:09,759 GNN+GCL (CE) (λ=0) seed=3 epoch=170 rec=0.8701 cl=0.0000 val_recall@20=0.0590
+2026-11-06 18:07:23,329 GNN+GCL (CE) (λ=0) seed=3 epoch=180 rec=0.8048 cl=0.0000 val_recall@20=0.0580
+2026-11-06 18:07:36,899 GNN+GCL (CE) (λ=0) seed=3 epoch=190 rec=0.7417 cl=0.0000 val_recall@20=0.0565
+2026-11-06 18:07:36,899 GNN+GCL (CE) (λ=0) seed=3 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 18:07:50,647 GNN+GCL (CE) (λ=0) seed=4 epoch=10 rec=1.9722 cl=0.0000 val_recall@20=0.0533
+2026-11-06 18:08:04,195 GNN+GCL (CE) (λ=0) seed=4 epoch=20 rec=1.9005 cl=0.0000 val_recall@20=0.0537
+2026-11-06 18:08:17,729 GNN+GCL (CE) (λ=0) seed=4 epoch=30 rec=1.7982 cl=0.0000 val_recall@20=0.0567
+2026-11-06 18:08:31,225 GNN+GCL (CE) (λ=0) seed=4 epoch=40 rec=1.7071 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:08:44,658 GNN+GCL (CE) (λ=0) seed=4 epoch=50 rec=1.6438 cl=0.0000 val_recall@20=0.0595
+2026-11-06 18:08:57,895 GNN+GCL (CE) (λ=0) seed=4 epoch=60 rec=1.5850 cl=0.0000 val_recall@20=0.0602
+2026-11-06 18:09:11,083 GNN+GCL (CE) (λ=0) seed=4 epoch=70 rec=1.5263 cl=0.0000 val_recall@20=0.0606
+2026-11-06 18:09:24,783 GNN+GCL (CE) (λ=0) seed=4 epoch=80 rec=1.4698 cl=0.0000 val_recall@20=0.0615
+2026-11-06 18:09:38,445 GNN+GCL (CE) (λ=0) seed=4 epoch=90 rec=1.4128 cl=0.0000 val_recall@20=0.0627
+2026-11-06 18:09:51,973 GNN+GCL (CE) (λ=0) seed=4 epoch=100 rec=1.3527 cl=0.0000 val_recall@20=0.0617
+2026-11-06 18:10:05,483 GNN+GCL (CE) (λ=0) seed=4 epoch=110 rec=1.2928 cl=0.0000 val_recall@20=0.0617
+2026-11-06 18:10:19,131 GNN+GCL (CE) (λ=0) seed=4 epoch=120 rec=1.2262 cl=0.0000 val_recall@20=0.0613
+2026-11-06 18:10:32,807 GNN+GCL (CE) (λ=0) seed=4 epoch=130 rec=1.1578 cl=0.0000 val_recall@20=0.0602
+2026-11-06 18:10:46,229 GNN+GCL (CE) (λ=0) seed=4 epoch=140 rec=1.0851 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:10:59,455 GNN+GCL (CE) (λ=0) seed=4 epoch=150 rec=1.0088 cl=0.0000 val_recall@20=0.0590
+2026-11-06 18:11:12,712 GNN+GCL (CE) (λ=0) seed=4 epoch=160 rec=0.9381 cl=0.0000 val_recall@20=0.0585
+2026-11-06 18:11:26,236 GNN+GCL (CE) (λ=0) seed=4 epoch=170 rec=0.8658 cl=0.0000 val_recall@20=0.0580
+2026-11-06 18:11:39,809 GNN+GCL (CE) (λ=0) seed=4 epoch=180 rec=0.7969 cl=0.0000 val_recall@20=0.0578
+2026-11-06 18:11:53,345 GNN+GCL (CE) (λ=0) seed=4 epoch=190 rec=0.7325 cl=0.0000 val_recall@20=0.0561
+2026-11-06 18:11:53,346 GNN+GCL (CE) (λ=0) seed=4 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 18:11:53,525 ABLATION GNN+GCL (CE) (λ=0) R@20=0.0605 N@20=0.0345
+2026-11-06 18:12:15,740 GNN+GCL+Graph (λ=0) seed=0 epoch=10 rec=2.0176 cl=0.0000 val_recall@20=0.0529
+2026-11-06 18:12:38,017 GNN+GCL+Graph (λ=0) seed=0 epoch=20 rec=1.9570 cl=0.0000 val_recall@20=0.0530
+2026-11-06 18:12:59,954 GNN+GCL+Graph (λ=0) seed=0 epoch=30 rec=1.8805 cl=0.0000 val_recall@20=0.0545
+2026-11-06 18:13:22,102 GNN+GCL+Graph (λ=0) seed=0 epoch=40 rec=1.8056 cl=0.0000 val_recall@20=0.0583
+2026-11-06 18:13:44,468 GNN+GCL+Graph (λ=0) seed=0 epoch=50 rec=1.7576 cl=0.0000 val_recall@20=0.0590
+2026-11-06 18:14:06,749 GNN+GCL+Graph (λ=0) seed=0 epoch=60 rec=1.7234 cl=0.0000 val_recall@20=0.0580
+2026-11-06 18:14:28,936 GNN+GCL+Graph (λ=0) seed=0 epoch=70 rec=1.6902 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:14:50,944 GNN+GCL+Graph (λ=0) seed=0 epoch=80 rec=1.6565 cl=0.0000 val_recall@20=0.0590
+2026-11-06 18:15:12,839 GNN+GCL+Graph (λ=0) seed=0 epoch=90 rec=1.6256 cl=0.0000 val_recall@20=0.0595
+2026-11-06 18:15:34,989 GNN+GCL+Graph (λ=0) seed=0 epoch=100 rec=1.5946 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:15:57,184 GNN+GCL+Graph (λ=0) seed=0 epoch=110 rec=1.5670 cl=0.0000 val_recall@20=0.0593
+2026-11-06 18:16:19,369 GNN+GCL+Graph (λ=0) seed=0 epoch=120 rec=1.5395 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:16:41,620 GNN+GCL+Graph (λ=0) seed=0 epoch=130 rec=1.5141 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:17:03,492 GNN+GCL+Graph (λ=0) seed=0 epoch=140 rec=1.4886 cl=0.0000 val_recall@20=0.0603
+2026-11-06 18:17:25,720 GNN+GCL+Graph (λ=0) seed=0 epoch=150 rec=1.4648 cl=0.0000 val_recall@20=0.0608
+2026-11-06 18:17:48,089 GNN+GCL+Graph (λ=0) seed=0 epoch=160 rec=1.4424 cl=0.0000 val_recall@20=0.0604
+2026-11-06 18:18:10,369 GNN+GCL+Graph (λ=0) seed=0 epoch=170 rec=1.4174 cl=0.0000 val_recall@20=0.0602
+2026-11-06 18:18:32,541 GNN+GCL+Graph (λ=0) seed=0 epoch=180 rec=1.3936 cl=0.0000 val_recall@20=0.0611
+2026-11-06 18:18:54,633 GNN+GCL+Graph (λ=0) seed=0 epoch=190 rec=1.3681 cl=0.0000 val_recall@20=0.0614
+2026-11-06 18:19:17,148 GNN+GCL+Graph (λ=0) seed=0 epoch=200 rec=1.3481 cl=0.0000 val_recall@20=0.0612
+2026-11-06 18:19:39,309 GNN+GCL+Graph (λ=0) seed=0 epoch=210 rec=1.3235 cl=0.0000 val_recall@20=0.0608
+2026-11-06 18:20:01,467 GNN+GCL+Graph (λ=0) seed=0 epoch=220 rec=1.3011 cl=0.0000 val_recall@20=0.0603
+2026-11-06 18:20:23,687 GNN+GCL+Graph (λ=0) seed=0 epoch=230 rec=1.2767 cl=0.0000 val_recall@20=0.0604
+2026-11-06 18:20:45,808 GNN+GCL+Graph (λ=0) seed=0 epoch=240 rec=1.2543 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:21:07,649 GNN+GCL+Graph (λ=0) seed=0 epoch=250 rec=1.2301 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:21:29,924 GNN+GCL+Graph (λ=0) seed=0 epoch=260 rec=1.2072 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:21:52,222 GNN+GCL+Graph (λ=0) seed=0 epoch=270 rec=1.1838 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:22:14,477 GNN+GCL+Graph (λ=0) seed=0 epoch=280 rec=1.1617 cl=0.0000 val_recall@20=0.0593
+2026-11-06 18:22:36,612 GNN+GCL+Graph (λ=0) seed=0 epoch=290 rec=1.1381 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:22:36,612 GNN+GCL+Graph (λ=0) seed=0 dừng sớm tại epoch 290 (tốt nhất 190)
+2026-11-06 18:22:58,684 GNN+GCL+Graph (λ=0) seed=1 epoch=10 rec=2.0172 cl=0.0000 val_recall@20=0.0531
+2026-11-06 18:23:20,654 GNN+GCL+Graph (λ=0) seed=1 epoch=20 rec=1.9531 cl=0.0000 val_recall@20=0.0528
+2026-11-06 18:23:42,844 GNN+GCL+Graph (λ=0) seed=1 epoch=30 rec=1.8750 cl=0.0000 val_recall@20=0.0542
+2026-11-06 18:24:05,043 GNN+GCL+Graph (λ=0) seed=1 epoch=40 rec=1.8044 cl=0.0000 val_recall@20=0.0587
+2026-11-06 18:24:27,258 GNN+GCL+Graph (λ=0) seed=1 epoch=50 rec=1.7575 cl=0.0000 val_recall@20=0.0584
+2026-11-06 18:24:49,311 GNN+GCL+Graph (λ=0) seed=1 epoch=60 rec=1.7210 cl=0.0000 val_recall@20=0.0592
+2026-11-06 18:25:11,163 GNN+GCL+Graph (λ=0) seed=1 epoch=70 rec=1.6870 cl=0.0000 val_recall@20=0.0595
+2026-11-06 18:25:33,581 GNN+GCL+Graph (λ=0) seed=1 epoch=80 rec=1.6549 cl=0.0000 val_recall@20=0.0595
+2026-11-06 18:25:55,915 GNN+GCL+Graph (λ=0) seed=1 epoch=90 rec=1.6249 cl=0.0000 val_recall@20=0.0595
+2026-11-06 18:26:18,192 GNN+GCL+Graph (λ=0) seed=1 epoch=100 rec=1.5953 cl=0.0000 val_recall@20=0.0596
+2026-11-06 18:26:40,454 GNN+GCL+Graph (λ=0) seed=1 epoch=110 rec=1.5670 cl=0.0000 val_recall@20=0.0601
+2026-11-06 18:27:02,326 GNN+GCL+Graph (λ=0) seed=1 epoch=120 rec=1.5415 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:27:24,352 GNN+GCL+Graph (λ=0) seed=1 epoch=130 rec=1.5168 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:27:46,517 GNN+GCL+Graph (λ=0) seed=1 epoch=140 rec=1.4894 cl=0.0000 val_recall@20=0.0607
+2026-11-06 18:28:08,719 GNN+GCL+Graph (λ=0) seed=1 epoch=150 rec=1.4688 cl=0.0000 val_recall@20=0.0606
+2026-11-06 18:28:31,004 GNN+GCL+Graph (λ=0) seed=1 epoch=160 rec=1.4455 cl=0.0000 val_recall@20=0.0620
+2026-11-06 18:28:53,096 GNN+GCL+Graph (λ=0) seed=1 epoch=170 rec=1.4194 cl=0.0000 val_recall@20=0.0614
+2026-11-06 18:29:15,050 GNN+GCL+Graph (λ=0) seed=1 epoch=180 rec=1.3972 cl=0.0000 val_recall@20=0.0619
+2026-11-06 18:29:37,442 GNN+GCL+Graph (λ=0) seed=1 epoch=190 rec=1.3767 cl=0.0000 val_recall@20=0.0621
+2026-11-06 18:29:59,754 GNN+GCL+Graph (λ=0) seed=1 epoch=200 rec=1.3521 cl=0.0000 val_recall@20=0.0617
+2026-11-06 18:30:21,971 GNN+GCL+Graph (λ=0) seed=1 epoch=210 rec=1.3272 cl=0.0000 val_recall@20=0.0614
+2026-11-06 18:30:44,077 GNN+GCL+Graph (λ=0) seed=1 epoch=220 rec=1.3032 cl=0.0000 val_recall@20=0.0608
+2026-11-06 18:31:05,967 GNN+GCL+Graph (λ=0) seed=1 epoch=230 rec=1.2808 cl=0.0000 val_recall@20=0.0601
+2026-11-06 18:31:28,068 GNN+GCL+Graph (λ=0) seed=1 epoch=240 rec=1.2555 cl=0.0000 val_recall@20=0.0592
+2026-11-06 18:31:50,230 GNN+GCL+Graph (λ=0) seed=1 epoch=250 rec=1.2320 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:32:12,389 GNN+GCL+Graph (λ=0) seed=1 epoch=260 rec=1.2086 cl=0.0000 val_recall@20=0.0591
+2026-11-06 18:32:34,688 GNN+GCL+Graph (λ=0) seed=1 epoch=270 rec=1.1860 cl=0.0000 val_recall@20=0.0590
+2026-11-06 18:32:56,726 GNN+GCL+Graph (λ=0) seed=1 epoch=280 rec=1.1626 cl=0.0000 val_recall@20=0.0592
+2026-11-06 18:33:18,833 GNN+GCL+Graph (λ=0) seed=1 epoch=290 rec=1.1392 cl=0.0000 val_recall@20=0.0594
+2026-11-06 18:33:18,833 GNN+GCL+Graph (λ=0) seed=1 dừng sớm tại epoch 290 (tốt nhất 190)
+2026-11-06 18:33:41,495 GNN+GCL+Graph (λ=0) seed=2 epoch=10 rec=2.0143 cl=0.0000 val_recall@20=0.0523
+2026-11-06 18:34:03,823 GNN+GCL+Graph (λ=0) seed=2 epoch=20 rec=1.9538 cl=0.0000 val_recall@20=0.0524
+2026-11-06 18:34:25,995 GNN+GCL+Graph (λ=0) seed=2 epoch=30 rec=1.8709 cl=0.0000 val_recall@20=0.0545
+2026-11-06 18:34:48,043 GNN+GCL+Graph (λ=0) seed=2 epoch=40 rec=1.8022 cl=0.0000 val_recall@20=0.0582
+2026-11-06 18:35:09,927 GNN+GCL+Graph (λ=0) seed=2 epoch=50 rec=1.7517 cl=0.0000 val_recall@20=0.0582
+2026-11-06 18:35:32,103 GNN+GCL+Graph (λ=0) seed=2 epoch=60 rec=1.7228 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:35:54,263 GNN+GCL+Graph (λ=0) seed=2 epoch=70 rec=1.6897 cl=0.0000 val_recall@20=0.0587
+2026-11-06 18:36:16,462 GNN+GCL+Graph (λ=0) seed=2 epoch=80 rec=1.6559 cl=0.0000 val_recall@20=0.0586
+2026-11-06 18:36:38,725 GNN+GCL+Graph (λ=0) seed=2 epoch=90 rec=1.6245 cl=0.0000 val_recall@20=0.0596
+2026-11-06 18:37:00,656 GNN+GCL+Graph (λ=0) seed=2 epoch=100 rec=1.5934 cl=0.0000 val_recall@20=0.0600
+2026-11-06 18:37:22,791 GNN+GCL+Graph (λ=0) seed=2 epoch=110 rec=1.5640 cl=0.0000 val_recall@20=0.0599
+2026-11-06 18:37:45,149 GNN+GCL+Graph (λ=0) seed=2 epoch=120 rec=1.5392 cl=0.0000 val_recall@20=0.0603
+2026-11-06 18:38:07,454 GNN+GCL+Graph (λ=0) seed=2 epoch=130 rec=1.5140 cl=0.0000 val_recall@20=0.0604
+2026-11-06 18:38:29,621 GNN+GCL+Graph (λ=0) seed=2 epoch=140 rec=1.4880 cl=0.0000 val_recall@20=0.0606
+2026-11-06 18:38:51,647 GNN+GCL+Graph (λ=0) seed=2 epoch=150 rec=1.4644 cl=0.0000 val_recall@20=0.0607
+2026-11-06 18:39:13,564 GNN+GCL+Graph (λ=0) seed=2 epoch=160 rec=1.4416 cl=0.0000 val_recall@20=0.0618
+2026-11-06 18:39:35,734 GNN+GCL+Graph (λ=0) seed=2 epoch=170 rec=1.4147 cl=0.0000 val_recall@20=0.0618
+2026-11-06 18:39:57,857 GNN+GCL+Graph (λ=0) seed=2 epoch=180 rec=1.3953 cl=0.0000 val_recall@20=0.0610
+2026-11-06 18:40:20,099 GNN+GCL+Graph (λ=0) seed=2 epoch=190 rec=1.3708 cl=0.0000 val_recall@20=0.0620
+2026-11-06 18:40:42,383 GNN+GCL+Graph (λ=0) seed=2 epoch=200 rec=1.3473 cl=0.0000 val_recall@20=0.0624
+2026-11-06 18:41:04,305 GNN+GCL+Graph (λ=0) seed=2 epoch=210 rec=1.3230 cl=0.0000 val_recall@20=0.0618
+2026-11-06 18:41:26,594 GNN+GCL+Graph (λ=0) seed=2 epoch=220 rec=1.2997 cl=0.0000 val_recall@20=0.0609
+2026-11-06 18:41:48,997 GNN+GCL+Graph (λ=0) seed=2 epoch=230 rec=1.2742 cl=0.0000 val_recall@20=0.0613
+2026-11-06 18:42:11,290 GNN+GCL+Graph (λ=0) seed=2 epoch=240 rec=1.2525 cl=0.0000 val_recall@20=0.0610
+2026-11-06 18:42:33,451 GNN+GCL+Graph (λ=0) seed=2 epoch=250 rec=1.2320 cl=0.0000 val_recall@20=0.0604
+2026-11-06 18:42:55,472 GNN+GCL+Graph (λ=0) seed=2 epoch=260 rec=1.2072 cl=0.0000 val_recall@20=0.0602
+2026-11-06 18:43:17,482 GNN+GCL+Graph (λ=0) seed=2 epoch=270 rec=1.1808 cl=0.0000 val_recall@20=0.0603
+2026-11-06 18:43:39,720 GNN+GCL+Graph (λ=0) seed=2 epoch=280 rec=1.1586 cl=0.0000 val_recall@20=0.0595
+2026-11-06 18:44:01,941 GNN+GCL+Graph (λ=0) seed=2 epoch=290 rec=1.1362 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:44:24,215 GNN+GCL+Graph (λ=0) seed=2 epoch=300 rec=1.1102 cl=0.0000 val_recall@20=0.0598
+2026-11-06 18:44:24,215 GNN+GCL+Graph (λ=0) seed=2 dừng sớm tại epoch 300 (tốt nhất 200)
+2026-11-06 18:44:46,688 GNN+GCL+Graph (λ=0) seed=3 epoch=10 rec=2.0170 cl=0.0000 val_recall@20=0.0526
+2026-11-06 18:45:08,671 GNN+GCL+Graph (λ=0) seed=3 epoch=20 rec=1.9555 cl=0.0000 val_recall@20=0.0530
+2026-11-06 18:45:31,184 GNN+GCL+Graph (λ=0) seed=3 epoch=30 rec=1.8715 cl=0.0000 val_recall@20=0.0543
+2026-11-06 18:45:53,579 GNN+GCL+Graph (λ=0) seed=3 epoch=40 rec=1.7986 cl=0.0000 val_recall@20=0.0577
+2026-11-06 18:46:15,927 GNN+GCL+Graph (λ=0) seed=3 epoch=50 rec=1.7543 cl=0.0000 val_recall@20=0.0584
+2026-11-06 18:46:38,146 GNN+GCL+Graph (λ=0) seed=3 epoch=60 rec=1.7186 cl=0.0000 val_recall@20=0.0585
+2026-11-06 18:47:00,126 GNN+GCL+Graph (λ=0) seed=3 epoch=70 rec=1.6851 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:47:22,282 GNN+GCL+Graph (λ=0) seed=3 epoch=80 rec=1.6521 cl=0.0000 val_recall@20=0.0585
+2026-11-06 18:47:43,866 GNN+GCL+Graph (λ=0) seed=3 epoch=90 rec=1.6180 cl=0.0000 val_recall@20=0.0587
+2026-11-06 18:48:05,339 GNN+GCL+Graph (λ=0) seed=3 epoch=100 rec=1.5876 cl=0.0000 val_recall@20=0.0601
+2026-11-06 18:48:26,803 GNN+GCL+Graph (λ=0) seed=3 epoch=110 rec=1.5579 cl=0.0000 val_recall@20=0.0601
+2026-11-06 18:48:48,138 GNN+GCL+Graph (λ=0) seed=3 epoch=120 rec=1.5327 cl=0.0000 val_recall@20=0.0596
+2026-11-06 18:49:09,310 GNN+GCL+Graph (λ=0) seed=3 epoch=130 rec=1.5084 cl=0.0000 val_recall@20=0.0600
+2026-11-06 18:49:30,856 GNN+GCL+Graph (λ=0) seed=3 epoch=140 rec=1.4848 cl=0.0000 val_recall@20=0.0603
+2026-11-06 18:49:52,340 GNN+GCL+Graph (λ=0) seed=3 epoch=150 rec=1.4614 cl=0.0000 val_recall@20=0.0605
+2026-11-06 18:50:13,798 GNN+GCL+Graph (λ=0) seed=3 epoch=160 rec=1.4400 cl=0.0000 val_recall@20=0.0615
+2026-11-06 18:50:35,120 GNN+GCL+Graph (λ=0) seed=3 epoch=170 rec=1.4187 cl=0.0000 val_recall@20=0.0613
+2026-11-06 18:50:56,302 GNN+GCL+Graph (λ=0) seed=3 epoch=180 rec=1.4003 cl=0.0000 val_recall@20=0.0616
+2026-11-06 18:51:17,499 GNN+GCL+Graph (λ=0) seed=3 epoch=190 rec=1.3750 cl=0.0000 val_recall@20=0.0620
+2026-11-06 18:51:38,854 GNN+GCL+Graph (λ=0) seed=3 epoch=200 rec=1.3480 cl=0.0000 val_recall@20=0.0617
+2026-11-06 18:52:00,186 GNN+GCL+Graph (λ=0) seed=3 epoch=210 rec=1.3279 cl=0.0000 val_recall@20=0.0611
+2026-11-06 18:52:21,559 GNN+GCL+Graph (λ=0) seed=3 epoch=220 rec=1.3042 cl=0.0000 val_recall@20=0.0612
+2026-11-06 18:52:42,989 GNN+GCL+Graph (λ=0) seed=3 epoch=230 rec=1.2824 cl=0.0000 val_recall@20=0.0601
+2026-11-06 18:53:04,067 GNN+GCL+Graph (λ=0) seed=3 epoch=240 rec=1.2598 cl=0.0000 val_recall@20=0.0596
+2026-11-06 18:53:25,426 GNN+GCL+Graph (λ=0) seed=3 epoch=250 rec=1.2364 cl=0.0000 val_recall@20=0.0591
+2026-11-06 18:53:46,886 GNN+GCL+Graph (λ=0) seed=3 epoch=260 rec=1.2111 cl=0.0000 val_recall@20=0.0592
+2026-11-06 18:54:08,368 GNN+GCL+Graph (λ=0) seed=3 epoch=270 rec=1.1909 cl=0.0000 val_recall@20=0.0590
+2026-11-06 18:54:29,734 GNN+GCL+Graph (λ=0) seed=3 epoch=280 rec=1.1647 cl=0.0000 val_recall@20=0.0587
+2026-11-06 18:54:50,968 GNN+GCL+Graph (λ=0) seed=3 epoch=290 rec=1.1408 cl=0.0000 val_recall@20=0.0582
+2026-11-06 18:54:50,968 GNN+GCL+Graph (λ=0) seed=3 dừng sớm tại epoch 290 (tốt nhất 190)
+2026-11-06 18:55:12,300 GNN+GCL+Graph (λ=0) seed=4 epoch=10 rec=2.0162 cl=0.0000 val_recall@20=0.0528
+2026-11-06 18:55:33,610 GNN+GCL+Graph (λ=0) seed=4 epoch=20 rec=1.9539 cl=0.0000 val_recall@20=0.0525
+2026-11-06 18:55:55,000 GNN+GCL+Graph (λ=0) seed=4 epoch=30 rec=1.8708 cl=0.0000 val_recall@20=0.0545
+2026-11-06 18:56:16,355 GNN+GCL+Graph (λ=0) seed=4 epoch=40 rec=1.8009 cl=0.0000 val_recall@20=0.0581
+2026-11-06 18:56:37,840 GNN+GCL+Graph (λ=0) seed=4 epoch=50 rec=1.7564 cl=0.0000 val_recall@20=0.0580
+2026-11-06 18:56:59,014 GNN+GCL+Graph (λ=0) seed=4 epoch=60 rec=1.7203 cl=0.0000 val_recall@20=0.0583
+2026-11-06 18:57:20,299 GNN+GCL+Graph (λ=0) seed=4 epoch=70 rec=1.6830 cl=0.0000 val_recall@20=0.0588
+2026-11-06 18:57:41,848 GNN+GCL+Graph (λ=0) seed=4 epoch=80 rec=1.6498 cl=0.0000 val_recall@20=0.0591
+2026-11-06 18:58:03,291 GNN+GCL+Graph (λ=0) seed=4 epoch=90 rec=1.6181 cl=0.0000 val_recall@20=0.0592
+2026-11-06 18:58:24,668 GNN+GCL+Graph (λ=0) seed=4 epoch=100 rec=1.5883 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:58:45,947 GNN+GCL+Graph (λ=0) seed=4 epoch=110 rec=1.5626 cl=0.0000 val_recall@20=0.0597
+2026-11-06 18:59:07,081 GNN+GCL+Graph (λ=0) seed=4 epoch=120 rec=1.5343 cl=0.0000 val_recall@20=0.0598
+2026-11-06 18:59:28,399 GNN+GCL+Graph (λ=0) seed=4 epoch=130 rec=1.5090 cl=0.0000 val_recall@20=0.0600
+2026-11-06 18:59:49,694 GNN+GCL+Graph (λ=0) seed=4 epoch=140 rec=1.4840 cl=0.0000 val_recall@20=0.0605
+2026-11-06 19:00:11,044 GNN+GCL+Graph (λ=0) seed=4 epoch=150 rec=1.4580 cl=0.0000 val_recall@20=0.0617
+2026-11-06 19:00:32,475 GNN+GCL+Graph (λ=0) seed=4 epoch=160 rec=1.4365 cl=0.0000 val_recall@20=0.0611
+2026-11-06 19:00:53,744 GNN+GCL+Graph (λ=0) seed=4 epoch=170 rec=1.4118 cl=0.0000 val_recall@20=0.0616
+2026-11-06 19:01:14,937 GNN+GCL+Graph (λ=0) seed=4 epoch=180 rec=1.3875 cl=0.0000 val_recall@20=0.0618
+2026-11-06 19:01:36,544 GNN+GCL+Graph (λ=0) seed=4 epoch=190 rec=1.3628 cl=0.0000 val_recall@20=0.0620
+2026-11-06 19:01:58,007 GNN+GCL+Graph (λ=0) seed=4 epoch=200 rec=1.3416 cl=0.0000 val_recall@20=0.0617
+2026-11-06 19:02:19,399 GNN+GCL+Graph (λ=0) seed=4 epoch=210 rec=1.3186 cl=0.0000 val_recall@20=0.0613
+2026-11-06 19:02:40,717 GNN+GCL+Graph (λ=0) seed=4 epoch=220 rec=1.2947 cl=0.0000 val_recall@20=0.0608
+2026-11-06 19:03:01,894 GNN+GCL+Graph (λ=0) seed=4 epoch=230 rec=1.2708 cl=0.0000 val_recall@20=0.0602
+2026-11-06 19:03:23,138 GNN+GCL+Graph (λ=0) seed=4 epoch=240 rec=1.2451 cl=0.0000 val_recall@20=0.0601
+2026-11-06 19:03:44,486 GNN+GCL+Graph (λ=0) seed=4 epoch=250 rec=1.2257 cl=0.0000 val_recall@20=0.0593
+2026-11-06 19:04:05,874 GNN+GCL+Graph (λ=0) seed=4 epoch=260 rec=1.2009 cl=0.0000 val_recall@20=0.0597
+2026-11-06 19:04:27,290 GNN+GCL+Graph (λ=0) seed=4 epoch=270 rec=1.1746 cl=0.0000 val_recall@20=0.0596
+2026-11-06 19:04:48,593 GNN+GCL+Graph (λ=0) seed=4 epoch=280 rec=1.1516 cl=0.0000 val_recall@20=0.0595
+2026-11-06 19:05:09,696 GNN+GCL+Graph (λ=0) seed=4 epoch=290 rec=1.1284 cl=0.0000 val_recall@20=0.0596
+2026-11-06 19:05:09,696 GNN+GCL+Graph (λ=0) seed=4 dừng sớm tại epoch 290 (tốt nhất 190)
+2026-11-06 19:05:09,843 ABLATION GNN+GCL+Graph (λ=0) R@20=0.0619 N@20=0.0348
+2026-11-06 19:06:14,125 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=10 rec=1.9557 cl=12.0985 val_recall@20=0.0544
+2026-11-06 19:07:18,096 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=20 rec=1.7806 cl=10.6701 val_recall@20=0.0598
+2026-11-06 19:08:22,186 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=30 rec=1.6960 cl=10.0379 val_recall@20=0.0600
+2026-11-06 19:09:26,263 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=40 rec=1.6257 cl=9.5544 val_recall@20=0.0612
+2026-11-06 19:10:30,463 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=50 rec=1.5681 cl=9.1681 val_recall@20=0.0619
+2026-11-06 19:11:34,396 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=60 rec=1.5132 cl=8.8363 val_recall@20=0.0632
+2026-11-06 19:12:38,595 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=70 rec=1.4676 cl=8.5513 val_recall@20=0.0631
+2026-11-06 19:13:42,674 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=80 rec=1.4187 cl=8.3132 val_recall@20=0.0637
+2026-11-06 19:14:46,801 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=90 rec=1.3772 cl=8.0892 val_recall@20=0.0631
+2026-11-06 19:15:50,790 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=100 rec=1.3354 cl=7.8922 val_recall@20=0.0626
+2026-11-06 19:16:54,892 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=110 rec=1.2917 cl=7.7132 val_recall@20=0.0634
+2026-11-06 19:17:59,125 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=120 rec=1.2526 cl=7.5483 val_recall@20=0.0632
+2026-11-06 19:19:03,125 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=130 rec=1.2114 cl=7.3952 val_recall@20=0.0634
+2026-11-06 19:20:07,198 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=140 rec=1.1705 cl=7.2524 val_recall@20=0.0629
+2026-11-06 19:21:11,231 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=150 rec=1.1296 cl=7.1346 val_recall@20=0.0621
+2026-11-06 19:22:15,558 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=160 rec=1.0936 cl=7.0114 val_recall@20=0.0611
+2026-11-06 19:23:19,607 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=170 rec=1.0562 cl=6.9047 val_recall@20=0.0603
+2026-11-06 19:24:23,819 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 epoch=180 rec=1.0165 cl=6.8061 val_recall@20=0.0599
+2026-11-06 19:24:23,819 GNN+GCL+Graph: chỉ nút thuộc tính seed=0 dừng sớm tại epoch 180 (tốt nhất 80)
+2026-11-06 19:25:28,071 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=10 rec=1.9534 cl=12.0756 val_recall@20=0.0541
+2026-11-06 19:26:32,563 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=20 rec=1.7786 cl=10.6418 val_recall@20=0.0590
+2026-11-06 19:27:37,890 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=30 rec=1.6852 cl=9.9695 val_recall@20=0.0603
+2026-11-06 19:28:42,627 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=40 rec=1.6193 cl=9.5003 val_recall@20=0.0608
+2026-11-06 19:29:47,586 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=50 rec=1.5641 cl=9.1253 val_recall@20=0.0622
+2026-11-06 19:30:52,723 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=60 rec=1.5135 cl=8.8098 val_recall@20=0.0623
+2026-11-06 19:31:57,631 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=70 rec=1.4695 cl=8.5436 val_recall@20=0.0625
+2026-11-06 19:33:02,454 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=80 rec=1.4245 cl=8.3076 val_recall@20=0.0627
+2026-11-06 19:34:07,392 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=90 rec=1.3792 cl=8.1000 val_recall@20=0.0639
+2026-11-06 19:35:12,423 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=100 rec=1.3391 cl=7.9025 val_recall@20=0.0640
+2026-11-06 19:36:17,507 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=110 rec=1.2985 cl=7.7287 val_recall@20=0.0638
+2026-11-06 19:37:22,289 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=120 rec=1.2582 cl=7.5648 val_recall@20=0.0640
+2026-11-06 19:38:27,180 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=130 rec=1.2195 cl=7.4098 val_recall@20=0.0632
+2026-11-06 19:39:32,221 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=140 rec=1.1793 cl=7.2805 val_recall@20=0.0628
+2026-11-06 19:40:37,276 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=150 rec=1.1365 cl=7.1508 val_recall@20=0.0624
+2026-11-06 19:41:42,255 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=160 rec=1.0967 cl=7.0270 val_recall@20=0.0626
+2026-11-06 19:42:47,167 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=170 rec=1.0611 cl=6.9153 val_recall@20=0.0621
+2026-11-06 19:43:52,317 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=180 rec=1.0227 cl=6.8193 val_recall@20=0.0606
+2026-11-06 19:44:57,253 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=190 rec=0.9867 cl=6.7204 val_recall@20=0.0602
+2026-11-06 19:46:02,224 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 epoch=200 rec=0.9506 cl=6.6350 val_recall@20=0.0590
+2026-11-06 19:46:02,224 GNN+GCL+Graph: chỉ nút thuộc tính seed=1 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-06 19:47:07,688 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=10 rec=1.9528 cl=12.0403 val_recall@20=0.0545
+2026-11-06 19:48:12,679 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=20 rec=1.7806 cl=10.6156 val_recall@20=0.0590
+2026-11-06 19:49:19,753 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=30 rec=1.6912 cl=9.9868 val_recall@20=0.0617
+2026-11-06 19:50:26,033 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=40 rec=1.6234 cl=9.5110 val_recall@20=0.0612
+2026-11-06 19:51:32,450 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=50 rec=1.5651 cl=9.1215 val_recall@20=0.0626
+2026-11-06 19:52:38,625 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=60 rec=1.5132 cl=8.8133 val_recall@20=0.0623
+2026-11-06 19:53:44,870 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=70 rec=1.4648 cl=8.5349 val_recall@20=0.0622
+2026-11-06 19:54:51,022 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=80 rec=1.4201 cl=8.2933 val_recall@20=0.0626
+2026-11-06 19:55:57,173 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=90 rec=1.3791 cl=8.0726 val_recall@20=0.0629
+2026-11-06 19:57:03,392 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=100 rec=1.3383 cl=7.8871 val_recall@20=0.0628
+2026-11-06 19:58:09,718 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=110 rec=1.2974 cl=7.7136 val_recall@20=0.0626
+2026-11-06 19:59:15,347 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=120 rec=1.2559 cl=7.5506 val_recall@20=0.0627
+2026-11-06 20:00:21,319 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=130 rec=1.2168 cl=7.4050 val_recall@20=0.0626
+2026-11-06 20:01:27,807 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=140 rec=1.1757 cl=7.2627 val_recall@20=0.0621
+2026-11-06 20:02:33,802 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=150 rec=1.1399 cl=7.1327 val_recall@20=0.0615
+2026-11-06 20:03:39,883 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=160 rec=1.0978 cl=7.0202 val_recall@20=0.0607
+2026-11-06 20:04:46,055 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=170 rec=1.0603 cl=6.9079 val_recall@20=0.0600
+2026-11-06 20:05:52,294 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=180 rec=1.0234 cl=6.8097 val_recall@20=0.0591
+2026-11-06 20:06:58,419 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 epoch=190 rec=0.9876 cl=6.7233 val_recall@20=0.0589
+2026-11-06 20:06:58,419 GNN+GCL+Graph: chỉ nút thuộc tính seed=2 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 20:08:04,688 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=10 rec=1.9513 cl=12.0280 val_recall@20=0.0543
+2026-11-06 20:09:10,717 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=20 rec=1.7788 cl=10.6670 val_recall@20=0.0586
+2026-11-06 20:10:17,269 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=30 rec=1.6945 cl=10.0423 val_recall@20=0.0606
+2026-11-06 20:11:23,419 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=40 rec=1.6274 cl=9.5593 val_recall@20=0.0612
+2026-11-06 20:12:29,488 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=50 rec=1.5693 cl=9.1725 val_recall@20=0.0620
+2026-11-06 20:13:35,665 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=60 rec=1.5176 cl=8.8523 val_recall@20=0.0619
+2026-11-06 20:14:41,765 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=70 rec=1.4695 cl=8.5696 val_recall@20=0.0628
+2026-11-06 20:15:47,868 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=80 rec=1.4236 cl=8.3206 val_recall@20=0.0634
+2026-11-06 20:16:55,526 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=90 rec=1.3797 cl=8.1038 val_recall@20=0.0635
+2026-11-06 20:18:00,559 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=100 rec=1.3362 cl=7.9063 val_recall@20=0.0633
+2026-11-06 20:19:05,935 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=110 rec=1.2982 cl=7.7283 val_recall@20=0.0620
+2026-11-06 20:20:15,674 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=120 rec=1.2558 cl=7.5681 val_recall@20=0.0619
+2026-11-06 20:21:25,836 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=130 rec=1.2185 cl=7.4154 val_recall@20=0.0620
+2026-11-06 20:22:36,083 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=140 rec=1.1776 cl=7.2731 val_recall@20=0.0622
+2026-11-06 20:23:46,480 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=150 rec=1.1377 cl=7.1480 val_recall@20=0.0612
+2026-11-06 20:24:57,044 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=160 rec=1.0992 cl=7.0269 val_recall@20=0.0606
+2026-11-06 20:26:08,605 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=170 rec=1.0609 cl=6.9162 val_recall@20=0.0596
+2026-11-06 20:27:19,655 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=180 rec=1.0249 cl=6.8194 val_recall@20=0.0597
+2026-11-06 20:28:29,355 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 epoch=190 rec=0.9875 cl=6.7227 val_recall@20=0.0593
+2026-11-06 20:28:29,355 GNN+GCL+Graph: chỉ nút thuộc tính seed=3 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 20:29:40,207 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=10 rec=1.9518 cl=12.0318 val_recall@20=0.0549
+2026-11-06 20:30:51,094 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=20 rec=1.7799 cl=10.5924 val_recall@20=0.0600
+2026-11-06 20:32:02,242 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=30 rec=1.6875 cl=9.9681 val_recall@20=0.0623
+2026-11-06 20:33:12,578 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=40 rec=1.6225 cl=9.4957 val_recall@20=0.0615
+2026-11-06 20:34:30,288 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=50 rec=1.5662 cl=9.1325 val_recall@20=0.0611
+2026-11-06 20:35:46,583 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=60 rec=1.5140 cl=8.8272 val_recall@20=0.0616
+2026-11-06 20:37:02,373 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=70 rec=1.4699 cl=8.5537 val_recall@20=0.0619
+2026-11-06 20:38:20,275 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=80 rec=1.4276 cl=8.3138 val_recall@20=0.0621
+2026-11-06 20:39:34,148 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=90 rec=1.3799 cl=8.1015 val_recall@20=0.0634
+2026-11-06 20:40:48,376 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=100 rec=1.3400 cl=7.9094 val_recall@20=0.0646
+2026-11-06 20:41:58,165 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=110 rec=1.3001 cl=7.7343 val_recall@20=0.0638
+2026-11-06 20:43:08,537 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=120 rec=1.2562 cl=7.5694 val_recall@20=0.0632
+2026-11-06 20:44:22,640 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=130 rec=1.2180 cl=7.4137 val_recall@20=0.0623
+2026-11-06 20:45:34,251 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=140 rec=1.1780 cl=7.2795 val_recall@20=0.0615
+2026-11-06 20:46:43,610 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=150 rec=1.1368 cl=7.1416 val_recall@20=0.0616
+2026-11-06 20:47:53,208 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=160 rec=1.1013 cl=7.0254 val_recall@20=0.0614
+2026-11-06 20:49:04,705 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=170 rec=1.0608 cl=6.9189 val_recall@20=0.0603
+2026-11-06 20:50:18,088 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=180 rec=1.0256 cl=6.8178 val_recall@20=0.0605
+2026-11-06 20:51:30,187 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=190 rec=0.9858 cl=6.7233 val_recall@20=0.0592
+2026-11-06 20:52:48,353 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 epoch=200 rec=0.9526 cl=6.6335 val_recall@20=0.0587
+2026-11-06 20:52:48,354 GNN+GCL+Graph: chỉ nút thuộc tính seed=4 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-06 20:52:48,703 ABLATION GNN+GCL+Graph: chỉ nút thuộc tính R@20=0.0631 N@20=0.0363
+2026-11-06 20:53:51,451 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=10 rec=1.8930 cl=11.3146 val_recall@20=0.0562
+2026-11-06 20:54:55,448 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=20 rec=1.7176 cl=9.9598 val_recall@20=0.0602
+2026-11-06 20:55:55,132 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=30 rec=1.6139 cl=9.2550 val_recall@20=0.0620
+2026-11-06 20:56:51,970 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=40 rec=1.5256 cl=8.7509 val_recall@20=0.0618
+2026-11-06 20:57:50,561 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=50 rec=1.4506 cl=8.3590 val_recall@20=0.0606
+2026-11-06 20:58:49,250 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=60 rec=1.3781 cl=8.0274 val_recall@20=0.0603
+2026-11-06 20:59:47,929 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=70 rec=1.3127 cl=7.7510 val_recall@20=0.0611
+2026-11-06 21:00:46,148 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=80 rec=1.2444 cl=7.5239 val_recall@20=0.0620
+2026-11-06 21:01:43,135 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=90 rec=1.1840 cl=7.3141 val_recall@20=0.0615
+2026-11-06 21:02:41,343 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=100 rec=1.1256 cl=7.1448 val_recall@20=0.0617
+2026-11-06 21:03:40,236 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=110 rec=1.0678 cl=6.9974 val_recall@20=0.0599
+2026-11-06 21:04:39,954 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=120 rec=1.0154 cl=6.8687 val_recall@20=0.0606
+2026-11-06 21:05:43,856 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 epoch=130 rec=0.9678 cl=6.7577 val_recall@20=0.0597
+2026-11-06 21:05:43,857 GNN+GCL+Graph: chỉ cạnh Item–Item seed=0 dừng sớm tại epoch 130 (tốt nhất 30)
+2026-11-06 21:06:46,649 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=10 rec=1.8921 cl=11.3317 val_recall@20=0.0555
+2026-11-06 21:07:47,246 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=20 rec=1.7181 cl=9.9692 val_recall@20=0.0608
+2026-11-06 21:08:43,094 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=30 rec=1.6076 cl=9.2348 val_recall@20=0.0620
+2026-11-06 21:09:37,574 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=40 rec=1.5234 cl=8.7388 val_recall@20=0.0624
+2026-11-06 21:10:32,853 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=50 rec=1.4463 cl=8.3459 val_recall@20=0.0611
+2026-11-06 21:11:28,132 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=60 rec=1.3742 cl=8.0173 val_recall@20=0.0604
+2026-11-06 21:12:23,179 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=70 rec=1.3080 cl=7.7454 val_recall@20=0.0610
+2026-11-06 21:13:18,376 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=80 rec=1.2422 cl=7.5074 val_recall@20=0.0613
+2026-11-06 21:14:13,430 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=90 rec=1.1770 cl=7.3115 val_recall@20=0.0626
+2026-11-06 21:15:08,544 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=100 rec=1.1198 cl=7.1362 val_recall@20=0.0622
+2026-11-06 21:16:03,703 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=110 rec=1.0633 cl=6.9903 val_recall@20=0.0614
+2026-11-06 21:16:58,784 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=120 rec=1.0105 cl=6.8635 val_recall@20=0.0593
+2026-11-06 21:17:53,587 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=130 rec=0.9658 cl=6.7491 val_recall@20=0.0586
+2026-11-06 21:18:48,690 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=140 rec=0.9191 cl=6.6610 val_recall@20=0.0584
+2026-11-06 21:19:43,941 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=150 rec=0.8742 cl=6.5841 val_recall@20=0.0578
+2026-11-06 21:20:39,190 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=160 rec=0.8362 cl=6.5092 val_recall@20=0.0574
+2026-11-06 21:21:34,434 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=170 rec=0.8055 cl=6.4440 val_recall@20=0.0559
+2026-11-06 21:22:29,694 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=180 rec=0.7726 cl=6.3968 val_recall@20=0.0556
+2026-11-06 21:23:24,983 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 epoch=190 rec=0.7401 cl=6.3457 val_recall@20=0.0550
+2026-11-06 21:23:24,984 GNN+GCL+Graph: chỉ cạnh Item–Item seed=1 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 21:24:20,522 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=10 rec=1.8926 cl=11.3216 val_recall@20=0.0560
+2026-11-06 21:25:15,676 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=20 rec=1.7212 cl=9.9756 val_recall@20=0.0604
+2026-11-06 21:26:10,606 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=30 rec=1.6123 cl=9.2441 val_recall@20=0.0610
+2026-11-06 21:27:05,886 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=40 rec=1.5230 cl=8.7294 val_recall@20=0.0617
+2026-11-06 21:28:01,142 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=50 rec=1.4450 cl=8.3234 val_recall@20=0.0602
+2026-11-06 21:28:56,095 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=60 rec=1.3727 cl=8.0122 val_recall@20=0.0606
+2026-11-06 21:29:48,322 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=70 rec=1.3058 cl=7.7364 val_recall@20=0.0615
+2026-11-06 21:30:40,292 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=80 rec=1.2415 cl=7.5095 val_recall@20=0.0616
+2026-11-06 21:31:32,253 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=90 rec=1.1838 cl=7.3072 val_recall@20=0.0614
+2026-11-06 21:32:24,334 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=100 rec=1.1248 cl=7.1450 val_recall@20=0.0610
+2026-11-06 21:33:16,415 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=110 rec=1.0705 cl=6.9982 val_recall@20=0.0601
+2026-11-06 21:34:08,255 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=120 rec=1.0181 cl=6.8687 val_recall@20=0.0592
+2026-11-06 21:35:00,175 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=130 rec=0.9697 cl=6.7638 val_recall@20=0.0586
+2026-11-06 21:35:53,130 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 epoch=140 rec=0.9248 cl=6.6626 val_recall@20=0.0588
+2026-11-06 21:35:53,132 GNN+GCL+Graph: chỉ cạnh Item–Item seed=2 dừng sớm tại epoch 140 (tốt nhất 40)
+2026-11-06 21:36:54,343 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=10 rec=1.8916 cl=11.3031 val_recall@20=0.0555
+2026-11-06 21:37:51,635 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=20 rec=1.7190 cl=9.9889 val_recall@20=0.0605
+2026-11-06 21:38:48,586 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=30 rec=1.6125 cl=9.2535 val_recall@20=0.0614
+2026-11-06 21:39:47,441 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=40 rec=1.5228 cl=8.7307 val_recall@20=0.0607
+2026-11-06 21:40:44,162 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=50 rec=1.4462 cl=8.3300 val_recall@20=0.0590
+2026-11-06 21:41:39,961 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=60 rec=1.3740 cl=8.0062 val_recall@20=0.0595
+2026-11-06 21:42:35,593 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=70 rec=1.3064 cl=7.7368 val_recall@20=0.0592
+2026-11-06 21:43:32,149 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=80 rec=1.2418 cl=7.5044 val_recall@20=0.0599
+2026-11-06 21:44:28,937 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=90 rec=1.1806 cl=7.3073 val_recall@20=0.0591
+2026-11-06 21:45:25,489 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=100 rec=1.1219 cl=7.1391 val_recall@20=0.0586
+2026-11-06 21:46:21,865 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=110 rec=1.0697 cl=6.9930 val_recall@20=0.0581
+2026-11-06 21:47:18,360 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=120 rec=1.0182 cl=6.8713 val_recall@20=0.0580
+2026-11-06 21:48:14,968 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 epoch=130 rec=0.9709 cl=6.7595 val_recall@20=0.0579
+2026-11-06 21:48:14,968 GNN+GCL+Graph: chỉ cạnh Item–Item seed=3 dừng sớm tại epoch 130 (tốt nhất 30)
+2026-11-06 21:49:11,929 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=10 rec=1.8888 cl=11.3018 val_recall@20=0.0556
+2026-11-06 21:50:07,310 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=20 rec=1.7212 cl=9.9821 val_recall@20=0.0601
+2026-11-06 21:51:02,916 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=30 rec=1.6102 cl=9.2622 val_recall@20=0.0613
+2026-11-06 21:51:58,858 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=40 rec=1.5259 cl=8.7365 val_recall@20=0.0609
+2026-11-06 21:52:54,676 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=50 rec=1.4477 cl=8.3422 val_recall@20=0.0605
+2026-11-06 21:53:50,424 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=60 rec=1.3745 cl=8.0230 val_recall@20=0.0602
+2026-11-06 21:54:46,417 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=70 rec=1.3095 cl=7.7425 val_recall@20=0.0610
+2026-11-06 21:55:42,481 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=80 rec=1.2465 cl=7.5039 val_recall@20=0.0612
+2026-11-06 21:56:41,821 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=90 rec=1.1806 cl=7.3066 val_recall@20=0.0611
+2026-11-06 21:57:39,767 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=100 rec=1.1215 cl=7.1401 val_recall@20=0.0610
+2026-11-06 21:58:34,806 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=110 rec=1.0703 cl=6.9926 val_recall@20=0.0602
+2026-11-06 21:59:30,658 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=120 rec=1.0144 cl=6.8670 val_recall@20=0.0602
+2026-11-06 22:00:26,824 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 epoch=130 rec=0.9657 cl=6.7515 val_recall@20=0.0591
+2026-11-06 22:00:26,824 GNN+GCL+Graph: chỉ cạnh Item–Item seed=4 dừng sớm tại epoch 130 (tốt nhất 30)
+2026-11-06 22:00:27,171 ABLATION GNN+GCL+Graph: chỉ cạnh Item–Item R@20=0.0622 N@20=0.0356
+2026-11-06 22:01:48,240 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=10 rec=1.9606 cl=11.7992 val_recall@20=0.0539
+2026-11-06 22:03:09,163 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=20 rec=1.8024 cl=10.4802 val_recall@20=0.0581
+2026-11-06 22:04:29,991 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=30 rec=1.7089 cl=9.8028 val_recall@20=0.0605
+2026-11-06 22:05:51,590 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=40 rec=1.6357 cl=9.3254 val_recall@20=0.0599
+2026-11-06 22:07:12,460 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=50 rec=1.5793 cl=8.9588 val_recall@20=0.0611
+2026-11-06 22:08:33,054 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=60 rec=1.5271 cl=8.6493 val_recall@20=0.0610
+2026-11-06 22:09:54,653 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=70 rec=1.4836 cl=8.3880 val_recall@20=0.0620
+2026-11-06 22:11:15,533 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=80 rec=1.4377 cl=8.1738 val_recall@20=0.0629
+2026-11-06 22:12:36,526 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=90 rec=1.3996 cl=7.9724 val_recall@20=0.0619
+2026-11-06 22:13:58,485 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=100 rec=1.3618 cl=7.8012 val_recall@20=0.0619
+2026-11-06 22:15:19,212 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=110 rec=1.3235 cl=7.6455 val_recall@20=0.0620
+2026-11-06 22:16:39,716 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=120 rec=1.2891 cl=7.5028 val_recall@20=0.0623
+2026-11-06 22:18:00,380 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=130 rec=1.2536 cl=7.3716 val_recall@20=0.0625
+2026-11-06 22:19:21,028 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=140 rec=1.2191 cl=7.2473 val_recall@20=0.0619
+2026-11-06 22:20:41,875 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=150 rec=1.1839 cl=7.1473 val_recall@20=0.0620
+2026-11-06 22:22:02,523 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=160 rec=1.1542 cl=7.0417 val_recall@20=0.0619
+2026-11-06 22:23:22,923 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=170 rec=1.1228 cl=6.9498 val_recall@20=0.0611
+2026-11-06 22:24:43,191 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 epoch=180 rec=1.0899 cl=6.8644 val_recall@20=0.0608
+2026-11-06 22:24:43,191 GNN+GCL+Graph: thuộc tính + Item–Item seed=0 dừng sớm tại epoch 180 (tốt nhất 80)
+2026-11-06 22:26:04,097 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=10 rec=1.9560 cl=11.7724 val_recall@20=0.0544
+2026-11-06 22:27:23,392 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=20 rec=1.7963 cl=10.4720 val_recall@20=0.0571
+2026-11-06 22:28:42,737 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=30 rec=1.6991 cl=9.7753 val_recall@20=0.0612
+2026-11-06 22:30:01,883 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=40 rec=1.6313 cl=9.3044 val_recall@20=0.0612
+2026-11-06 22:31:21,076 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=50 rec=1.5755 cl=8.9394 val_recall@20=0.0607
+2026-11-06 22:32:39,451 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=60 rec=1.5256 cl=8.6341 val_recall@20=0.0609
+2026-11-06 22:33:58,768 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=70 rec=1.4830 cl=8.3812 val_recall@20=0.0624
+2026-11-06 22:35:18,055 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=80 rec=1.4397 cl=8.1589 val_recall@20=0.0627
+2026-11-06 22:36:37,068 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=90 rec=1.3964 cl=7.9693 val_recall@20=0.0626
+2026-11-06 22:37:52,850 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=100 rec=1.3595 cl=7.7906 val_recall@20=0.0632
+2026-11-06 22:39:08,514 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=110 rec=1.3223 cl=7.6373 val_recall@20=0.0633
+2026-11-06 22:40:23,939 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=120 rec=1.2863 cl=7.4939 val_recall@20=0.0627
+2026-11-06 22:41:39,814 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=130 rec=1.2542 cl=7.3596 val_recall@20=0.0611
+2026-11-06 22:42:55,380 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=140 rec=1.2196 cl=7.2511 val_recall@20=0.0609
+2026-11-06 22:44:10,899 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=150 rec=1.1825 cl=7.1422 val_recall@20=0.0611
+2026-11-06 22:45:26,762 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=160 rec=1.1497 cl=7.0363 val_recall@20=0.0603
+2026-11-06 22:46:42,735 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=170 rec=1.1221 cl=6.9410 val_recall@20=0.0596
+2026-11-06 22:47:59,855 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=180 rec=1.0897 cl=6.8627 val_recall@20=0.0598
+2026-11-06 22:49:15,905 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=190 rec=1.0592 cl=6.7783 val_recall@20=0.0594
+2026-11-06 22:50:37,150 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=200 rec=1.0312 cl=6.7036 val_recall@20=0.0582
+2026-11-06 22:51:59,767 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 epoch=210 rec=1.0037 cl=6.6366 val_recall@20=0.0588
+2026-11-06 22:51:59,767 GNN+GCL+Graph: thuộc tính + Item–Item seed=1 dừng sớm tại epoch 210 (tốt nhất 110)
+2026-11-06 22:53:22,257 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=10 rec=1.9578 cl=11.7237 val_recall@20=0.0543
+2026-11-06 22:54:41,771 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=20 rec=1.7981 cl=10.4377 val_recall@20=0.0586
+2026-11-06 22:56:00,771 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=30 rec=1.7016 cl=9.7514 val_recall@20=0.0611
+2026-11-06 22:57:18,658 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=40 rec=1.6309 cl=9.2735 val_recall@20=0.0611
+2026-11-06 22:58:35,378 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=50 rec=1.5727 cl=8.8966 val_recall@20=0.0617
+2026-11-06 22:59:51,187 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=60 rec=1.5214 cl=8.6065 val_recall@20=0.0614
+2026-11-06 23:01:06,960 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=70 rec=1.4747 cl=8.3457 val_recall@20=0.0615
+2026-11-06 23:02:22,864 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=80 rec=1.4320 cl=8.1264 val_recall@20=0.0632
+2026-11-06 23:03:38,714 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=90 rec=1.3943 cl=7.9283 val_recall@20=0.0623
+2026-11-06 23:04:54,125 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=100 rec=1.3563 cl=7.7658 val_recall@20=0.0631
+2026-11-06 23:06:09,058 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=110 rec=1.3194 cl=7.6140 val_recall@20=0.0628
+2026-11-06 23:07:23,299 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=120 rec=1.2838 cl=7.4730 val_recall@20=0.0621
+2026-11-06 23:08:39,284 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=130 rec=1.2493 cl=7.3519 val_recall@20=0.0617
+2026-11-06 23:09:55,171 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=140 rec=1.2143 cl=7.2288 val_recall@20=0.0610
+2026-11-06 23:11:11,000 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=150 rec=1.1839 cl=7.1190 val_recall@20=0.0608
+2026-11-06 23:12:26,898 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=160 rec=1.1487 cl=7.0255 val_recall@20=0.0606
+2026-11-06 23:13:41,583 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=170 rec=1.1174 cl=6.9308 val_recall@20=0.0597
+2026-11-06 23:14:57,082 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 epoch=180 rec=1.0872 cl=6.8485 val_recall@20=0.0596
+2026-11-06 23:14:57,082 GNN+GCL+Graph: thuộc tính + Item–Item seed=2 dừng sớm tại epoch 180 (tốt nhất 80)
+2026-11-06 23:16:12,926 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=10 rec=1.9579 cl=11.7670 val_recall@20=0.0539
+2026-11-06 23:17:29,053 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=20 rec=1.8018 cl=10.4929 val_recall@20=0.0582
+2026-11-06 23:18:44,833 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=30 rec=1.7084 cl=9.7945 val_recall@20=0.0611
+2026-11-06 23:20:00,354 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=40 rec=1.6361 cl=9.3060 val_recall@20=0.0605
+2026-11-06 23:21:15,891 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=50 rec=1.5785 cl=8.9333 val_recall@20=0.0605
+2026-11-06 23:22:31,521 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=60 rec=1.5262 cl=8.6258 val_recall@20=0.0610
+2026-11-06 23:23:46,787 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=70 rec=1.4794 cl=8.3647 val_recall@20=0.0608
+2026-11-06 23:25:01,085 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=80 rec=1.4356 cl=8.1403 val_recall@20=0.0611
+2026-11-06 23:26:16,314 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=90 rec=1.3945 cl=7.9479 val_recall@20=0.0621
+2026-11-06 23:27:31,904 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=100 rec=1.3551 cl=7.7765 val_recall@20=0.0620
+2026-11-06 23:28:46,646 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=110 rec=1.3205 cl=7.6227 val_recall@20=0.0627
+2026-11-06 23:30:02,223 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=120 rec=1.2840 cl=7.4874 val_recall@20=0.0622
+2026-11-06 23:31:17,778 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=130 rec=1.2506 cl=7.3574 val_recall@20=0.0613
+2026-11-06 23:32:33,423 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=140 rec=1.2166 cl=7.2375 val_recall@20=0.0612
+2026-11-06 23:33:48,565 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=150 rec=1.1832 cl=7.1326 val_recall@20=0.0610
+2026-11-06 23:35:03,008 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=160 rec=1.1514 cl=7.0343 val_recall@20=0.0609
+2026-11-06 23:36:18,633 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=170 rec=1.1189 cl=6.9433 val_recall@20=0.0596
+2026-11-06 23:37:34,289 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=180 rec=1.0901 cl=6.8602 val_recall@20=0.0598
+2026-11-06 23:38:49,830 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=190 rec=1.0601 cl=6.7795 val_recall@20=0.0598
+2026-11-06 23:40:05,417 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=200 rec=1.0317 cl=6.7094 val_recall@20=0.0592
+2026-11-06 23:41:20,977 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 epoch=210 rec=1.0023 cl=6.6423 val_recall@20=0.0595
+2026-11-06 23:41:20,977 GNN+GCL+Graph: thuộc tính + Item–Item seed=3 dừng sớm tại epoch 210 (tốt nhất 110)
+2026-11-06 23:42:36,751 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=10 rec=1.9585 cl=11.7925 val_recall@20=0.0548
+2026-11-06 23:43:52,077 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=20 rec=1.7982 cl=10.4065 val_recall@20=0.0576
+2026-11-06 23:45:06,450 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=30 rec=1.6981 cl=9.7438 val_recall@20=0.0621
+2026-11-06 23:46:20,702 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=40 rec=1.6319 cl=9.2799 val_recall@20=0.0618
+2026-11-06 23:47:35,616 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=50 rec=1.5755 cl=8.9331 val_recall@20=0.0617
+2026-11-06 23:48:50,566 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=60 rec=1.5237 cl=8.6421 val_recall@20=0.0614
+2026-11-06 23:50:05,013 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=70 rec=1.4809 cl=8.3795 val_recall@20=0.0621
+2026-11-06 23:51:19,465 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=80 rec=1.4395 cl=8.1553 val_recall@20=0.0629
+2026-11-06 23:52:34,264 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=90 rec=1.3946 cl=7.9601 val_recall@20=0.0629
+2026-11-06 23:53:48,891 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=100 rec=1.3566 cl=7.7900 val_recall@20=0.0634
+2026-11-06 23:55:03,587 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=110 rec=1.3217 cl=7.6347 val_recall@20=0.0631
+2026-11-06 23:56:18,712 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=120 rec=1.2817 cl=7.4916 val_recall@20=0.0623
+2026-11-06 23:57:33,632 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=130 rec=1.2483 cl=7.3574 val_recall@20=0.0616
+2026-11-06 23:58:48,288 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=140 rec=1.2150 cl=7.2432 val_recall@20=0.0626
+2026-11-07 00:00:02,525 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=150 rec=1.1815 cl=7.1264 val_recall@20=0.0617
+2026-11-07 00:01:16,646 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=160 rec=1.1510 cl=7.0274 val_recall@20=0.0623
+2026-11-07 00:02:30,701 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=170 rec=1.1184 cl=6.9398 val_recall@20=0.0613
+2026-11-07 00:03:44,881 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=180 rec=1.0897 cl=6.8556 val_recall@20=0.0617
+2026-11-07 00:04:58,878 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=190 rec=1.0570 cl=6.7763 val_recall@20=0.0607
+2026-11-07 00:06:12,912 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 epoch=200 rec=1.0304 cl=6.6994 val_recall@20=0.0610
+2026-11-07 00:06:12,912 GNN+GCL+Graph: thuộc tính + Item–Item seed=4 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-07 00:06:13,155 ABLATION GNN+GCL+Graph: thuộc tính + Item–Item R@20=0.0668 N@20=0.0371

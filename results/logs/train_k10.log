@@ -471,3 +471,569 @@
 2026-11-05 07:57:13,129 GNN+GCL (CE) seed=4 epoch=150 rec=0.5330 cl=6.5584 val_recall@20=0.0573
 2026-11-05 07:57:13,129 GNN+GCL (CE) seed=4 dừng sớm tại epoch 150 (tốt nhất 50)
 2026-11-05 07:57:13,276 KQ GNN+GCL (CE) seed=4 epoch*=50 395s 2.63s/epoch VRAM=187MB R@20=0.0669 N@20=0.0379 Cov@20=0.1712
+2026-11-05 17:56:11,399 KQ Popularity seed=0 epoch*=0 0s 0.00s/epoch VRAM=17MB R@20=0.0488 N@20=0.0257 Cov@20=0.0059
+2026-11-05 17:56:20,402 BPR-MF seed=0 epoch=10 rec=0.4099 cl=0.0000 val_recall@20=0.0519
+2026-11-05 17:56:22,706 Bỏ qua Popularity seed=0 (đã có kết quả)
+2026-11-05 17:56:30,283 BPR-MF seed=0 epoch=20 rec=0.2663 cl=0.0000 val_recall@20=0.0510
+2026-11-06 08:13:38,180 Bỏ qua Popularity seed=0 (đã có kết quả)
+2026-11-06 08:13:46,772 BPR-MF seed=0 epoch=10 rec=0.4099 cl=0.0000 val_recall@20=0.0519
+2026-11-06 08:13:52,879 BPR-MF seed=0 epoch=20 rec=0.2663 cl=0.0000 val_recall@20=0.0510
+2026-11-06 08:13:59,088 BPR-MF seed=0 epoch=30 rec=0.1749 cl=0.0000 val_recall@20=0.0497
+2026-11-06 08:14:05,154 BPR-MF seed=0 epoch=40 rec=0.1213 cl=0.0000 val_recall@20=0.0487
+2026-11-06 08:14:11,194 BPR-MF seed=0 epoch=50 rec=0.0900 cl=0.0000 val_recall@20=0.0473
+2026-11-06 08:14:15,899 BPR-MF seed=0 epoch=60 rec=0.0690 cl=0.0000 val_recall@20=0.0451
+2026-11-06 08:14:19,169 BPR-MF seed=0 epoch=70 rec=0.0566 cl=0.0000 val_recall@20=0.0422
+2026-11-06 08:14:22,385 BPR-MF seed=0 epoch=80 rec=0.0480 cl=0.0000 val_recall@20=0.0412
+2026-11-06 08:14:26,210 BPR-MF seed=0 epoch=90 rec=0.0414 cl=0.0000 val_recall@20=0.0409
+2026-11-06 08:14:29,991 BPR-MF seed=0 epoch=100 rec=0.0377 cl=0.0000 val_recall@20=0.0395
+2026-11-06 08:14:33,664 BPR-MF seed=0 epoch=110 rec=0.0335 cl=0.0000 val_recall@20=0.0390
+2026-11-06 08:14:33,664 BPR-MF seed=0 dừng sớm tại epoch 110 (tốt nhất 10)
+2026-11-06 08:14:33,876 KQ BPR-MF seed=0 epoch*=10 55s 0.48s/epoch VRAM=205MB R@20=0.0533 N@20=0.0281 Cov@20=0.1325
+2026-11-06 08:14:37,356 BPR-MF seed=1 epoch=10 rec=0.4065 cl=0.0000 val_recall@20=0.0523
+2026-11-06 08:14:41,164 BPR-MF seed=1 epoch=20 rec=0.2609 cl=0.0000 val_recall@20=0.0500
+2026-11-06 08:14:44,429 BPR-MF seed=1 epoch=30 rec=0.1705 cl=0.0000 val_recall@20=0.0492
+2026-11-06 08:14:48,113 BPR-MF seed=1 epoch=40 rec=0.1180 cl=0.0000 val_recall@20=0.0461
+2026-11-06 08:14:51,575 BPR-MF seed=1 epoch=50 rec=0.0868 cl=0.0000 val_recall@20=0.0434
+2026-11-06 08:14:55,700 BPR-MF seed=1 epoch=60 rec=0.0682 cl=0.0000 val_recall@20=0.0430
+2026-11-06 08:15:01,513 BPR-MF seed=1 epoch=70 rec=0.0557 cl=0.0000 val_recall@20=0.0399
+2026-11-06 08:15:07,660 BPR-MF seed=1 epoch=80 rec=0.0473 cl=0.0000 val_recall@20=0.0370
+2026-11-06 08:15:15,108 BPR-MF seed=1 epoch=90 rec=0.0408 cl=0.0000 val_recall@20=0.0360
+2026-11-06 08:15:20,417 BPR-MF seed=1 epoch=100 rec=0.0368 cl=0.0000 val_recall@20=0.0364
+2026-11-06 08:15:24,315 BPR-MF seed=1 epoch=110 rec=0.0334 cl=0.0000 val_recall@20=0.0350
+2026-11-06 08:15:24,316 BPR-MF seed=1 dừng sớm tại epoch 110 (tốt nhất 10)
+2026-11-06 08:15:24,502 KQ BPR-MF seed=1 epoch*=10 50s 0.45s/epoch VRAM=206MB R@20=0.0531 N@20=0.0284 Cov@20=0.1236
+2026-11-06 08:15:28,160 BPR-MF seed=2 epoch=10 rec=0.4047 cl=0.0000 val_recall@20=0.0523
+2026-11-06 08:15:31,635 BPR-MF seed=2 epoch=20 rec=0.2573 cl=0.0000 val_recall@20=0.0513
+2026-11-06 08:15:35,763 BPR-MF seed=2 epoch=30 rec=0.1685 cl=0.0000 val_recall@20=0.0511
+2026-11-06 08:15:40,069 BPR-MF seed=2 epoch=40 rec=0.1172 cl=0.0000 val_recall@20=0.0489
+2026-11-06 08:15:43,658 BPR-MF seed=2 epoch=50 rec=0.0863 cl=0.0000 val_recall@20=0.0479
+2026-11-06 08:15:47,501 BPR-MF seed=2 epoch=60 rec=0.0674 cl=0.0000 val_recall@20=0.0454
+2026-11-06 08:15:53,136 BPR-MF seed=2 epoch=70 rec=0.0559 cl=0.0000 val_recall@20=0.0424
+2026-11-06 08:15:57,020 BPR-MF seed=2 epoch=80 rec=0.0474 cl=0.0000 val_recall@20=0.0410
+2026-11-06 08:16:01,126 BPR-MF seed=2 epoch=90 rec=0.0409 cl=0.0000 val_recall@20=0.0395
+2026-11-06 08:16:04,504 BPR-MF seed=2 epoch=100 rec=0.0365 cl=0.0000 val_recall@20=0.0382
+2026-11-06 08:16:08,326 BPR-MF seed=2 epoch=110 rec=0.0330 cl=0.0000 val_recall@20=0.0378
+2026-11-06 08:16:08,326 BPR-MF seed=2 dừng sớm tại epoch 110 (tốt nhất 10)
+2026-11-06 08:16:08,498 KQ BPR-MF seed=2 epoch*=10 44s 0.39s/epoch VRAM=206MB R@20=0.0534 N@20=0.0286 Cov@20=0.1348
+2026-11-06 08:16:11,981 BPR-MF seed=3 epoch=10 rec=0.4068 cl=0.0000 val_recall@20=0.0534
+2026-11-06 08:16:15,538 BPR-MF seed=3 epoch=20 rec=0.2637 cl=0.0000 val_recall@20=0.0515
+2026-11-06 08:16:20,112 BPR-MF seed=3 epoch=30 rec=0.1739 cl=0.0000 val_recall@20=0.0504
+2026-11-06 08:16:25,087 BPR-MF seed=3 epoch=40 rec=0.1209 cl=0.0000 val_recall@20=0.0495
+2026-11-06 08:16:31,676 BPR-MF seed=3 epoch=50 rec=0.0888 cl=0.0000 val_recall@20=0.0453
+2026-11-06 08:16:37,770 BPR-MF seed=3 epoch=60 rec=0.0695 cl=0.0000 val_recall@20=0.0450
+2026-11-06 08:16:43,660 BPR-MF seed=3 epoch=70 rec=0.0564 cl=0.0000 val_recall@20=0.0416
+2026-11-06 08:16:49,527 BPR-MF seed=3 epoch=80 rec=0.0478 cl=0.0000 val_recall@20=0.0398
+2026-11-06 08:16:55,629 BPR-MF seed=3 epoch=90 rec=0.0416 cl=0.0000 val_recall@20=0.0380
+2026-11-06 08:17:01,811 BPR-MF seed=3 epoch=100 rec=0.0373 cl=0.0000 val_recall@20=0.0362
+2026-11-06 08:17:07,974 BPR-MF seed=3 epoch=110 rec=0.0337 cl=0.0000 val_recall@20=0.0362
+2026-11-06 08:17:07,974 BPR-MF seed=3 dừng sớm tại epoch 110 (tốt nhất 10)
+2026-11-06 08:17:08,260 KQ BPR-MF seed=3 epoch*=10 59s 0.53s/epoch VRAM=206MB R@20=0.0523 N@20=0.0278 Cov@20=0.1170
+2026-11-06 08:17:14,592 BPR-MF seed=4 epoch=10 rec=0.4102 cl=0.0000 val_recall@20=0.0523
+2026-11-06 08:17:20,859 BPR-MF seed=4 epoch=20 rec=0.2696 cl=0.0000 val_recall@20=0.0504
+2026-11-06 08:17:27,031 BPR-MF seed=4 epoch=30 rec=0.1752 cl=0.0000 val_recall@20=0.0500
+2026-11-06 08:17:33,022 BPR-MF seed=4 epoch=40 rec=0.1216 cl=0.0000 val_recall@20=0.0481
+2026-11-06 08:17:39,719 BPR-MF seed=4 epoch=50 rec=0.0890 cl=0.0000 val_recall@20=0.0459
+2026-11-06 08:17:48,148 BPR-MF seed=4 epoch=60 rec=0.0694 cl=0.0000 val_recall@20=0.0408
+2026-11-06 08:17:54,273 BPR-MF seed=4 epoch=70 rec=0.0562 cl=0.0000 val_recall@20=0.0407
+2026-11-06 08:18:00,388 BPR-MF seed=4 epoch=80 rec=0.0477 cl=0.0000 val_recall@20=0.0388
+2026-11-06 08:18:06,430 BPR-MF seed=4 epoch=90 rec=0.0412 cl=0.0000 val_recall@20=0.0379
+2026-11-06 08:18:12,278 BPR-MF seed=4 epoch=100 rec=0.0373 cl=0.0000 val_recall@20=0.0373
+2026-11-06 08:18:15,588 BPR-MF seed=4 epoch=110 rec=0.0339 cl=0.0000 val_recall@20=0.0366
+2026-11-06 08:18:15,588 BPR-MF seed=4 dừng sớm tại epoch 110 (tốt nhất 10)
+2026-11-06 08:18:15,755 KQ BPR-MF seed=4 epoch*=10 67s 0.60s/epoch VRAM=206MB R@20=0.0533 N@20=0.0290 Cov@20=0.1237
+2026-11-06 08:18:28,308 LightGCN seed=0 epoch=10 rec=0.4798 cl=0.0000 val_recall@20=0.0525
+2026-11-06 08:18:40,557 LightGCN seed=0 epoch=20 rec=0.4621 cl=0.0000 val_recall@20=0.0533
+2026-11-06 08:18:52,848 LightGCN seed=0 epoch=30 rec=0.4451 cl=0.0000 val_recall@20=0.0531
+2026-11-06 08:19:05,165 LightGCN seed=0 epoch=40 rec=0.4173 cl=0.0000 val_recall@20=0.0536
+2026-11-06 08:19:17,278 LightGCN seed=0 epoch=50 rec=0.3832 cl=0.0000 val_recall@20=0.0566
+2026-11-06 08:19:29,466 LightGCN seed=0 epoch=60 rec=0.3458 cl=0.0000 val_recall@20=0.0576
+2026-11-06 08:19:41,529 LightGCN seed=0 epoch=70 rec=0.3131 cl=0.0000 val_recall@20=0.0575
+2026-11-06 08:19:53,470 LightGCN seed=0 epoch=80 rec=0.2830 cl=0.0000 val_recall@20=0.0586
+2026-11-06 08:20:05,528 LightGCN seed=0 epoch=90 rec=0.2540 cl=0.0000 val_recall@20=0.0599
+2026-11-06 08:20:17,624 LightGCN seed=0 epoch=100 rec=0.2280 cl=0.0000 val_recall@20=0.0602
+2026-11-06 08:20:29,879 LightGCN seed=0 epoch=110 rec=0.2013 cl=0.0000 val_recall@20=0.0608
+2026-11-06 08:20:41,953 LightGCN seed=0 epoch=120 rec=0.1798 cl=0.0000 val_recall@20=0.0610
+2026-11-06 08:20:53,857 LightGCN seed=0 epoch=130 rec=0.1607 cl=0.0000 val_recall@20=0.0604
+2026-11-06 08:21:05,888 LightGCN seed=0 epoch=140 rec=0.1437 cl=0.0000 val_recall@20=0.0580
+2026-11-06 08:21:17,847 LightGCN seed=0 epoch=150 rec=0.1295 cl=0.0000 val_recall@20=0.0590
+2026-11-06 08:21:29,785 LightGCN seed=0 epoch=160 rec=0.1177 cl=0.0000 val_recall@20=0.0593
+2026-11-06 08:21:41,687 LightGCN seed=0 epoch=170 rec=0.1073 cl=0.0000 val_recall@20=0.0593
+2026-11-06 08:21:53,596 LightGCN seed=0 epoch=180 rec=0.0976 cl=0.0000 val_recall@20=0.0588
+2026-11-06 08:22:05,656 LightGCN seed=0 epoch=190 rec=0.0908 cl=0.0000 val_recall@20=0.0582
+2026-11-06 08:22:18,073 LightGCN seed=0 epoch=200 rec=0.0848 cl=0.0000 val_recall@20=0.0575
+2026-11-06 08:22:30,465 LightGCN seed=0 epoch=210 rec=0.0794 cl=0.0000 val_recall@20=0.0581
+2026-11-06 08:22:42,874 LightGCN seed=0 epoch=220 rec=0.0759 cl=0.0000 val_recall@20=0.0580
+2026-11-06 08:22:42,874 LightGCN seed=0 dừng sớm tại epoch 220 (tốt nhất 120)
+2026-11-06 08:22:43,060 KQ LightGCN seed=0 epoch*=120 267s 1.21s/epoch VRAM=220MB R@20=0.0604 N@20=0.0340 Cov@20=0.3025
+2026-11-06 08:22:55,468 LightGCN seed=1 epoch=10 rec=0.4803 cl=0.0000 val_recall@20=0.0528
+2026-11-06 08:23:07,921 LightGCN seed=1 epoch=20 rec=0.4609 cl=0.0000 val_recall@20=0.0533
+2026-11-06 08:23:20,293 LightGCN seed=1 epoch=30 rec=0.4427 cl=0.0000 val_recall@20=0.0532
+2026-11-06 08:23:32,646 LightGCN seed=1 epoch=40 rec=0.4131 cl=0.0000 val_recall@20=0.0550
+2026-11-06 08:23:45,547 LightGCN seed=1 epoch=50 rec=0.3769 cl=0.0000 val_recall@20=0.0573
+2026-11-06 08:23:59,237 LightGCN seed=1 epoch=60 rec=0.3441 cl=0.0000 val_recall@20=0.0577
+2026-11-06 08:24:11,496 LightGCN seed=1 epoch=70 rec=0.3142 cl=0.0000 val_recall@20=0.0581
+2026-11-06 08:24:23,527 LightGCN seed=1 epoch=80 rec=0.2843 cl=0.0000 val_recall@20=0.0598
+2026-11-06 08:24:35,967 LightGCN seed=1 epoch=90 rec=0.2550 cl=0.0000 val_recall@20=0.0597
+2026-11-06 08:24:47,562 LightGCN seed=1 epoch=100 rec=0.2289 cl=0.0000 val_recall@20=0.0602
+2026-11-06 08:24:59,171 LightGCN seed=1 epoch=110 rec=0.2041 cl=0.0000 val_recall@20=0.0605
+2026-11-06 08:25:10,878 LightGCN seed=1 epoch=120 rec=0.1819 cl=0.0000 val_recall@20=0.0612
+2026-11-06 08:25:22,507 LightGCN seed=1 epoch=130 rec=0.1621 cl=0.0000 val_recall@20=0.0602
+2026-11-06 08:25:34,168 LightGCN seed=1 epoch=140 rec=0.1462 cl=0.0000 val_recall@20=0.0596
+2026-11-06 08:25:45,844 LightGCN seed=1 epoch=150 rec=0.1305 cl=0.0000 val_recall@20=0.0592
+2026-11-06 08:25:57,707 LightGCN seed=1 epoch=160 rec=0.1174 cl=0.0000 val_recall@20=0.0592
+2026-11-06 08:26:09,553 LightGCN seed=1 epoch=170 rec=0.1070 cl=0.0000 val_recall@20=0.0591
+2026-11-06 08:26:22,114 LightGCN seed=1 epoch=180 rec=0.0984 cl=0.0000 val_recall@20=0.0595
+2026-11-06 08:26:34,328 LightGCN seed=1 epoch=190 rec=0.0902 cl=0.0000 val_recall@20=0.0593
+2026-11-06 08:26:46,444 LightGCN seed=1 epoch=200 rec=0.0844 cl=0.0000 val_recall@20=0.0600
+2026-11-06 08:26:58,433 LightGCN seed=1 epoch=210 rec=0.0789 cl=0.0000 val_recall@20=0.0588
+2026-11-06 08:27:10,549 LightGCN seed=1 epoch=220 rec=0.0754 cl=0.0000 val_recall@20=0.0582
+2026-11-06 08:27:10,549 LightGCN seed=1 dừng sớm tại epoch 220 (tốt nhất 120)
+2026-11-06 08:27:10,731 KQ LightGCN seed=1 epoch*=120 267s 1.21s/epoch VRAM=220MB R@20=0.0597 N@20=0.0340 Cov@20=0.2936
+2026-11-06 08:27:22,688 LightGCN seed=2 epoch=10 rec=0.4806 cl=0.0000 val_recall@20=0.0523
+2026-11-06 08:27:34,511 LightGCN seed=2 epoch=20 rec=0.4618 cl=0.0000 val_recall@20=0.0533
+2026-11-06 08:27:46,253 LightGCN seed=2 epoch=30 rec=0.4454 cl=0.0000 val_recall@20=0.0528
+2026-11-06 08:27:59,418 LightGCN seed=2 epoch=40 rec=0.4160 cl=0.0000 val_recall@20=0.0545
+2026-11-06 08:28:14,117 LightGCN seed=2 epoch=50 rec=0.3830 cl=0.0000 val_recall@20=0.0561
+2026-11-06 08:28:28,529 LightGCN seed=2 epoch=60 rec=0.3479 cl=0.0000 val_recall@20=0.0577
+2026-11-06 08:28:42,986 LightGCN seed=2 epoch=70 rec=0.3167 cl=0.0000 val_recall@20=0.0587
+2026-11-06 08:28:57,174 LightGCN seed=2 epoch=80 rec=0.2869 cl=0.0000 val_recall@20=0.0593
+2026-11-06 08:29:11,410 LightGCN seed=2 epoch=90 rec=0.2564 cl=0.0000 val_recall@20=0.0590
+2026-11-06 08:29:25,626 LightGCN seed=2 epoch=100 rec=0.2279 cl=0.0000 val_recall@20=0.0603
+2026-11-06 08:29:40,006 LightGCN seed=2 epoch=110 rec=0.2040 cl=0.0000 val_recall@20=0.0594
+2026-11-06 08:29:54,133 LightGCN seed=2 epoch=120 rec=0.1808 cl=0.0000 val_recall@20=0.0607
+2026-11-06 08:30:08,482 LightGCN seed=2 epoch=130 rec=0.1621 cl=0.0000 val_recall@20=0.0607
+2026-11-06 08:30:22,765 LightGCN seed=2 epoch=140 rec=0.1444 cl=0.0000 val_recall@20=0.0604
+2026-11-06 08:30:37,172 LightGCN seed=2 epoch=150 rec=0.1309 cl=0.0000 val_recall@20=0.0597
+2026-11-06 08:30:51,636 LightGCN seed=2 epoch=160 rec=0.1171 cl=0.0000 val_recall@20=0.0600
+2026-11-06 08:31:05,943 LightGCN seed=2 epoch=170 rec=0.1065 cl=0.0000 val_recall@20=0.0593
+2026-11-06 08:31:20,469 LightGCN seed=2 epoch=180 rec=0.0984 cl=0.0000 val_recall@20=0.0595
+2026-11-06 08:31:34,659 LightGCN seed=2 epoch=190 rec=0.0905 cl=0.0000 val_recall@20=0.0588
+2026-11-06 08:31:48,900 LightGCN seed=2 epoch=200 rec=0.0850 cl=0.0000 val_recall@20=0.0592
+2026-11-06 08:32:03,389 LightGCN seed=2 epoch=210 rec=0.0793 cl=0.0000 val_recall@20=0.0584
+2026-11-06 08:32:17,688 LightGCN seed=2 epoch=220 rec=0.0747 cl=0.0000 val_recall@20=0.0579
+2026-11-06 08:32:32,043 LightGCN seed=2 epoch=230 rec=0.0707 cl=0.0000 val_recall@20=0.0577
+2026-11-06 08:32:32,043 LightGCN seed=2 dừng sớm tại epoch 230 (tốt nhất 130)
+2026-11-06 08:32:32,321 KQ LightGCN seed=2 epoch*=130 321s 1.39s/epoch VRAM=220MB R@20=0.0598 N@20=0.0340 Cov@20=0.3364
+2026-11-06 08:32:44,493 LightGCN seed=3 epoch=10 rec=0.4799 cl=0.0000 val_recall@20=0.0527
+2026-11-06 08:32:56,093 LightGCN seed=3 epoch=20 rec=0.4604 cl=0.0000 val_recall@20=0.0533
+2026-11-06 08:33:07,741 LightGCN seed=3 epoch=30 rec=0.4452 cl=0.0000 val_recall@20=0.0528
+2026-11-06 08:33:19,431 LightGCN seed=3 epoch=40 rec=0.4201 cl=0.0000 val_recall@20=0.0544
+2026-11-06 08:33:31,087 LightGCN seed=3 epoch=50 rec=0.3855 cl=0.0000 val_recall@20=0.0561
+2026-11-06 08:33:42,655 LightGCN seed=3 epoch=60 rec=0.3482 cl=0.0000 val_recall@20=0.0573
+2026-11-06 08:33:54,237 LightGCN seed=3 epoch=70 rec=0.3120 cl=0.0000 val_recall@20=0.0575
+2026-11-06 08:34:05,867 LightGCN seed=3 epoch=80 rec=0.2800 cl=0.0000 val_recall@20=0.0580
+2026-11-06 08:34:17,991 LightGCN seed=3 epoch=90 rec=0.2510 cl=0.0000 val_recall@20=0.0598
+2026-11-06 08:34:30,055 LightGCN seed=3 epoch=100 rec=0.2252 cl=0.0000 val_recall@20=0.0608
+2026-11-06 08:34:42,159 LightGCN seed=3 epoch=110 rec=0.2011 cl=0.0000 val_recall@20=0.0606
+2026-11-06 08:34:54,240 LightGCN seed=3 epoch=120 rec=0.1787 cl=0.0000 val_recall@20=0.0609
+2026-11-06 08:35:06,312 LightGCN seed=3 epoch=130 rec=0.1608 cl=0.0000 val_recall@20=0.0611
+2026-11-06 08:35:18,301 LightGCN seed=3 epoch=140 rec=0.1424 cl=0.0000 val_recall@20=0.0609
+2026-11-06 08:35:30,218 LightGCN seed=3 epoch=150 rec=0.1294 cl=0.0000 val_recall@20=0.0612
+2026-11-06 08:35:41,977 LightGCN seed=3 epoch=160 rec=0.1176 cl=0.0000 val_recall@20=0.0603
+2026-11-06 08:35:53,646 LightGCN seed=3 epoch=170 rec=0.1069 cl=0.0000 val_recall@20=0.0597
+2026-11-06 08:36:05,342 LightGCN seed=3 epoch=180 rec=0.0985 cl=0.0000 val_recall@20=0.0586
+2026-11-06 08:36:17,097 LightGCN seed=3 epoch=190 rec=0.0909 cl=0.0000 val_recall@20=0.0583
+2026-11-06 08:36:28,956 LightGCN seed=3 epoch=200 rec=0.0846 cl=0.0000 val_recall@20=0.0582
+2026-11-06 08:36:40,745 LightGCN seed=3 epoch=210 rec=0.0791 cl=0.0000 val_recall@20=0.0581
+2026-11-06 08:36:52,315 LightGCN seed=3 epoch=220 rec=0.0755 cl=0.0000 val_recall@20=0.0576
+2026-11-06 08:37:03,930 LightGCN seed=3 epoch=230 rec=0.0713 cl=0.0000 val_recall@20=0.0571
+2026-11-06 08:37:15,595 LightGCN seed=3 epoch=240 rec=0.0684 cl=0.0000 val_recall@20=0.0571
+2026-11-06 08:37:27,259 LightGCN seed=3 epoch=250 rec=0.0662 cl=0.0000 val_recall@20=0.0565
+2026-11-06 08:37:27,259 LightGCN seed=3 dừng sớm tại epoch 250 (tốt nhất 150)
+2026-11-06 08:37:27,428 KQ LightGCN seed=3 epoch*=150 295s 1.17s/epoch VRAM=220MB R@20=0.0599 N@20=0.0340 Cov@20=0.4221
+2026-11-06 08:37:39,204 LightGCN seed=4 epoch=10 rec=0.4816 cl=0.0000 val_recall@20=0.0528
+2026-11-06 08:37:50,835 LightGCN seed=4 epoch=20 rec=0.4644 cl=0.0000 val_recall@20=0.0530
+2026-11-06 08:38:02,464 LightGCN seed=4 epoch=30 rec=0.4440 cl=0.0000 val_recall@20=0.0533
+2026-11-06 08:38:14,449 LightGCN seed=4 epoch=40 rec=0.4157 cl=0.0000 val_recall@20=0.0541
+2026-11-06 08:38:26,604 LightGCN seed=4 epoch=50 rec=0.3808 cl=0.0000 val_recall@20=0.0561
+2026-11-06 08:38:38,717 LightGCN seed=4 epoch=60 rec=0.3442 cl=0.0000 val_recall@20=0.0580
+2026-11-06 08:38:50,727 LightGCN seed=4 epoch=70 rec=0.3124 cl=0.0000 val_recall@20=0.0584
+2026-11-06 08:39:02,789 LightGCN seed=4 epoch=80 rec=0.2818 cl=0.0000 val_recall@20=0.0591
+2026-11-06 08:39:14,845 LightGCN seed=4 epoch=90 rec=0.2550 cl=0.0000 val_recall@20=0.0609
+2026-11-06 08:39:26,991 LightGCN seed=4 epoch=100 rec=0.2303 cl=0.0000 val_recall@20=0.0601
+2026-11-06 08:39:38,983 LightGCN seed=4 epoch=110 rec=0.2060 cl=0.0000 val_recall@20=0.0594
+2026-11-06 08:39:50,540 LightGCN seed=4 epoch=120 rec=0.1837 cl=0.0000 val_recall@20=0.0598
+2026-11-06 08:40:02,174 LightGCN seed=4 epoch=130 rec=0.1635 cl=0.0000 val_recall@20=0.0599
+2026-11-06 08:40:13,903 LightGCN seed=4 epoch=140 rec=0.1470 cl=0.0000 val_recall@20=0.0600
+2026-11-06 08:40:25,714 LightGCN seed=4 epoch=150 rec=0.1310 cl=0.0000 val_recall@20=0.0591
+2026-11-06 08:40:37,642 LightGCN seed=4 epoch=160 rec=0.1187 cl=0.0000 val_recall@20=0.0581
+2026-11-06 08:40:49,195 LightGCN seed=4 epoch=170 rec=0.1078 cl=0.0000 val_recall@20=0.0583
+2026-11-06 08:41:00,790 LightGCN seed=4 epoch=180 rec=0.0988 cl=0.0000 val_recall@20=0.0578
+2026-11-06 08:41:12,387 LightGCN seed=4 epoch=190 rec=0.0916 cl=0.0000 val_recall@20=0.0577
+2026-11-06 08:41:12,387 LightGCN seed=4 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 08:41:12,552 KQ LightGCN seed=4 epoch*=90 225s 1.18s/epoch VRAM=220MB R@20=0.0606 N@20=0.0335 Cov@20=0.1775
+2026-11-06 08:41:44,842 SGL seed=0 epoch=10 rec=0.4478 cl=11.5230 val_recall@20=0.0531
+2026-11-06 08:42:17,286 SGL seed=0 epoch=20 rec=0.3649 cl=10.0120 val_recall@20=0.0582
+2026-11-06 08:42:50,182 SGL seed=0 epoch=30 rec=0.3043 cl=9.1044 val_recall@20=0.0600
+2026-11-06 08:43:23,102 SGL seed=0 epoch=40 rec=0.2590 cl=8.4977 val_recall@20=0.0623
+2026-11-06 08:43:55,976 SGL seed=0 epoch=50 rec=0.2191 cl=8.0315 val_recall@20=0.0629
+2026-11-06 08:44:28,440 SGL seed=0 epoch=60 rec=0.1867 cl=7.6799 val_recall@20=0.0622
+2026-11-06 08:45:00,620 SGL seed=0 epoch=70 rec=0.1592 cl=7.4114 val_recall@20=0.0622
+2026-11-06 08:45:32,730 SGL seed=0 epoch=80 rec=0.1378 cl=7.1870 val_recall@20=0.0609
+2026-11-06 08:46:04,659 SGL seed=0 epoch=90 rec=0.1200 cl=7.0293 val_recall@20=0.0615
+2026-11-06 08:46:37,629 SGL seed=0 epoch=100 rec=0.1061 cl=6.8914 val_recall@20=0.0607
+2026-11-06 08:47:10,291 SGL seed=0 epoch=110 rec=0.0947 cl=6.7830 val_recall@20=0.0589
+2026-11-06 08:47:43,034 SGL seed=0 epoch=120 rec=0.0868 cl=6.7000 val_recall@20=0.0575
+2026-11-06 08:48:15,230 SGL seed=0 epoch=130 rec=0.0793 cl=6.6293 val_recall@20=0.0578
+2026-11-06 08:48:47,578 SGL seed=0 epoch=140 rec=0.0741 cl=6.5710 val_recall@20=0.0574
+2026-11-06 08:49:19,533 SGL seed=0 epoch=150 rec=0.0689 cl=6.5284 val_recall@20=0.0555
+2026-11-06 08:49:19,533 SGL seed=0 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 08:49:19,701 KQ SGL seed=0 epoch*=50 487s 3.24s/epoch VRAM=245MB R@20=0.0601 N@20=0.0338 Cov@20=0.1965
+2026-11-06 08:49:51,759 SGL seed=1 epoch=10 rec=0.4499 cl=11.4699 val_recall@20=0.0530
+2026-11-06 08:50:24,325 SGL seed=1 epoch=20 rec=0.3650 cl=10.0080 val_recall@20=0.0576
+2026-11-06 08:50:57,133 SGL seed=1 epoch=30 rec=0.3052 cl=9.0871 val_recall@20=0.0591
+2026-11-06 08:51:29,895 SGL seed=1 epoch=40 rec=0.2591 cl=8.4867 val_recall@20=0.0617
+2026-11-06 08:52:02,160 SGL seed=1 epoch=50 rec=0.2203 cl=8.0328 val_recall@20=0.0609
+2026-11-06 08:52:34,632 SGL seed=1 epoch=60 rec=0.1874 cl=7.6732 val_recall@20=0.0612
+2026-11-06 08:53:06,684 SGL seed=1 epoch=70 rec=0.1584 cl=7.3977 val_recall@20=0.0616
+2026-11-06 08:53:38,768 SGL seed=1 epoch=80 rec=0.1379 cl=7.1811 val_recall@20=0.0612
+2026-11-06 08:54:11,073 SGL seed=1 epoch=90 rec=0.1198 cl=7.0151 val_recall@20=0.0610
+2026-11-06 12:13:37,964 SGL seed=1 epoch=100 rec=0.1067 cl=6.8838 val_recall@20=0.0604
+2026-11-06 12:14:09,777 SGL seed=1 epoch=110 rec=0.0955 cl=6.7790 val_recall@20=0.0588
+2026-11-06 12:14:42,481 SGL seed=1 epoch=120 rec=0.0863 cl=6.6901 val_recall@20=0.0582
+2026-11-06 12:15:15,095 SGL seed=1 epoch=130 rec=0.0799 cl=6.6248 val_recall@20=0.0569
+2026-11-06 12:15:47,548 SGL seed=1 epoch=140 rec=0.0739 cl=6.5666 val_recall@20=0.0558
+2026-11-06 12:15:47,548 SGL seed=1 dừng sớm tại epoch 140 (tốt nhất 40)
+2026-11-06 12:15:47,709 KQ SGL seed=1 epoch*=40 12388s 88.48s/epoch VRAM=246MB R@20=0.0616 N@20=0.0340 Cov@20=0.1512
+2026-11-06 13:37:02,873 Bỏ qua Popularity seed=0 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua BPR-MF seed=0 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua BPR-MF seed=1 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua BPR-MF seed=2 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua BPR-MF seed=3 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua BPR-MF seed=4 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua LightGCN seed=0 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua LightGCN seed=1 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua LightGCN seed=2 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua LightGCN seed=3 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua LightGCN seed=4 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua SGL seed=0 (đã có kết quả)
+2026-11-06 13:37:02,873 Bỏ qua SGL seed=1 (đã có kết quả)
+2026-11-06 13:37:37,256 SGL seed=2 epoch=10 rec=0.4495 cl=11.4928 val_recall@20=0.0523
+2026-11-06 13:38:09,805 SGL seed=2 epoch=20 rec=0.3666 cl=10.0086 val_recall@20=0.0580
+2026-11-06 13:38:42,685 SGL seed=2 epoch=30 rec=0.3052 cl=9.0917 val_recall@20=0.0595
+2026-11-06 13:39:14,971 SGL seed=2 epoch=40 rec=0.2581 cl=8.4775 val_recall@20=0.0606
+2026-11-06 13:39:47,520 SGL seed=2 epoch=50 rec=0.2190 cl=8.0153 val_recall@20=0.0609
+2026-11-06 13:40:20,229 SGL seed=2 epoch=60 rec=0.1867 cl=7.6557 val_recall@20=0.0610
+2026-11-06 13:40:52,946 SGL seed=2 epoch=70 rec=0.1598 cl=7.3973 val_recall@20=0.0607
+2026-11-06 13:41:25,725 SGL seed=2 epoch=80 rec=0.1382 cl=7.1725 val_recall@20=0.0604
+2026-11-06 13:41:58,838 SGL seed=2 epoch=90 rec=0.1201 cl=7.0079 val_recall@20=0.0601
+2026-11-06 13:42:31,744 SGL seed=2 epoch=100 rec=0.1060 cl=6.8774 val_recall@20=0.0592
+2026-11-06 13:43:04,381 SGL seed=2 epoch=110 rec=0.0947 cl=6.7755 val_recall@20=0.0583
+2026-11-06 13:43:37,346 SGL seed=2 epoch=120 rec=0.0859 cl=6.6927 val_recall@20=0.0576
+2026-11-06 13:44:10,592 SGL seed=2 epoch=130 rec=0.0796 cl=6.6209 val_recall@20=0.0569
+2026-11-06 13:44:43,747 SGL seed=2 epoch=140 rec=0.0733 cl=6.5656 val_recall@20=0.0554
+2026-11-06 13:45:16,502 SGL seed=2 epoch=150 rec=0.0692 cl=6.5186 val_recall@20=0.0550
+2026-11-06 13:45:49,809 SGL seed=2 epoch=160 rec=0.0659 cl=6.4835 val_recall@20=0.0542
+2026-11-06 13:45:49,809 SGL seed=2 dừng sớm tại epoch 160 (tốt nhất 60)
+2026-11-06 13:45:50,016 KQ SGL seed=2 epoch*=60 527s 3.28s/epoch VRAM=245MB R@20=0.0613 N@20=0.0348 Cov@20=0.2492
+2026-11-06 13:46:23,018 SGL seed=3 epoch=10 rec=0.4504 cl=11.5853 val_recall@20=0.0531
+2026-11-06 13:46:55,971 SGL seed=3 epoch=20 rec=0.3670 cl=10.0510 val_recall@20=0.0584
+2026-11-06 13:47:28,859 SGL seed=3 epoch=30 rec=0.3069 cl=9.1173 val_recall@20=0.0595
+2026-11-06 13:48:01,917 SGL seed=3 epoch=40 rec=0.2583 cl=8.4971 val_recall@20=0.0598
+2026-11-06 13:48:35,065 SGL seed=3 epoch=50 rec=0.2200 cl=8.0387 val_recall@20=0.0601
+2026-11-06 13:49:07,860 SGL seed=3 epoch=60 rec=0.1853 cl=7.6782 val_recall@20=0.0601
+2026-11-06 13:49:41,134 SGL seed=3 epoch=70 rec=0.1606 cl=7.4073 val_recall@20=0.0586
+2026-11-06 13:50:14,322 SGL seed=3 epoch=80 rec=0.1379 cl=7.1905 val_recall@20=0.0584
+2026-11-06 13:50:47,290 SGL seed=3 epoch=90 rec=0.1210 cl=7.0251 val_recall@20=0.0579
+2026-11-06 13:51:20,303 SGL seed=3 epoch=100 rec=0.1067 cl=6.8950 val_recall@20=0.0572
+2026-11-06 13:51:53,430 SGL seed=3 epoch=110 rec=0.0953 cl=6.7869 val_recall@20=0.0566
+2026-11-06 13:52:26,613 SGL seed=3 epoch=120 rec=0.0866 cl=6.6998 val_recall@20=0.0557
+2026-11-06 13:52:59,568 SGL seed=3 epoch=130 rec=0.0802 cl=6.6320 val_recall@20=0.0560
+2026-11-06 13:53:32,885 SGL seed=3 epoch=140 rec=0.0747 cl=6.5784 val_recall@20=0.0550
+2026-11-06 13:54:06,058 SGL seed=3 epoch=150 rec=0.0698 cl=6.5297 val_recall@20=0.0545
+2026-11-06 13:54:06,058 SGL seed=3 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 13:54:06,231 KQ SGL seed=3 epoch*=50 496s 3.30s/epoch VRAM=247MB R@20=0.0610 N@20=0.0340 Cov@20=0.1999
+2026-11-06 13:54:39,714 SGL seed=4 epoch=10 rec=0.4507 cl=11.5199 val_recall@20=0.0526
+2026-11-06 13:55:12,606 SGL seed=4 epoch=20 rec=0.3666 cl=10.0435 val_recall@20=0.0585
+2026-11-06 13:55:45,624 SGL seed=4 epoch=30 rec=0.3046 cl=9.1076 val_recall@20=0.0612
+2026-11-06 13:56:18,695 SGL seed=4 epoch=40 rec=0.2583 cl=8.4956 val_recall@20=0.0605
+2026-11-06 13:56:51,782 SGL seed=4 epoch=50 rec=0.2193 cl=8.0432 val_recall@20=0.0614
+2026-11-06 13:57:24,819 SGL seed=4 epoch=60 rec=0.1866 cl=7.6823 val_recall@20=0.0613
+2026-11-06 13:57:58,108 SGL seed=4 epoch=70 rec=0.1601 cl=7.4111 val_recall@20=0.0614
+2026-11-06 13:58:31,234 SGL seed=4 epoch=80 rec=0.1382 cl=7.1906 val_recall@20=0.0612
+2026-11-06 13:59:04,102 SGL seed=4 epoch=90 rec=0.1211 cl=7.0203 val_recall@20=0.0598
+2026-11-06 13:59:37,148 SGL seed=4 epoch=100 rec=0.1065 cl=6.8886 val_recall@20=0.0598
+2026-11-06 14:00:10,115 SGL seed=4 epoch=110 rec=0.0952 cl=6.7839 val_recall@20=0.0588
+2026-11-06 14:00:43,369 SGL seed=4 epoch=120 rec=0.0868 cl=6.6992 val_recall@20=0.0574
+2026-11-06 14:01:16,204 SGL seed=4 epoch=130 rec=0.0800 cl=6.6261 val_recall@20=0.0566
+2026-11-06 14:01:49,583 SGL seed=4 epoch=140 rec=0.0739 cl=6.5768 val_recall@20=0.0556
+2026-11-06 14:02:22,742 SGL seed=4 epoch=150 rec=0.0696 cl=6.5190 val_recall@20=0.0547
+2026-11-06 14:02:55,696 SGL seed=4 epoch=160 rec=0.0657 cl=6.4800 val_recall@20=0.0545
+2026-11-06 14:03:28,645 SGL seed=4 epoch=170 rec=0.0630 cl=6.4471 val_recall@20=0.0541
+2026-11-06 14:03:28,645 SGL seed=4 dừng sớm tại epoch 170 (tốt nhất 70)
+2026-11-06 14:03:28,816 KQ SGL seed=4 epoch*=70 562s 3.30s/epoch VRAM=247MB R@20=0.0608 N@20=0.0343 Cov@20=0.3008
+2026-11-06 14:04:06,308 SimGCL seed=0 epoch=10 rec=0.6823 cl=5.4489 val_recall@20=0.0187
+2026-11-06 14:04:43,912 SimGCL seed=0 epoch=20 rec=0.4575 cl=8.6038 val_recall@20=0.0578
+2026-11-06 14:05:21,246 SimGCL seed=0 epoch=30 rec=0.3477 cl=7.6302 val_recall@20=0.0621
+2026-11-06 14:05:59,008 SimGCL seed=0 epoch=40 rec=0.3014 cl=7.1290 val_recall@20=0.0636
+2026-11-06 14:06:36,486 SimGCL seed=0 epoch=50 rec=0.2706 cl=6.8486 val_recall@20=0.0626
+2026-11-06 14:07:13,783 SimGCL seed=0 epoch=60 rec=0.2469 cl=6.6425 val_recall@20=0.0624
+2026-11-06 14:07:51,271 SimGCL seed=0 epoch=70 rec=0.2301 cl=6.5106 val_recall@20=0.0618
+2026-11-06 14:08:28,870 SimGCL seed=0 epoch=80 rec=0.2174 cl=6.4018 val_recall@20=0.0608
+2026-11-06 14:09:06,169 SimGCL seed=0 epoch=90 rec=0.2065 cl=6.3222 val_recall@20=0.0611
+2026-11-06 14:09:43,867 SimGCL seed=0 epoch=100 rec=0.1978 cl=6.2558 val_recall@20=0.0603
+2026-11-06 14:10:21,465 SimGCL seed=0 epoch=110 rec=0.1915 cl=6.2002 val_recall@20=0.0599
+2026-11-06 14:10:58,741 SimGCL seed=0 epoch=120 rec=0.1855 cl=6.1590 val_recall@20=0.0594
+2026-11-06 14:11:36,172 SimGCL seed=0 epoch=130 rec=0.1812 cl=6.1183 val_recall@20=0.0596
+2026-11-06 14:12:13,628 SimGCL seed=0 epoch=140 rec=0.1759 cl=6.0951 val_recall@20=0.0584
+2026-11-06 14:12:13,628 SimGCL seed=0 dừng sớm tại epoch 140 (tốt nhất 40)
+2026-11-06 14:12:13,785 KQ SimGCL seed=0 epoch*=40 525s 3.74s/epoch VRAM=229MB R@20=0.0627 N@20=0.0357 Cov@20=0.1584
+2026-11-06 14:12:51,344 SimGCL seed=1 epoch=10 rec=0.6809 cl=5.4658 val_recall@20=0.0169
+2026-11-06 14:13:28,814 SimGCL seed=1 epoch=20 rec=0.4550 cl=8.5554 val_recall@20=0.0590
+2026-11-06 14:14:06,532 SimGCL seed=1 epoch=30 rec=0.3483 cl=7.5838 val_recall@20=0.0626
+2026-11-06 14:14:43,944 SimGCL seed=1 epoch=40 rec=0.3006 cl=7.1250 val_recall@20=0.0627
+2026-11-06 14:15:21,208 SimGCL seed=1 epoch=50 rec=0.2701 cl=6.8462 val_recall@20=0.0621
+2026-11-06 14:15:58,645 SimGCL seed=1 epoch=60 rec=0.2482 cl=6.6486 val_recall@20=0.0629
+2026-11-06 14:16:36,235 SimGCL seed=1 epoch=70 rec=0.2307 cl=6.5076 val_recall@20=0.0623
+2026-11-06 14:17:13,953 SimGCL seed=1 epoch=80 rec=0.2162 cl=6.4048 val_recall@20=0.0616
+2026-11-06 14:17:51,973 SimGCL seed=1 epoch=90 rec=0.2066 cl=6.3089 val_recall@20=0.0609
+2026-11-06 14:18:29,606 SimGCL seed=1 epoch=100 rec=0.1984 cl=6.2526 val_recall@20=0.0610
+2026-11-06 14:19:07,216 SimGCL seed=1 epoch=110 rec=0.1915 cl=6.1999 val_recall@20=0.0599
+2026-11-06 14:19:45,178 SimGCL seed=1 epoch=120 rec=0.1857 cl=6.1579 val_recall@20=0.0595
+2026-11-06 14:20:22,938 SimGCL seed=1 epoch=130 rec=0.1816 cl=6.1283 val_recall@20=0.0595
+2026-11-06 14:21:00,344 SimGCL seed=1 epoch=140 rec=0.1777 cl=6.0838 val_recall@20=0.0594
+2026-11-06 14:21:38,343 SimGCL seed=1 epoch=150 rec=0.1724 cl=6.0678 val_recall@20=0.0594
+2026-11-06 14:22:15,908 SimGCL seed=1 epoch=160 rec=0.1704 cl=6.0512 val_recall@20=0.0586
+2026-11-06 14:22:15,908 SimGCL seed=1 dừng sớm tại epoch 160 (tốt nhất 60)
+2026-11-06 14:22:16,078 KQ SimGCL seed=1 epoch*=60 602s 3.76s/epoch VRAM=229MB R@20=0.0636 N@20=0.0363 Cov@20=0.2156
+2026-11-06 14:22:53,862 SimGCL seed=2 epoch=10 rec=0.6808 cl=5.4630 val_recall@20=0.0178
+2026-11-06 14:23:31,659 SimGCL seed=2 epoch=20 rec=0.4498 cl=8.6147 val_recall@20=0.0584
+2026-11-06 14:24:09,596 SimGCL seed=2 epoch=30 rec=0.3484 cl=7.5999 val_recall@20=0.0609
+2026-11-06 14:24:47,006 SimGCL seed=2 epoch=40 rec=0.3010 cl=7.1162 val_recall@20=0.0608
+2026-11-06 14:25:24,729 SimGCL seed=2 epoch=50 rec=0.2698 cl=6.8328 val_recall@20=0.0601
+2026-11-06 14:26:02,493 SimGCL seed=2 epoch=60 rec=0.2475 cl=6.6404 val_recall@20=0.0608
+2026-11-06 14:26:40,193 SimGCL seed=2 epoch=70 rec=0.2299 cl=6.4990 val_recall@20=0.0605
+2026-11-06 14:27:17,804 SimGCL seed=2 epoch=80 rec=0.2170 cl=6.3906 val_recall@20=0.0602
+2026-11-06 14:27:55,773 SimGCL seed=2 epoch=90 rec=0.2077 cl=6.3106 val_recall@20=0.0591
+2026-11-06 14:28:33,386 SimGCL seed=2 epoch=100 rec=0.1982 cl=6.2472 val_recall@20=0.0592
+2026-11-06 14:29:10,804 SimGCL seed=2 epoch=110 rec=0.1911 cl=6.2004 val_recall@20=0.0583
+2026-11-06 14:29:49,004 SimGCL seed=2 epoch=120 rec=0.1848 cl=6.1618 val_recall@20=0.0583
+2026-11-06 14:30:26,584 SimGCL seed=2 epoch=130 rec=0.1800 cl=6.1238 val_recall@20=0.0584
+2026-11-06 14:30:26,584 SimGCL seed=2 dừng sớm tại epoch 130 (tốt nhất 30)
+2026-11-06 14:30:26,758 KQ SimGCL seed=2 epoch*=30 490s 3.77s/epoch VRAM=229MB R@20=0.0632 N@20=0.0355 Cov@20=0.1255
+2026-11-06 14:31:04,551 SimGCL seed=3 epoch=10 rec=0.6821 cl=5.4501 val_recall@20=0.0189
+2026-11-06 14:31:42,445 SimGCL seed=3 epoch=20 rec=0.4587 cl=8.6016 val_recall@20=0.0584
+2026-11-06 14:32:20,302 SimGCL seed=3 epoch=30 rec=0.3496 cl=7.6120 val_recall@20=0.0618
+2026-11-06 14:32:57,805 SimGCL seed=3 epoch=40 rec=0.2995 cl=7.1481 val_recall@20=0.0618
+2026-11-06 14:33:35,762 SimGCL seed=3 epoch=50 rec=0.2711 cl=6.8497 val_recall@20=0.0623
+2026-11-06 14:34:13,345 SimGCL seed=3 epoch=60 rec=0.2480 cl=6.6532 val_recall@20=0.0625
+2026-11-06 14:34:51,148 SimGCL seed=3 epoch=70 rec=0.2301 cl=6.5099 val_recall@20=0.0621
+2026-11-06 14:35:28,811 SimGCL seed=3 epoch=80 rec=0.2175 cl=6.4006 val_recall@20=0.0616
+2026-11-06 14:36:06,731 SimGCL seed=3 epoch=90 rec=0.2066 cl=6.3183 val_recall@20=0.0604
+2026-11-06 14:36:44,199 SimGCL seed=3 epoch=100 rec=0.1973 cl=6.2593 val_recall@20=0.0604
+2026-11-06 14:37:21,855 SimGCL seed=3 epoch=110 rec=0.1915 cl=6.2050 val_recall@20=0.0604
+2026-11-06 14:37:59,660 SimGCL seed=3 epoch=120 rec=0.1857 cl=6.1695 val_recall@20=0.0597
+2026-11-06 14:38:37,416 SimGCL seed=3 epoch=130 rec=0.1808 cl=6.1279 val_recall@20=0.0590
+2026-11-06 14:39:15,046 SimGCL seed=3 epoch=140 rec=0.1766 cl=6.0966 val_recall@20=0.0584
+2026-11-06 14:39:52,951 SimGCL seed=3 epoch=150 rec=0.1729 cl=6.0758 val_recall@20=0.0576
+2026-11-06 14:40:30,614 SimGCL seed=3 epoch=160 rec=0.1700 cl=6.0538 val_recall@20=0.0580
+2026-11-06 14:40:30,614 SimGCL seed=3 dừng sớm tại epoch 160 (tốt nhất 60)
+2026-11-06 14:40:30,783 KQ SimGCL seed=3 epoch*=60 604s 3.77s/epoch VRAM=230MB R@20=0.0643 N@20=0.0367 Cov@20=0.2174
+2026-11-06 14:41:08,274 SimGCL seed=4 epoch=10 rec=0.6801 cl=5.4776 val_recall@20=0.0186
+2026-11-06 14:41:46,370 SimGCL seed=4 epoch=20 rec=0.4528 cl=8.4938 val_recall@20=0.0583
+2026-11-06 14:42:23,945 SimGCL seed=4 epoch=30 rec=0.3465 cl=7.5663 val_recall@20=0.0610
+2026-11-06 14:43:01,677 SimGCL seed=4 epoch=40 rec=0.2981 cl=7.0994 val_recall@20=0.0613
+2026-11-06 14:43:39,549 SimGCL seed=4 epoch=50 rec=0.2667 cl=6.8135 val_recall@20=0.0614
+2026-11-06 14:44:17,356 SimGCL seed=4 epoch=60 rec=0.2448 cl=6.6261 val_recall@20=0.0604
+2026-11-06 14:44:54,748 SimGCL seed=4 epoch=70 rec=0.2277 cl=6.4890 val_recall@20=0.0600
+2026-11-06 14:45:32,624 SimGCL seed=4 epoch=80 rec=0.2141 cl=6.3915 val_recall@20=0.0593
+2026-11-06 14:46:10,218 SimGCL seed=4 epoch=90 rec=0.2041 cl=6.3126 val_recall@20=0.0585
+2026-11-06 14:46:47,988 SimGCL seed=4 epoch=100 rec=0.1962 cl=6.2483 val_recall@20=0.0584
+2026-11-06 14:47:25,762 SimGCL seed=4 epoch=110 rec=0.1896 cl=6.2004 val_recall@20=0.0575
+2026-11-06 14:48:03,736 SimGCL seed=4 epoch=120 rec=0.1853 cl=6.1493 val_recall@20=0.0575
+2026-11-06 14:48:41,271 SimGCL seed=4 epoch=130 rec=0.1794 cl=6.1354 val_recall@20=0.0564
+2026-11-06 14:49:18,886 SimGCL seed=4 epoch=140 rec=0.1760 cl=6.0941 val_recall@20=0.0560
+2026-11-06 14:49:56,796 SimGCL seed=4 epoch=150 rec=0.1725 cl=6.0703 val_recall@20=0.0564
+2026-11-06 14:49:56,796 SimGCL seed=4 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 14:49:56,969 KQ SimGCL seed=4 epoch*=50 566s 3.77s/epoch VRAM=230MB R@20=0.0630 N@20=0.0364 Cov@20=0.1936
+2026-11-06 14:50:35,924 GNN+GCL (CE) seed=0 epoch=10 rec=1.8637 cl=11.9446 val_recall@20=0.0577
+2026-11-06 14:51:14,849 GNN+GCL (CE) seed=0 epoch=20 rec=1.6606 cl=10.5046 val_recall@20=0.0623
+2026-11-06 14:51:54,192 GNN+GCL (CE) seed=0 epoch=30 rec=1.5384 cl=9.6921 val_recall@20=0.0628
+2026-11-06 14:52:33,180 GNN+GCL (CE) seed=0 epoch=40 rec=1.4210 cl=9.0811 val_recall@20=0.0630
+2026-11-06 14:53:11,959 GNN+GCL (CE) seed=0 epoch=50 rec=1.3071 cl=8.5723 val_recall@20=0.0643
+2026-11-06 14:53:51,309 GNN+GCL (CE) seed=0 epoch=60 rec=1.1884 cl=8.1279 val_recall@20=0.0631
+2026-11-06 14:54:30,123 GNN+GCL (CE) seed=0 epoch=70 rec=1.0749 cl=7.7591 val_recall@20=0.0624
+2026-11-06 14:55:09,165 GNN+GCL (CE) seed=0 epoch=80 rec=0.9650 cl=7.4428 val_recall@20=0.0616
+2026-11-06 14:55:48,443 GNN+GCL (CE) seed=0 epoch=90 rec=0.8652 cl=7.1937 val_recall@20=0.0609
+2026-11-06 14:56:27,526 GNN+GCL (CE) seed=0 epoch=100 rec=0.7778 cl=6.9904 val_recall@20=0.0606
+2026-11-06 14:57:06,263 GNN+GCL (CE) seed=0 epoch=110 rec=0.7000 cl=6.8362 val_recall@20=0.0582
+2026-11-06 14:57:45,693 GNN+GCL (CE) seed=0 epoch=120 rec=0.6352 cl=6.7116 val_recall@20=0.0572
+2026-11-06 14:58:24,462 GNN+GCL (CE) seed=0 epoch=130 rec=0.5810 cl=6.6074 val_recall@20=0.0563
+2026-11-06 14:59:03,474 GNN+GCL (CE) seed=0 epoch=140 rec=0.5338 cl=6.5233 val_recall@20=0.0548
+2026-11-06 14:59:42,745 GNN+GCL (CE) seed=0 epoch=150 rec=0.4937 cl=6.4607 val_recall@20=0.0535
+2026-11-06 14:59:42,745 GNN+GCL (CE) seed=0 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 14:59:42,903 KQ GNN+GCL (CE) seed=0 epoch*=50 586s 3.90s/epoch VRAM=230MB R@20=0.0618 N@20=0.0353 Cov@20=0.1720
+2026-11-06 15:00:22,172 GNN+GCL (CE) seed=1 epoch=10 rec=1.8663 cl=11.9418 val_recall@20=0.0569
+2026-11-06 15:01:00,997 GNN+GCL (CE) seed=1 epoch=20 rec=1.6547 cl=10.4402 val_recall@20=0.0621
+2026-11-06 15:01:40,562 GNN+GCL (CE) seed=1 epoch=30 rec=1.5342 cl=9.6758 val_recall@20=0.0614
+2026-11-06 15:02:19,415 GNN+GCL (CE) seed=1 epoch=40 rec=1.4261 cl=9.0916 val_recall@20=0.0632
+2026-11-06 15:02:58,460 GNN+GCL (CE) seed=1 epoch=50 rec=1.3127 cl=8.5921 val_recall@20=0.0634
+2026-11-06 15:03:37,619 GNN+GCL (CE) seed=1 epoch=60 rec=1.1992 cl=8.1511 val_recall@20=0.0629
+2026-11-06 15:04:16,828 GNN+GCL (CE) seed=1 epoch=70 rec=1.0794 cl=7.7733 val_recall@20=0.0624
+2026-11-06 15:04:55,582 GNN+GCL (CE) seed=1 epoch=80 rec=0.9722 cl=7.4597 val_recall@20=0.0611
+2026-11-06 15:05:34,867 GNN+GCL (CE) seed=1 epoch=90 rec=0.8695 cl=7.2001 val_recall@20=0.0615
+2026-11-06 15:06:13,623 GNN+GCL (CE) seed=1 epoch=100 rec=0.7777 cl=7.0000 val_recall@20=0.0616
+2026-11-06 15:06:52,780 GNN+GCL (CE) seed=1 epoch=110 rec=0.7022 cl=6.8404 val_recall@20=0.0607
+2026-11-06 15:07:31,911 GNN+GCL (CE) seed=1 epoch=120 rec=0.6374 cl=6.7127 val_recall@20=0.0590
+2026-11-06 15:08:11,198 GNN+GCL (CE) seed=1 epoch=130 rec=0.5803 cl=6.6096 val_recall@20=0.0580
+2026-11-06 15:08:49,957 GNN+GCL (CE) seed=1 epoch=140 rec=0.5332 cl=6.5333 val_recall@20=0.0568
+2026-11-06 15:09:29,090 GNN+GCL (CE) seed=1 epoch=150 rec=0.4956 cl=6.4637 val_recall@20=0.0556
+2026-11-06 15:09:29,090 GNN+GCL (CE) seed=1 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 15:09:29,281 KQ GNN+GCL (CE) seed=1 epoch*=50 586s 3.90s/epoch VRAM=230MB R@20=0.0623 N@20=0.0358 Cov@20=0.1709
+2026-11-06 15:10:08,261 GNN+GCL (CE) seed=2 epoch=10 rec=1.8699 cl=11.9830 val_recall@20=0.0572
+2026-11-06 15:10:47,395 GNN+GCL (CE) seed=2 epoch=20 rec=1.6628 cl=10.4833 val_recall@20=0.0621
+2026-11-06 15:11:26,531 GNN+GCL (CE) seed=2 epoch=30 rec=1.5345 cl=9.6905 val_recall@20=0.0623
+2026-11-06 15:12:05,859 GNN+GCL (CE) seed=2 epoch=40 rec=1.4220 cl=9.0887 val_recall@20=0.0617
+2026-11-06 15:12:44,730 GNN+GCL (CE) seed=2 epoch=50 rec=1.3100 cl=8.5770 val_recall@20=0.0630
+2026-11-06 15:13:23,842 GNN+GCL (CE) seed=2 epoch=60 rec=1.1957 cl=8.1408 val_recall@20=0.0630
+2026-11-06 15:14:03,017 GNN+GCL (CE) seed=2 epoch=70 rec=1.0790 cl=7.7688 val_recall@20=0.0624
+2026-11-06 15:14:42,181 GNN+GCL (CE) seed=2 epoch=80 rec=0.9698 cl=7.4567 val_recall@20=0.0617
+2026-11-06 15:15:21,259 GNN+GCL (CE) seed=2 epoch=90 rec=0.8708 cl=7.2038 val_recall@20=0.0602
+2026-11-06 15:16:00,619 GNN+GCL (CE) seed=2 epoch=100 rec=0.7797 cl=6.9963 val_recall@20=0.0603
+2026-11-06 15:16:39,690 GNN+GCL (CE) seed=2 epoch=110 rec=0.7028 cl=6.8359 val_recall@20=0.0593
+2026-11-06 15:17:18,699 GNN+GCL (CE) seed=2 epoch=120 rec=0.6360 cl=6.7118 val_recall@20=0.0574
+2026-11-06 15:17:58,046 GNN+GCL (CE) seed=2 epoch=130 rec=0.5805 cl=6.6068 val_recall@20=0.0558
+2026-11-06 15:18:37,137 GNN+GCL (CE) seed=2 epoch=140 rec=0.5344 cl=6.5242 val_recall@20=0.0548
+2026-11-06 15:19:16,095 GNN+GCL (CE) seed=2 epoch=150 rec=0.4963 cl=6.4588 val_recall@20=0.0536
+2026-11-06 15:19:55,426 GNN+GCL (CE) seed=2 epoch=160 rec=0.4612 cl=6.4052 val_recall@20=0.0520
+2026-11-06 15:19:55,426 GNN+GCL (CE) seed=2 dừng sớm tại epoch 160 (tốt nhất 60)
+2026-11-06 15:19:55,599 KQ GNN+GCL (CE) seed=2 epoch*=60 626s 3.91s/epoch VRAM=230MB R@20=0.0612 N@20=0.0356 Cov@20=0.2038
+2026-11-06 15:20:34,601 GNN+GCL (CE) seed=3 epoch=10 rec=1.8654 cl=11.9590 val_recall@20=0.0572
+2026-11-06 15:21:13,369 GNN+GCL (CE) seed=3 epoch=20 rec=1.6644 cl=10.4972 val_recall@20=0.0620
+2026-11-06 15:21:52,852 GNN+GCL (CE) seed=3 epoch=30 rec=1.5350 cl=9.7031 val_recall@20=0.0613
+2026-11-06 15:22:31,944 GNN+GCL (CE) seed=3 epoch=40 rec=1.4228 cl=9.0953 val_recall@20=0.0613
+2026-11-06 15:23:11,050 GNN+GCL (CE) seed=3 epoch=50 rec=1.3041 cl=8.5873 val_recall@20=0.0627
+2026-11-06 15:23:50,409 GNN+GCL (CE) seed=3 epoch=60 rec=1.1913 cl=8.1449 val_recall@20=0.0616
+2026-11-06 15:24:29,461 GNN+GCL (CE) seed=3 epoch=70 rec=1.0759 cl=7.7787 val_recall@20=0.0616
+2026-11-06 15:25:08,199 GNN+GCL (CE) seed=3 epoch=80 rec=0.9703 cl=7.4674 val_recall@20=0.0609
+2026-11-06 15:25:47,725 GNN+GCL (CE) seed=3 epoch=90 rec=0.8724 cl=7.2168 val_recall@20=0.0607
+2026-11-06 15:26:26,691 GNN+GCL (CE) seed=3 epoch=100 rec=0.7808 cl=7.0150 val_recall@20=0.0592
+2026-11-06 15:27:05,714 GNN+GCL (CE) seed=3 epoch=110 rec=0.7062 cl=6.8570 val_recall@20=0.0587
+2026-11-06 15:27:44,907 GNN+GCL (CE) seed=3 epoch=120 rec=0.6385 cl=6.7284 val_recall@20=0.0573
+2026-11-06 15:28:24,078 GNN+GCL (CE) seed=3 epoch=130 rec=0.5838 cl=6.6223 val_recall@20=0.0551
+2026-11-06 15:29:02,828 GNN+GCL (CE) seed=3 epoch=140 rec=0.5374 cl=6.5434 val_recall@20=0.0536
+2026-11-06 15:29:42,301 GNN+GCL (CE) seed=3 epoch=150 rec=0.4980 cl=6.4767 val_recall@20=0.0527
+2026-11-06 15:29:42,301 GNN+GCL (CE) seed=3 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 15:29:42,470 KQ GNN+GCL (CE) seed=3 epoch*=50 587s 3.91s/epoch VRAM=230MB R@20=0.0640 N@20=0.0359 Cov@20=0.1745
+2026-11-06 15:30:21,248 GNN+GCL (CE) seed=4 epoch=10 rec=1.8718 cl=12.0415 val_recall@20=0.0565
+2026-11-06 15:31:00,312 GNN+GCL (CE) seed=4 epoch=20 rec=1.6657 cl=10.5062 val_recall@20=0.0618
+2026-11-06 15:31:39,550 GNN+GCL (CE) seed=4 epoch=30 rec=1.5375 cl=9.7059 val_recall@20=0.0626
+2026-11-06 15:32:18,710 GNN+GCL (CE) seed=4 epoch=40 rec=1.4223 cl=9.0894 val_recall@20=0.0628
+2026-11-06 15:32:57,488 GNN+GCL (CE) seed=4 epoch=50 rec=1.3078 cl=8.5866 val_recall@20=0.0635
+2026-11-06 15:33:36,907 GNN+GCL (CE) seed=4 epoch=60 rec=1.1933 cl=8.1428 val_recall@20=0.0634
+2026-11-06 15:34:15,723 GNN+GCL (CE) seed=4 epoch=70 rec=1.0813 cl=7.7766 val_recall@20=0.0623
+2026-11-06 15:34:54,775 GNN+GCL (CE) seed=4 epoch=80 rec=0.9725 cl=7.4663 val_recall@20=0.0615
+2026-11-06 15:35:34,048 GNN+GCL (CE) seed=4 epoch=90 rec=0.8720 cl=7.2161 val_recall@20=0.0609
+2026-11-06 15:36:13,339 GNN+GCL (CE) seed=4 epoch=100 rec=0.7815 cl=7.0129 val_recall@20=0.0596
+2026-11-06 15:36:52,061 GNN+GCL (CE) seed=4 epoch=110 rec=0.7068 cl=6.8503 val_recall@20=0.0587
+2026-11-06 15:37:31,295 GNN+GCL (CE) seed=4 epoch=120 rec=0.6363 cl=6.7219 val_recall@20=0.0574
+2026-11-06 15:38:10,137 GNN+GCL (CE) seed=4 epoch=130 rec=0.5833 cl=6.6207 val_recall@20=0.0563
+2026-11-06 15:38:49,208 GNN+GCL (CE) seed=4 epoch=140 rec=0.5359 cl=6.5375 val_recall@20=0.0544
+2026-11-06 15:39:28,223 GNN+GCL (CE) seed=4 epoch=150 rec=0.4974 cl=6.4687 val_recall@20=0.0525
+2026-11-06 15:39:28,223 GNN+GCL (CE) seed=4 dừng sớm tại epoch 150 (tốt nhất 50)
+2026-11-06 15:39:28,397 KQ GNN+GCL (CE) seed=4 epoch*=50 586s 3.90s/epoch VRAM=230MB R@20=0.0621 N@20=0.0356 Cov@20=0.1695
+2026-11-06 15:40:33,299 GNN+GCL+Graph seed=0 epoch=10 rec=1.9556 cl=12.0978 val_recall@20=0.0544
+2026-11-06 15:41:38,086 GNN+GCL+Graph seed=0 epoch=20 rec=1.7806 cl=10.6700 val_recall@20=0.0597
+2026-11-06 15:42:42,727 GNN+GCL+Graph seed=0 epoch=30 rec=1.6960 cl=10.0379 val_recall@20=0.0600
+2026-11-06 15:43:47,526 GNN+GCL+Graph seed=0 epoch=40 rec=1.6257 cl=9.5544 val_recall@20=0.0612
+2026-11-06 15:44:52,123 GNN+GCL+Graph seed=0 epoch=50 rec=1.5681 cl=9.1681 val_recall@20=0.0618
+2026-11-06 15:45:56,926 GNN+GCL+Graph seed=0 epoch=60 rec=1.5132 cl=8.8363 val_recall@20=0.0632
+2026-11-06 15:47:01,666 GNN+GCL+Graph seed=0 epoch=70 rec=1.4676 cl=8.5513 val_recall@20=0.0631
+2026-11-06 15:48:06,644 GNN+GCL+Graph seed=0 epoch=80 rec=1.4187 cl=8.3132 val_recall@20=0.0637
+2026-11-06 15:49:10,991 GNN+GCL+Graph seed=0 epoch=90 rec=1.3772 cl=8.0891 val_recall@20=0.0632
+2026-11-06 15:50:15,837 GNN+GCL+Graph seed=0 epoch=100 rec=1.3354 cl=7.8921 val_recall@20=0.0626
+2026-11-06 15:51:20,577 GNN+GCL+Graph seed=0 epoch=110 rec=1.2917 cl=7.7131 val_recall@20=0.0634
+2026-11-06 15:52:25,474 GNN+GCL+Graph seed=0 epoch=120 rec=1.2525 cl=7.5482 val_recall@20=0.0632
+2026-11-06 15:53:30,163 GNN+GCL+Graph seed=0 epoch=130 rec=1.2114 cl=7.3951 val_recall@20=0.0633
+2026-11-06 15:54:34,880 GNN+GCL+Graph seed=0 epoch=140 rec=1.1705 cl=7.2523 val_recall@20=0.0629
+2026-11-06 15:55:39,723 GNN+GCL+Graph seed=0 epoch=150 rec=1.1296 cl=7.1346 val_recall@20=0.0622
+2026-11-06 15:56:44,376 GNN+GCL+Graph seed=0 epoch=160 rec=1.0936 cl=7.0113 val_recall@20=0.0611
+2026-11-06 15:57:49,257 GNN+GCL+Graph seed=0 epoch=170 rec=1.0562 cl=6.9047 val_recall@20=0.0602
+2026-11-06 15:58:53,914 GNN+GCL+Graph seed=0 epoch=180 rec=1.0166 cl=6.8060 val_recall@20=0.0599
+2026-11-06 15:58:53,914 GNN+GCL+Graph seed=0 dừng sớm tại epoch 180 (tốt nhất 80)
+2026-11-06 15:58:54,087 KQ GNN+GCL+Graph seed=0 epoch*=80 1165s 6.47s/epoch VRAM=241MB R@20=0.0633 N@20=0.0363 Cov@20=0.1712
+2026-11-06 15:59:58,955 GNN+GCL+Graph seed=1 epoch=10 rec=1.9534 cl=12.0749 val_recall@20=0.0541
+2026-11-06 16:01:03,384 GNN+GCL+Graph seed=1 epoch=20 rec=1.7786 cl=10.6414 val_recall@20=0.0589
+2026-11-06 16:02:08,111 GNN+GCL+Graph seed=1 epoch=30 rec=1.6851 cl=9.9692 val_recall@20=0.0603
+2026-11-06 16:03:12,720 GNN+GCL+Graph seed=1 epoch=40 rec=1.6193 cl=9.5000 val_recall@20=0.0609
+2026-11-06 16:04:17,452 GNN+GCL+Graph seed=1 epoch=50 rec=1.5640 cl=9.1251 val_recall@20=0.0623
+2026-11-06 16:05:21,935 GNN+GCL+Graph seed=1 epoch=60 rec=1.5135 cl=8.8096 val_recall@20=0.0624
+2026-11-06 16:06:26,697 GNN+GCL+Graph seed=1 epoch=70 rec=1.4695 cl=8.5434 val_recall@20=0.0625
+2026-11-06 16:07:31,577 GNN+GCL+Graph seed=1 epoch=80 rec=1.4245 cl=8.3074 val_recall@20=0.0627
+2026-11-06 16:08:36,347 GNN+GCL+Graph seed=1 epoch=90 rec=1.3792 cl=8.0999 val_recall@20=0.0638
+2026-11-06 16:09:41,136 GNN+GCL+Graph seed=1 epoch=100 rec=1.3391 cl=7.9023 val_recall@20=0.0641
+2026-11-06 16:10:45,752 GNN+GCL+Graph seed=1 epoch=110 rec=1.2985 cl=7.7286 val_recall@20=0.0640
+2026-11-06 16:11:50,575 GNN+GCL+Graph seed=1 epoch=120 rec=1.2582 cl=7.5647 val_recall@20=0.0640
+2026-11-06 16:12:55,204 GNN+GCL+Graph seed=1 epoch=130 rec=1.2195 cl=7.4098 val_recall@20=0.0632
+2026-11-06 16:13:59,984 GNN+GCL+Graph seed=1 epoch=140 rec=1.1793 cl=7.2805 val_recall@20=0.0628
+2026-11-06 16:15:04,713 GNN+GCL+Graph seed=1 epoch=150 rec=1.1365 cl=7.1508 val_recall@20=0.0624
+2026-11-06 16:16:09,636 GNN+GCL+Graph seed=1 epoch=160 rec=1.0967 cl=7.0270 val_recall@20=0.0625
+2026-11-06 16:17:14,116 GNN+GCL+Graph seed=1 epoch=170 rec=1.0612 cl=6.9154 val_recall@20=0.0622
+2026-11-06 16:18:18,821 GNN+GCL+Graph seed=1 epoch=180 rec=1.0227 cl=6.8194 val_recall@20=0.0607
+2026-11-06 16:19:23,496 GNN+GCL+Graph seed=1 epoch=190 rec=0.9867 cl=6.7205 val_recall@20=0.0604
+2026-11-06 16:20:28,267 GNN+GCL+Graph seed=1 epoch=200 rec=0.9507 cl=6.6350 val_recall@20=0.0590
+2026-11-06 16:20:28,267 GNN+GCL+Graph seed=1 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-06 16:20:28,435 KQ GNN+GCL+Graph seed=1 epoch*=100 1294s 6.47s/epoch VRAM=241MB R@20=0.0626 N@20=0.0361 Cov@20=0.1986
+2026-11-06 16:21:33,405 GNN+GCL+Graph seed=2 epoch=10 rec=1.9528 cl=12.0391 val_recall@20=0.0545
+2026-11-06 16:22:37,995 GNN+GCL+Graph seed=2 epoch=20 rec=1.7805 cl=10.6153 val_recall@20=0.0590
+2026-11-06 16:23:42,854 GNN+GCL+Graph seed=2 epoch=30 rec=1.6912 cl=9.9866 val_recall@20=0.0618
+2026-11-06 16:24:47,477 GNN+GCL+Graph seed=2 epoch=40 rec=1.6234 cl=9.5107 val_recall@20=0.0611
+2026-11-06 16:25:52,364 GNN+GCL+Graph seed=2 epoch=50 rec=1.5650 cl=9.1214 val_recall@20=0.0626
+2026-11-06 16:26:57,046 GNN+GCL+Graph seed=2 epoch=60 rec=1.5132 cl=8.8131 val_recall@20=0.0623
+2026-11-06 16:28:02,053 GNN+GCL+Graph seed=2 epoch=70 rec=1.4648 cl=8.5348 val_recall@20=0.0622
+2026-11-06 16:29:06,463 GNN+GCL+Graph seed=2 epoch=80 rec=1.4200 cl=8.2931 val_recall@20=0.0626
+2026-11-06 16:30:11,252 GNN+GCL+Graph seed=2 epoch=90 rec=1.3791 cl=8.0725 val_recall@20=0.0631
+2026-11-06 16:31:15,949 GNN+GCL+Graph seed=2 epoch=100 rec=1.3382 cl=7.8870 val_recall@20=0.0628
+2026-11-06 16:32:20,910 GNN+GCL+Graph seed=2 epoch=110 rec=1.2973 cl=7.7135 val_recall@20=0.0626
+2026-11-06 16:33:25,488 GNN+GCL+Graph seed=2 epoch=120 rec=1.2559 cl=7.5505 val_recall@20=0.0629
+2026-11-06 16:34:30,227 GNN+GCL+Graph seed=2 epoch=130 rec=1.2167 cl=7.4049 val_recall@20=0.0627
+2026-11-06 16:35:35,002 GNN+GCL+Graph seed=2 epoch=140 rec=1.1757 cl=7.2627 val_recall@20=0.0621
+2026-11-06 16:36:39,744 GNN+GCL+Graph seed=2 epoch=150 rec=1.1398 cl=7.1326 val_recall@20=0.0615
+2026-11-06 16:37:44,524 GNN+GCL+Graph seed=2 epoch=160 rec=1.0977 cl=7.0201 val_recall@20=0.0607
+2026-11-06 16:38:49,073 GNN+GCL+Graph seed=2 epoch=170 rec=1.0603 cl=6.9078 val_recall@20=0.0599
+2026-11-06 16:39:54,003 GNN+GCL+Graph seed=2 epoch=180 rec=1.0234 cl=6.8096 val_recall@20=0.0590
+2026-11-06 16:40:58,460 GNN+GCL+Graph seed=2 epoch=190 rec=0.9875 cl=6.7232 val_recall@20=0.0590
+2026-11-06 16:40:58,460 GNN+GCL+Graph seed=2 dừng sớm tại epoch 190 (tốt nhất 90)
+2026-11-06 16:40:58,628 KQ GNN+GCL+Graph seed=2 epoch*=90 1230s 6.47s/epoch VRAM=241MB R@20=0.0639 N@20=0.0364 Cov@20=0.1892
+2026-11-06 16:42:03,556 GNN+GCL+Graph seed=3 epoch=10 rec=1.9512 cl=12.0281 val_recall@20=0.0543
+2026-11-06 16:43:08,206 GNN+GCL+Graph seed=3 epoch=20 rec=1.7788 cl=10.6672 val_recall@20=0.0586
+2026-11-06 16:44:13,249 GNN+GCL+Graph seed=3 epoch=30 rec=1.6945 cl=10.0424 val_recall@20=0.0608
+2026-11-06 16:45:17,618 GNN+GCL+Graph seed=3 epoch=40 rec=1.6274 cl=9.5594 val_recall@20=0.0612
+2026-11-06 16:46:22,391 GNN+GCL+Graph seed=3 epoch=50 rec=1.5693 cl=9.1727 val_recall@20=0.0620
+2026-11-06 16:47:27,129 GNN+GCL+Graph seed=3 epoch=60 rec=1.5176 cl=8.8525 val_recall@20=0.0618
+2026-11-06 16:48:32,030 GNN+GCL+Graph seed=3 epoch=70 rec=1.4695 cl=8.5697 val_recall@20=0.0628
+2026-11-06 16:49:36,770 GNN+GCL+Graph seed=3 epoch=80 rec=1.4236 cl=8.3208 val_recall@20=0.0634
+2026-11-06 16:50:41,385 GNN+GCL+Graph seed=3 epoch=90 rec=1.3798 cl=8.1041 val_recall@20=0.0633
+2026-11-06 16:51:46,153 GNN+GCL+Graph seed=3 epoch=100 rec=1.3362 cl=7.9066 val_recall@20=0.0633
+2026-11-06 16:52:50,703 GNN+GCL+Graph seed=3 epoch=110 rec=1.2982 cl=7.7285 val_recall@20=0.0619
+2026-11-06 16:53:55,513 GNN+GCL+Graph seed=3 epoch=120 rec=1.2559 cl=7.5684 val_recall@20=0.0620
+2026-11-06 16:55:00,060 GNN+GCL+Graph seed=3 epoch=130 rec=1.2185 cl=7.4157 val_recall@20=0.0621
+2026-11-06 16:56:04,840 GNN+GCL+Graph seed=3 epoch=140 rec=1.1776 cl=7.2734 val_recall@20=0.0621
+2026-11-06 16:57:09,172 GNN+GCL+Graph seed=3 epoch=150 rec=1.1377 cl=7.1483 val_recall@20=0.0613
+2026-11-06 16:58:13,972 GNN+GCL+Graph seed=3 epoch=160 rec=1.0993 cl=7.0271 val_recall@20=0.0607
+2026-11-06 16:59:18,627 GNN+GCL+Graph seed=3 epoch=170 rec=1.0610 cl=6.9165 val_recall@20=0.0597
+2026-11-06 17:00:23,432 GNN+GCL+Graph seed=3 epoch=180 rec=1.0249 cl=6.8197 val_recall@20=0.0598
+2026-11-06 17:00:23,432 GNN+GCL+Graph seed=3 dừng sớm tại epoch 180 (tốt nhất 80)
+2026-11-06 17:00:23,598 KQ GNN+GCL+Graph seed=3 epoch*=80 1165s 6.47s/epoch VRAM=242MB R@20=0.0628 N@20=0.0362 Cov@20=0.1748
+2026-11-06 17:01:29,067 GNN+GCL+Graph seed=4 epoch=10 rec=1.9517 cl=12.0303 val_recall@20=0.0549
+2026-11-06 17:02:34,012 GNN+GCL+Graph seed=4 epoch=20 rec=1.7798 cl=10.5921 val_recall@20=0.0600
+2026-11-06 17:03:38,690 GNN+GCL+Graph seed=4 epoch=30 rec=1.6875 cl=9.9681 val_recall@20=0.0623
+2026-11-06 17:04:43,571 GNN+GCL+Graph seed=4 epoch=40 rec=1.6225 cl=9.4958 val_recall@20=0.0615
+2026-11-06 17:05:48,386 GNN+GCL+Graph seed=4 epoch=50 rec=1.5662 cl=9.1326 val_recall@20=0.0610
+2026-11-06 17:06:53,324 GNN+GCL+Graph seed=4 epoch=60 rec=1.5140 cl=8.8273 val_recall@20=0.0617
+2026-11-06 17:08:00,622 GNN+GCL+Graph seed=4 epoch=70 rec=1.4698 cl=8.5538 val_recall@20=0.0620
+2026-11-06 17:09:10,980 GNN+GCL+Graph seed=4 epoch=80 rec=1.4275 cl=8.3139 val_recall@20=0.0621
+2026-11-06 17:10:19,450 GNN+GCL+Graph seed=4 epoch=90 rec=1.3799 cl=8.1016 val_recall@20=0.0634
+2026-11-06 17:11:27,657 GNN+GCL+Graph seed=4 epoch=100 rec=1.3400 cl=7.9095 val_recall@20=0.0646
+2026-11-06 17:12:35,908 GNN+GCL+Graph seed=4 epoch=110 rec=1.3001 cl=7.7344 val_recall@20=0.0637
+2026-11-06 17:13:43,681 GNN+GCL+Graph seed=4 epoch=120 rec=1.2562 cl=7.5695 val_recall@20=0.0633
+2026-11-06 17:14:51,248 GNN+GCL+Graph seed=4 epoch=130 rec=1.2180 cl=7.4139 val_recall@20=0.0625
+2026-11-06 17:15:58,689 GNN+GCL+Graph seed=4 epoch=140 rec=1.1780 cl=7.2796 val_recall@20=0.0615
+2026-11-06 17:17:06,135 GNN+GCL+Graph seed=4 epoch=150 rec=1.1368 cl=7.1417 val_recall@20=0.0615
+2026-11-06 17:18:14,064 GNN+GCL+Graph seed=4 epoch=160 rec=1.1013 cl=7.0254 val_recall@20=0.0613
+2026-11-06 17:19:21,468 GNN+GCL+Graph seed=4 epoch=170 rec=1.0608 cl=6.9190 val_recall@20=0.0603
+2026-11-06 17:20:29,019 GNN+GCL+Graph seed=4 epoch=180 rec=1.0256 cl=6.8178 val_recall@20=0.0603
+2026-11-06 17:21:36,544 GNN+GCL+Graph seed=4 epoch=190 rec=0.9858 cl=6.7234 val_recall@20=0.0592
+2026-11-06 17:22:44,159 GNN+GCL+Graph seed=4 epoch=200 rec=0.9526 cl=6.6335 val_recall@20=0.0587
+2026-11-06 17:22:44,159 GNN+GCL+Graph seed=4 dừng sớm tại epoch 200 (tốt nhất 100)
+2026-11-06 17:22:44,332 KQ GNN+GCL+Graph seed=4 epoch*=100 1341s 6.70s/epoch VRAM=242MB R@20=0.0624 N@20=0.0358 Cov@20=0.1986
