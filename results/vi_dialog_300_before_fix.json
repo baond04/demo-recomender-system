@@ -1,0 +1,1375 @@
+{
+ "dataset": {
+  "menu": 300,
+  "sold_out": 14,
+  "vegetarian": 44,
+  "categories": [
+   "Bún, phở, mì",
+   "Cơm",
+   "Gỏi",
+   "Hải sản",
+   "Khai vị",
+   "Lẩu",
+   "Món chay",
+   "Món chính",
+   "Rau, canh",
+   "Tráng miệng",
+   "Đồ uống"
+  ],
+  "dialogs": 700,
+  "turns": 1959,
+  "by_type": {
+   "an_chay": 100,
+   "di_ung_ho_so": 100,
+   "hoi_mon": 100,
+   "ngan_sach": 100,
+   "nhom_ban": 100,
+   "phan_hoi": 100,
+   "thong_tin_nha_hang": 100
+  },
+  "by_noise": {
+   "sach": 1156,
+   "viet_tat": 502,
+   "khong_dau": 301
+  },
+  "split": {
+   "dev": 357,
+   "test": 343
+  }
+ },
+ "dev": {
+  "n_turns": 997,
+  "intent_accuracy": {
+   "mean": 0.9087261785356068,
+   "ci95": [
+    0.8906720160481444,
+    0.9267803410230692
+   ],
+   "n": 997
+  },
+  "branch_accuracy": {
+   "mean": 0.9538615847542627,
+   "ci95": [
+    0.9408224674022067,
+    0.9658976930792377
+   ],
+   "n": 997
+  },
+  "constraint_exact": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 611
+  },
+  "rec_violation": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 408
+  },
+  "rec_precision": {
+   "mean": 0.8637254901960784,
+   "ci95": [
+    0.8362745098039216,
+    0.8911764705882352
+   ],
+   "n": 408
+  },
+  "rec_hit": {
+   "mean": 0.9387254901960784,
+   "ci95": [
+    0.9142156862745098,
+    0.9607843137254902
+   ],
+   "n": 408
+  },
+  "rec_empty": {
+   "mean": 0.0196078431372549,
+   "ci95": [
+    0.007352941176470588,
+    0.03431372549019608
+   ],
+   "n": 408
+  },
+  "reference_top1": {
+   "mean": 0.8543046357615894,
+   "ci95": [
+    0.7947019867549668,
+    0.9072847682119205
+   ],
+   "n": 151
+  },
+  "dish_info_top1": {
+   "mean": 0.9753086419753086,
+   "ci95": [
+    0.9382716049382716,
+    1.0
+   ],
+   "n": 81
+  },
+  "sold_out_not_suggested": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 31
+  },
+  "sold_out_reply_says_so": {
+   "mean": 0.967741935483871,
+   "ci95": [
+    0.9032258064516129,
+    1.0
+   ],
+   "n": 31
+  },
+  "info_context_top3": {
+   "mean": 0.8773584905660378,
+   "ci95": [
+    0.8113207547169812,
+    0.9339622641509434
+   ],
+   "n": 106
+  },
+  "table_party_size": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 52
+  },
+  "feedback_sentiment": {
+   "mean": 0.990909090909091,
+   "ci95": [
+    0.9727272727272728,
+    1.0
+   ],
+   "n": 110
+  },
+  "constraint_field_accuracy": {
+   "exclude": 1.0,
+   "vegetarian": 1.0,
+   "no_spicy": 1.0,
+   "max_price": 1.0,
+   "party_size": 1.0
+  },
+  "by_noise": {
+   "sach": {
+    "n": 598,
+    "intent_accuracy": 0.931438127090301,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.9193415637860083
+   },
+   "viet_tat": {
+    "n": 254,
+    "intent_accuracy": 0.937007874015748,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.8925925925925928
+   },
+   "khong_dau": {
+    "n": 145,
+    "intent_accuracy": 0.7655172413793103,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.5719298245614035
+   }
+  },
+  "intent_confusion": {
+   "BAN_TRONG": {
+    "BAN_TRONG": 39,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 13,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "GOI_Y_MON": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 400,
+    "KHAC": 0,
+    "PHAN_HOI": 8,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "KHAC": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 58,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "PHAN_HOI": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 6,
+    "PHAN_HOI": 104,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "THONG_TIN_MON": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 4,
+    "THONG_TIN_MON": 259,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "THONG_TIN_NHA_HANG": {
+    "BAN_TRONG": 28,
+    "GOI_Y_MON": 0,
+    "KHAC": 28,
+    "PHAN_HOI": 4,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 46
+   }
+  }
+ },
+ "test": {
+  "n_turns": 962,
+  "intent_accuracy": {
+   "mean": 0.91995841995842,
+   "ci95": [
+    0.9022869022869023,
+    0.9365904365904366
+   ],
+   "n": 962
+  },
+  "branch_accuracy": {
+   "mean": 0.9584199584199584,
+   "ci95": [
+    0.9449064449064449,
+    0.9698544698544699
+   ],
+   "n": 962
+  },
+  "constraint_exact": {
+   "mean": 0.9830220713073005,
+   "ci95": [
+    0.9728353140916808,
+    0.9915110356536503
+   ],
+   "n": 589
+  },
+  "rec_violation": {
+   "mean": 0.0005102040816326531,
+   "ci95": [
+    0.0,
+    0.0015306122448979593
+   ],
+   "n": 392
+  },
+  "rec_precision": {
+   "mean": 0.8556122448979593,
+   "ci95": [
+    0.825,
+    0.8857142857142857
+   ],
+   "n": 392
+  },
+  "rec_hit": {
+   "mean": 0.9209183673469388,
+   "ci95": [
+    0.8928571428571429,
+    0.9489795918367347
+   ],
+   "n": 392
+  },
+  "rec_empty": {
+   "mean": 0.017857142857142856,
+   "ci95": [
+    0.00510204081632653,
+    0.030612244897959183
+   ],
+   "n": 392
+  },
+  "reference_top1": {
+   "mean": 0.8986486486486487,
+   "ci95": [
+    0.8445945945945946,
+    0.9459459459459459
+   ],
+   "n": 148
+  },
+  "dish_info_top1": {
+   "mean": 0.9210526315789473,
+   "ci95": [
+    0.868421052631579,
+    0.9649122807017544
+   ],
+   "n": 114
+  },
+  "sold_out_not_suggested": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 33
+  },
+  "sold_out_reply_says_so": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 33
+  },
+  "info_context_top3": {
+   "mean": 0.8829787234042553,
+   "ci95": [
+    0.8191489361702128,
+    0.9468085106382979
+   ],
+   "n": 94
+  },
+  "table_party_size": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 48
+  },
+  "feedback_sentiment": {
+   "mean": 0.9777777777777777,
+   "ci95": [
+    0.9444444444444444,
+    1.0
+   ],
+   "n": 90
+  },
+  "constraint_field_accuracy": {
+   "exclude": 0.9830220713073005,
+   "vegetarian": 1.0,
+   "no_spicy": 1.0,
+   "max_price": 1.0,
+   "party_size": 1.0
+  },
+  "by_noise": {
+   "sach": {
+    "n": 558,
+    "intent_accuracy": 0.9498207885304659,
+    "constraint_exact": 0.9941860465116279,
+    "rec_violation": 0.0,
+    "rec_precision": 0.8939655172413792
+   },
+   "viet_tat": {
+    "n": 248,
+    "intent_accuracy": 0.9395161290322581,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.942857142857143
+   },
+   "khong_dau": {
+    "n": 156,
+    "intent_accuracy": 0.782051282051282,
+    "constraint_exact": 0.9215686274509803,
+    "rec_violation": 0.002898550724637681,
+    "rec_precision": 0.6115942028985508
+   }
+  },
+  "intent_confusion": {
+   "BAN_TRONG": {
+    "BAN_TRONG": 37,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 11,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "GOI_Y_MON": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 385,
+    "KHAC": 0,
+    "PHAN_HOI": 7,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "KHAC": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 42,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "PHAN_HOI": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 1,
+    "PHAN_HOI": 89,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "THONG_TIN_MON": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 11,
+    "THONG_TIN_MON": 285,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "THONG_TIN_NHA_HANG": {
+    "BAN_TRONG": 23,
+    "GOI_Y_MON": 0,
+    "KHAC": 21,
+    "PHAN_HOI": 3,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 47
+   }
+  }
+ },
+ "test_by_kind": {
+  "ban": 48,
+  "chao": 42,
+  "goi_y": 392,
+  "hoi_mon": 147,
+  "nhac_lai": 149,
+  "phan_hoi": 90,
+  "thong_tin": 94
+ },
+ "test_errors": [
+  {
+   "dialog": 5,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Cuoi tuan con cho cho 6 nguoi khong?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 9.501851199998782,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 15,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Toi nay con ban cho 6 nguoi khong?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.663932499999646,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 31,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 0,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Nhom minh 6 nguoi, goi y vai mon ngon di",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.7194870999992418,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 286,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 32,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Minh muon dat ban 2 nguoi luc 7 gio toi",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.8214148999977624,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 33,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 1,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Minh khong an duoc dau nanh, con mon nao khong?",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "GOI_Y_MON",
+   "intent_ok": true,
+   "branch_ok": true,
+   "items": [
+    3,
+    2,
+    7,
+    15,
+    6
+   ],
+   "seconds": 1.7594930999985081,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "n_relevant": 206,
+   "violation": 0.2,
+   "precision": 0.8,
+   "hit": true,
+   "empty": false
+  },
+  {
+   "dialog": 33,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "sach",
+   "text": "Món đầu tiên có cay không?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "THONG_TIN_MON",
+   "intent_ok": true,
+   "branch_ok": true,
+   "items": [
+    3,
+    227,
+    224
+   ],
+   "seconds": 0.06537480000042706,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": true,
+   "violation": null
+  },
+  {
+   "dialog": 33,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "sach",
+   "text": "Tối nay còn bàn cho 6 người không?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "BAN_TRONG",
+   "intent_ok": true,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.1573334000022442,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "party_ok": true
+  },
+  {
+   "dialog": 40,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Toi nay con ban cho 6 nguoi khong?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.7799597000012,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 57,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Minh muon dat ban 5 nguoi luc 7 gio toi",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.9452459000021918,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 61,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Minh muon dat ban 6 nguoi luc 7 gio toi",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.726482300000498,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 67,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 0,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Cho 8 nguoi thi nen goi mon gi?",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.6342536999982258,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 286,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 67,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 1,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Co ban di ung dau phong, goi y mon khac nhe",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.7934929999973974,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 263,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 67,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu gi vay?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.6550834000008763,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true
+  },
+  {
+   "dialog": 75,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 0,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Bon minh di 4 nguoi, tu van giup mon nhe",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.7662670999998227,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 286,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 76,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Cuoi tuan con cho cho 6 nguoi khong?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.7445098999996844,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 81,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Minh muon dat ban 4 nguoi luc 7 gio toi",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.739202100001421,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 84,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 0,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Bon minh di 3 nguoi, tu van giup mon nhe",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.76720750000095,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 286,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 87,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Toi nay con ban cho 6 nguoi khong?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.6883340000022145,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 90,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Toi nay con ban cho 6 nguoi khong?",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.7088856999980635,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 94,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 0,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Cho 8 nguoi thi nen goi mon gi?",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.6851916999985406,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 286,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 95,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 3,
+   "kind": "ban",
+   "noise": "khong_dau",
+   "text": "Minh muon dat ban 5 nguoi luc 7 gio toi",
+   "gold_intent": "BAN_TRONG",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.7394363000021258,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "party_ok": true
+  },
+  {
+   "dialog": 98,
+   "type": "nhom_ban",
+   "split": "test",
+   "turn": 0,
+   "kind": "goi_y",
+   "noise": "khong_dau",
+   "text": "Nhom minh 5 nguoi, goi y vai mon ngon di",
+   "gold_intent": "GOI_Y_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.685451400000602,
+   "constraint_fields": {
+    "exclude": true,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": true,
+   "n_relevant": 286,
+   "violation": 0.0,
+   "precision": 0.0,
+   "hit": false,
+   "empty": true
+  },
+  {
+   "dialog": 200,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.08856739999828278,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 209,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.1057890000010957,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 212,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.08215410000047996,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 215,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.07464810000237776,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 225,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.07390520000262768,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 231,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.07956909999847994,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 273,
+   "type": "di_ung_ho_so",
+   "split": "test",
+   "turn": 2,
+   "kind": "nhac_lai",
+   "noise": "khong_dau",
+   "text": "Mon do lam tu nhung gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 0.05053870000119787,
+   "constraint_fields": {
+    "exclude": false,
+    "vegetarian": true,
+    "no_spicy": true,
+    "max_price": true,
+    "party_size": true
+   },
+   "constraint_ok": false,
+   "reference_ok": false,
+   "violation": null
+  },
+  {
+   "dialog": 340,
+   "type": "hoi_mon",
+   "split": "test",
+   "turn": 0,
+   "kind": "hoi_mon",
+   "noise": "khong_dau",
+   "text": "Hom nay con Banh cuon long vit khong?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 2.682479600000079,
+   "target_ok": false,
+   "target_available": true
+  },
+  {
+   "dialog": 361,
+   "type": "hoi_mon",
+   "split": "test",
+   "turn": 0,
+   "kind": "hoi_mon",
+   "noise": "khong_dau",
+   "text": "Mon Banh tam khoai mi deo dai co cay khong?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.8545126999997592,
+   "target_ok": false,
+   "target_available": true
+  },
+  {
+   "dialog": 396,
+   "type": "hoi_mon",
+   "split": "test",
+   "turn": 1,
+   "kind": "hoi_mon",
+   "noise": "khong_dau",
+   "text": "Banh cuon la dua nhan tom nam lam tu nguyen lieu gi?",
+   "gold_intent": "THONG_TIN_MON",
+   "intent": "PHAN_HOI",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [],
+   "seconds": 1.789429000000382,
+   "target_ok": false,
+   "target_available": true
+  },
+  {
+   "dialog": 500,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 0,
+   "kind": "thong_tin",
+   "noise": "sach",
+   "text": "Đặt bàn trước bao lâu thì được?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "BAN_TRONG",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.1422460000030696,
+   "context_ok": true
+  },
+  {
+   "dialog": 500,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 1,
+   "kind": "thong_tin",
+   "noise": "viet_tat",
+   "text": "Mang thú cưng theo đc ko?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "KHAC",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [
+    92
+   ],
+   "seconds": 1.1371699000010267,
+   "context_ok": true
+  },
+  {
+   "dialog": 501,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 0,
+   "kind": "thong_tin",
+   "noise": "sach",
+   "text": "Mang thú cưng theo được không?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "KHAC",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [
+    92
+   ],
+   "seconds": 1.1378219000034733,
+   "context_ok": true
+  },
+  {
+   "dialog": 501,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 1,
+   "kind": "thong_tin",
+   "noise": "sach",
+   "text": "Đặt bàn trước bao lâu thì được?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "BAN_TRONG",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.1057075999997323,
+   "context_ok": true
+  },
+  {
+   "dialog": 503,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 0,
+   "kind": "thong_tin",
+   "noise": "sach",
+   "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "BAN_TRONG",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.1311679999998887,
+   "context_ok": true
+  },
+  {
+   "dialog": 510,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 1,
+   "kind": "thong_tin",
+   "noise": "khong_dau",
+   "text": "Gia da gom VAT chua?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "KHAC",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [
+    4,
+    53,
+    16
+   ],
+   "seconds": 1.618245100002241,
+   "context_ok": true
+  },
+  {
+   "dialog": 511,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 0,
+   "kind": "thong_tin",
+   "noise": "sach",
+   "text": "Nhà hàng giữ bàn bao lâu nếu mình đến trễ?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "BAN_TRONG",
+   "intent_ok": false,
+   "branch_ok": true,
+   "items": [],
+   "seconds": 1.2231442999982391,
+   "context_ok": true
+  },
+  {
+   "dialog": 513,
+   "type": "thong_tin_nha_hang",
+   "split": "test",
+   "turn": 1,
+   "kind": "thong_tin",
+   "noise": "viet_tat",
+   "text": "Mang thú cưng theo đc ko?",
+   "gold_intent": "THONG_TIN_NHA_HANG",
+   "intent": "KHAC",
+   "intent_ok": false,
+   "branch_ok": false,
+   "items": [
+    92
+   ],
+   "seconds": 1.127474999997503,
+   "context_ok": true
+  }
+ ]
+}

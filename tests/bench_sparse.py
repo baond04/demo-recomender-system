@@ -1,8 +1,8 @@
 import sys, time
 sys.path.insert(0, ".")
 import torch
-from pcrs.data import load_dataset
-from pcrs.models import normalized_adjacency
+from crs.data import load_dataset
+from crs.models import normalized_adjacency
 
 ds = load_dataset(10)
 A = normalized_adjacency(ds.train_u, ds.train_i, ds.n_users, ds.n_items)

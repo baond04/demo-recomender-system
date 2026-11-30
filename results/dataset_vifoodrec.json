@@ -1,0 +1,76 @@
+{
+  "source": "Tran et al., PACLIC 2024; github.com/QuocAn55/DS300, Data/Clean Dataset (tải 13/11/2026)",
+  "foods": {
+    "n_dishes": 4000,
+    "n_unique_names": 3897,
+    "vegetarian": 195,
+    "ingredients_per_dish_mean": 10.2445,
+    "n_unique_ingredients": 4692,
+    "calories_range": [
+      180,
+      600
+    ],
+    "cooking_time_range": [
+      15,
+      50
+    ],
+    "calories_hist_10bins": [
+      402,
+      379,
+      381,
+      419,
+      450,
+      372,
+      398,
+      388,
+      398,
+      413
+    ],
+    "cooking_time_hist_8bins": [
+      472,
+      508,
+      483,
+      492,
+      497,
+      515,
+      534,
+      499
+    ],
+    "calories_max_over_min_10bins": 1.2096774193548387,
+    "cooking_time_max_over_min_8bins": 1.13135593220339
+  },
+  "ratings": {
+    "n_rows": 182678,
+    "n_users": 101,
+    "n_items": 4001,
+    "per_user_min_max": [
+      1641,
+      1989
+    ],
+    "rating_levels": {
+      "levels": 11,
+      "max_over_min_count": 1.0267356881851402
+    },
+    "rating_counts": {
+      "0.0": 16509,
+      "0.5": 16702,
+      "1.0": 16420,
+      "1.5": 16859,
+      "2.0": 16601,
+      "2.5": 16660,
+      "3.0": 16569,
+      "3.5": 16620,
+      "4.0": 16618,
+      "4.5": 16518,
+      "5.0": 16602
+    },
+    "item_mean_std_observed": 0.23131113347141868,
+    "item_mean_std_if_noise": 0.2348626256652418,
+    "user_mean_std_observed": 0.03671674934204454,
+    "user_mean_std_if_noise": 0.03718226039198835,
+    "split_half_item_mean_corr": -0.03148749928440131,
+    "mean_abs_user_user_corr": 0.0285394128765137
+  },
+  "foods_note": "calories và cooking_time phân bố gần đều trên toàn khoảng (histogram phẳng), khác phân bố thật của món ăn; chỉ dùng như thuộc tính danh mục để kiểm tra truy xuất, không như thông tin dinh dưỡng",
+  "verdict": "ratings không mang tín hiệu sở thích: độ lệch trung bình theo món bằng mức nhiễu và tương quan nửa–nửa ≈ 0; không dùng để huấn luyện hay đánh giá mô hình gợi ý"
+}

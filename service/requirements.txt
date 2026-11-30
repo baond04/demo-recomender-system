@@ -1,0 +1,14 @@
+# Thư viện AI service (bản nhẹ, chạy CPU trong Docker). Thực nghiệm Chương 2 dùng requirements.txt ở gốc repo (GPU).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.0
+transformers==4.57.6
+sentence-transformers==5.1.2
+google-genai==2.34.0
+python-dotenv==1.2.4
+pydantic==2.14.2
+fastapi==0.115.12
+uvicorn==0.34.2

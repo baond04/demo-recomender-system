@@ -1,0 +1,12 @@
+.venv
+**/__pycache__
+data_raw
+data_processed
+Food_Com_Dataset
+ReDial_Dataset
+ViFoodRec_Dataset
+results
+docs
+archive
+.env
+.git

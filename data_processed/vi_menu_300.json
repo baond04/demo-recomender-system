@@ -1,0 +1,8702 @@
+[
+ {
+  "name": "Gỏi cuốn tôm thịt",
+  "category": "Khai vị",
+  "price": 55000,
+  "description": "Bánh tráng cuốn tôm, thịt ba chỉ luộc, bún, rau thơm, chấm tương đậu phộng",
+  "ingredients": [
+   "tôm",
+   "thịt heo",
+   "bún",
+   "rau thơm",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 cuốn",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 1,
+  "words": [
+   "bánh tráng",
+   "bún",
+   "hải sản",
+   "rau thơm",
+   "thịt heo",
+   "tôm",
+   "đậu nành",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Chả giò hải sản",
+  "category": "Khai vị",
+  "price": 75000,
+  "description": "Chả giò nhân tôm, mực, khoai môn chiên giòn, chấm nước mắm chua ngọt",
+  "ingredients": [
+   "tôm",
+   "mực",
+   "khoai môn",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "tôm",
+   "mực",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "6 cuốn",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 2,
+  "words": [
+   "bánh tráng",
+   "hải sản",
+   "khoai môn",
+   "mực",
+   "trứng",
+   "tôm"
+  ]
+ },
+ {
+  "name": "Chả giò thịt",
+  "category": "Khai vị",
+  "price": 65000,
+  "description": "Nhân thịt heo, mộc nhĩ, miến, chiên giòn",
+  "ingredients": [
+   "thịt heo",
+   "mộc nhĩ",
+   "miến",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "6 cuốn",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 3,
+  "words": [
+   "bánh tráng",
+   "heo",
+   "miến",
+   "mộc nhĩ",
+   "thịt heo",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Nem chua rán",
+  "category": "Khai vị",
+  "price": 69000,
+  "description": "Nem chua lăn bột chiên xù, chấm tương ớt",
+  "ingredients": [
+   "nem chua",
+   "thịt heo",
+   "bột chiên xù"
+  ],
+  "allergens": [
+   "trứng",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 4,
+  "words": [
+   "bột chiên xù",
+   "gluten",
+   "heo",
+   "nem chua",
+   "thịt heo",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Đậu hũ chiên sả ớt",
+  "category": "Khai vị",
+  "price": 59000,
+  "description": "Đậu hũ chiên vàng, đảo sả ớt thơm",
+  "ingredients": [
+   "đậu hũ",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 5,
+  "words": [
+   "sả",
+   "đậu hũ",
+   "đậu nành",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Khoai tây chiên",
+  "category": "Khai vị",
+  "price": 45000,
+  "description": "Khoai tây cắt thanh chiên giòn, muối",
+  "ingredients": [
+   "khoai tây"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 6,
+  "words": [
+   "khoai tây"
+  ]
+ },
+ {
+  "name": "Mực chiên giòn",
+  "category": "Khai vị",
+  "price": 129000,
+  "description": "Mực ống tẩm bột chiên giòn, chấm sốt mayonnaise",
+  "ingredients": [
+   "mực",
+   "bột chiên xù"
+  ],
+  "allergens": [
+   "mực",
+   "gluten",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "mực",
+  "source": "tự soạn",
+  "id": 7,
+  "words": [
+   "bột chiên xù",
+   "gluten",
+   "hải sản",
+   "mực",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Cánh gà chiên nước mắm",
+  "category": "Khai vị",
+  "price": 99000,
+  "description": "Cánh gà chiên giòn, sốt nước mắm tỏi ớt",
+  "ingredients": [
+   "cánh gà",
+   "tỏi",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "6 cánh",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 8,
+  "words": [
+   "cánh gà",
+   "gà",
+   "tỏi",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Bánh xèo miền Tây",
+  "category": "Khai vị",
+  "price": 85000,
+  "description": "Vỏ giòn nghệ, nhân tôm thịt giá đỗ, cuốn rau sống",
+  "ingredients": [
+   "bột gạo",
+   "tôm",
+   "thịt heo",
+   "giá đỗ",
+   "nước cốt dừa"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 cái",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 9,
+  "words": [
+   "bột gạo",
+   "giá đỗ",
+   "hải sản",
+   "nước cốt dừa",
+   "thịt heo",
+   "tôm"
+  ]
+ },
+ {
+  "name": "Ngô chiên bơ",
+  "category": "Khai vị",
+  "price": 49000,
+  "description": "Ngô ngọt chiên bơ, hành lá",
+  "ingredients": [
+   "ngô",
+   "bơ"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 10,
+  "words": [
+   "bơ",
+   "ngô",
+   "sữa"
+  ]
+ },
+ {
+  "name": "Gỏi ngó sen tôm thịt",
+  "category": "Gỏi",
+  "price": 89000,
+  "description": "Ngó sen giòn, tôm, thịt heo, rau răm, đậu phộng rang",
+  "ingredients": [
+   "ngó sen",
+   "tôm",
+   "thịt heo",
+   "rau răm"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu phộng"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 11,
+  "words": [
+   "hải sản",
+   "ngó sen",
+   "rau răm",
+   "thịt heo",
+   "tôm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Gỏi gà bắp cải",
+  "category": "Gỏi",
+  "price": 85000,
+  "description": "Gà xé, bắp cải, hành tây, rau răm, đậu phộng",
+  "ingredients": [
+   "gà",
+   "bắp cải",
+   "hành tây",
+   "rau răm"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 12,
+  "words": [
+   "bắp cải",
+   "gà",
+   "hành tây",
+   "rau răm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Gỏi xoài khô cá sặc",
+  "category": "Gỏi",
+  "price": 79000,
+  "description": "Xoài xanh bào sợi, khô cá sặc chiên, đậu phộng",
+  "ingredients": [
+   "xoài xanh",
+   "cá sặc"
+  ],
+  "allergens": [
+   "cá",
+   "đậu phộng"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 13,
+  "words": [
+   "cá",
+   "cá sặc",
+   "xoài xanh",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Gỏi bò bóp thấu",
+  "category": "Gỏi",
+  "price": 95000,
+  "description": "Bò tái chanh, chuối xanh, khế, rắc mè rang",
+  "ingredients": [
+   "thịt bò",
+   "chuối xanh",
+   "khế"
+  ],
+  "allergens": [
+   "mè"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 14,
+  "words": [
+   "bò",
+   "chuối xanh",
+   "khế",
+   "mè",
+   "sống/tái",
+   "thịt bò"
+  ]
+ },
+ {
+  "name": "Nộm đu đủ chay",
+  "category": "Gỏi",
+  "price": 59000,
+  "description": "Đu đủ xanh, cà rốt, rau thơm, nước tương chua ngọt, đậu phộng",
+  "ingredients": [
+   "đu đủ",
+   "cà rốt",
+   "rau thơm"
+  ],
+  "allergens": [
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 15,
+  "words": [
+   "cà rốt",
+   "rau thơm",
+   "đu đủ",
+   "đậu nành",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Salad rau trộn dầu giấm",
+  "category": "Gỏi",
+  "price": 55000,
+  "description": "Xà lách, cà chua, dưa leo, hành tây, dầu giấm",
+  "ingredients": [
+   "xà lách",
+   "cà chua",
+   "dưa leo",
+   "hành tây"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 16,
+  "words": [
+   "cà chua",
+   "dưa leo",
+   "hành tây",
+   "xà lách"
+  ]
+ },
+ {
+  "name": "Phở bò tái",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Bánh phở, bò tái, nước dùng ninh xương 12 tiếng",
+  "ingredients": [
+   "bánh phở",
+   "thịt bò",
+   "hành lá",
+   "quế",
+   "hồi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 17,
+  "words": [
+   "bánh phở",
+   "bò",
+   "hành lá",
+   "hồi",
+   "quế",
+   "sống/tái",
+   "thịt bò"
+  ]
+ },
+ {
+  "name": "Phở bò chín",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Bánh phở, nạm bò chín, nước dùng ninh xương",
+  "ingredients": [
+   "bánh phở",
+   "thịt bò",
+   "hành lá"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 18,
+  "words": [
+   "bánh phở",
+   "bò",
+   "hành lá",
+   "thịt bò"
+  ]
+ },
+ {
+  "name": "Phở gà",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Gà ta xé, lá chanh, nước dùng gà",
+  "ingredients": [
+   "bánh phở",
+   "gà",
+   "lá chanh"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 19,
+  "words": [
+   "bánh phở",
+   "gà",
+   "lá chanh"
+  ]
+ },
+ {
+  "name": "Bún chả Hà Nội",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Chả và thịt heo nướng than, nước mắm chua ngọt, đu đủ ngâm",
+  "ingredients": [
+   "bún",
+   "thịt heo",
+   "đu đủ"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 20,
+  "words": [
+   "bún",
+   "heo",
+   "thịt heo",
+   "đu đủ"
+  ]
+ },
+ {
+  "name": "Bún bò Huế",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Bắp bò, giò heo, chả cua, sả, sa tế cay",
+  "ingredients": [
+   "bún",
+   "thịt bò",
+   "giò heo",
+   "chả cua",
+   "sả",
+   "sa tế"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "cua",
+  "source": "tự soạn",
+  "id": 21,
+  "words": [
+   "bún",
+   "chả cua",
+   "cua",
+   "giò heo",
+   "hải sản",
+   "sa tế",
+   "sả",
+   "thịt bò"
+  ]
+ },
+ {
+  "name": "Bún riêu cua",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Riêu cua đồng, cà chua, đậu hũ rán",
+  "ingredients": [
+   "bún",
+   "cua đồng",
+   "cà chua",
+   "đậu hũ"
+  ],
+  "allergens": [
+   "cua",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "cua",
+  "source": "tự soạn",
+  "id": 22,
+  "words": [
+   "bún",
+   "cua",
+   "cua đồng",
+   "cà chua",
+   "hải sản",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bún thịt nướng",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Thịt heo nướng sả, rau sống, đậu phộng, mỡ hành",
+  "ingredients": [
+   "bún",
+   "thịt heo",
+   "rau sống",
+   "sả"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 23,
+  "words": [
+   "bún",
+   "heo",
+   "rau sống",
+   "sả",
+   "thịt heo",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Mì Quảng tôm thịt",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Mì vàng, tôm, thịt heo, trứng cút, bánh tráng mè",
+  "ingredients": [
+   "mì quảng",
+   "tôm",
+   "thịt heo",
+   "trứng cút"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng",
+   "đậu phộng",
+   "mè"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 24,
+  "words": [
+   "hải sản",
+   "mè",
+   "mì quảng",
+   "thịt heo",
+   "trứng",
+   "trứng cút",
+   "tôm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Hủ tiếu Nam Vang",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Hủ tiếu dai, tôm, thịt heo, gan, trứng cút",
+  "ingredients": [
+   "hủ tiếu",
+   "tôm",
+   "thịt heo",
+   "trứng cút"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 25,
+  "words": [
+   "hải sản",
+   "hủ tiếu",
+   "thịt heo",
+   "trứng",
+   "trứng cút",
+   "tôm"
+  ]
+ },
+ {
+  "name": "Mì xào bò",
+  "category": "Bún, phở, mì",
+  "price": 85000,
+  "description": "Mì trứng xào thịt bò, cải ngọt, dầu hào",
+  "ingredients": [
+   "mì trứng",
+   "thịt bò",
+   "cải ngọt"
+  ],
+  "allergens": [
+   "gluten",
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 26,
+  "words": [
+   "bò",
+   "cải ngọt",
+   "gluten",
+   "mì trứng",
+   "thịt bò",
+   "trứng",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bún chay nấm",
+  "category": "Bún, phở, mì",
+  "price": 65000,
+  "description": "Nước dùng rau củ, nấm, đậu hũ, rau cải",
+  "ingredients": [
+   "bún",
+   "nấm",
+   "đậu hũ",
+   "rau cải"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 tô",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 27,
+  "words": [
+   "bún",
+   "nấm",
+   "rau cải",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Phở xào chay",
+  "category": "Bún, phở, mì",
+  "price": 69000,
+  "description": "Bánh phở xào nấm, đậu hũ, cải ngọt",
+  "ingredients": [
+   "bánh phở",
+   "nấm",
+   "đậu hũ",
+   "cải ngọt"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 28,
+  "words": [
+   "bánh phở",
+   "cải ngọt",
+   "nấm",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cơm tấm sườn bì chả",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Sườn heo nướng, bì, chả trứng hấp, mỡ hành",
+  "ingredients": [
+   "gạo tấm",
+   "sườn heo",
+   "bì heo"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 29,
+  "words": [
+   "bì heo",
+   "gạo tấm",
+   "heo",
+   "sườn heo",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Cơm gà Hội An",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Cơm nấu nước gà, gà xé trộn rau răm, hành phi",
+  "ingredients": [
+   "gạo",
+   "gà",
+   "rau răm"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 30,
+  "words": [
+   "gà",
+   "gạo",
+   "rau răm"
+  ]
+ },
+ {
+  "name": "Cơm chiên Dương Châu",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Cơm chiên trứng, lạp xưởng, tôm, đậu Hà Lan",
+  "ingredients": [
+   "gạo",
+   "lạp xưởng",
+   "tôm",
+   "đậu hà lan"
+  ],
+  "allergens": [
+   "trứng",
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 31,
+  "words": [
+   "gạo",
+   "hải sản",
+   "lạp xưởng",
+   "trứng",
+   "tôm",
+   "đậu hà lan"
+  ]
+ },
+ {
+  "name": "Cơm chiên cá mặn",
+  "category": "Cơm",
+  "price": 79000,
+  "description": "Cơm chiên với cá mặn xé, trứng, hành lá",
+  "ingredients": [
+   "gạo",
+   "cá mặn"
+  ],
+  "allergens": [
+   "cá",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 32,
+  "words": [
+   "cá",
+   "cá mặn",
+   "gạo",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Cơm rang chay thập cẩm",
+  "category": "Cơm",
+  "price": 65000,
+  "description": "Cơm rang đậu hũ, nấm, cà rốt, đậu Hà Lan",
+  "ingredients": [
+   "gạo",
+   "đậu hũ",
+   "nấm",
+   "cà rốt",
+   "đậu hà lan"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 33,
+  "words": [
+   "cà rốt",
+   "gạo",
+   "nấm",
+   "đậu hà lan",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cơm bò lúc lắc",
+  "category": "Cơm",
+  "price": 105000,
+  "description": "Thăn bò lúc lắc, ớt chuông, hành tây, cơm trắng",
+  "ingredients": [
+   "gạo",
+   "thịt bò",
+   "ớt chuông",
+   "hành tây"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 34,
+  "words": [
+   "bò",
+   "gạo",
+   "hành tây",
+   "thịt bò",
+   "đậu nành",
+   "ớt chuông"
+  ]
+ },
+ {
+  "name": "Cơm sườn rim mặn ngọt",
+  "category": "Cơm",
+  "price": 79000,
+  "description": "Sườn heo rim tỏi, cơm trắng, canh",
+  "ingredients": [
+   "gạo",
+   "sườn heo",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 35,
+  "words": [
+   "gạo",
+   "heo",
+   "sườn heo",
+   "tỏi"
+  ]
+ },
+ {
+  "name": "Bò lúc lắc",
+  "category": "Món chính",
+  "price": 175000,
+  "description": "Thăn bò áp chảo, ớt chuông, hành tây, xà lách",
+  "ingredients": [
+   "thịt bò",
+   "ớt chuông",
+   "hành tây",
+   "xà lách"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": false,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 36,
+  "words": [
+   "bò",
+   "hành tây",
+   "thịt bò",
+   "xà lách",
+   "đậu nành",
+   "ớt chuông"
+  ]
+ },
+ {
+  "name": "Bò nướng lá lốt",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Bò băm cuốn lá lốt nướng than, mỡ hành, đậu phộng",
+  "ingredients": [
+   "thịt bò",
+   "lá lốt"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": false,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 37,
+  "words": [
+   "bò",
+   "lá lốt",
+   "thịt bò",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Bò xào sả ớt",
+  "category": "Món chính",
+  "price": 139000,
+  "description": "Bò thái mỏng xào sả ớt thơm",
+  "ingredients": [
+   "thịt bò",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 38,
+  "words": [
+   "bò",
+   "sả",
+   "thịt bò",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Gà nướng mật ong",
+  "category": "Món chính",
+  "price": 195000,
+  "description": "Nửa con gà ta nướng than, mật ong, tỏi",
+  "ingredients": [
+   "gà",
+   "mật ong",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2–3 người",
+  "available": false,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 39,
+  "words": [
+   "gà",
+   "mật ong",
+   "tỏi"
+  ]
+ },
+ {
+  "name": "Gà rang gừng",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Gà ta chặt miếng rang gừng, nước mắm",
+  "ingredients": [
+   "gà",
+   "gừng"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 40,
+  "words": [
+   "gà",
+   "gừng"
+  ]
+ },
+ {
+  "name": "Gà xào sả ớt",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Gà ta xào sả ớt cay thơm",
+  "ingredients": [
+   "gà",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 41,
+  "words": [
+   "gà",
+   "sả",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Sườn nướng BBQ",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Sườn heo non nướng sốt BBQ mật ong",
+  "ingredients": [
+   "sườn heo",
+   "mật ong"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 42,
+  "words": [
+   "heo",
+   "mật ong",
+   "sườn heo",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Thịt kho tàu",
+  "category": "Món chính",
+  "price": 125000,
+  "description": "Thịt ba chỉ kho nước dừa, trứng vịt",
+  "ingredients": [
+   "thịt heo",
+   "trứng vịt",
+   "nước dừa"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 43,
+  "words": [
+   "heo",
+   "nước dừa",
+   "thịt heo",
+   "trứng",
+   "trứng vịt"
+  ]
+ },
+ {
+  "name": "Heo quay giòn bì",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Ba chỉ quay giòn bì, chấm mắm tỏi",
+  "ingredients": [
+   "thịt heo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 44,
+  "words": [
+   "heo",
+   "thịt heo"
+  ]
+ },
+ {
+  "name": "Vịt nướng chao",
+  "category": "Món chính",
+  "price": 225000,
+  "description": "Vịt nướng ướp chao, rau sống",
+  "ingredients": [
+   "vịt",
+   "chao"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "protein": "vịt",
+  "source": "tự soạn",
+  "id": 45,
+  "words": [
+   "chao",
+   "vịt",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Dê xào lăn",
+  "category": "Món chính",
+  "price": 185000,
+  "description": "Thịt dê xào sả, cà ri, nước cốt dừa, đậu phộng",
+  "ingredients": [
+   "thịt dê",
+   "sả",
+   "cà ri",
+   "nước cốt dừa"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 46,
+  "words": [
+   "cà ri",
+   "nước cốt dừa",
+   "sả",
+   "thịt dê",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Tôm rang muối",
+  "category": "Hải sản",
+  "price": 215000,
+  "description": "Tôm sú rang muối ớt tỏi",
+  "ingredients": [
+   "tôm sú",
+   "muối",
+   "ớt",
+   "tỏi"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 47,
+  "words": [
+   "hải sản",
+   "muối",
+   "tôm",
+   "tôm sú",
+   "tỏi",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Tôm hấp nước dừa",
+  "category": "Hải sản",
+  "price": 225000,
+  "description": "Tôm sú hấp nước dừa xiêm",
+  "ingredients": [
+   "tôm sú",
+   "nước dừa"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 48,
+  "words": [
+   "hải sản",
+   "nước dừa",
+   "tôm",
+   "tôm sú"
+  ]
+ },
+ {
+  "name": "Mực xào sa tế",
+  "category": "Hải sản",
+  "price": 165000,
+  "description": "Mực ống xào sa tế, hành tây, cay nồng",
+  "ingredients": [
+   "mực",
+   "sa tế",
+   "hành tây"
+  ],
+  "allergens": [
+   "mực"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "mực",
+  "source": "tự soạn",
+  "id": 49,
+  "words": [
+   "hành tây",
+   "hải sản",
+   "mực",
+   "sa tế"
+  ]
+ },
+ {
+  "name": "Mực hấp gừng",
+  "category": "Hải sản",
+  "price": 159000,
+  "description": "Mực ống hấp gừng hành",
+  "ingredients": [
+   "mực",
+   "gừng",
+   "hành lá"
+  ],
+  "allergens": [
+   "mực"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "mực",
+  "source": "tự soạn",
+  "id": 50,
+  "words": [
+   "gừng",
+   "hành lá",
+   "hải sản",
+   "mực"
+  ]
+ },
+ {
+  "name": "Cá kho tộ",
+  "category": "Hải sản",
+  "price": 145000,
+  "description": "Cá basa kho nồi đất, tiêu xanh",
+  "ingredients": [
+   "cá basa",
+   "tiêu"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 51,
+  "words": [
+   "cá",
+   "cá basa",
+   "tiêu"
+  ]
+ },
+ {
+  "name": "Cá chẽm hấp Hồng Kông",
+  "category": "Hải sản",
+  "price": 285000,
+  "description": "Cá chẽm hấp gừng hành, xì dầu",
+  "ingredients": [
+   "cá chẽm",
+   "gừng",
+   "hành lá"
+  ],
+  "allergens": [
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 52,
+  "words": [
+   "cá",
+   "cá chẽm",
+   "gừng",
+   "hành lá",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá chiên xù sốt chua ngọt",
+  "category": "Hải sản",
+  "price": 175000,
+  "description": "Phi lê cá basa chiên xù, sốt cà chua chua ngọt",
+  "ingredients": [
+   "cá basa",
+   "bột chiên xù",
+   "cà chua"
+  ],
+  "allergens": [
+   "cá",
+   "gluten",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 53,
+  "words": [
+   "bột chiên xù",
+   "cà chua",
+   "cá",
+   "cá basa",
+   "gluten",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Nghêu hấp sả",
+  "category": "Hải sản",
+  "price": 119000,
+  "description": "Nghêu hấp sả, lá chanh, ớt",
+  "ingredients": [
+   "nghêu",
+   "sả",
+   "lá chanh",
+   "ớt"
+  ],
+  "allergens": [
+   "nghêu"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "hải sản khác",
+  "source": "tự soạn",
+  "id": 54,
+  "words": [
+   "hải sản",
+   "hải sản khác",
+   "lá chanh",
+   "nghêu",
+   "sả",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Cua rang me",
+  "category": "Hải sản",
+  "price": 395000,
+  "description": "Cua thịt rang sốt me chua ngọt",
+  "ingredients": [
+   "cua",
+   "me",
+   "tỏi"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": false,
+  "protein": "cua",
+  "source": "tự soạn",
+  "id": 55,
+  "words": [
+   "cua",
+   "hải sản",
+   "me",
+   "tỏi"
+  ]
+ },
+ {
+  "name": "Ốc hương xào bơ tỏi",
+  "category": "Hải sản",
+  "price": 189000,
+  "description": "Ốc hương xào bơ tỏi thơm béo",
+  "ingredients": [
+   "ốc hương",
+   "bơ",
+   "tỏi"
+  ],
+  "allergens": [
+   "ốc",
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "hải sản khác",
+  "source": "tự soạn",
+  "id": 56,
+  "words": [
+   "bơ",
+   "hải sản",
+   "hải sản khác",
+   "sữa",
+   "tỏi",
+   "ốc",
+   "ốc hương"
+  ]
+ },
+ {
+  "name": "Đậu hũ sốt cà chua",
+  "category": "Món chay",
+  "price": 65000,
+  "description": "Đậu hũ rán sốt cà chua, hành lá",
+  "ingredients": [
+   "đậu hũ",
+   "cà chua",
+   "hành lá"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 57,
+  "words": [
+   "cà chua",
+   "hành lá",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Đậu hũ Tứ Xuyên chay",
+  "category": "Món chay",
+  "price": 75000,
+  "description": "Đậu hũ non, nấm, ớt, tiêu Tứ Xuyên, cay tê",
+  "ingredients": [
+   "đậu hũ non",
+   "nấm",
+   "ớt",
+   "tiêu tứ xuyên"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 3,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 58,
+  "words": [
+   "nấm",
+   "tiêu tứ xuyên",
+   "đậu hũ non",
+   "đậu nành",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Nấm kho tiêu",
+  "category": "Món chay",
+  "price": 79000,
+  "description": "Nấm rơm, nấm đông cô kho tiêu, nước tương",
+  "ingredients": [
+   "nấm rơm",
+   "nấm đông cô",
+   "tiêu"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 59,
+  "words": [
+   "nấm rơm",
+   "nấm đông cô",
+   "tiêu",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cà tím nướng hành phi",
+  "category": "Món chay",
+  "price": 65000,
+  "description": "Cà tím nướng, dầu hành, đậu phộng rang",
+  "ingredients": [
+   "cà tím",
+   "hành lá"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 60,
+  "words": [
+   "cà tím",
+   "hành lá",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Chả giò chay",
+  "category": "Món chay",
+  "price": 59000,
+  "description": "Nhân khoai môn, nấm mèo, miến, cà rốt",
+  "ingredients": [
+   "khoai môn",
+   "nấm mèo",
+   "miến",
+   "cà rốt",
+   "bánh tráng"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "6 cuốn",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 61,
+  "words": [
+   "bánh tráng",
+   "cà rốt",
+   "khoai môn",
+   "miến",
+   "nấm mèo"
+  ]
+ },
+ {
+  "name": "Bánh xèo chay",
+  "category": "Món chay",
+  "price": 75000,
+  "description": "Vỏ giòn, nhân nấm, đậu hũ, giá đỗ",
+  "ingredients": [
+   "bột gạo",
+   "nấm",
+   "đậu hũ",
+   "giá đỗ",
+   "nước cốt dừa"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 cái",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 62,
+  "words": [
+   "bột gạo",
+   "giá đỗ",
+   "nước cốt dừa",
+   "nấm",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Rau muống xào tỏi",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Rau muống trong ngày, tỏi phi",
+  "ingredients": [
+   "rau muống",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 63,
+  "words": [
+   "rau muống",
+   "tỏi"
+  ]
+ },
+ {
+  "name": "Cải thìa xào nấm đông cô",
+  "category": "Rau, canh",
+  "price": 65000,
+  "description": "Cải thìa, nấm đông cô, dầu hào chay",
+  "ingredients": [
+   "cải thìa",
+   "nấm đông cô"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 64,
+  "words": [
+   "cải thìa",
+   "nấm đông cô",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Rau củ luộc chấm kho quẹt",
+  "category": "Rau, canh",
+  "price": 69000,
+  "description": "Bắp cải, su su, đậu bắp luộc, kho quẹt tóp mỡ tôm khô",
+  "ingredients": [
+   "bắp cải",
+   "su su",
+   "đậu bắp",
+   "tôm khô",
+   "thịt heo"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 65,
+  "words": [
+   "bắp cải",
+   "hải sản",
+   "su su",
+   "thịt heo",
+   "tôm",
+   "tôm khô",
+   "đậu bắp"
+  ]
+ },
+ {
+  "name": "Bông bí xào tỏi",
+  "category": "Rau, canh",
+  "price": 59000,
+  "description": "Bông bí xanh xào tỏi",
+  "ingredients": [
+   "bông bí",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 66,
+  "words": [
+   "bông bí",
+   "tỏi"
+  ]
+ },
+ {
+  "name": "Su su xào trứng",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Su su thái sợi xào trứng",
+  "ingredients": [
+   "su su"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 67,
+  "words": [
+   "su su",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Canh chua cá lóc",
+  "category": "Rau, canh",
+  "price": 99000,
+  "description": "Cá lóc, me, dứa, cà chua, đậu bắp, giá",
+  "ingredients": [
+   "cá lóc",
+   "me",
+   "dứa",
+   "cà chua",
+   "đậu bắp"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 68,
+  "words": [
+   "cà chua",
+   "cá",
+   "cá lóc",
+   "dứa",
+   "me",
+   "đậu bắp"
+  ]
+ },
+ {
+  "name": "Canh rau ngót thịt băm",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Rau ngót nấu thịt heo băm",
+  "ingredients": [
+   "rau ngót",
+   "thịt heo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "protein": "heo",
+  "source": "tự soạn",
+  "id": 69,
+  "words": [
+   "heo",
+   "rau ngót",
+   "thịt heo"
+  ]
+ },
+ {
+  "name": "Canh nấm chay",
+  "category": "Rau, canh",
+  "price": 59000,
+  "description": "Nấm rơm, nấm kim châm, đậu hũ, rau",
+  "ingredients": [
+   "nấm rơm",
+   "nấm kim châm",
+   "đậu hũ"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "3 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 70,
+  "words": [
+   "nấm kim châm",
+   "nấm rơm",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu thái hải sản",
+  "category": "Lẩu",
+  "price": 389000,
+  "description": "Tôm, mực, nghêu, cá, nấm, nước lẩu chua cay sả ớt",
+  "ingredients": [
+   "tôm",
+   "mực",
+   "nghêu",
+   "cá basa",
+   "nấm",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [
+   "tôm",
+   "mực",
+   "nghêu",
+   "cá"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "protein": "tôm",
+  "source": "tự soạn",
+  "id": 71,
+  "words": [
+   "cá",
+   "cá basa",
+   "hải sản",
+   "mực",
+   "nghêu",
+   "nấm",
+   "sả",
+   "tôm",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Lẩu bò nhúng giấm",
+  "category": "Lẩu",
+  "price": 359000,
+  "description": "Bắp bò thái mỏng nhúng giấm, cuốn bánh tráng rau sống",
+  "ingredients": [
+   "thịt bò",
+   "giấm",
+   "bánh tráng",
+   "rau sống"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "protein": "bò",
+  "source": "tự soạn",
+  "id": 72,
+  "words": [
+   "bánh tráng",
+   "bò",
+   "giấm",
+   "rau sống",
+   "thịt bò"
+  ]
+ },
+ {
+  "name": "Lẩu gà lá é",
+  "category": "Lẩu",
+  "price": 329000,
+  "description": "Gà ta, lá é, măng, ớt xanh",
+  "ingredients": [
+   "gà",
+   "lá é",
+   "măng",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "protein": "gà",
+  "source": "tự soạn",
+  "id": 73,
+  "words": [
+   "gà",
+   "lá é",
+   "măng",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Lẩu nấm chay",
+  "category": "Lẩu",
+  "price": 289000,
+  "description": "6 loại nấm, đậu hũ, rau, nước dùng rau củ",
+  "ingredients": [
+   "nấm",
+   "đậu hũ",
+   "rau cải"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "3–4 người",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 74,
+  "words": [
+   "nấm",
+   "rau cải",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu riêu cua bắp bò",
+  "category": "Lẩu",
+  "price": 349000,
+  "description": "Riêu cua đồng, bắp bò, cà chua, đậu hũ, chuối xanh",
+  "ingredients": [
+   "cua đồng",
+   "thịt bò",
+   "cà chua",
+   "đậu hũ",
+   "chuối xanh"
+  ],
+  "allergens": [
+   "cua",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "protein": "cua",
+  "source": "tự soạn",
+  "id": 75,
+  "words": [
+   "chuối xanh",
+   "cua",
+   "cua đồng",
+   "cà chua",
+   "hải sản",
+   "thịt bò",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu cá kèo lá giang",
+  "category": "Lẩu",
+  "price": 339000,
+  "description": "Cá kèo, lá giang chua, ớt",
+  "ingredients": [
+   "cá kèo",
+   "lá giang",
+   "ớt"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": false,
+  "protein": "cá",
+  "source": "tự soạn",
+  "id": 76,
+  "words": [
+   "cá",
+   "cá kèo",
+   "lá giang",
+   "ớt"
+  ]
+ },
+ {
+  "name": "Cà phê sữa đá",
+  "category": "Đồ uống",
+  "price": 35000,
+  "description": "Cà phê phin, sữa đặc",
+  "ingredients": [
+   "cà phê",
+   "sữa đặc"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 77,
+  "words": [
+   "cà phê",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "name": "Cà phê đen đá",
+  "category": "Đồ uống",
+  "price": 30000,
+  "description": "Cà phê phin nguyên chất",
+  "ingredients": [
+   "cà phê"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 78,
+  "words": [
+   "cà phê"
+  ]
+ },
+ {
+  "name": "Trà đá",
+  "category": "Đồ uống",
+  "price": 10000,
+  "description": "Trà xanh pha đá, ly lớn",
+  "ingredients": [
+   "trà"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 79,
+  "words": [
+   "trà"
+  ]
+ },
+ {
+  "name": "Trà chanh",
+  "category": "Đồ uống",
+  "price": 25000,
+  "description": "Trà đen, chanh tươi",
+  "ingredients": [
+   "trà",
+   "chanh"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 80,
+  "words": [
+   "chanh",
+   "trà"
+  ]
+ },
+ {
+  "name": "Nước mía",
+  "category": "Đồ uống",
+  "price": 25000,
+  "description": "Mía ép tại quầy, tắc",
+  "ingredients": [
+   "mía",
+   "tắc"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 81,
+  "words": [
+   "mía",
+   "tắc"
+  ]
+ },
+ {
+  "name": "Sinh tố bơ",
+  "category": "Đồ uống",
+  "price": 49000,
+  "description": "Bơ sáp xay, sữa đặc",
+  "ingredients": [
+   "bơ",
+   "sữa đặc"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 82,
+  "words": [
+   "bơ",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "name": "Nước ép cam",
+  "category": "Đồ uống",
+  "price": 45000,
+  "description": "Cam vắt tươi",
+  "ingredients": [
+   "cam"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 83,
+  "words": [
+   "cam"
+  ]
+ },
+ {
+  "name": "Bia Hà Nội",
+  "category": "Đồ uống",
+  "price": 25000,
+  "description": "Chai 450ml",
+  "ingredients": [
+   "bia"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 chai",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 84,
+  "words": [
+   "bia",
+   "có cồn",
+   "gluten"
+  ]
+ },
+ {
+  "name": "Trà sữa trân châu",
+  "category": "Đồ uống",
+  "price": 45000,
+  "description": "Trà đen, sữa tươi, trân châu đen",
+  "ingredients": [
+   "trà",
+   "sữa tươi",
+   "trân châu"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 85,
+  "words": [
+   "sữa",
+   "sữa tươi",
+   "trà",
+   "trân châu"
+  ]
+ },
+ {
+  "name": "Nước dừa tươi",
+  "category": "Đồ uống",
+  "price": 35000,
+  "description": "Dừa xiêm nguyên trái",
+  "ingredients": [
+   "nước dừa"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 trái",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 86,
+  "words": [
+   "nước dừa"
+  ]
+ },
+ {
+  "name": "Chè ba màu",
+  "category": "Tráng miệng",
+  "price": 35000,
+  "description": "Đậu đỏ, đậu xanh, thạch, nước cốt dừa",
+  "ingredients": [
+   "đậu đỏ",
+   "đậu xanh",
+   "thạch",
+   "nước cốt dừa"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 87,
+  "words": [
+   "nước cốt dừa",
+   "thạch",
+   "đậu xanh",
+   "đậu đỏ"
+  ]
+ },
+ {
+  "name": "Bánh flan",
+  "category": "Tráng miệng",
+  "price": 30000,
+  "description": "Caramel, cà phê",
+  "ingredients": [
+   "trứng",
+   "sữa",
+   "caramel"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 cái",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 88,
+  "words": [
+   "caramel",
+   "sữa",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Kem dừa",
+  "category": "Tráng miệng",
+  "price": 49000,
+  "description": "Kem dừa, cơm dừa non, đậu phộng rang",
+  "ingredients": [
+   "kem",
+   "cơm dừa"
+  ],
+  "allergens": [
+   "sữa",
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 89,
+  "words": [
+   "cơm dừa",
+   "kem",
+   "sữa",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Sữa chua nếp cẩm",
+  "category": "Tráng miệng",
+  "price": 35000,
+  "description": "Sữa chua nhà làm, nếp cẩm",
+  "ingredients": [
+   "sữa chua",
+   "nếp cẩm"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 90,
+  "words": [
+   "nếp cẩm",
+   "sữa",
+   "sữa chua"
+  ]
+ },
+ {
+  "name": "Chè khúc bạch",
+  "category": "Tráng miệng",
+  "price": 45000,
+  "description": "Khúc bạch sữa, hạnh nhân, nhãn",
+  "ingredients": [
+   "sữa",
+   "hạnh nhân",
+   "nhãn"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": false,
+  "protein": "khác",
+  "source": "tự soạn",
+  "id": 91,
+  "words": [
+   "hạnh nhân",
+   "nhãn",
+   "sữa"
+  ]
+ },
+ {
+  "name": "Trái cây theo mùa",
+  "category": "Tráng miệng",
+  "price": 69000,
+  "description": "Dưa hấu, xoài, thanh long",
+  "ingredients": [
+   "dưa hấu",
+   "xoài",
+   "thanh long"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "protein": "chay",
+  "source": "tự soạn",
+  "id": 92,
+  "words": [
+   "dưa hấu",
+   "thanh long",
+   "xoài"
+  ]
+ },
+ {
+  "name": "Bò tiềm trái dừa",
+  "category": "Món chính",
+  "price": 160000,
+  "description": "Đẹp mắt và hấp dẫn ngay từ cái nhìn đầu tiên, bò tiềm trái dừa là món ăn khá sang nhưng lại dễ nấu.",
+  "ingredients": [
+   "bắp bò hoa",
+   "dừa xiêm",
+   "chặt nắp đường kính",
+   "giữ nắp",
+   "táo tàu đỏ",
+   "kỉ tử"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=176",
+  "available": true,
+  "id": 93,
+  "words": [
+   "bò",
+   "bắp bò hoa",
+   "chặt nắp đường kính",
+   "dừa xiêm",
+   "giữ nắp",
+   "kỉ tử",
+   "táo tàu đỏ"
+  ]
+ },
+ {
+  "name": "Thịt chiên sốt chua ngọt hấp dẫn",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Thịt chiên sốt chua ngọt hấp dẫn với vị ngon đậm đà, hấp dẫn đến từng miếng để bạn ăn cùng cơm nóng sẽ tuyệt lắm đấy.",
+  "ingredients": [
+   "thịt thăn heo",
+   "lòng trắng trứng gà"
+  ],
+  "allergens": [
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3956",
+  "available": true,
+  "id": 94,
+  "words": [
+   "heo",
+   "lòng trắng trứng gà",
+   "thịt thăn heo",
+   "trứng",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bánh bao nhân thịt băm chiên áp chảo",
+  "category": "Món chính",
+  "price": 110000,
+  "description": "Sáng này mình sẽ đã làm món bánh bao cho bữa sáng cả nhà.",
+  "ingredients": [
+   "bột mì",
+   "men nở",
+   "thịt heo bằm",
+   "cần tây",
+   "thập tam hương",
+   "chao"
+  ],
+  "allergens": [
+   "mè",
+   "đậu nành",
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3946",
+  "available": true,
+  "id": 95,
+  "words": [
+   "bột mì",
+   "chao",
+   "cần tây",
+   "gluten",
+   "heo",
+   "men nở",
+   "mè",
+   "thập tam hương",
+   "thịt heo bằm",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cốt lết chiên sốt húng chanh",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Món cốt lết chiên sốt húng chanh khi hoàn thiện có thịt vàng sém, đậm đà, sốt tắc bừng vị chua thanh, mặn ngọt, quyện cùng tinh dầu húng chanh tỏa hương thơm thật diệu kỳ Vào bếp thực hiện và bỏ túi n",
+  "ingredients": [
+   "cốt lết heo",
+   "húng chanh tần dày lá",
+   "dưa leo và cà chua",
+   "mật ong"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=618",
+  "available": true,
+  "id": 96,
+  "words": [
+   "cốt lết heo",
+   "dưa leo và cà chua",
+   "heo",
+   "húng chanh tần dày lá",
+   "mật ong"
+  ]
+ },
+ {
+  "name": "Củ hũ dừa kho nấm",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Củ hũ dừa là loại thức ăn nhiều chất xơ và rất giàu chất dinh dưỡng, khi đem kho với nấm rơm, đậu bắp, đậu hũ thì sẽ tạo ra một món ăn đậm đà và đặc sắc, sẽ rất bắt cơm đấy",
+  "ingredients": [
+   "củ hũ dừa",
+   "nấm rơm búp",
+   "đậu hũ chiên",
+   "đậu bắp",
+   "poa-ro băm"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=816",
+  "available": true,
+  "id": 97,
+  "words": [
+   "củ hũ dừa",
+   "nấm rơm búp",
+   "poa-ro băm",
+   "đậu bắp",
+   "đậu hũ chiên",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bắp bò luộc gừng sả",
+  "category": "Món chính",
+  "price": 170000,
+  "description": "Bắp Bò Luộc Gừng Sả thơm lừng, ngấm vị, được cuốn với bún, rau xà lách, chấm kèm với nước mắm chua ngọt.",
+  "ingredients": [
+   "bắp bò"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=2118",
+  "available": true,
+  "id": 98,
+  "words": [
+   "bò",
+   "bắp bò",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Đậu bắp xào tỏi sốt thịt bằm",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Đậu Bắp Xào Tỏi Sốt Thịt Bằm một món ăn rất phù hợp cho bữa cơm gia đình đầm ấm với cách chế biến đơn giản mà hương vị lại thơm ngon rất bắt cơm.",
+  "ingredients": [
+   "đậu bắp",
+   "thịt heo xay"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=1244",
+  "available": true,
+  "id": 99,
+  "words": [
+   "heo",
+   "thịt heo xay",
+   "đậu bắp",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Thịt heo chiên",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Nếu không có lò nướng thì hãy đem đi chiên bạn sẽ có món thịt với da giòn rụm, thấm gia vị không thua gì heo quay mà lại tiết kiệm thời gian nấu.",
+  "ingredients": [
+   "thịt heo",
+   "dưa leo",
+   "cà chua"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3933",
+  "available": true,
+  "id": 100,
+  "words": [
+   "cà chua",
+   "dưa leo",
+   "heo",
+   "thịt heo"
+  ]
+ },
+ {
+  "name": "Bánh dừa trứng nướng",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Bánh dừa trứng nướng được làm từ dừa nạo, dừa vừa rám tới không quá già vẫn giữ được vị béo và mềm.",
+  "ingredients": [
+   "dừa nạo",
+   "trứng gà",
+   "hạt điều"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2138",
+  "available": true,
+  "id": 101,
+  "words": [
+   "dừa nạo",
+   "hạt điều",
+   "trứng",
+   "trứng gà"
+  ]
+ },
+ {
+  "name": "Đậu hũ xào nấm",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Đậu hũ béo nhẹ, thấm vị nấm và rau củ giữ được vị ngọt tự nhiên làm nên món ngon vừa đẹp mắt vừa đầy đủ dưỡng chất, chưa kể hương dầu mè và boa-rô thoang thoảng sẽ réo gọi dạ dầy của bạn, chẳng thể ch",
+  "ingredients": [
+   "đậu hũ non",
+   "nấm bào ngư",
+   "nấm đông cô",
+   "đậu hà lan trái",
+   "bắp non trái",
+   "cà rốt"
+  ],
+  "allergens": [
+   "mè",
+   "đậu nành",
+   "gluten"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=995",
+  "available": true,
+  "id": 102,
+  "words": [
+   "bắp non trái",
+   "cà rốt",
+   "gluten",
+   "mè",
+   "nấm bào ngư",
+   "nấm đông cô",
+   "đậu hà lan trái",
+   "đậu hũ non",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Trứng gà nướng thái lan",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Trứng Gà Nướng Thái Lan - món ăn vặt cực thơm ngon, được nhiều bạn trẻ ưa thích.",
+  "ingredients": [
+   "trứng gà",
+   "mật ong"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=2769",
+  "available": true,
+  "id": 103,
+  "words": [
+   "gà",
+   "mật ong",
+   "trứng",
+   "trứng gà"
+  ]
+ },
+ {
+  "name": "Thịt kho hột vịt",
+  "category": "Món chính",
+  "price": 170000,
+  "description": "Thịt Kho Hột Vịt là một trong các món ăn không thể thiếu của mâm cơm ngày Tết.",
+  "ingredients": [
+   "thịt heo",
+   "trứng vịt"
+  ],
+  "allergens": [
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "vịt",
+  "source": "ViFoodRec food_id=2585",
+  "available": true,
+  "id": 104,
+  "words": [
+   "thịt heo",
+   "trứng",
+   "trứng vịt",
+   "vịt",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Thịt nạc kho tiêu",
+  "category": "Món chính",
+  "price": 140000,
+  "description": "Thịt Kho Tiêu là món ăn ngon phổ biến trong mâm cơm của người Việt.",
+  "ingredients": [
+   "thịt heo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2165",
+  "available": true,
+  "id": 105,
+  "words": [
+   "heo",
+   "thịt heo"
+  ]
+ },
+ {
+  "name": "Gà quay xốt hành tăm",
+  "category": "Món chính",
+  "price": 140000,
+  "description": "Từng miếng thịt gà quay thơm lừng được chế biến cầu kỳ với tiêu xanh, đường thốt nốt, mạch nha, kết hợp với vị ngọt thanh và hương thơm nhẹ của hành tăm thật là hấp dẫn vị giác.",
+  "ingredients": [
+   "gà tam hoàng thả vườn",
+   "củ hành tăm đập dập củ nén",
+   "nấm hương ngâm mềm",
+   "mạch nha"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=1044",
+  "available": true,
+  "id": 106,
+  "words": [
+   "củ hành tăm đập dập củ nén",
+   "gà",
+   "gà tam hoàng thả vườn",
+   "mạch nha",
+   "nấm hương ngâm mềm",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Sườn xào chua ngọt đậm vị",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Thêm một công thức làm sườn xào chua ngọt đậm vị cho bữa cơm gia đình cho chị em nội trợ đấy.",
+  "ingredients": [
+   "sườn non"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=1920",
+  "available": true,
+  "id": 107,
+  "words": [
+   "heo",
+   "sườn non",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Đậu hủ dồn thịt sốt cà",
+  "category": "Món chính",
+  "price": 130000,
+  "description": "Món ăn quen thuộc của mọi gia đình.",
+  "ingredients": [
+   "đậu hủ chiên",
+   "thịt nạc",
+   "bún tàu",
+   "nấm mèo",
+   "cà chua"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2891",
+  "available": true,
+  "id": 108,
+  "words": [
+   "bún tàu",
+   "cà chua",
+   "nấm mèo",
+   "thịt nạc",
+   "đậu hủ chiên"
+  ]
+ },
+ {
+  "name": "Hạt Sen Xóc Muối (Rang Muối)",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Hạt sen già ngoài chế biến các món khác như: nấu chè, làm sữa, nấu cháo, hầm canh...",
+  "ingredients": [
+   "hạt sen già"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1588",
+  "available": true,
+  "id": 109,
+  "words": [
+   "hạt sen già"
+  ]
+ },
+ {
+  "name": "Chân giò hầm măng khô",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Chân giò hầm măng khô hay giò heo hầm măng khô là món ngon không thể thiếu trong những ngày Tết ở miền Bắc đó.",
+  "ingredients": [
+   "chân gà",
+   "măng khô"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=2612",
+  "available": true,
+  "id": 110,
+  "words": [
+   "chân gà",
+   "gà",
+   "măng khô"
+  ]
+ },
+ {
+  "name": "Thịt chiên nước mắm kiểu thái",
+  "category": "Món chính",
+  "price": 140000,
+  "description": "Thịt Chiên Nước Mắm - món ăn ngon cực hấp dẫn, giúp đổi vị cho các bữa cơm gia đình.",
+  "ingredients": [
+   "thịt ba chỉ",
+   "bột chiên giòn"
+  ],
+  "allergens": [
+   "đậu nành",
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2318",
+  "available": true,
+  "id": 111,
+  "words": [
+   "bột chiên giòn",
+   "gluten",
+   "heo",
+   "thịt ba chỉ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Sườn kho củ năng",
+  "category": "Món chính",
+  "price": 120000,
+  "description": "Củ năng vốn có tính mát và có nhiều tác dụng tốt cho sức khoẻ.",
+  "ingredients": [
+   "sườn non",
+   "củ năng gọt vỏ"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=1059",
+  "available": true,
+  "id": 112,
+  "words": [
+   "củ năng gọt vỏ",
+   "heo",
+   "sườn non"
+  ]
+ },
+ {
+  "name": "Ếch kho sả ớt",
+  "category": "Món chính",
+  "price": 130000,
+  "description": "Với món ếch kho sả ớt này, vị cay nồng của ớt cùng sả làm cho món ếch kho trở thành món ăn đặc biệt ngon vào mùa lạnh khi ăn cùng cơm nóng.",
+  "ingredients": [
+   "thịt ếch"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3836",
+  "available": true,
+  "id": 113,
+  "words": [
+   "thịt ếch"
+  ]
+ },
+ {
+  "name": "Bê thui xào sa tế",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Thời tiết cuối năm se lạnh, bằng chút hơi ấm trong gian bếp, chút cay nồng của món bê thui xào sa tế sẽ sưởi ấm không khí gia đình, món ăn này còn giàu dinh dưỡng, giúp giảm nguy cơ thiếu máu, đồng th",
+  "ingredients": [
+   "thịt bê thui",
+   "mè trắng rang",
+   "sa tế"
+  ],
+  "allergens": [
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=540",
+  "available": true,
+  "id": 114,
+  "words": [
+   "mè",
+   "mè trắng rang",
+   "sa tế",
+   "thịt bê thui",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Ba món chiên tổng hợp",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Trong bưa ăn, cac mon chiên luôn khiên cac thanh viên trong gia đinh, nhât la cac be thêm phân khơi.",
+  "ingredients": [
+   "đui ga toi",
+   "tôm su",
+   "khoai tây",
+   "bôt chiên xu",
+   "trưng ga",
+   "xôt mayonnaise aji-mayo"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=1473",
+  "available": true,
+  "id": 115,
+  "words": [
+   "bôt chiên xu",
+   "hải sản",
+   "khoai tây",
+   "trưng ga",
+   "tôm",
+   "tôm su",
+   "xôt mayonnaise aji-mayo",
+   "đui ga toi"
+  ]
+ },
+ {
+  "name": "Thịt gà rang lá lốt",
+  "category": "Món chính",
+  "price": 140000,
+  "description": "Món ăn có vị cay nồng của gừng, chút ấm thơm của sả khiến người thưởng thức thêm ấm lòng.",
+  "ingredients": [
+   "thịt gà",
+   "củ riềng",
+   "bột chiên giòn",
+   "lá lốt"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=3999",
+  "available": true,
+  "id": 116,
+  "words": [
+   "bột chiên giòn",
+   "củ riềng",
+   "gluten",
+   "gà",
+   "lá lốt",
+   "thịt gà"
+  ]
+ },
+ {
+  "name": "Heo xiên que nướng mắc khén",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Mắc khén loại gia vị đặc biệt vùng Tây Bắc với hương thơm đặc trưng, hấp dẫn.",
+  "ingredients": [
+   "thịt ba chỉ rút sườn",
+   "lá chanh bắc",
+   "còn lại để nguyên",
+   "rau thơm bắc",
+   "mật ong"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=289",
+  "available": true,
+  "id": 117,
+  "words": [
+   "còn lại để nguyên",
+   "heo",
+   "lá chanh bắc",
+   "mật ong",
+   "rau thơm bắc",
+   "thịt ba chỉ rút sườn"
+  ]
+ },
+ {
+  "name": "Đậu rồng xào tỏi",
+  "category": "Món chính",
+  "price": 175000,
+  "description": "Đậu rồng xào tỏi là món ngon rất thích hợp cho những bạn bận rộn, ít thời gian để vào bếp nè.",
+  "ingredients": [
+   "đậu rồng"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3043",
+  "available": true,
+  "id": 118,
+  "words": [
+   "đậu rồng"
+  ]
+ },
+ {
+  "name": "Thịt thăn xiên chiên",
+  "category": "Món chính",
+  "price": 130000,
+  "description": "Thịt thăn xiên chiên là một món ăn chế biến tương đối đơn giản mà lại ngon miệng.",
+  "ingredients": [
+   "thịt thăn heo",
+   "sốt bbq",
+   "mè trắng"
+  ],
+  "allergens": [
+   "mè"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3790",
+  "available": true,
+  "id": 119,
+  "words": [
+   "heo",
+   "mè",
+   "mè trắng",
+   "sốt bbq",
+   "thịt thăn heo"
+  ]
+ },
+ {
+  "name": "Sườn nướng tiêu",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Bạn sẽ hài lòng khi thử công thức này Sườn nướng tiêu chín vàng, thịt mềm, áo đều lớp xốt tiêu thơm nồng đậm đà nhờ vị cay đặc trưng của các loại tiêu một sự kết hợp Á-Âu nhẹ nhàng và tinh tế.",
+  "ingredients": [
+   "sườn non",
+   "mù tạt vàng",
+   "bột tỏi",
+   "bột hành",
+   "khoai tây",
+   "mật ong"
+  ],
+  "allergens": [
+   "sữa",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=795",
+  "available": true,
+  "id": 120,
+  "words": [
+   "bột hành",
+   "bột tỏi",
+   "heo",
+   "khoai tây",
+   "mù tạt vàng",
+   "mật ong",
+   "sườn non",
+   "sữa",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lươn kho củ nén",
+  "category": "Món chính",
+  "price": 120000,
+  "description": "Từng miếng lươn thấm đều gia vị, mềm, ngon, ngọt thịt.",
+  "ingredients": [
+   "lươn",
+   "củ nén đập dập",
+   "củ cải trắng",
+   "cơm",
+   "dưa giá ngâm chua"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=22",
+  "available": false,
+  "id": 121,
+  "words": [
+   "cơm",
+   "củ cải trắng",
+   "củ nén đập dập",
+   "dưa giá ngâm chua",
+   "lươn"
+  ]
+ },
+ {
+  "name": "Ba chỉ luộc chấm mắm nêm",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Ba chỉ luộc chấm mắm nêm là món ngon đặc trưng của người Việt.",
+  "ingredients": [
+   "thịt ba chỉ",
+   "mắm nêm"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3512",
+  "available": true,
+  "id": 122,
+  "words": [
+   "heo",
+   "mắm nêm",
+   "thịt ba chỉ"
+  ]
+ },
+ {
+  "name": "Gà xào xốt táo",
+  "category": "Món chính",
+  "price": 120000,
+  "description": "Gà xốt ngọt, gà xốt cay đã quá quen rồi.",
+  "ingredients": [
+   "đùi tỏi gà",
+   "táo đỏ cắt hạt lựu",
+   "thơm cắt hạt lựu",
+   "trứng gà",
+   "mè trắng rang",
+   "bột mì"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa",
+   "mè",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=418",
+  "available": true,
+  "id": 123,
+  "words": [
+   "bột mì",
+   "gluten",
+   "gà",
+   "mè",
+   "mè trắng rang",
+   "sữa",
+   "thơm cắt hạt lựu",
+   "trứng",
+   "trứng gà",
+   "táo đỏ cắt hạt lựu",
+   "đùi tỏi gà"
+  ]
+ },
+ {
+  "name": "Nấm bào ngư hấp sả",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Mùi sả, gừng, lá chanh thơm lừng làm ai cũng muốn thưởng thức.",
+  "ingredients": [
+   "nấm bào ngư",
+   "thơm",
+   "đỏ và vàng",
+   "rau răm",
+   "boaro phi",
+   "lá chanh"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=592",
+  "available": true,
+  "id": 124,
+  "words": [
+   "boaro phi",
+   "lá chanh",
+   "nấm bào ngư",
+   "rau răm",
+   "thơm",
+   "đậu nành",
+   "đỏ và vàng"
+  ]
+ },
+ {
+  "name": "Củ hũ dừa xào ba chỉ",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Món vừa ngon vừa dễ làm chắc sẽ được lòng các Mẹ lắm đây Củ hũ dừa có vị ngọt, giòn sựt sựt, thường chủ yếu được trộn gỏi, tuy nhiên hôm nay đầu bếp của Món Ngon Mỗi Ngày hướng dẫn bạn một cách chế bi",
+  "ingredients": [
+   "củ hũ dừa non",
+   "cà rốt",
+   "thịt ba chỉ rút xương"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=90",
+  "available": true,
+  "id": 125,
+  "words": [
+   "cà rốt",
+   "củ hũ dừa non",
+   "heo",
+   "thịt ba chỉ rút xương",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bánh đậu xanh nướng",
+  "category": "Món chính",
+  "price": 160000,
+  "description": "Bánh Việt Nam ngon và dễ làm",
+  "ingredients": [],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1797",
+  "available": false,
+  "id": 126,
+  "words": []
+ },
+ {
+  "name": "Thịt bò xào kiểu Hàn Quốc",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Là 1 muỗngón ăn ngon, lạ, bổ dưỡng lại dễ thực hiện, chứa nhiều sắt, protein, kali, axit amin, bổ sung năng lượng cho hệ cơ và tăng sức dẻo dai của cơ thể 1 cách hiệu quả.",
+  "ingredients": [
+   "thịt bò phi lê",
+   "thơm",
+   "đậu phộng rang",
+   "mè trắng rang"
+  ],
+  "allergens": [
+   "đậu phộng",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=720",
+  "available": true,
+  "id": 127,
+  "words": [
+   "bò",
+   "mè",
+   "mè trắng rang",
+   "thơm",
+   "thịt bò phi lê",
+   "đậu nành",
+   "đậu phộng",
+   "đậu phộng rang"
+  ]
+ },
+ {
+  "name": "Trứng luộc xào tương xí muội thịt bằm",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Một món đơn giản kết hợp giữa trứng và thịt nhưng vẫn đảm bảo dinh dưỡng cho một bữa ăn sáng hoặc trưa.",
+  "ingredients": [
+   "trứng gà",
+   "thịt xay",
+   "bơ lạt"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3013",
+  "available": true,
+  "id": 128,
+  "words": [
+   "bơ lạt",
+   "heo",
+   "sữa",
+   "thịt xay",
+   "trứng",
+   "trứng gà"
+  ]
+ },
+ {
+  "name": "Chân giò cuộn hầm sâm",
+  "category": "Món chính",
+  "price": 130000,
+  "description": "Món canh bổ dưỡng với táo đỏ, kỷ tử, đương quy trở nên thật hấp dẫn khi kết hợp cùng thịt chân giò chín mềm.",
+  "ingredients": [
+   "thịt chân giò rút xương",
+   "hồng sâm",
+   "đương quy",
+   "kỷ tử",
+   "táo đỏ",
+   "hạt sen tươi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=726",
+  "available": true,
+  "id": 129,
+  "words": [
+   "heo",
+   "hạt sen tươi",
+   "hồng sâm",
+   "kỷ tử",
+   "thịt chân giò rút xương",
+   "táo đỏ",
+   "đương quy"
+  ]
+ },
+ {
+  "name": "Sườn nướng lá hương thảo",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Thưởng thức món sườn nướng mới lạ với hương thơm hấp dẫn từ lá hương thảo Từng miếng sườn mềm, ngọt thịt, vàng ươm được ướp hương lá hương thảo sẽ là điểm sáng cho bàn ăn nhà bạn Với công thức ướp thị",
+  "ingredients": [
+   "sườn non",
+   "cắt khúc",
+   "cà chua",
+   "dưa leo",
+   "lá hương thảo băm",
+   "rau xà lách"
+  ],
+  "allergens": [
+   "sữa",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=228",
+  "available": true,
+  "id": 130,
+  "words": [
+   "cà chua",
+   "cắt khúc",
+   "dưa leo",
+   "heo",
+   "lá hương thảo băm",
+   "mè",
+   "rau xà lách",
+   "sườn non",
+   "sữa",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Thịt kho trứng chiên ngũ vị",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Tết này thay vì vào bếp với món thịt kho tàu quen thuộc, sao bạn không thử biến tấu thành món thịt kho trứng chiên ngũ vị để tạo sự khác biệt và hấp dẫn cho mâm cơm gia đình.",
+  "ingredients": [
+   "thịt ba chỉ",
+   "trứng vịt",
+   "đầu hành",
+   "hoa hồi",
+   "thanh quế"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2268",
+  "available": true,
+  "id": 131,
+  "words": [
+   "heo",
+   "hoa hồi",
+   "thanh quế",
+   "thịt ba chỉ",
+   "trứng",
+   "trứng vịt",
+   "đầu hành"
+  ]
+ },
+ {
+  "name": "Cánh gà sốt chua ngọt",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Thưởng thức cánh gà sốt thơm ngon, chua chua, ngọt ngọt vô cùng thú vị.",
+  "ingredients": [
+   "cánh gà",
+   "me"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=3735",
+  "available": true,
+  "id": 132,
+  "words": [
+   "cánh gà",
+   "gà",
+   "me"
+  ]
+ },
+ {
+  "name": "Thịt quay kho cà pháo",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Món thịt quay vốn không nhiều công thức chế biến, nay trở thành món ngon siêu hấp dẫn với sự kết hợp cùng cà pháo ngâm chua Nghe tên thôi đã thấy mới lạ Món ăn có màu nâu đỏ, vị chua béo cân đối, thơm",
+  "ingredients": [
+   "thịt quay",
+   "cà pháo ngâm chua",
+   "cà chua bi"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=565",
+  "available": true,
+  "id": 133,
+  "words": [
+   "cà chua bi",
+   "cà pháo ngâm chua",
+   "thịt quay",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bắp rim khô bò lá chanh",
+  "category": "Món chính",
+  "price": 160000,
+  "description": "Lai rai cực đã với món Bắp rim khô bò lá chanh lạ miệng, hấp dẫn.",
+  "ingredients": [
+   "bắp mỹ",
+   "khô bò",
+   "lá chanh"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=2811",
+  "available": true,
+  "id": 134,
+  "words": [
+   "bò",
+   "bắp mỹ",
+   "khô bò",
+   "lá chanh"
+  ]
+ },
+ {
+  "name": "Bò chiên trứng sốt cà",
+  "category": "Món chính",
+  "price": 160000,
+  "description": "Một món ăn vừa dễ làm vừa bổ dưỡng.",
+  "ingredients": [
+   "thịt bò xay",
+   "trứng cút",
+   "sốt cà chua",
+   "bơ"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=3036",
+  "available": true,
+  "id": 135,
+  "words": [
+   "bò",
+   "bơ",
+   "sốt cà chua",
+   "thịt bò xay",
+   "trứng",
+   "trứng cút"
+  ]
+ },
+ {
+  "name": "Đậu hũ rim nghệ",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Đậu hũ là một nguyên liệu quen thuộc trong món chay.",
+  "ingredients": [
+   "đậu hũ non",
+   "nghệ"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2006",
+  "available": true,
+  "id": 136,
+  "words": [
+   "nghệ",
+   "đậu hũ non",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lòng gà xào sả ớt",
+  "category": "Món chính",
+  "price": 150000,
+  "description": "Lòng gà xào sả ớt là món ngon quen thuộc, dân dã của gia đình Việt đó.",
+  "ingredients": [
+   "mề gà",
+   "tim gà",
+   "bột nghệ"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=2306",
+  "available": true,
+  "id": 137,
+  "words": [
+   "bột nghệ",
+   "gà",
+   "mề gà",
+   "tim gà"
+  ]
+ },
+ {
+  "name": "Gà xào sả",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Nếu có thời gian bạn có thể mua gà từ sáng về sơ chế tẩm ướp rồi để tủ lạnh, chiều chỉ việc lấy ra cho vào xào khoảng 15 phút đã có một món mặn thơm ngon.",
+  "ingredients": [
+   "cánh gà"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=3786",
+  "available": true,
+  "id": 138,
+  "words": [
+   "cánh gà",
+   "gà"
+  ]
+ },
+ {
+  "name": "Dưa gang tươi sốt socola",
+  "category": "Món chính",
+  "price": 180000,
+  "description": "Món tráng miệng đơn giản, giải nhiệt.",
+  "ingredients": [
+   "dưa gang",
+   "bột cacao",
+   "sữa đặc"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2271",
+  "available": true,
+  "id": 139,
+  "words": [
+   "bột cacao",
+   "dưa gang",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "name": "Cánh gà nướng",
+  "category": "Món chính",
+  "price": 125000,
+  "description": "Cánh gà nướng là món ăn ngon, được nhiều người yêu thích, đặc biệt là trẻ nhỏ.",
+  "ingredients": [
+   "cánh gà",
+   "mật ong",
+   "trứng gà"
+  ],
+  "allergens": [
+   "trứng",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=3877",
+  "available": true,
+  "id": 140,
+  "words": [
+   "cánh gà",
+   "gà",
+   "mè",
+   "mật ong",
+   "trứng",
+   "trứng gà",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá rô kho tộ",
+  "category": "Hải sản",
+  "price": 270000,
+  "description": "Món ăn này phảng phất hương vị đồng quê, sử dụng nguyên liệu dân dã là cá rô và cách chế biến cũng đơn giản, là sự lựa chọn hoàn hảo cho bữa ăn hàng ngày.",
+  "ingredients": [
+   "cá rô",
+   "thịt ba chỉ"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=291",
+  "available": true,
+  "id": 141,
+  "words": [
+   "cá",
+   "cá rô",
+   "thịt ba chỉ"
+  ]
+ },
+ {
+  "name": "Cá file sốt teriyaki",
+  "category": "Hải sản",
+  "price": 290000,
+  "description": "Món ngon cho a/c em văn phòng nhé",
+  "ingredients": [
+   "cá basa file",
+   "sốt teriyaki"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=1649",
+  "available": true,
+  "id": 142,
+  "words": [
+   "cá",
+   "cá basa file",
+   "sốt teriyaki"
+  ]
+ },
+ {
+  "name": "Hồ lô cá",
+  "category": "Hải sản",
+  "price": 240000,
+  "description": "Cá thác lác bùi bùi, trứng cút beo béo, tạo hình món hồ lô cá ngon thì cực kì dễ thương, chắc chắn món ăn này sẽ hấp dẫn các bé lắm đấy",
+  "ingredients": [
+   "cá thác lác",
+   "trứng cút",
+   "trứng gà",
+   "bột chiên xù"
+  ],
+  "allergens": [
+   "cá",
+   "trứng",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=1048",
+  "available": true,
+  "id": 143,
+  "words": [
+   "bột chiên xù",
+   "cá",
+   "cá thác lác",
+   "gluten",
+   "trứng",
+   "trứng cút",
+   "trứng gà"
+  ]
+ },
+ {
+  "name": "Nghêu xào sả ớt",
+  "category": "Hải sản",
+  "price": 230000,
+  "description": "Nghêu xào sả ớt với thịt nghêu mềm, ngọt kết hợp với hương thơm của sả, cay cay của ớt sẽ khiến bạn và gia đình hài lòng.",
+  "ingredients": [
+   "nghêu",
+   "rau răm",
+   "sa tế"
+  ],
+  "allergens": [
+   "nghêu"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=3883",
+  "available": true,
+  "id": 144,
+  "words": [
+   "hải sản",
+   "hải sản khác",
+   "nghêu",
+   "rau răm",
+   "sa tế"
+  ]
+ },
+ {
+  "name": "Chả cá rim mặn ngọt",
+  "category": "Hải sản",
+  "price": 185000,
+  "description": "Chả cá dai dai, quyện lẫn với gia vị thấm mặn mà dùng kèm với cơm nóng sốt thật ngon.",
+  "ingredients": [
+   "phi lê cá"
+  ],
+  "allergens": [
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=3842",
+  "available": false,
+  "id": 145,
+  "words": [
+   "cá",
+   "phi lê cá",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá nục chiên xốt mè Wasabi",
+  "category": "Hải sản",
+  "price": 225000,
+  "description": "Thay áo mới cho món cá nục quen thuộc với xốt mè wasabi lạ miệng mà cuốn hút đến khó cưỡng Thịt cá được tẩm một lớp bột khô bên ngoài tạo nên độ giòn, ngọt thơm, chắc thịt, quyện trong vị wasabi cay c",
+  "ingredients": [
+   "cá nục",
+   "cải thảo phần lá",
+   "cà rốt",
+   "rau mầm",
+   "mè rang giã dập",
+   "rau răm wasabi"
+  ],
+  "allergens": [
+   "cá",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=1023",
+  "available": true,
+  "id": 146,
+  "words": [
+   "cà rốt",
+   "cá",
+   "cá nục",
+   "cải thảo phần lá",
+   "mè",
+   "mè rang giã dập",
+   "rau mầm",
+   "rau răm wasabi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá tuyết sốt nanban",
+  "category": "Hải sản",
+  "price": 190000,
+  "description": "Món cá tuyết sốt nanban với cá chín không khô, rau củ tươi giòn, sốt sánh dẻo.",
+  "ingredients": [
+   "cá tuyết fillet còn da",
+   "sake",
+   "đỏ",
+   "cần tàu",
+   "cơm gạo nhật",
+   "mè đen rang"
+  ],
+  "allergens": [
+   "cá",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=758",
+  "available": true,
+  "id": 147,
+  "words": [
+   "cá",
+   "cá tuyết fillet còn da",
+   "cơm gạo nhật",
+   "cần tàu",
+   "mè",
+   "mè đen rang",
+   "sake",
+   "đậu nành",
+   "đỏ"
+  ]
+ },
+ {
+  "name": "Khô cá lóc một nắng",
+  "category": "Hải sản",
+  "price": 195000,
+  "description": "Cách Làm Khô Cá Lóc sẽ giúp các bạn dự trữ thực phẩm được lâu hơn, để dành khi trời mưa hay bận bịu mang ra chế biến rất nhanh chóng và đơn giản.",
+  "ingredients": [
+   "cá lóc"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=2285",
+  "available": true,
+  "id": 148,
+  "words": [
+   "cá",
+   "cá lóc"
+  ]
+ },
+ {
+  "name": "Tôm sú rim mặn",
+  "category": "Hải sản",
+  "price": 210000,
+  "description": "Không thích tôm lắm, nhưng với món này thì ngon tuyệt cú mèo luôn.",
+  "ingredients": [
+   "tôm tươi"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3292",
+  "available": true,
+  "id": 149,
+  "words": [
+   "hải sản",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Chả cá lã vọng",
+  "category": "Hải sản",
+  "price": 225000,
+  "description": "Chả cá Lã Vọng là một trong các món ăn ngon nổi tiếng của người Hà Nội, được du nhập vào Nam.",
+  "ingredients": [
+   "cá diêu hồng",
+   "thì là",
+   "mắm tôm",
+   "đậu phộng",
+   "cơm mẻ",
+   "củ nghệ"
+  ],
+  "allergens": [
+   "tôm",
+   "cá",
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3906",
+  "available": true,
+  "id": 150,
+  "words": [
+   "cá",
+   "cá diêu hồng",
+   "cơm mẻ",
+   "củ nghệ",
+   "hải sản",
+   "mắm tôm",
+   "thì là",
+   "tôm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Ốc hương rang muối tôm",
+  "category": "Hải sản",
+  "price": 250000,
+  "description": "Ốc hương rang muối tôm vừa lạ vừa quen, làm cực đơn giản mà lại hấp dẫn vô cùng - là món không thể thiếu trên bàn nhậu đó.",
+  "ingredients": [
+   "ốc hương"
+  ],
+  "allergens": [
+   "tôm",
+   "ốc"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2529",
+  "available": true,
+  "id": 151,
+  "words": [
+   "hải sản",
+   "tôm",
+   "ốc",
+   "ốc hương"
+  ]
+ },
+ {
+  "name": "Tôm càng hấp xốt mayonnaise xoài",
+  "category": "Hải sản",
+  "price": 200000,
+  "description": "Món tôm càng hấp xốt mayonnaise xoài biến tấu món xôi với nguyên liệu chính là tôm.",
+  "ingredients": [
+   "tôm càng",
+   "nếp",
+   "xoài chín",
+   "đậu phộng",
+   "sữa tươi không đường"
+  ],
+  "allergens": [
+   "tôm",
+   "sữa",
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=222",
+  "available": true,
+  "id": 152,
+  "words": [
+   "hải sản",
+   "nếp",
+   "sữa",
+   "sữa tươi không đường",
+   "tôm",
+   "tôm càng",
+   "xoài chín",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Bánh ít nhân tôm thịt",
+  "category": "Hải sản",
+  "price": 190000,
+  "description": "Bánh ít nhân tôm thịt là món duy trì được nét văn hóa ẩm thực trong thời buổi hiện đại, rất ngon và hấp dẫn.",
+  "ingredients": [
+   "bột nếp ngon",
+   "nấm mèo",
+   "đậu xanh",
+   "thịt nạc dăm",
+   "tôm khô",
+   "lá chuối"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=882",
+  "available": true,
+  "id": 153,
+  "words": [
+   "bột nếp ngon",
+   "hải sản",
+   "lá chuối",
+   "nấm mèo",
+   "thịt nạc dăm",
+   "tôm",
+   "tôm khô",
+   "đậu xanh"
+  ]
+ },
+ {
+  "name": "Tôm kho tàu",
+  "category": "Hải sản",
+  "price": 190000,
+  "description": "Thịt kho tàu là món ăn ngon khá phổ biến, có thể bạn đã dùng qua.",
+  "ingredients": [
+   "tôm tươi",
+   "dừa"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3866",
+  "available": true,
+  "id": 154,
+  "words": [
+   "dừa",
+   "hải sản",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Nghêu kho gừng",
+  "category": "Hải sản",
+  "price": 185000,
+  "description": "Nhắc đến nghêu, ta thường nghĩ đến những món ăn chơi đơn giản.",
+  "ingredients": [
+   "thịt nghêu",
+   "mè trắng rang"
+  ],
+  "allergens": [
+   "nghêu",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=848",
+  "available": true,
+  "id": 155,
+  "words": [
+   "hải sản",
+   "hải sản khác",
+   "mè",
+   "mè trắng rang",
+   "nghêu",
+   "thịt nghêu",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá hồi chiên xốt xoài",
+  "category": "Hải sản",
+  "price": 165000,
+  "description": "Xoài là loại trái cây có mùi thơm, vị chua ngọt đặc trưng dễ dàng kết hợp với đủ các món mặn-ngọt.",
+  "ingredients": [
+   "cá hồi phi lê",
+   "xoài",
+   "vỏ chanh mài",
+   "salad",
+   "dưa leo",
+   "cà chua"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=402",
+  "available": true,
+  "id": 156,
+  "words": [
+   "cà chua",
+   "cá",
+   "cá hồi phi lê",
+   "dưa leo",
+   "salad",
+   "vỏ chanh mài",
+   "xoài"
+  ]
+ },
+ {
+  "name": "Cá diếc xiên nướng",
+  "category": "Hải sản",
+  "price": 175000,
+  "description": "Trời chuyển lạnh thì món cá nướng có phải là giải pháp tốt không nhỉ Cá diếc xiên nướng rất dễ làm, nguyên liệu đơn giản và thành phẩm thì thật tuyệt.",
+  "ingredients": [
+   "cá diếc"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=3876",
+  "available": true,
+  "id": 157,
+  "words": [
+   "cá",
+   "cá diếc"
+  ]
+ },
+ {
+  "name": "Chả cua nấm hương",
+  "category": "Hải sản",
+  "price": 295000,
+  "description": "Chả cua nấm hương mềm dẻo, giòn giòn và béo của xốt Aji-Mayo là nhất.",
+  "ingredients": [
+   "thịt nạc dăm xay",
+   "thịt cua",
+   "giò sống",
+   "nấm hương ngâm nở thái chỉ",
+   "nấm mèo đen ngâm nở thái chỉ",
+   "giá cắt khúc nhỏ"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=1019",
+  "available": true,
+  "id": 158,
+  "words": [
+   "cua",
+   "giá cắt khúc nhỏ",
+   "giò sống",
+   "hải sản",
+   "nấm hương ngâm nở thái chỉ",
+   "nấm mèo đen ngâm nở thái chỉ",
+   "thịt cua",
+   "thịt nạc dăm xay"
+  ]
+ },
+ {
+  "name": "Chả cua chiên áp chảo",
+  "category": "Hải sản",
+  "price": 235000,
+  "description": "Cha cua chiên ap chao, mon ăn dinh dương, ngon miêng cho ca gia đinh.",
+  "ingredients": [
+   "thit cua",
+   "bôt chiên xu",
+   "trưng ga",
+   "sôt mayonnaise",
+   "nươc côt chanh vang",
+   "vo chanh vang"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=1407",
+  "available": false,
+  "id": 159,
+  "words": [
+   "bôt chiên xu",
+   "cua",
+   "hải sản",
+   "nươc côt chanh vang",
+   "sôt mayonnaise",
+   "thit cua",
+   "trưng ga",
+   "vo chanh vang"
+  ]
+ },
+ {
+  "name": "Cá hấp ngưu bàng",
+  "category": "Hải sản",
+  "price": 205000,
+  "description": "Ngưu bàng là loại thảo dược được biết đến với những tác dụng tốt cho sức khỏe như điều trị cảm lạnh, chán ăn, tiêu hoá, đau khớp,Cá hấp ngưu bàng có cách chế biến đơn giản, với nguyên liệu chính là cá",
+  "ingredients": [
+   "ngưu bàng cắt lát xéo",
+   "cà rốt cắt lát",
+   "nấm đông cô nhật"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=64",
+  "available": true,
+  "id": 160,
+  "words": [
+   "cà rốt cắt lát",
+   "cá",
+   "ngưu bàng cắt lát xéo",
+   "nấm đông cô nhật",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá saba chiên giòn béo",
+  "category": "Hải sản",
+  "price": 170000,
+  "description": "Hôm nay sẽ nấu bữa ăn cho cả nhà với món cá.",
+  "ingredients": [
+   "cá saba"
+  ],
+  "allergens": [
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=3821",
+  "available": true,
+  "id": 161,
+  "words": [
+   "cá",
+   "cá saba",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá hồi áp chảo xốt tiêu",
+  "category": "Hải sản",
+  "price": 200000,
+  "description": "Tiêu xanh thơm nồng, cay nhẹ kết hợp với cá hồi áp chảo ngọt vị - làm món ăn thêm phần lạ miệng, một cắn là say đắm Cùng trổ tài làm ngay món Cá hồi áp chảo xốt tiêu này nhé",
+  "ingredients": [
+   "cá hồi",
+   "nấm linh chi",
+   "cơm trắng"
+  ],
+  "allergens": [
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=798",
+  "available": true,
+  "id": 162,
+  "words": [
+   "cá",
+   "cá hồi",
+   "cơm trắng",
+   "nấm linh chi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Chôm chôm nhồi tôm chiên",
+  "category": "Hải sản",
+  "price": 175000,
+  "description": "Chôm chôm nhồi tôm chiên lớp vỏ vàng giòn thích thú, thịt chôm chôm mọng, ngọt hòa cùng nhân tôm mằn mặn, dai dai.",
+  "ingredients": [
+   "tôm sú bóc vỏ",
+   "chôm chôm",
+   "đầu hành lá băm",
+   "cọng ngò băm",
+   "bột xù",
+   "trứng gà"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=817",
+  "available": true,
+  "id": 163,
+  "words": [
+   "bột xù",
+   "chôm chôm",
+   "cọng ngò băm",
+   "gluten",
+   "hải sản",
+   "trứng",
+   "trứng gà",
+   "tôm",
+   "tôm sú bóc vỏ",
+   "đầu hành lá băm"
+  ]
+ },
+ {
+  "name": "Cá đối kho thơm",
+  "category": "Hải sản",
+  "price": 180000,
+  "description": "Là một món ăn với cách làm khá đơn giản, có sự kết hợp giữa hương vị của cá và thơm, mang mùi vị hấp dẫn.",
+  "ingredients": [
+   "cá đối có trứng",
+   "thơm",
+   "dừa xiêm",
+   "bột ớt"
+  ],
+  "allergens": [
+   "cá",
+   "trứng"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=286",
+  "available": true,
+  "id": 164,
+  "words": [
+   "bột ớt",
+   "cá",
+   "cá đối có trứng",
+   "dừa xiêm",
+   "thơm",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Cá bạc má kho tỏi ớt",
+  "category": "Hải sản",
+  "price": 260000,
+  "description": "Cá bạc má kho tỏi ớt rất đơn giản, dễ làm.",
+  "ingredients": [
+   "cá bạc má"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=3017",
+  "available": true,
+  "id": 165,
+  "words": [
+   "cá",
+   "cá bạc má"
+  ]
+ },
+ {
+  "name": "Cá hồi sốt cà chua",
+  "category": "Hải sản",
+  "price": 185000,
+  "description": "Cá hồi sốt cà chua là món ăn ngon lành cành đào, thích hợp dùng đổi mới khẩu vị cho bữa cơm gia đình thêm ngon miệng.",
+  "ingredients": [
+   "cá hồi",
+   "cà chua"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=2731",
+  "available": true,
+  "id": 166,
+  "words": [
+   "cà chua",
+   "cá",
+   "cá hồi"
+  ]
+ },
+ {
+  "name": "Cua lột xào chua ngọt",
+  "category": "Hải sản",
+  "price": 290000,
+  "description": "Món cua lột xào giấm có mùi vị thơm ngon, màu sắc bắt mắt và quan trọng hơn cung cấp nhiều năng lượng, thích hợp chế biến vào thời điểm cuối năm.",
+  "ingredients": [
+   "cua lột",
+   "cà chua"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=427",
+  "available": true,
+  "id": 167,
+  "words": [
+   "cua",
+   "cua lột",
+   "cà chua",
+   "hải sản"
+  ]
+ },
+ {
+  "name": "Thịt nạc vai rim tôm nước dừa",
+  "category": "Hải sản",
+  "price": 230000,
+  "description": "Thịt nạc vai rim tôm nước dừa là một món ăn ngon quen thuộc trong những bữa cơm gia đình.",
+  "ingredients": [
+   "thịt nạc vai cp fresh mart",
+   "tôm sống cp fresh mart",
+   "tôm khô",
+   "đầu hành"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2680",
+  "available": true,
+  "id": 168,
+  "words": [
+   "hải sản",
+   "thịt nạc vai cp fresh mart",
+   "tôm",
+   "tôm khô",
+   "tôm sống cp fresh mart",
+   "đầu hành"
+  ]
+ },
+ {
+  "name": "Ba chỉ và mực nướng sữa đặc",
+  "category": "Hải sản",
+  "price": 210000,
+  "description": "Còn gì tuyệt vời hơn khi cuối tuần rảnh rỗi được sum họp với người thân, bạn bè cùng làm thịt ba chỉ hay mực nướng nhâm nhi Thịt ướp ngon là phải thấm đều vị, thịt ngọt, mềm và dai vừa.",
+  "ingredients": [
+   "thịt ba chỉ heo",
+   "mực ống size vừa",
+   "sữa đặc tuýp ông thọ",
+   "ngũ vị hương",
+   "rau sống ăn kèm"
+  ],
+  "allergens": [
+   "mực",
+   "sữa",
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "mực",
+  "source": "ViFoodRec food_id=1226",
+  "available": true,
+  "id": 169,
+  "words": [
+   "hải sản",
+   "mực",
+   "mực ống size vừa",
+   "ngũ vị hương",
+   "rau sống ăn kèm",
+   "sữa",
+   "sữa đặc tuýp ông thọ",
+   "thịt ba chỉ heo",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Mực nhồi thịt nướng",
+  "category": "Hải sản",
+  "price": 200000,
+  "description": "Mực là món hải sản được nhiều người yêu thích, có nhiều món ngon được chế biến từ mực, và Mực Nhồi Thịt Nướng sẽ là món ăn cực ngon miệng đấy.",
+  "ingredients": [
+   "mực ống",
+   "thịt heo xay",
+   "trứng gà",
+   "sa tế"
+  ],
+  "allergens": [
+   "mực",
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "mực",
+  "source": "ViFoodRec food_id=3459",
+  "available": true,
+  "id": 170,
+  "words": [
+   "hải sản",
+   "mực",
+   "mực ống",
+   "sa tế",
+   "thịt heo xay",
+   "trứng",
+   "trứng gà",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá kho quẹt",
+  "category": "Hải sản",
+  "price": 250000,
+  "description": "Món ngon dân dã nhưng để làm đúng điệu đúng chuẩn cũng cần bí kíp đó nha Cùng khám phá ngay công thức làm món Cá Kho Quẹt từ đầu bếp Món Ngon Mỗi Ngày nào",
+  "ingredients": [
+   "khô cá cơm lạt",
+   "cá lóc phi lê",
+   "tôm khô",
+   "mỡ heo",
+   "đỏ",
+   "bầu"
+  ],
+  "allergens": [
+   "tôm",
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=537",
+  "available": true,
+  "id": 171,
+  "words": [
+   "bầu",
+   "cá",
+   "cá lóc phi lê",
+   "hải sản",
+   "khô cá cơm lạt",
+   "mỡ heo",
+   "tôm",
+   "tôm khô",
+   "đậu nành",
+   "đỏ"
+  ]
+ },
+ {
+  "name": "Cua rang sốt me",
+  "category": "Hải sản",
+  "price": 245000,
+  "description": "Cua rang me là món ăn cực ngon cho các tín đồ mê đồ ăn hải sản.",
+  "ingredients": [
+   "cua gạch",
+   "bơ thực vật"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=2195",
+  "available": true,
+  "id": 172,
+  "words": [
+   "bơ thực vật",
+   "cua",
+   "cua gạch",
+   "hải sản"
+  ]
+ },
+ {
+  "name": "Ốc om chuối đậu",
+  "category": "Hải sản",
+  "price": 250000,
+  "description": "Trời mưa ăn gì ngon Lưu ngay món ốc om chuối đậu Vị chua dịu của dấm bỗng, ngọt của nước dùng, béo của thịt ba chỉ, miếng chuối dẻo, miếng đậu bùi không nát, thơm mùi hành, tía tô, nghệ.",
+  "ingredients": [
+   "ốc bươu",
+   "chuối chát",
+   "đậu hũ trắng",
+   "thịt ba chỉ",
+   "tía tô",
+   "lá lốt"
+  ],
+  "allergens": [
+   "ốc",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=3615",
+  "available": true,
+  "id": 173,
+  "words": [
+   "chuối chát",
+   "hải sản",
+   "hải sản khác",
+   "lá lốt",
+   "thịt ba chỉ",
+   "tía tô",
+   "đậu hũ trắng",
+   "đậu nành",
+   "ốc",
+   "ốc bươu"
+  ]
+ },
+ {
+  "name": "Ốc hương sốt hoàng kim",
+  "category": "Hải sản",
+  "price": 190000,
+  "description": "Ốc hương sốt hoàng kim trứng muối là món ăn đơn giản dễ làm nhưng không kém phần ngon miệng và dinh dưỡng.",
+  "ingredients": [
+   "ốc hương",
+   "trứng muối",
+   "phô mai con bò cười",
+   "sốt maiyone",
+   "xanh",
+   "màu điều"
+  ],
+  "allergens": [
+   "ốc",
+   "trứng",
+   "sữa"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=1426",
+  "available": true,
+  "id": 174,
+  "words": [
+   "hải sản",
+   "hải sản khác",
+   "màu điều",
+   "phô mai con bò cười",
+   "sốt maiyone",
+   "sữa",
+   "trứng",
+   "trứng muối",
+   "xanh",
+   "ốc",
+   "ốc hương"
+  ]
+ },
+ {
+  "name": "Bắp cải xào trứng",
+  "category": "Rau, canh",
+  "price": 60000,
+  "description": "Món xào là một trong ba món luôn xuất hiện trên bàn ăn của các gia đình Việt.",
+  "ingredients": [
+   "bắp cải",
+   "trứng vịt"
+  ],
+  "allergens": [
+   "trứng",
+   "mè"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2372",
+  "available": true,
+  "id": 175,
+  "words": [
+   "bắp cải",
+   "mè",
+   "trứng",
+   "trứng vịt"
+  ]
+ },
+ {
+  "name": "Thịt bò xào dưa cải chua",
+  "category": "Rau, canh",
+  "price": 80000,
+  "description": "Thịt bò xào dưa cải chua - Món ngon thay đổi một chút khẩu vị trong bữa ăn hàng ngày.",
+  "ingredients": [
+   "thịt bò",
+   "dưa cải chua"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=2446",
+  "available": true,
+  "id": 176,
+  "words": [
+   "bò",
+   "dưa cải chua",
+   "thịt bò"
+  ]
+ },
+ {
+  "name": "Bí đỏ hấp hải sản",
+  "category": "Rau, canh",
+  "price": 75000,
+  "description": "Không quá cầu kỳ trong cách chế biến, chỉ cần một chút sáng tạo là bạn đã có một món bí đỏ hấp hải sản đặc biệt và tuyệt ngon rồi đấy.",
+  "ingredients": [
+   "bí đỏ tròn cỡ vừa",
+   "tôm sú",
+   "mực tươi",
+   "bí đỏ miếng",
+   "củ năng",
+   "nấm hương"
+  ],
+  "allergens": [
+   "tôm",
+   "mực"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=754",
+  "available": true,
+  "id": 177,
+  "words": [
+   "bí đỏ miếng",
+   "bí đỏ tròn cỡ vừa",
+   "củ năng",
+   "hải sản",
+   "mực",
+   "mực tươi",
+   "nấm hương",
+   "tôm",
+   "tôm sú"
+  ]
+ },
+ {
+  "name": "Canh sườn nha đam",
+  "category": "Rau, canh",
+  "price": 50000,
+  "description": "Nước canh ngọt thanh vừa ăn, sườn mềm thấm vị, nha đam sựt sựt hoàn lẫn cùng bùi béo từ đậu xanh.",
+  "ingredients": [
+   "sườn non",
+   "nha đam",
+   "đậu xanh nguyên hạt",
+   "kỷ tử"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=18",
+  "available": true,
+  "id": 178,
+  "words": [
+   "heo",
+   "kỷ tử",
+   "nha đam",
+   "sườn non",
+   "đậu xanh nguyên hạt"
+  ]
+ },
+ {
+  "name": "Canh cua rau cần",
+  "category": "Rau, canh",
+  "price": 80000,
+  "description": "Một món ăn miền Bắc thân thương, dậy tình làng xóm nhưng rất ngon miệng cho những ngày Đông - canh cua rau cần.",
+  "ingredients": [
+   "cua xay",
+   "cà chua",
+   "rau cần nước",
+   "mẻ đã lọc",
+   "cơm trắng"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=365",
+  "available": true,
+  "id": 179,
+  "words": [
+   "cua",
+   "cua xay",
+   "cà chua",
+   "cơm trắng",
+   "hải sản",
+   "mẻ đã lọc",
+   "rau cần nước"
+  ]
+ },
+ {
+  "name": "Canh bí đỏ đậu phộng",
+  "category": "Rau, canh",
+  "price": 60000,
+  "description": "Một món bổ ngon bổ trợ trí nhớ cho các em nhỏ vào mùa thi giữa kì Vừa ngon, vừa chế biến theo một cách lạ hơn, đảm bảo con em các bạn sẽ thích thú với món ăn này đó, và đặc biệt, càng ăn nhiều, kết qu",
+  "ingredients": [
+   "bí đỏ",
+   "thịt nạc vai xay",
+   "đậu phộng"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1005",
+  "available": true,
+  "id": 180,
+  "words": [
+   "bí đỏ",
+   "thịt nạc vai xay",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Canh măng tươi nấu giò heo",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Măng tươi là một món ăn rất ngon, giàu chất dinh dưỡng có lợi nhưng có một số trường hợp tuyệt đối không được ăn măng tươi để bảo vệ sức khỏe.",
+  "ingredients": [
+   "móng giò heo",
+   "măng tươi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3562",
+  "available": true,
+  "id": 181,
+  "words": [
+   "heo",
+   "móng giò heo",
+   "măng tươi"
+  ]
+ },
+ {
+  "name": "Canh sườn khoai sọ",
+  "category": "Rau, canh",
+  "price": 65000,
+  "description": "Món canh có thể ăn không mà không kèm với cơm, vẫn cung cấp đủ các loại chất dinh dưỡng cần thiết cho trẻ và cả người lớn.",
+  "ingredients": [
+   "sườn non",
+   "khoai sọ",
+   "cà rốt",
+   "đầu hành băm"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=510",
+  "available": false,
+  "id": 182,
+  "words": [
+   "cà rốt",
+   "heo",
+   "khoai sọ",
+   "sườn non",
+   "đầu hành băm"
+  ]
+ },
+ {
+  "name": "Canh cá đồng nấu khế",
+  "category": "Rau, canh",
+  "price": 70000,
+  "description": "Món ngon dân dã với cá lóc đồng, khế chua đơn giản mà ngon xuất sắc Mâm cơm cuối tuần có món Canh cá đồng nấu khế là cả nhà không chê chỗ nào được luôn",
+  "ingredients": [
+   "cá lóc đồng",
+   "khế chua",
+   "cà chua chín đỏ",
+   "rau quế",
+   "bột nghệ"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=453",
+  "available": true,
+  "id": 183,
+  "words": [
+   "bột nghệ",
+   "cà chua chín đỏ",
+   "cá",
+   "cá lóc đồng",
+   "khế chua",
+   "rau quế"
+  ]
+ },
+ {
+  "name": "Súp cồi điệp rau củ",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Đây là một món ăn bổ dưỡng, giúp bé ăn được nhiều hơn và phát triển tốt hơn, trong đó bí đỏ cung cấp sắt, vitamin và muối khoáng rất tốt cho sự phát triển não của trẻ.",
+  "ingredients": [
+   "bí đỏ",
+   "cà rốt",
+   "đậu bi",
+   "cồi sò điệp"
+  ],
+  "allergens": [
+   "nghêu",
+   "mè"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=1087",
+  "available": true,
+  "id": 184,
+  "words": [
+   "bí đỏ",
+   "cà rốt",
+   "cồi sò điệp",
+   "hải sản",
+   "hải sản khác",
+   "mè",
+   "nghêu",
+   "đậu bi"
+  ]
+ },
+ {
+  "name": "Bánh củ cải",
+  "category": "Rau, canh",
+  "price": 60000,
+  "description": "Bánh Củ Cải - món ngon dễ làm, rất đưa cơm của nhà mình.",
+  "ingredients": [
+   "bột gạo",
+   "thịt heo bằm",
+   "tôm tươi",
+   "củ cải trắng"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3113",
+  "available": true,
+  "id": 185,
+  "words": [
+   "bột gạo",
+   "củ cải trắng",
+   "hải sản",
+   "thịt heo bằm",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Củ cải ngâm tương",
+  "category": "Rau, canh",
+  "price": 50000,
+  "description": "Cu cai trăng ngâm tương la mon dưa muôi đơn gian, ăn kem vơi cháo trăng thi ngon khoi chê.",
+  "ingredients": [
+   "cu cai trăng",
+   "giâm trăng",
+   "nươc tương",
+   "đương phen",
+   "toi",
+   "ơt hiêm đo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1176",
+  "available": true,
+  "id": 186,
+  "words": [
+   "cu cai trăng",
+   "giâm trăng",
+   "nươc tương",
+   "toi",
+   "đương phen",
+   "ơt hiêm đo"
+  ]
+ },
+ {
+  "name": "Canh gà bí xanh",
+  "category": "Rau, canh",
+  "price": 60000,
+  "description": "Bí Xanh Bí Đao là nguyên liệu giúp giải nhiệt phù hợp với ngày hè nóng bức.",
+  "ingredients": [
+   "gà ta",
+   "bí xanh bí đao trái lớn",
+   "cà rốt"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=1014",
+  "available": true,
+  "id": 187,
+  "words": [
+   "bí xanh bí đao trái lớn",
+   "cà rốt",
+   "gà",
+   "gà ta"
+  ]
+ },
+ {
+  "name": "Cải thảo xào nấm hương chay",
+  "category": "Rau, canh",
+  "price": 65000,
+  "description": "Cải thảo xào nấm hương là món ăn đơn giản, dễ làm.",
+  "ingredients": [
+   "cải thảo",
+   "nấm hương"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2082",
+  "available": true,
+  "id": 188,
+  "words": [
+   "cải thảo",
+   "nấm hương"
+  ]
+ },
+ {
+  "name": "Bánh củ cải hấp",
+  "category": "Rau, canh",
+  "price": 70000,
+  "description": "Bánh Củ Cải Hấp Thịt - Bánh củ cải có thể dùng sau khi hấp, hoặc sau khi bánh nguội, cho vào chảo chiên vàng, dùng chung với nước tương hoặc nước mắm pha chua ngọt đều ngon.",
+  "ingredients": [
+   "bột gạo",
+   "thịt heo bằm",
+   "tôm tươi",
+   "củ cải trắng",
+   "cần tây"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2972",
+  "available": false,
+  "id": 189,
+  "words": [
+   "bột gạo",
+   "cần tây",
+   "củ cải trắng",
+   "hải sản",
+   "thịt heo bằm",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Canh chua cá điêu hồng ngon chuẩn",
+  "category": "Rau, canh",
+  "price": 70000,
+  "description": "Canh Chua Cá Điêu Hồng diêu hồng ngon chuẩn có vị chua thanh ngọt, nước dùng đậm đà, cùng phần cá nấu vừa chính tới mềm ngọt, thêm chút rau om, ngò gai, vài lát ớt tất cả sẽ tạo nên món canh chua thơm",
+  "ingredients": [
+   "cá diêu hồng",
+   "đậu bắp",
+   "thơm",
+   "giá đỗ"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=2869",
+  "available": true,
+  "id": 190,
+  "words": [
+   "cá",
+   "cá diêu hồng",
+   "giá đỗ",
+   "thơm",
+   "đậu bắp"
+  ]
+ },
+ {
+  "name": "Súp lươn",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Nếu ai đã một đặt chân đến Nghệ An, chắc hẳn sẽ không bao giờ bỏ qua món súp lươn cay, đặc biệt này.",
+  "ingredients": [
+   "lươn",
+   "thịt gà",
+   "nấm kim châm",
+   "trứng gà",
+   "rau răm"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=3639",
+  "available": true,
+  "id": 191,
+  "words": [
+   "gà",
+   "lươn",
+   "nấm kim châm",
+   "rau răm",
+   "thịt gà",
+   "trứng",
+   "trứng gà"
+  ]
+ },
+ {
+  "name": "Bí nhồi chả nấm chay",
+  "category": "Rau, canh",
+  "price": 45000,
+  "description": "Bí xanh có vị ngọt vừa phải, tính mát thích hợp để chế biến nhiều món ăn cho bữa cơm gia đình.",
+  "ingredients": [
+   "bí xanh",
+   "nấm mèo",
+   "nấm bào ngư xám",
+   "nấm kim châm"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=1263",
+  "available": true,
+  "id": 192,
+  "words": [
+   "bí xanh",
+   "nấm bào ngư xám",
+   "nấm kim châm",
+   "nấm mèo"
+  ]
+ },
+ {
+  "name": "Canh củ quả",
+  "category": "Rau, canh",
+  "price": 45000,
+  "description": "Lạ mắt với canh củ quả hay còn gọi canh ngũ sắc.",
+  "ingredients": [
+   "xương heo",
+   "bắp vàng",
+   "cà rốt",
+   "su su",
+   "củ cải trắng",
+   "táo đỏ"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=1589",
+  "available": true,
+  "id": 193,
+  "words": [
+   "bắp vàng",
+   "cà rốt",
+   "củ cải trắng",
+   "heo",
+   "su su",
+   "táo đỏ",
+   "xương heo"
+  ]
+ },
+ {
+  "name": "Súp khoai lang dăm bông rau củ",
+  "category": "Rau, canh",
+  "price": 60000,
+  "description": "Giáng sinh này hãy cùng thử nấu món súp khoai lang dăm bông rau củ thơm ngon và lạ miệng để đổi vị cho cả gia đình nhé.",
+  "ingredients": [
+   "dăm bông vai le gourmet",
+   "khoai lang mật",
+   "cà rốt",
+   "đậu hà lan",
+   "bắp mỹ",
+   "bơ lạt"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1979",
+  "available": true,
+  "id": 194,
+  "words": [
+   "bơ lạt",
+   "bắp mỹ",
+   "cà rốt",
+   "dăm bông vai le gourmet",
+   "khoai lang mật",
+   "sữa",
+   "đậu hà lan"
+  ]
+ },
+ {
+  "name": "Canh ngũ sắc chay",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Đây là món mà con trai rất thích ăn, vì không chỉ ngon, đầy đủ chất dinh dưỡng mà còn rất đẹp mắt và hấp dẫn.",
+  "ingredients": [
+   "bắp mỹ",
+   "su hào",
+   "cà rốt",
+   "củ cải trắng",
+   "khoai tây"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2148",
+  "available": true,
+  "id": 195,
+  "words": [
+   "bắp mỹ",
+   "cà rốt",
+   "củ cải trắng",
+   "khoai tây",
+   "su hào"
+  ]
+ },
+ {
+  "name": "Rau muống xào chao",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Rau muống giòn, điểm xuyến thêm mùi thơm và vị hơi béo của chao lẫn với tỏi khiến bữa cơm dường như ngon miệng hơn hẳn.",
+  "ingredients": [
+   "rau muống",
+   "chao"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3941",
+  "available": true,
+  "id": 196,
+  "words": [
+   "chao",
+   "rau muống",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Miến xào thịt bằm",
+  "category": "Bún, phở, mì",
+  "price": 100000,
+  "description": "Miến xào thịt bằm là sự gợi ý hoàn hảo cho bữa sáng đơn giản và không có nhiều thời gian.",
+  "ingredients": [
+   "miến",
+   "thịt băm",
+   "cà rốt",
+   "nấm mèo",
+   "sa tế tôm",
+   "cần tàu"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3443",
+  "available": true,
+  "id": 197,
+  "words": [
+   "cà rốt",
+   "cần tàu",
+   "hải sản",
+   "miến",
+   "nấm mèo",
+   "sa tế tôm",
+   "thịt băm",
+   "tôm",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Giò cháo quẩy",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Quẩy, còn gọi bánh quẩy, giò cháo quẩy cách gọi của người Nam bộ, là một loại thực phẩm phổ biến ở Châu Á làm từ bột mì, pha thêm bột nở, chiên vừa chín có dạng một cặp gồm thanh bánh dài có kích thướ",
+  "ingredients": [
+   "bột mì",
+   "bột khai",
+   "men nở"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3974",
+  "available": true,
+  "id": 198,
+  "words": [
+   "bột khai",
+   "bột mì",
+   "gluten",
+   "heo",
+   "men nở"
+  ]
+ },
+ {
+  "name": "Miến gạo xào rau củ chay",
+  "category": "Bún, phở, mì",
+  "price": 60000,
+  "description": "Món miền xào rau củ chay này rất thích hợp cho những bữa cơm, bữa cỗ chay.",
+  "ingredients": [
+   "miến",
+   "cà rốt",
+   "nấm mèo",
+   "nấm hương"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 tô",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2058",
+  "available": true,
+  "id": 199,
+  "words": [
+   "cà rốt",
+   "miến",
+   "nấm hương",
+   "nấm mèo"
+  ]
+ },
+ {
+  "name": "Bún mọc nấm",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Bữa sáng là một bữa ăn quan trọng dối với hoạt động sức khỏe và trí não của trẻ.",
+  "ingredients": [
+   "bún tươi",
+   "giò sống",
+   "nấm mèo",
+   "nấm linh chi",
+   "nấm hương",
+   "cà chua"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2084",
+  "available": true,
+  "id": 200,
+  "words": [
+   "bún tươi",
+   "cà chua",
+   "giò sống",
+   "heo",
+   "nấm hương",
+   "nấm linh chi",
+   "nấm mèo"
+  ]
+ },
+ {
+  "name": "Bún nước lèo",
+  "category": "Bún, phở, mì",
+  "price": 90000,
+  "description": "Bún nước lèo Sóc Trăng là một món ăn ngon của Nam bộ được nhiều người ưa chuộng.",
+  "ingredients": [
+   "mắm cá sặc",
+   "cá lóc",
+   "bún tươi",
+   "thịt heo",
+   "tôm tươi",
+   "ngải bún"
+  ],
+  "allergens": [
+   "tôm",
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3794",
+  "available": true,
+  "id": 201,
+  "words": [
+   "bún tươi",
+   "cá",
+   "cá lóc",
+   "hải sản",
+   "mắm cá sặc",
+   "ngải bún",
+   "thịt heo",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Bánh tằm khoai mì dẻo dai",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Bánh tằm khoai mì dẻo dai - món ăn vặt thơm ngon dễ làm tại nhà, giúp đổi vị cho bữa sáng thêm hấp dẫn.",
+  "ingredients": [
+   "khoai mì",
+   "sữa tươi không đường",
+   "lá cẩm",
+   "hoa đậu biếc",
+   "dừa nạo"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2968",
+  "available": true,
+  "id": 202,
+  "words": [
+   "dừa nạo",
+   "hoa đậu biếc",
+   "khoai mì",
+   "lá cẩm",
+   "sữa",
+   "sữa tươi không đường"
+  ]
+ },
+ {
+  "name": "Mì Cay 7 Cấp Độ Cực Hot",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Mì Cay 7 Cấp Độ là món ngon được biến tấu theo ẩm thực Hàn Quốc.",
+  "ingredients": [
+   "thịt ba chỉ",
+   "tôm tươi",
+   "mực",
+   "mì tôm",
+   "kim chi cải thảo",
+   "nấm kim châm"
+  ],
+  "allergens": [
+   "tôm",
+   "mực",
+   "đậu nành"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=1896",
+  "available": true,
+  "id": 203,
+  "words": [
+   "hải sản",
+   "kim chi cải thảo",
+   "mì tôm",
+   "mực",
+   "nấm kim châm",
+   "thịt ba chỉ",
+   "tôm",
+   "tôm tươi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Cá hấp miến cuốn bánh tráng",
+  "category": "Bún, phở, mì",
+  "price": 60000,
+  "description": "Cá Hấp Miến Cuốn Bánh Tráng là một trong những món cá thơm ngon, đặc biệt khi kết hợp cùng chút miến, chút nấm mèo, độ ngon lại được gia tăng.",
+  "ingredients": [
+   "cá diêu hồng",
+   "nấm mèo",
+   "miến"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=2423",
+  "available": true,
+  "id": 204,
+  "words": [
+   "cá",
+   "cá diêu hồng",
+   "miến",
+   "nấm mèo"
+  ]
+ },
+ {
+  "name": "Bánh canh cá lóc miền tây",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Bánh Canh Cá Lóc Miền Tây vừa ngon vừa giúp thanh nhiệt ngày hè cho cả gia đình.",
+  "ingredients": [
+   "cá lóc",
+   "cà chua",
+   "chả cá",
+   "hẹ",
+   "giá đỗ",
+   "bánh canh"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=3275",
+  "available": true,
+  "id": 205,
+  "words": [
+   "bánh canh",
+   "chả cá",
+   "cà chua",
+   "cá",
+   "cá lóc",
+   "giá đỗ",
+   "hẹ"
+  ]
+ },
+ {
+  "name": "Miến măng gà",
+  "category": "Bún, phở, mì",
+  "price": 65000,
+  "description": "Miến măng gà là món ăn phổ biến ngày Tết miền Bắc với sự kết hợp của gà và măng, giúp bổ sung nhiều chất xơ giúp các bạn cân bằng được lượng dinh dưỡng cần thiết cho cơ thể.",
+  "ingredients": [
+   "gà ta",
+   "lòng gà",
+   "măng khô",
+   "miến đậu xanh",
+   "cà rốt",
+   "rau răm"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=412",
+  "available": true,
+  "id": 206,
+  "words": [
+   "cà rốt",
+   "gà",
+   "gà ta",
+   "lòng gà",
+   "miến đậu xanh",
+   "măng khô",
+   "rau răm"
+  ]
+ },
+ {
+  "name": "Pizza mì sợi",
+  "category": "Bún, phở, mì",
+  "price": 85000,
+  "description": "Bé sẽ thích mê món Pizza mì sợi siêu mới lạ chưa từng thấy ở nhà hàng nào cả, chỉ có đầu bếp mẹ yêu mới làm được cho bé thôi Được làm từ mì gói,rât bắt mắt với tôm đất, thịt nguội, thịt gà, phô mai, ớ",
+  "ingredients": [
+   "mì khoai tây",
+   "tôm đất",
+   "thịt nguội",
+   "trứng gà",
+   "phô mai sợi",
+   "bột mì"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng",
+   "sữa",
+   "gluten"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=1110",
+  "available": true,
+  "id": 207,
+  "words": [
+   "bột mì",
+   "gluten",
+   "hải sản",
+   "mì khoai tây",
+   "phô mai sợi",
+   "sữa",
+   "thịt nguội",
+   "trứng",
+   "trứng gà",
+   "tôm",
+   "tôm đất"
+  ]
+ },
+ {
+  "name": "Bánh canh bột gạo nước cốt dừa",
+  "category": "Bún, phở, mì",
+  "price": 105000,
+  "description": "Bánh Canh Bột Gạo Nước Cốt Dừa là món ngon đặc trưng của miền Tây.",
+  "ingredients": [
+   "bánh canh",
+   "tôm tươi",
+   "thịt heo bằm",
+   "dừa nạo",
+   "rau răm"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3284",
+  "available": true,
+  "id": 208,
+  "words": [
+   "bánh canh",
+   "dừa nạo",
+   "hải sản",
+   "rau răm",
+   "thịt heo bằm",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Bún xí quách nước tương",
+  "category": "Bún, phở, mì",
+  "price": 60000,
+  "description": "Xí quách ninh mềm với vị ngọt đặc trưng của xương, thơm mùi nước tương hoà với hành phi mỡ hành, nguyên liệu hết sức đơn giản mà vẫn trọn vẹn dinh dưỡng cho bữa cơm nhà.",
+  "ingredients": [
+   "bún tươi",
+   "mỡ thịt cắt nhỏ",
+   "xà lách lolo cắt sợi",
+   "dưa leo cắt sợi",
+   "rau thơm cắt nhỏ"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=971",
+  "available": true,
+  "id": 209,
+  "words": [
+   "bún tươi",
+   "dưa leo cắt sợi",
+   "mỡ thịt cắt nhỏ",
+   "rau thơm cắt nhỏ",
+   "xà lách lolo cắt sợi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bún mè đen xào nghêu",
+  "category": "Bún, phở, mì",
+  "price": 90000,
+  "description": "Nào nào, cùng trở lại cơn sốt những thực phẩm màu đen tốt cho sức khỏe nha các mẹ.",
+  "ingredients": [
+   "bún mè đen loại khô",
+   "nghêu tươi còn vỏ",
+   "bông mướp",
+   "bông hẹ",
+   "mè trắng rang"
+  ],
+  "allergens": [
+   "nghêu",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=666",
+  "available": true,
+  "id": 210,
+  "words": [
+   "bông hẹ",
+   "bông mướp",
+   "bún mè đen loại khô",
+   "hải sản",
+   "hải sản khác",
+   "mè",
+   "mè trắng rang",
+   "nghêu",
+   "nghêu tươi còn vỏ",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bún ốc",
+  "category": "Bún, phở, mì",
+  "price": 95000,
+  "description": "Bún ốc là một món ngon cân bằng dưỡng chất, hấp dẫn, thích hợp nhất là vừa ăn Tết xong, mọi người cứ no ngang, hậu quả của việc ăn quá nhiều thịt.",
+  "ingredients": [
+   "cà chua",
+   "đậu hũ chiên",
+   "kinh giới",
+   "xà lách",
+   "bột nghệ",
+   "mắm tôm"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu nành"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=782",
+  "available": true,
+  "id": 211,
+  "words": [
+   "bột nghệ",
+   "cà chua",
+   "hải sản",
+   "kinh giới",
+   "mắm tôm",
+   "tôm",
+   "xà lách",
+   "đậu hũ chiên",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Phở cuộn trứng sốt bò bằm tứ xuyên",
+  "category": "Bún, phở, mì",
+  "price": 90000,
+  "description": "Bữa sáng nếu muốn chế biến một món ăn nào đó đảm bảo tiêu chí nhanh gọn và ngon miệng thì các bạn chớ bỏ qua cách làm món phở cuộn trứng sốt thịt mà mình chia sẻ ngay sau đây nhé.",
+  "ingredients": [
+   "bánh phở",
+   "trứng vịt",
+   "thịt bò băm",
+   "sa tế"
+  ],
+  "allergens": [
+   "trứng",
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=2019",
+  "available": true,
+  "id": 212,
+  "words": [
+   "bánh phở",
+   "bò",
+   "mè",
+   "sa tế",
+   "thịt bò băm",
+   "trứng",
+   "trứng vịt",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bánh canh trứng cút",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Bánh Canh Trứng Cút nóng hổi, cực ngon miệng trong những ngày se lạnh.",
+  "ingredients": [
+   "bột gạo",
+   "xương heo",
+   "sườn non",
+   "trứng cút"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3266",
+  "available": true,
+  "id": 213,
+  "words": [
+   "bột gạo",
+   "heo",
+   "sườn non",
+   "trứng",
+   "trứng cút",
+   "xương heo"
+  ]
+ },
+ {
+  "name": "Bánh canh nam phổ",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Món này xuất xứ từ miền Trung.",
+  "ingredients": [
+   "tôm tươi",
+   "giò sống",
+   "nấm rơm",
+   "mắm ruốc"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3529",
+  "available": true,
+  "id": 214,
+  "words": [
+   "giò sống",
+   "hải sản",
+   "mắm ruốc",
+   "nấm rơm",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Hủ tiếu trộn chay",
+  "category": "Bún, phở, mì",
+  "price": 55000,
+  "description": "Ăn cơm hoài cũng ngán nên mình hay đổi qua các món trộn để mọi người trong gia đình dễ ăn hơn.",
+  "ingredients": [
+   "hủ tiếu",
+   "nấm đùi gà",
+   "đậu que",
+   "cà rốt",
+   "cải thìa",
+   "mè trắng"
+  ],
+  "allergens": [
+   "mè"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 tô",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2055",
+  "available": true,
+  "id": 215,
+  "words": [
+   "cà rốt",
+   "cải thìa",
+   "hủ tiếu",
+   "mè",
+   "mè trắng",
+   "nấm đùi gà",
+   "đậu que"
+  ]
+ },
+ {
+  "name": "Bún mắm heo quay",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Bún mắm heo quay có vị thơm đặc trưng của mắm nêm, thịt quay béo ngậy ăn kèm với rau sống nên không hề bị ngán, thêm vào chút lạc rang bùi bùi rất đã miệng.",
+  "ingredients": [
+   "thịt heo quay",
+   "bún tươi",
+   "mắm nêm",
+   "thơm",
+   "đu đủ",
+   "cà rốt"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3681",
+  "available": true,
+  "id": 216,
+  "words": [
+   "bún tươi",
+   "cà rốt",
+   "heo",
+   "mắm nêm",
+   "thơm",
+   "thịt heo quay",
+   "đu đủ",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Mì ý kiểu việt",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Chỉ với chút ít sáng tạo bạn sẽ có một món mì ý mang phong cách ẩm thực của chính mình.",
+  "ingredients": [
+   "cà chua",
+   "mì ý",
+   "kim chi cải thảo",
+   "sữa tươi không đường",
+   "húng quế"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3747",
+  "available": true,
+  "id": 217,
+  "words": [
+   "cà chua",
+   "húng quế",
+   "kim chi cải thảo",
+   "mì ý",
+   "sữa",
+   "sữa tươi không đường"
+  ]
+ },
+ {
+  "name": "Bún ngan",
+  "category": "Bún, phở, mì",
+  "price": 85000,
+  "description": "Bún ngan",
+  "ingredients": [
+   "ngan ré",
+   "măng tươi",
+   "nấm hương rừng",
+   "húng láng",
+   "mùi tầu",
+   "bún"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1774",
+  "available": true,
+  "id": 218,
+  "words": [
+   "bún",
+   "húng láng",
+   "mùi tầu",
+   "măng tươi",
+   "ngan ré",
+   "nấm hương rừng"
+  ]
+ },
+ {
+  "name": "Bánh dẻo nhân khoai lang tím",
+  "category": "Khai vị",
+  "price": 70000,
+  "description": "Món bánh dẻo khoai lang tím rất dễ ăn, vừa đẹp lại rất tốt cho tiêu hóa, mà thích hợp với người ăn chay.",
+  "ingredients": [
+   "sữa đặc",
+   "vani",
+   "bột nếp rang",
+   "khoai lang",
+   "đậu xanh không vỏ"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3158",
+  "available": true,
+  "id": 219,
+  "words": [
+   "bột nếp rang",
+   "khoai lang",
+   "sữa",
+   "sữa đặc",
+   "vani",
+   "đậu xanh không vỏ"
+  ]
+ },
+ {
+  "name": "Bánh trung thu từ khoai lang tím",
+  "category": "Khai vị",
+  "price": 85000,
+  "description": "Bánh trung thu khoai lang tím rất đẹp mắt, ăn ngọt bùi vị khoai lang, dẻo thơm của bột nếp, thêm đậu xanh mềm mịn sẽ là món bánh hấp dẫn bạn nên trổ tài trong dịp Trung thu này Cách làm bánh trung thu",
+  "ingredients": [
+   "khoai lang",
+   "đậu xanh không vỏ",
+   "bột nếp"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3025",
+  "available": true,
+  "id": 220,
+  "words": [
+   "bột nếp",
+   "khoai lang",
+   "đậu xanh không vỏ"
+  ]
+ },
+ {
+  "name": "Bánh cuốn lòng vịt",
+  "category": "Khai vị",
+  "price": 80000,
+  "description": "Cuối tuần rôi, đưng lôi nhau đi nha hang, hãy thử món Banh Cuốn Long Vit ngon không thua nhà hàng đâu nhé Long vit dai dai cuôn trong banh ươt mong mươt, nhin la mê ly",
+  "ingredients": [
+   "bột bánh cuốn",
+   "lòng vịt",
+   "cà rốt",
+   "đậu phộng rang",
+   "màu nước dành dành",
+   "xà lách"
+  ],
+  "allergens": [
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "vịt",
+  "source": "ViFoodRec food_id=319",
+  "available": true,
+  "id": 221,
+  "words": [
+   "bột bánh cuốn",
+   "cà rốt",
+   "lòng vịt",
+   "màu nước dành dành",
+   "vịt",
+   "xà lách",
+   "đậu nành",
+   "đậu phộng",
+   "đậu phộng rang"
+  ]
+ },
+ {
+  "name": "Mứt khoai tây",
+  "category": "Khai vị",
+  "price": 60000,
+  "description": "Không được bán nhiều ở ngoài cửa hàng, nếu bạn đã một lần được thưởng thức chắc chắn sẽ không quên được mùi vị của nó.",
+  "ingredients": [
+   "khoai tây",
+   "vôi bột",
+   "phèn chua"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3852",
+  "available": true,
+  "id": 222,
+  "words": [
+   "khoai tây",
+   "phèn chua",
+   "vôi bột"
+  ]
+ },
+ {
+  "name": "Bánh da heo khoai môn",
+  "category": "Khai vị",
+  "price": 55000,
+  "description": "Bánh da heo khoai môn dẻo, thơm và có hai màu rất đẹp mắt, dùng làm món tráng miệng với trà nóng rất là ngon.",
+  "ingredients": [
+   "bột đậu xanh",
+   "khoai môn"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=3065",
+  "available": true,
+  "id": 223,
+  "words": [
+   "bột đậu xanh",
+   "heo",
+   "khoai môn"
+  ]
+ },
+ {
+  "name": "Chả giò rế tôm thịt",
+  "category": "Khai vị",
+  "price": 75000,
+  "description": "Chả Giò Rế Tôm Thịt - món khai vị giòn rụm, hấp dẫn trên các bàn tiệc, được nhiều người ưa thích.",
+  "ingredients": [
+   "thịt heo bằm",
+   "tôm tươi",
+   "nấm hương",
+   "khoai môn",
+   "cà rốt",
+   "măng tươi"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2029",
+  "available": true,
+  "id": 224,
+  "words": [
+   "cà rốt",
+   "hải sản",
+   "khoai môn",
+   "măng tươi",
+   "nấm hương",
+   "thịt heo bằm",
+   "trứng",
+   "tôm",
+   "tôm tươi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bánh cuốn lá dứa nhân tôm nấm",
+  "category": "Khai vị",
+  "price": 95000,
+  "description": "Bánh cuốn lá dứa nhân tôm nấm là món ăn sáng tuyệt ngon mà Cooky muốn chia sẻ với các bạn đó.",
+  "ingredients": [
+   "bột gạo",
+   "tôm tươi",
+   "nấm mèo",
+   "nấm rơm"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=3108",
+  "available": true,
+  "id": 225,
+  "words": [
+   "bột gạo",
+   "hải sản",
+   "nấm mèo",
+   "nấm rơm",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Bánh khoai",
+  "category": "Khai vị",
+  "price": 60000,
+  "description": "Bánh khoai là món ngon dễ làm, đồng thời là món ăn vặt khoái khẩu của hội mê ăn uống.",
+  "ingredients": [
+   "khoai lang",
+   "bắp hột",
+   "trứng gà",
+   "bột chiên xù",
+   "sữa chua"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3768",
+  "available": true,
+  "id": 226,
+  "words": [
+   "bắp hột",
+   "bột chiên xù",
+   "gluten",
+   "khoai lang",
+   "sữa",
+   "sữa chua",
+   "trứng",
+   "trứng gà"
+  ]
+ },
+ {
+  "name": "Chả giò que tôm thịt",
+  "category": "Khai vị",
+  "price": 80000,
+  "description": "Chả giò hay miền Bắc gọi là nem là món ăn quen thuộc hay xuất hiện trong những mâm cỗ của gia đình.",
+  "ingredients": [
+   "thịt ba chỉ",
+   "tôm tươi",
+   "bánh tráng bía"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2234",
+  "available": true,
+  "id": 227,
+  "words": [
+   "bánh tráng bía",
+   "hải sản",
+   "thịt ba chỉ",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Bánh bao trà xanh nhân khoai tím",
+  "category": "Khai vị",
+  "price": 90000,
+  "description": "Bánh bao trà xanh nhân khoai tím xinh xắn, vỏ bánh xốp mềm màu xanh, thơm hương trà, nhân khoai bùi bùi, hấp dẫn.",
+  "ingredients": [
+   "bột bánh bao",
+   "men nở",
+   "sữa tươi không đường",
+   "khoai lang",
+   "bột trà xanh"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3410",
+  "available": true,
+  "id": 228,
+  "words": [
+   "bột bánh bao",
+   "bột trà xanh",
+   "khoai lang",
+   "men nở",
+   "sữa",
+   "sữa tươi không đường"
+  ]
+ },
+ {
+  "name": "Cuốn tàu hũ ky xốt rô ti",
+  "category": "Khai vị",
+  "price": 75000,
+  "description": "Cuốn tàu hũ ky giòn ruợm chấm với xốt có vị mặn ngọt đậm đà, thêm mùi thơm nhẹ của ngũ vị hương.",
+  "ingredients": [
+   "lá tàu hũ ky khô",
+   "giò sống chay",
+   "đậu hũ trắng",
+   "nấm hương trắng ngâm mềm",
+   "lá rong biển",
+   "cọng ngò rí cắt nhỏ"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=974",
+  "available": true,
+  "id": 229,
+  "words": [
+   "cọng ngò rí cắt nhỏ",
+   "giò sống chay",
+   "heo",
+   "lá rong biển",
+   "lá tàu hũ ky khô",
+   "nấm hương trắng ngâm mềm",
+   "đậu hũ trắng",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bánh xèo",
+  "category": "Khai vị",
+  "price": 105000,
+  "description": "Bánh xèo là món ăn rất nổi tiếng của Việt Nam và được biến tấu tùy vùng miền, rất ngon và hấp dẫn.",
+  "ingredients": [
+   "bột bánh xèo",
+   "dừa nạo",
+   "thịt ba rọi",
+   "mỡ heo",
+   "tôm bạc tươi",
+   "giá sống"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=752",
+  "available": true,
+  "id": 230,
+  "words": [
+   "bột bánh xèo",
+   "dừa nạo",
+   "giá sống",
+   "hải sản",
+   "mỡ heo",
+   "thịt ba rọi",
+   "tôm",
+   "tôm bạc tươi"
+  ]
+ },
+ {
+  "name": "Bánh cuốn nóng nhân thịt",
+  "category": "Khai vị",
+  "price": 60000,
+  "description": "Bánh Cuốn Nóng Nhân Thịt - món ăn sáng thơm ngon, phổ biến, rất được nhiều người ưa chuộng.",
+  "ingredients": [
+   "bột gạo",
+   "bột sắn dây",
+   "thịt heo bằm",
+   "nấm mèo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2142",
+  "available": true,
+  "id": 231,
+  "words": [
+   "bột gạo",
+   "bột sắn dây",
+   "heo",
+   "nấm mèo",
+   "thịt heo bằm"
+  ]
+ },
+ {
+  "name": "Cuốn lạp xưởng chiên giòn",
+  "category": "Khai vị",
+  "price": 55000,
+  "description": "Lạp xưởng là nguyên liệu có thể tự chế biến tại gia.",
+  "ingredients": [
+   "tàu hủ ky loại mềm",
+   "lạp xưởng",
+   "chả cá thác lác",
+   "đầu hành lá băm",
+   "giã bể"
+  ],
+  "allergens": [
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=979",
+  "available": true,
+  "id": 232,
+  "words": [
+   "chả cá thác lác",
+   "cá",
+   "giã bể",
+   "lạp xưởng",
+   "tàu hủ ky loại mềm",
+   "đầu hành lá băm",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Bánh cuốn nhân mặn",
+  "category": "Khai vị",
+  "price": 85000,
+  "description": "Bánh cuốn nhân mặn là món ăn sáng quen thuộc của nhiều người.",
+  "ingredients": [
+   "nấm mèo",
+   "thịt băm",
+   "dưa leo",
+   "rau",
+   "giá đỗ",
+   "chả lụa"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3105",
+  "available": true,
+  "id": 233,
+  "words": [
+   "chả lụa",
+   "dưa leo",
+   "giá đỗ",
+   "nấm mèo",
+   "rau",
+   "thịt băm"
+  ]
+ },
+ {
+  "name": "Cá nướng xốt Mayo khoai tây",
+  "category": "Khai vị",
+  "price": 65000,
+  "description": "Để bé chịu ăn cá nhiều hơn, mẹ chỉ cần biến tấu một chút khi kết hợp cá với nước xốt khoai tây beo béo, thơm nhẹ mùi oregano mang chút vị Âu.",
+  "ingredients": [
+   "cá bớp fillet",
+   "khoai tây",
+   "sữa tươi có đường",
+   "lá oregano khô"
+  ],
+  "allergens": [
+   "cá",
+   "sữa"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=362",
+  "available": true,
+  "id": 234,
+  "words": [
+   "cá",
+   "cá bớp fillet",
+   "khoai tây",
+   "lá oregano khô",
+   "sữa",
+   "sữa tươi có đường"
+  ]
+ },
+ {
+  "name": "Cuốn thịt ram mắm tép",
+  "category": "Khai vị",
+  "price": 70000,
+  "description": "Là món ăn đơn giản, nguyên liệu dễ mua, lại thực hiện nhanh chóng có thể dùng làm món khai vị hoặc trong bữa ăn cuối tuần.",
+  "ingredients": [
+   "thịt ba rọi",
+   "bì cắt sợi",
+   "mắm tép chua",
+   "dưa kiệu",
+   "bún tươi",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=187",
+  "available": true,
+  "id": 235,
+  "words": [
+   "bánh tráng",
+   "bì cắt sợi",
+   "bún tươi",
+   "dưa kiệu",
+   "mắm tép chua",
+   "thịt ba rọi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Khoai lang sấy",
+  "category": "Khai vị",
+  "price": 70000,
+  "description": "Mình cùng bỏ túi thêm một công thức làm bánh snack tuyệt ngon ăn vặt nữa nhé Công thức này rất đơn giản, khoai giòn giòn bùi bùi nữa chứ, ngon tuyệt đỉnh.",
+  "ingredients": [
+   "khoai lang",
+   "sốt mayonnaise"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3588",
+  "available": true,
+  "id": 236,
+  "words": [
+   "khoai lang",
+   "sốt mayonnaise"
+  ]
+ },
+ {
+  "name": "Lẩu cá bớp",
+  "category": "Lẩu",
+  "price": 275000,
+  "description": "Cá bớp là một loại hải sản có lượng dinh dưỡng cao và thơm ngon.",
+  "ingredients": [
+   "cá bớp",
+   "cà chua",
+   "nấm rơm",
+   "hoa chuối",
+   "rau cần nước",
+   "bún"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=122",
+  "available": true,
+  "id": 237,
+  "words": [
+   "bún",
+   "cà chua",
+   "cá",
+   "cá bớp",
+   "hoa chuối",
+   "nấm rơm",
+   "rau cần nước"
+  ]
+ },
+ {
+  "name": "Lẩu thái cua đồng",
+  "category": "Lẩu",
+  "price": 470000,
+  "description": "Lẩu Thái Cua Đồng - món ăn vừa lạ vừa quen cho những dịp tụ họp bạn bè, gia đình.",
+  "ingredients": [],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=1162",
+  "available": true,
+  "id": 238,
+  "words": [
+   "cua",
+   "hải sản"
+  ]
+ },
+ {
+  "name": "Lẩu ghẹ kim chi",
+  "category": "Lẩu",
+  "price": 470000,
+  "description": "Món ăn kết hợp kiểu nấu lẩu hải sản của Việt Nam với kim chi của Hàn Quốc tạo ra món ăn lạ miệng và rất ngon.",
+  "ingredients": [
+   "nghêu",
+   "ghẹ",
+   "bắp bò hoa",
+   "kim chi bắp cải",
+   "nấm kim châm",
+   "bún gạo"
+  ],
+  "allergens": [
+   "cua",
+   "nghêu",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=240",
+  "available": true,
+  "id": 239,
+  "words": [
+   "bún gạo",
+   "bắp bò hoa",
+   "cua",
+   "ghẹ",
+   "hải sản",
+   "kim chi bắp cải",
+   "nghêu",
+   "nấm kim châm",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu vịt hầm sả",
+  "category": "Lẩu",
+  "price": 345000,
+  "description": "Những ngày cuối năm se lạnh hãy thưởng thức món lẩu thơm ngon với món lẩu vịt hầm sả.",
+  "ingredients": [
+   "vịt xiêm",
+   "măng chua",
+   "nấm rơm",
+   "màu dầu điều",
+   "rau om",
+   "húng quế"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "vịt",
+  "source": "ViFoodRec food_id=317",
+  "available": true,
+  "id": 240,
+  "words": [
+   "húng quế",
+   "màu dầu điều",
+   "măng chua",
+   "nấm rơm",
+   "rau om",
+   "vịt",
+   "vịt xiêm"
+  ]
+ },
+ {
+  "name": "Lẩu kim chi",
+  "category": "Lẩu",
+  "price": 350000,
+  "description": "Những ngày gió se lạnh, được quây quần bên một món lẩu nóng chua cay thì còn gì bằng.",
+  "ingredients": [
+   "thịt ba chỉ",
+   "thịt bò phi lê mềm",
+   "đậu hũ trắng",
+   "cải thảo",
+   "nấm kim châm",
+   "nấm linh chi nâu"
+  ],
+  "allergens": [
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=86",
+  "available": true,
+  "id": 241,
+  "words": [
+   "bò",
+   "cải thảo",
+   "nấm kim châm",
+   "nấm linh chi nâu",
+   "thịt ba chỉ",
+   "thịt bò phi lê mềm",
+   "trứng",
+   "đậu hũ trắng",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu cá khoai",
+  "category": "Lẩu",
+  "price": 315000,
+  "description": "Lẩu cá khoai - lẩu cá cháo là 1 muỗngón ngon cuối tuần siêu hấp dẫn, vừa có thể dùng đãi tiệc cùng gia đình, bè bạn, vừa có tác dụng chữa bệnh cực tốt.",
+  "ingredients": [
+   "cá khoai",
+   "sườn non",
+   "cà chua",
+   "cần nước",
+   "cần tây"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=3777",
+  "available": true,
+  "id": 242,
+  "words": [
+   "cà chua",
+   "cá",
+   "cá khoai",
+   "cần nước",
+   "cần tây",
+   "sườn non"
+  ]
+ },
+ {
+  "name": "Lẩu riêu cua bắp bò sườn sụn",
+  "category": "Lẩu",
+  "price": 345000,
+  "description": "Lẩu riêu cua bắp bò sườn sụn khi thưởng thức chỉ cần thả thêm chút hành lá hoặc củ hành tươi cắt lát mỏng, một nhúm hoa chuối là sẽ được nồi lẩu thật sinh động rồi.",
+  "ingredients": [
+   "cua đồng",
+   "sườn heo",
+   "bắp bò",
+   "đậu hũ chiên",
+   "cơm mẻ",
+   "mắm tôm"
+  ],
+  "allergens": [
+   "tôm",
+   "cua",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=3046",
+  "available": true,
+  "id": 243,
+  "words": [
+   "bắp bò",
+   "cua",
+   "cua đồng",
+   "cơm mẻ",
+   "hải sản",
+   "mắm tôm",
+   "sườn heo",
+   "tôm",
+   "đậu hũ chiên",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu gà nấu ớt xanh",
+  "category": "Lẩu",
+  "price": 270000,
+  "description": "Lẩu Gà Nấu Ớt Xanh lẩu gà ớt hiểm - món ăn đặc sản miền Tây, ấm lòng ngày mưa.",
+  "ingredients": [
+   "thịt gà",
+   "húng quế",
+   "bún tươi"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=3078",
+  "available": true,
+  "id": 244,
+  "words": [
+   "bún tươi",
+   "gà",
+   "húng quế",
+   "thịt gà"
+  ]
+ },
+ {
+  "name": "Lẩu bò viên khổng lồ",
+  "category": "Lẩu",
+  "price": 345000,
+  "description": "Lẩu bò viên sa tế khổng lồ là món ăn ngon cho những ngày cuối tuần ấm cúng, với mùi thơm đặc trưng của nước lẩu từ xương bò kết hợp cùng Bò viên Xì Tin thơm ngon, sẽ mang đến cho cả gia đình bạn bữa ă",
+  "ingredients": [
+   "bò viên xì tin sài gòn food",
+   "xương đuôi bò",
+   "đậu hũ non",
+   "mì trứng",
+   "rau mồng tơi",
+   "nấm rơm"
+  ],
+  "allergens": [
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=1469",
+  "available": true,
+  "id": 245,
+  "words": [
+   "bò",
+   "bò viên xì tin sài gòn food",
+   "mì trứng",
+   "nấm rơm",
+   "rau mồng tơi",
+   "trứng",
+   "xương đuôi bò",
+   "đậu hũ non",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu cà ri nhúng",
+  "category": "Lẩu",
+  "price": 255000,
+  "description": "Nếu bạn đã chán ăn cà ri truyền thống thì đây là công thức bạn nên thử cho các buổi tụ tập cuối tuần với bạn bè.",
+  "ingredients": [
+   "các loại topping lẩu",
+   "bơ lạt",
+   "khoai tây",
+   "nấm linh chi trắng",
+   "cà rốt",
+   "cải thìa"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=158",
+  "available": true,
+  "id": 246,
+  "words": [
+   "bơ lạt",
+   "cà rốt",
+   "các loại topping lẩu",
+   "cải thìa",
+   "khoai tây",
+   "nấm linh chi trắng",
+   "sữa",
+   "trứng"
+  ]
+ },
+ {
+  "name": "Lẩu thả phan thiết",
+  "category": "Lẩu",
+  "price": 340000,
+  "description": "Lẩu thả một món ăn xuất phát từ các ngư dân vùng biển Phan Thiết.",
+  "ingredients": [
+   "cá mai",
+   "cà chua",
+   "chuối sứ chín",
+   "đậu phộng rang",
+   "xoài xanh",
+   "trứng gà"
+  ],
+  "allergens": [
+   "tôm",
+   "cá",
+   "trứng",
+   "đậu phộng"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=1296",
+  "available": true,
+  "id": 247,
+  "words": [
+   "chuối sứ chín",
+   "cà chua",
+   "cá",
+   "cá mai",
+   "hải sản",
+   "trứng",
+   "trứng gà",
+   "tôm",
+   "xoài xanh",
+   "đậu phộng",
+   "đậu phộng rang"
+  ]
+ },
+ {
+  "name": "Lẩu kim chi chân gà",
+  "category": "Lẩu",
+  "price": 235000,
+  "description": "Hướng dẫn nấu món lẩu kim chi chân gà với mẹo làm cho chân gà chín vừa, mềm ngon.",
+  "ingredients": [
+   "chân gà công nghiệp",
+   "cà chua bi",
+   "giá sống",
+   "nấm rơm",
+   "bún tươi",
+   "rau húng quế"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=284",
+  "available": true,
+  "id": 248,
+  "words": [
+   "bún tươi",
+   "chân gà công nghiệp",
+   "cà chua bi",
+   "giá sống",
+   "gà",
+   "nấm rơm",
+   "rau húng quế"
+  ]
+ },
+ {
+  "name": "Lẩu ngưu bàng rong biển",
+  "category": "Lẩu",
+  "price": 265000,
+  "description": "Rong biên thi qua quen vơi cac me nha ta rôi ne, kết hợp với ngưu bang cưc ki bô dương sẽ được ngay Lâu Ngưu Bang Rong Biên.",
+  "ingredients": [
+   "ngưu bàng",
+   "bắp mỹ",
+   "củ cải muối",
+   "cà rốt",
+   "nấm hương",
+   "rong biển wakame khô"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=504",
+  "available": true,
+  "id": 249,
+  "words": [
+   "bắp mỹ",
+   "cà rốt",
+   "củ cải muối",
+   "ngưu bàng",
+   "nấm hương",
+   "rong biển wakame khô",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu cua đồng",
+  "category": "Lẩu",
+  "price": 300000,
+  "description": "Lẩu cua đồng là một món ăn đồng quê dân dã rất quen thuộc và lại dễ thực hiện, ăn kèm với thật nhiều rau tươi để cân bằng dưỡng chất cho cơ thể sau 1 tuần làm việc mệt nhọc.",
+  "ingredients": [
+   "cua đồng giã nhuyễn",
+   "gạch cua",
+   "cà chua",
+   "cà chua băm",
+   "bún",
+   "đậu hũ chiên"
+  ],
+  "allergens": [
+   "tôm",
+   "cua",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=938",
+  "available": true,
+  "id": 250,
+  "words": [
+   "bún",
+   "cua",
+   "cua đồng giã nhuyễn",
+   "cà chua",
+   "cà chua băm",
+   "gạch cua",
+   "hải sản",
+   "tôm",
+   "đậu hũ chiên",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Lẩu hoa cá kèo",
+  "category": "Lẩu",
+  "price": 325000,
+  "description": "Một món ăn đậm chất miền Tây miệt vườn sông nước, lẩu hoa cá kèo.",
+  "ingredients": [
+   "cá kèo",
+   "cà chua",
+   "thơm",
+   "bún tươi",
+   "bông so đũa",
+   "điên điển"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=770",
+  "available": true,
+  "id": 251,
+  "words": [
+   "bông so đũa",
+   "bún tươi",
+   "cà chua",
+   "cá",
+   "cá kèo",
+   "thơm",
+   "điên điển"
+  ]
+ },
+ {
+  "name": "Lẩu thái hải sản chua cay",
+  "category": "Lẩu",
+  "price": 365000,
+  "description": "Lẩu thái chua cay là món ngon cuối tuần, cho bữa tiệc gia đình.",
+  "ingredients": [
+   "tôm tươi",
+   "mực",
+   "nghêu",
+   "cá hồi",
+   "thịt bò",
+   "rau muống"
+  ],
+  "allergens": [
+   "tôm",
+   "mực",
+   "nghêu",
+   "cá"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "4 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2825",
+  "available": true,
+  "id": 252,
+  "words": [
+   "cá",
+   "cá hồi",
+   "hải sản",
+   "mực",
+   "nghêu",
+   "rau muống",
+   "thịt bò",
+   "tôm",
+   "tôm tươi"
+  ]
+ },
+ {
+  "name": "Gỏi ổi ốc giác",
+  "category": "Gỏi",
+  "price": 110000,
+  "description": "Nước gỏi chua chua mặn ngọt thật hài hoà cùng với thịt ốc tươi rói, ổi xanh giòn giòn, ớt đỏ và giấm gạo thơm nhẹ, trộn đều lênăn đến đâu sừn sựt thích muốn ghiền đến đó",
+  "ingredients": [
+   "ổi xanh",
+   "ốc giác",
+   "thịt ba chỉ",
+   "cần tây",
+   "rau răm",
+   "mè rang"
+  ],
+  "allergens": [
+   "ốc",
+   "mè"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=641",
+  "available": true,
+  "id": 253,
+  "words": [
+   "cần tây",
+   "hải sản",
+   "hải sản khác",
+   "mè",
+   "mè rang",
+   "rau răm",
+   "thịt ba chỉ",
+   "ốc",
+   "ốc giác",
+   "ổi xanh"
+  ]
+ },
+ {
+  "name": "Salad cá hồi xông khói",
+  "category": "Gỏi",
+  "price": 140000,
+  "description": "Salad cá hồi xông khói là món ăn vừa ngon vừa mát vừa dễ thực hiện lại chế biến nhanh, phù hợp giải nhiệt trong những ngày nóng bức.",
+  "ingredients": [
+   "xà lách romain",
+   "bánh mì sandwich",
+   "cá hồi xông khói",
+   "cà chua bi",
+   "thì là",
+   "mù tạc vàng"
+  ],
+  "allergens": [
+   "cá",
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cá",
+  "source": "ViFoodRec food_id=614",
+  "available": true,
+  "id": 254,
+  "words": [
+   "bánh mì sandwich",
+   "cà chua bi",
+   "cá",
+   "cá hồi xông khói",
+   "gluten",
+   "mù tạc vàng",
+   "thì là",
+   "xà lách romain"
+  ]
+ },
+ {
+  "name": "Gỏi măng tươi lưỡi heo",
+  "category": "Gỏi",
+  "price": 100000,
+  "description": "Goi măng tươi lươi heo, mon ăn khai vi con la miêng vơi nhiêu ngươi nhưng chi cân ban nêm thư môt lân la nghiên ngay.",
+  "ingredients": [
+   "măng tươi",
+   "lươi heo",
+   "ca rôt",
+   "rau răm",
+   "hanh tây tim",
+   "ngo gai"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=1512",
+  "available": true,
+  "id": 255,
+  "words": [
+   "ca rôt",
+   "hanh tây tim",
+   "heo",
+   "lươi heo",
+   "măng tươi",
+   "ngo gai",
+   "rau răm"
+  ]
+ },
+ {
+  "name": "Salad hạt chia",
+  "category": "Gỏi",
+  "price": 80000,
+  "description": "Mẹ đau đầu vì chưa tìm được món nào vừa ngon, lại vừa tốt cho sức khỏe Uống ngay pana, à không thử ngay món Salad Hạt Chia nhé Với vị chua nhẹ của chanh, kết hợp cùng vị ngọt của xoài và độ béo, sánh ",
+  "ingredients": [
+   "hạt chia",
+   "xà lách giòn",
+   "nho khô",
+   "chuối già",
+   "xoài chín giòn",
+   "dâu tây"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=872",
+  "available": true,
+  "id": 256,
+  "words": [
+   "chuối già",
+   "dâu tây",
+   "hạt chia",
+   "nho khô",
+   "xoài chín giòn",
+   "xà lách giòn"
+  ]
+ },
+ {
+  "name": "Salad xúc xích nấm rau củ",
+  "category": "Gỏi",
+  "price": 125000,
+  "description": "Salad là món ăn quen thuộc cho những bạn theo chế độ ăn uống lành mạnh hay giảm cân.",
+  "ingredients": [
+   "xúc xích nấm rau củ",
+   "bông cải xanh",
+   "khoai lang mật",
+   "lá thơm khô"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1507",
+  "available": true,
+  "id": 257,
+  "words": [
+   "bông cải xanh",
+   "khoai lang mật",
+   "lá thơm khô",
+   "xúc xích nấm rau củ"
+  ]
+ },
+ {
+  "name": "Salad cua táo xanh",
+  "category": "Gỏi",
+  "price": 115000,
+  "description": "Món salad cua táo xanh vị ngọt từ thịt cua cùng với độ giòn của táo và mùi thơm của nước tắc với củ thì là, vị chua thanh của táo sốt và thơm cay nhẹ khi kết hợp với hạt mù tạt.",
+  "ingredients": [
+   "cần tây",
+   "thịt cua càng cúm",
+   "dưa leo",
+   "củ thì là",
+   "táo xanh",
+   "ôliu đen"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "cua",
+  "source": "ViFoodRec food_id=632",
+  "available": true,
+  "id": 258,
+  "words": [
+   "cua",
+   "cần tây",
+   "củ thì là",
+   "dưa leo",
+   "hải sản",
+   "thịt cua càng cúm",
+   "táo xanh",
+   "ôliu đen"
+  ]
+ },
+ {
+  "name": "Gỏi ổi tai heo",
+  "category": "Gỏi",
+  "price": 100000,
+  "description": "Vị giòn của ổi cộng với cái sừng sực của tai heo sau khi thấm gia vị chua ngọt vừa ăn của nước mắm sẽ làm nên món gỏi ổi tai heo ngon ngất ngây.",
+  "ingredients": [
+   "tai heo",
+   "ổi",
+   "cà rốt",
+   "đậu phộng"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2140",
+  "available": true,
+  "id": 259,
+  "words": [
+   "cà rốt",
+   "heo",
+   "tai heo",
+   "đậu phộng",
+   "ổi"
+  ]
+ },
+ {
+  "name": "Salad sốt bơ đậu phộng",
+  "category": "Gỏi",
+  "price": 100000,
+  "description": "Salad bò nướng sốtbơ đậu phộng chuẩn bị nhanh chóng trong 5 phút cho bạn bữa sáng hỗ trợ hệ miễndịch.",
+  "ingredients": [
+   "redoxon",
+   "bơ đậu phộng",
+   "ơt xắt nhỏ",
+   "bột ớt",
+   "sữa chua hy lạp",
+   "rau mùi"
+  ],
+  "allergens": [
+   "sữa",
+   "đậu phộng"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1268",
+  "available": true,
+  "id": 260,
+  "words": [
+   "bơ đậu phộng",
+   "bột ớt",
+   "rau mùi",
+   "redoxon",
+   "sữa",
+   "sữa chua hy lạp",
+   "đậu phộng",
+   "ơt xắt nhỏ"
+  ]
+ },
+ {
+  "name": "Gỏi đu đủ trộn tép sông tươi",
+  "category": "Gỏi",
+  "price": 80000,
+  "description": "Gỏi đu đủ trộn tép sông tuy là món ăn dân dã, rẻ tiền chế biến từ nguyên liệu sẵn có ở dưới ao, góc vườn nhưng hương vị đậm đà nhờ độ dai dai, giòn giòn, hòa lẫn với vị chua, cay.",
+  "ingredients": [
+   "đu đủ",
+   "tép tươi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3252",
+  "available": true,
+  "id": 261,
+  "words": [
+   "tép tươi",
+   "đu đủ"
+  ]
+ },
+ {
+  "name": "Salad bò dưa kiệu",
+  "category": "Gỏi",
+  "price": 135000,
+  "description": "Nghe tên là đã thấy lạ miệng hấp dẫn rồi Cùng Món Ngon Mỗi Ngày thực hiện ngay món Salad Bò Dưa Kiệu ngon đúng điệu ngay thôi",
+  "ingredients": [
+   "bò phi lê",
+   "rau má non",
+   "cà chua",
+   "xà lách tím",
+   "mè rang",
+   "mù tạt vàng"
+  ],
+  "allergens": [
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=335",
+  "available": true,
+  "id": 262,
+  "words": [
+   "bò",
+   "bò phi lê",
+   "cà chua",
+   "mè",
+   "mè rang",
+   "mù tạt vàng",
+   "rau má non",
+   "xà lách tím",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Gỏi gân bò trứng muối",
+  "category": "Gỏi",
+  "price": 115000,
+  "description": "Gân bò mà làm gỏi Lạ lắm à nhen Nhưng nói vậy thôi chứ món này mà chế biến xong thì đảm bảo tốn cơm lắm nhé các mẹ.",
+  "ingredients": [
+   "gân bò giòn",
+   "cà chua",
+   "xà lách caron",
+   "dưa leo",
+   "kiệu chua cắt sợi",
+   "lòng đỏ trứng muối luộc chín"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=721",
+  "available": true,
+  "id": 263,
+  "words": [
+   "bò",
+   "cà chua",
+   "dưa leo",
+   "gân bò giòn",
+   "kiệu chua cắt sợi",
+   "lòng đỏ trứng muối luộc chín",
+   "sữa",
+   "trứng",
+   "xà lách caron"
+  ]
+ },
+ {
+  "name": "Gỏi xoài hàu",
+  "category": "Gỏi",
+  "price": 115000,
+  "description": "Món gỏi xoài hàu sốt chua cay có vị tươi ngọt của hàu sống, hoà quyện vị cay nồng và vị chua thanh của xoài sẽ khiến bạn khó quên vì hương vị độc lạ của món này mang lại.",
+  "ingredients": [
+   "hàu sữa",
+   "xoài xanh",
+   "rau cần nước",
+   "sa tế tôm"
+  ],
+  "allergens": [
+   "tôm",
+   "nghêu",
+   "sữa"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=2699",
+  "available": true,
+  "id": 264,
+  "words": [
+   "hàu sữa",
+   "hải sản",
+   "nghêu",
+   "rau cần nước",
+   "sa tế tôm",
+   "sống/tái",
+   "sữa",
+   "tôm",
+   "xoài xanh"
+  ]
+ },
+ {
+  "name": "Salad phở bò nướng ngũ vị",
+  "category": "Gỏi",
+  "price": 105000,
+  "description": "Salad phở bò nướng ngũ vị là món ăn hoàn toàn mới lạ với sự kết hợp từ các nguyên liệu tốt cho sức khoẻ như thịt bò, phở gạo lứt và các loại rau củ.",
+  "ingredients": [
+   "thịt bò",
+   "phở gạo lứt",
+   "xốt thịt nướng ngũ vị barona",
+   "cà rốt",
+   "dưa leo",
+   "xà lách"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=2246",
+  "available": true,
+  "id": 265,
+  "words": [
+   "bò",
+   "cà rốt",
+   "dưa leo",
+   "phở gạo lứt",
+   "thịt bò",
+   "xà lách",
+   "xốt thịt nướng ngũ vị barona"
+  ]
+ },
+ {
+  "name": "Gỏi sò lông",
+  "category": "Gỏi",
+  "price": 120000,
+  "description": "Sò lông vừa chín tới được phi thơm với hành tỏi băm, nêm nếm vừa ăn trộn chung với rau muống ngâm chua tạo thành món ăn vừa lạ mắt vừa ngon miệng.",
+  "ingredients": [
+   "sò lông",
+   "rau muống ngâm chua",
+   "cà rốt cắt sợi",
+   "kiệu chua chẻ làm",
+   "mè rang",
+   "húng quế"
+  ],
+  "allergens": [
+   "nghêu",
+   "mè"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "hải sản khác",
+  "source": "ViFoodRec food_id=254",
+  "available": true,
+  "id": 266,
+  "words": [
+   "cà rốt cắt sợi",
+   "húng quế",
+   "hải sản",
+   "hải sản khác",
+   "kiệu chua chẻ làm",
+   "mè",
+   "mè rang",
+   "nghêu",
+   "rau muống ngâm chua",
+   "sò lông"
+  ]
+ },
+ {
+  "name": "Nộm gà chay hoa chuối",
+  "category": "Gỏi",
+  "price": 70000,
+  "description": "Lựa chọn hoàn hảo cho những gia đình ăn chay ngày Tết.",
+  "ingredients": [
+   "tàu hũ ki tươi",
+   "tàu hũ ky non loại cọng",
+   "ham chay",
+   "chân nấm ngâm nở",
+   "hoa chuối bào",
+   "cà rốt cắt sợi"
+  ],
+  "allergens": [
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=1062",
+  "available": true,
+  "id": 267,
+  "words": [
+   "chân nấm ngâm nở",
+   "cà rốt cắt sợi",
+   "ham chay",
+   "hoa chuối bào",
+   "tàu hũ ki tươi",
+   "tàu hũ ky non loại cọng",
+   "đậu nành",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Gỏi rong biển",
+  "category": "Gỏi",
+  "price": 75000,
+  "description": "Gỏi rong biển giòn sần sật được nêm nếm gia vị vừa ăn, lại miệng mà cách làm lại không khó.",
+  "ingredients": [
+   "rong biển",
+   "mè trắng"
+  ],
+  "allergens": [
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3677",
+  "available": false,
+  "id": 268,
+  "words": [
+   "mè",
+   "mè trắng",
+   "rong biển",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Xôi bắp hạt",
+  "category": "Cơm",
+  "price": 90000,
+  "description": "Xôi Bắp - món ăn sáng cực ưa thích của nhà mình nhé Sử dụng bắp nếp trắng làm nguyên liệu chính.",
+  "ingredients": [
+   "gạo nếp",
+   "đậu xanh không vỏ",
+   "bắp nếp",
+   "đậu phộng"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2287",
+  "available": true,
+  "id": 269,
+  "words": [
+   "bắp nếp",
+   "gạo nếp",
+   "đậu phộng",
+   "đậu xanh không vỏ"
+  ]
+ },
+ {
+  "name": "Cơm tấm sườn bì chay",
+  "category": "Cơm",
+  "price": 60000,
+  "description": "Cơm tâm sươn bi chay thơm ngon, nong hôi vơi phân thit chay đươc tâm ươp vưa miêng, thêm phân bi dai dai, gion gion ăn kem vơi mơ hanh beo beo, dưa leo gion rum, chan cung vơi nươc măm chay sanh keo, ",
+  "ingredients": [
+   "sươn non chay",
+   "gao",
+   "đâu nanh",
+   "bun tau",
+   "he la",
+   "ơt hiêm đo băm"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 suất",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=1224",
+  "available": true,
+  "id": 270,
+  "words": [
+   "bun tau",
+   "gao",
+   "he la",
+   "sươn non chay",
+   "đâu nanh",
+   "ơt hiêm đo băm"
+  ]
+ },
+ {
+  "name": "Cơm gạo lứt bí đỏ hấp",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Gạo lứt giàu protein, thiamin, canxi, magiê, chất xơ và kali, còn bí đỏ chứa nhiều Vitamin A, Vitamin C khi kết hợp 2 thành phần sẽ đem đến một món ăn siêu dinh dưỡng cho sức khỏe.",
+  "ingredients": [
+   "bí nhật",
+   "cơm gạo lứt",
+   "nấm rơm búp",
+   "hạt sen",
+   "đậu bi",
+   "cà rốt hạt lựu"
+  ],
+  "allergens": [
+   "mè",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=388",
+  "available": true,
+  "id": 271,
+  "words": [
+   "bí nhật",
+   "cà rốt hạt lựu",
+   "cơm gạo lứt",
+   "hạt sen",
+   "mè",
+   "nấm rơm búp",
+   "đậu bi",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Sườn nướng cơm tấm sài gòn",
+  "category": "Cơm",
+  "price": 95000,
+  "description": "Sườn Nướng Cơm Tấm Sài Gòn - món ngon đặc trưng, rất được ưa chuộng.",
+  "ingredients": [
+   "sườn cốt lết",
+   "mật ong",
+   "sữa đặc",
+   "soda"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "heo",
+  "source": "ViFoodRec food_id=2792",
+  "available": true,
+  "id": 272,
+  "words": [
+   "heo",
+   "mật ong",
+   "soda",
+   "sườn cốt lết",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "name": "Gà nướng xôi đậu biếc",
+  "category": "Cơm",
+  "price": 85000,
+  "description": "Xôi hoa đậu biếc nấu nồi cơm điện ăn kèm gà nướng rất ngon.",
+  "ingredients": [
+   "gạo nếp",
+   "mật ong",
+   "hoa đậu biếc"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=2510",
+  "available": true,
+  "id": 273,
+  "words": [
+   "gà",
+   "gạo nếp",
+   "hoa đậu biếc",
+   "mật ong",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Kem xôi dừa",
+  "category": "Cơm",
+  "price": 80000,
+  "description": "Kem xôi nghe không liên quan nhưng từ lâu đã được kết hợp với nhau tạo ra nhiều món tráng miệng hấp dẫn.Có rất nhiều cách làm kem xôi dừa nhưng muốn đơn giản thì có thể kết hợp với nhiều loại trái cây",
+  "ingredients": [
+   "kem dừa",
+   "thạch dừa",
+   "bắp mỹ",
+   "cơm dừa",
+   "dừa sấy khô",
+   "gạo nếp"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2135",
+  "available": false,
+  "id": 274,
+  "words": [
+   "bắp mỹ",
+   "cơm dừa",
+   "dừa sấy khô",
+   "gạo nếp",
+   "kem dừa",
+   "sữa",
+   "thạch dừa"
+  ]
+ },
+ {
+  "name": "Bánh bò nướng bằng nồi cơm điện",
+  "category": "Cơm",
+  "price": 105000,
+  "description": "Bánh Bò Nướng là món bánh dân dã, gắn liền với tuổi thơ của nhiều người miền Nam.",
+  "ingredients": [
+   "bột gạo",
+   "cơm rượu"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "bò",
+  "source": "ViFoodRec food_id=2487",
+  "available": true,
+  "id": 275,
+  "words": [
+   "bò",
+   "bột gạo",
+   "có cồn",
+   "cơm rượu"
+  ]
+ },
+ {
+  "name": "Cơm thịt cuộn hấp",
+  "category": "Cơm",
+  "price": 70000,
+  "description": "Đôi vi vơi mon cơm thit cuôn hâp cho bưa ăn thêm ngon miêng.",
+  "ingredients": [
+   "cơm trăng nâu săn",
+   "thit ba roi",
+   "dâu đâu phông",
+   "dâu me",
+   "rươu trăng",
+   "đương trăng"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1587",
+  "available": true,
+  "id": 276,
+  "words": [
+   "cơm trăng nâu săn",
+   "dâu me",
+   "dâu đâu phông",
+   "rươu trăng",
+   "thit ba roi",
+   "đương trăng"
+  ]
+ },
+ {
+  "name": "Cơm tôm bí đỏ",
+  "category": "Cơm",
+  "price": 100000,
+  "description": "Là món ăn cung cấp đầy đủ dinh dưỡng cho gia đình trong những ngày cuối năm bận rộn, bí đỏ chứa nhiều vitamin A, tôm cung cấp protein và chứa nhiều canxi, tốt cho sức khỏe.",
+  "ingredients": [
+   "bí đỏ",
+   "tôm sú",
+   "đậu cô ve nhật",
+   "cơm nguội"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "tôm",
+  "source": "ViFoodRec food_id=862",
+  "available": true,
+  "id": 277,
+  "words": [
+   "bí đỏ",
+   "cơm nguội",
+   "hải sản",
+   "tôm",
+   "tôm sú",
+   "đậu cô ve nhật",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Xôi đậu phộng",
+  "category": "Cơm",
+  "price": 85000,
+  "description": "Xôi đậu phộng lạc là món ăn rất đơn giản và dễ làm.",
+  "ingredients": [
+   "gạo nếp",
+   "đậu phộng"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3743",
+  "available": true,
+  "id": 278,
+  "words": [
+   "gạo nếp",
+   "đậu phộng"
+  ]
+ },
+ {
+  "name": "Cơm gà xối mỡ",
+  "category": "Cơm",
+  "price": 80000,
+  "description": "Xum họp đầu năm với dĩa cơm gà thơm lừng sẽ mang lại không khí ấm cúng và vui tươi.",
+  "ingredients": [
+   "đùi gà góc",
+   "lá dứa thắt gút",
+   "mỡ gà",
+   "cơm trắng",
+   "bột nghệ",
+   "mạch nha"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=1132",
+  "available": true,
+  "id": 279,
+  "words": [
+   "bột nghệ",
+   "cơm trắng",
+   "gà",
+   "lá dứa thắt gút",
+   "mạch nha",
+   "mỡ gà",
+   "đùi gà góc",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Xôi thập cẩm trứng gà non",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Xôi thập cẩm trứng gà non là món là xôi mặn, với nhiều món nguyên liệu khác nhau như thịt gà, trứng non, lạp xưởng, chả lụa...cùng hoà quyện làm nên hương vị đậm đà, nhưng vẫn chân chất và rất dễ ăn.",
+  "ingredients": [
+   "gạo nếp",
+   "ức gà",
+   "trứng gà non",
+   "lạp xưởng",
+   "đậu phộng",
+   "chả lụa"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng",
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "protein": "gà",
+  "source": "ViFoodRec food_id=2818",
+  "available": true,
+  "id": 280,
+  "words": [
+   "chả lụa",
+   "gà",
+   "gạo nếp",
+   "hải sản",
+   "lạp xưởng",
+   "trứng",
+   "trứng gà non",
+   "tôm",
+   "đậu nành",
+   "đậu phộng",
+   "ức gà"
+  ]
+ },
+ {
+  "name": "Sữa chua đu đủ",
+  "category": "Tráng miệng",
+  "price": 25000,
+  "description": "Đu đủ là trái cây có chứa nhiều vitamin và rất tốt cho hệ tiêu hoá.",
+  "ingredients": [
+   "sữa chua",
+   "đu đủ"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3972",
+  "available": true,
+  "id": 281,
+  "words": [
+   "sữa",
+   "sữa chua",
+   "đu đủ"
+  ]
+ },
+ {
+  "name": "Bánh trung thu rau câu nhân flan",
+  "category": "Tráng miệng",
+  "price": 45000,
+  "description": "Bánh trung thu luôn là món quà mà bạn nghĩ đến làm quà tặng cho người thân vào mùa Trung thu mỗi năm.",
+  "ingredients": [
+   "lá dứa",
+   "lá cẩm",
+   "bột rau câu dẻo",
+   "bột rau câu giòn",
+   "sữa đặc"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3670",
+  "available": true,
+  "id": 282,
+  "words": [
+   "bột rau câu dẻo",
+   "bột rau câu giòn",
+   "lá cẩm",
+   "lá dứa",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "name": "Rau câu dừa non",
+  "category": "Tráng miệng",
+  "price": 40000,
+  "description": "Sự kết hợp tuyệt vời của vị dừa non tươi mát, béo béo và trắng ngần chắc chắn sẽ khiến bạn khó cưỡng lại.",
+  "ingredients": [
+   "dừa",
+   "bột rau câu"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3888",
+  "available": true,
+  "id": 283,
+  "words": [
+   "bột rau câu",
+   "dừa"
+  ]
+ },
+ {
+  "name": "Chè đậu đen",
+  "category": "Tráng miệng",
+  "price": 40000,
+  "description": "Đậu đen tốt cho sức khỏe ngủ sâu giấc khi bạn ăn mỗi ngày, còn giúp tóc mọc đen trở lại theo thời gian ăn lâu.",
+  "ingredients": [],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1653",
+  "available": true,
+  "id": 284,
+  "words": []
+ },
+ {
+  "name": "Chè sen nha đam",
+  "category": "Tráng miệng",
+  "price": 45000,
+  "description": "Chè hạt sen nha đam là món tráng miệng thơm ngon và thanh mát, có sự kết hợp hài hòa giữa hương sen nồng nàn, tính mát lành của lô hội, vị ngọt thanh của đường phèn, hương thơm dịu dàng của lá dứa.",
+  "ingredients": [
+   "hạt sen tươi",
+   "nha đam",
+   "lá dứa"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3651",
+  "available": true,
+  "id": 285,
+  "words": [
+   "hạt sen tươi",
+   "lá dứa",
+   "nha đam"
+  ]
+ },
+ {
+  "name": "Chè bà cốt",
+  "category": "Tráng miệng",
+  "price": 40000,
+  "description": "Chè bà cốt là một món ăn vặt được chế biến từ nhuyễn nguyên liệu đơn giản, rẻ tiền nhưng gắn liền với ký ức về tuổi thơ khó có thể nào quên được.",
+  "ingredients": [
+   "gạo nếp"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=3682",
+  "available": true,
+  "id": 286,
+  "words": [
+   "gạo nếp"
+  ]
+ },
+ {
+  "name": "Thạch đen từ cây sương sáo khô",
+  "category": "Tráng miệng",
+  "price": 40000,
+  "description": "Thạch đen hay còn gọi là thạch sương sáo hay xương sáo được làm từ cây sương sáo khô.",
+  "ingredients": [
+   "sương sáo",
+   "bột gạo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2322",
+  "available": true,
+  "id": 287,
+  "words": [
+   "bột gạo",
+   "sương sáo"
+  ]
+ },
+ {
+  "name": "Rau câu trái cây phô mai",
+  "category": "Tráng miệng",
+  "price": 35000,
+  "description": "Rau câu là một món tráng miệng không thể thiếu trong những ngày nóng bức.",
+  "ingredients": [
+   "phô mai con bo cươi",
+   "bột rau câu",
+   "kiwi xanh",
+   "thanh long đỏ",
+   "xoài",
+   "dâu tây"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1271",
+  "available": true,
+  "id": 288,
+  "words": [
+   "bột rau câu",
+   "dâu tây",
+   "kiwi xanh",
+   "phô mai con bo cươi",
+   "sữa",
+   "thanh long đỏ",
+   "xoài"
+  ]
+ },
+ {
+  "name": "Chè đậu xanh bột khoai",
+  "category": "Tráng miệng",
+  "price": 35000,
+  "description": "Chè Đậu Xanh Bột Khoai là món chè thanh mát, giải nhiệt cho ngày nóng.",
+  "ingredients": [
+   "bột khoai",
+   "đậu xanh"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=2413",
+  "available": true,
+  "id": 289,
+  "words": [
+   "bột khoai",
+   "đậu xanh"
+  ]
+ },
+ {
+  "name": "Chè khoai lang bột báng nước cốt dừa",
+  "category": "Tráng miệng",
+  "price": 40000,
+  "description": "Một ngày mùa hè nóng nực, muốn được đãi cả nhà món chè nhưng bạn phân vân không biết nên ăn loại chè gì đây.",
+  "ingredients": [
+   "khoai lang ruột vàng",
+   "bột báng"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "protein": "khác",
+  "source": "ViFoodRec food_id=1172",
+  "available": true,
+  "id": 290,
+  "words": [
+   "bột báng",
+   "khoai lang ruột vàng"
+  ]
+ },
+ {
+  "name": "Cà rốt xào chay",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Rau củ quả là nguồn nguyên liệu chính để chế biến các món ăn chay, từ chiên, xào, nấu, hấp...v...v...",
+  "ingredients": [
+   "cà rốt"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2103",
+  "available": true,
+  "id": 291,
+  "words": [
+   "cà rốt"
+  ]
+ },
+ {
+  "name": "Tàu hủ xào chay sắc màu",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Tàu hủ xào chay sắc màu cho gia đình thân yêu - Ăn chay không chỉ đơn giản là một hình thức ăn uống đơn thuần.",
+  "ingredients": [
+   "đậu hà lan",
+   "đậu hũ non",
+   "cải trắng",
+   "cà rốt",
+   "nấm đùi gà"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2156",
+  "available": true,
+  "id": 292,
+  "words": [
+   "cà rốt",
+   "cải trắng",
+   "nấm đùi gà",
+   "đậu hà lan",
+   "đậu hũ non",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Chả hấp chay",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Các tin đồ của món chay sẽ không thể quên món chả hấp chay đâu nha Cùng Món Ngon Mỗi Ngày thực hiện ngày nào Xem thêm: các món chay ngon khác tại Món Ngon Mỗi Ngày.",
+  "ingredients": [
+   "đậu hũ trắng",
+   "nấm hương",
+   "nấm mèo",
+   "củ năng",
+   "cà rốt",
+   "bao rô"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=898",
+  "available": true,
+  "id": 293,
+  "words": [
+   "bao rô",
+   "cà rốt",
+   "củ năng",
+   "nấm hương",
+   "nấm mèo",
+   "đậu hũ trắng",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Sườn chay nấu đậu",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Sườn chay nấu đậu là món ăn vừa ngon, vừa tốt cho sức khỏe, lại là một món đãi tiệc được hoặc ăn chay trong dịp Tết.",
+  "ingredients": [
+   "sườn chay",
+   "đậu bi",
+   "đậu trắng",
+   "cà rốt",
+   "dừa tươi",
+   "tàu hũ ky"
+  ],
+  "allergens": [
+   "đậu nành",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=859",
+  "available": true,
+  "id": 294,
+  "words": [
+   "cà rốt",
+   "dừa tươi",
+   "gluten",
+   "sườn chay",
+   "tàu hũ ky",
+   "đậu bi",
+   "đậu nành",
+   "đậu trắng"
+  ]
+ },
+ {
+  "name": "Sườn chay xào chua ngọt",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Bạn bè lâu ngày mới gặp hôm nay trổ tài tại gia luôn nha.",
+  "ingredients": [
+   "sườn non chay",
+   "cà chua"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2067",
+  "available": true,
+  "id": 295,
+  "words": [
+   "cà chua",
+   "sườn non chay"
+  ]
+ },
+ {
+  "name": "Sườn chay chiên sả ớt",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Sươn chay chiên sa ơt, mon ăn thanh đam nhưng vân mang hương vi đâm đa va hâp dân, miêng sươn chay chiên gion xôp trong miêng vô cung mơi la, phu lên lơp sa ơt thơm nông, lam cho mon ăn cang thêm hoan",
+  "ingredients": [
+   "sươn non chay",
+   "sa băm",
+   "hanh tim băm",
+   "ơt băm",
+   "nươc măm",
+   "đương"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=1449",
+  "available": true,
+  "id": 296,
+  "words": [
+   "hanh tim băm",
+   "nươc măm",
+   "sa băm",
+   "sươn non chay",
+   "đương",
+   "ơt băm"
+  ]
+ },
+ {
+  "name": "Sườn chay rim mật ong",
+  "category": "Món chay",
+  "price": 70000,
+  "description": "Món ăn chay đơn giản dễ thực hiện, mật ong ngoài tác dụng làm đẹp còn giúp phục hồi sức lực và ngủ ngon.",
+  "ingredients": [
+   "sườn chay đã ngâm nở",
+   "mật ong",
+   "boaro phi"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=205",
+  "available": true,
+  "id": 297,
+  "words": [
+   "boaro phi",
+   "mật ong",
+   "sườn chay đã ngâm nở",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Nấm rơm kho chay",
+  "category": "Món chay",
+  "price": 75000,
+  "description": "Nấm Rơm Kho Tiêu Chay với vị đậm đà, là một trong những món chay quen thuộc trong ngày chay thuần Việt.",
+  "ingredients": [
+   "nấm rơm"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2266",
+  "available": true,
+  "id": 298,
+  "words": [
+   "nấm rơm",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Vịt quay chay",
+  "category": "Món chay",
+  "price": 65000,
+  "description": "Món chay ngon hơn món mặn là có thật cả nhà ạ _",
+  "ingredients": [
+   "tàu hủ ky",
+   "nấm hương",
+   "nấm mèo",
+   "bột ngũ vị hương"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=2159",
+  "available": true,
+  "id": 299,
+  "words": [
+   "bột ngũ vị hương",
+   "nấm hương",
+   "nấm mèo",
+   "tàu hủ ky",
+   "đậu nành"
+  ]
+ },
+ {
+  "name": "Mít non om sườn chay củ sen",
+  "category": "Món chay",
+  "price": 75000,
+  "description": "Món mít non om sườn chay củ sen thơm ngon mới lạ vị dành cho bữa cơm chay ngày lễ Phật đản.",
+  "ingredients": [
+   "non",
+   "màu trắng",
+   "tàu hũ ky lá",
+   "sườn chay",
+   "củ sen",
+   "cà rốt"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "spicy_level": 2,
+  "vegetarian": true,
+  "serves": "2 người",
+  "protein": "chay",
+  "source": "ViFoodRec food_id=732",
+  "available": true,
+  "id": 300,
+  "words": [
+   "cà rốt",
+   "củ sen",
+   "gluten",
+   "màu trắng",
+   "non",
+   "sườn chay",
+   "tàu hũ ky lá"
+  ]
+ }
+]

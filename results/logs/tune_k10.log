@@ -1496,3 +1496,225 @@
 2026-11-06 02:16:39,663 GNN+GCL+Graph seed=0 dừng sớm tại epoch 120 (tốt nhất 70)
 2026-11-06 02:16:39,755 TUNE GNN+GCL+Graph {'cl_weight': 0.02, 'graph': 'attr+sim', 'attr_w': 1.0, 'reg': 0.001} -> val_recall@20=0.0622 (1032s)
 2026-11-06 02:16:39,768 Tốt nhất: {'BPR-MF': {'reg': 0.001}, 'LightGCN': {'reg': 0.001}, 'SGL': {'cl_weight': 0.002, 'reg': 0.001}, 'SimGCL': {'cl_weight': 0.02, 'eps': 0.1, 'reg': 0.001}, 'GNN+GCL (CE)': {'cl_weight': 0.005, 'negatives': 10, 'reg': 0.0001}, 'GNN+GCL+Graph': {'cl_weight': 0.005, 'graph': 'attr', 'attr_w': 0.5, 'reg': 0.0001}}
+2026-11-13 00:52:34,453 XSimGCL seed=0 epoch=10 rec=0.4596 cl=11.7725 val_recall@20=0.0554
+2026-11-13 00:52:56,830 XSimGCL seed=0 epoch=20 rec=0.3919 cl=10.2545 val_recall@20=0.0604
+2026-11-13 00:53:19,157 XSimGCL seed=0 epoch=30 rec=0.3519 cl=9.4996 val_recall@20=0.0615
+2026-11-13 00:53:41,531 XSimGCL seed=0 epoch=40 rec=0.3217 cl=8.9751 val_recall@20=0.0621
+2026-11-13 00:54:03,843 XSimGCL seed=0 epoch=50 rec=0.2957 cl=8.5198 val_recall@20=0.0629
+2026-11-13 00:54:26,900 XSimGCL seed=0 epoch=60 rec=0.2696 cl=8.1370 val_recall@20=0.0621
+2026-11-13 00:54:49,594 XSimGCL seed=0 epoch=70 rec=0.2468 cl=7.8098 val_recall@20=0.0618
+2026-11-13 00:55:12,721 XSimGCL seed=0 epoch=80 rec=0.2254 cl=7.5287 val_recall@20=0.0620
+2026-11-13 00:55:35,422 XSimGCL seed=0 epoch=90 rec=0.2029 cl=7.2942 val_recall@20=0.0624
+2026-11-13 00:55:57,920 XSimGCL seed=0 epoch=100 rec=0.1865 cl=7.0821 val_recall@20=0.0613
+2026-11-13 00:55:57,920 XSimGCL seed=0 dừng sớm tại epoch 100 (tốt nhất 50)
+2026-11-13 00:55:58,015 TUNE XSimGCL {'cl_weight': 0.005, 'eps': 0.1, 'reg': 0.0001} -> val_recall@20=0.0629 (227s)
+2026-11-13 00:56:21,156 XSimGCL seed=0 epoch=10 rec=0.4649 cl=11.9057 val_recall@20=0.0550
+2026-11-13 00:56:43,567 XSimGCL seed=0 epoch=20 rec=0.4057 cl=10.5262 val_recall@20=0.0604
+2026-11-13 00:57:06,000 XSimGCL seed=0 epoch=30 rec=0.3725 cl=9.8702 val_recall@20=0.0613
+2026-11-13 00:57:29,023 XSimGCL seed=0 epoch=40 rec=0.3499 cl=9.4483 val_recall@20=0.0611
+2026-11-13 00:57:51,053 XSimGCL seed=0 epoch=50 rec=0.3325 cl=9.0908 val_recall@20=0.0617
+2026-11-13 00:58:30,282 XSimGCL seed=0 epoch=60 rec=0.3152 cl=8.7915 val_recall@20=0.0624
+2026-11-13 00:59:09,915 XSimGCL seed=0 epoch=70 rec=0.3008 cl=8.5265 val_recall@20=0.0625
+2026-11-13 00:59:46,279 XSimGCL seed=0 epoch=80 rec=0.2874 cl=8.2966 val_recall@20=0.0621
+2026-11-13 01:00:07,265 XSimGCL seed=0 epoch=90 rec=0.2725 cl=8.0985 val_recall@20=0.0623
+2026-11-13 01:00:48,184 XSimGCL seed=0 epoch=100 rec=0.2623 cl=7.9061 val_recall@20=0.0622
+2026-11-13 01:01:28,615 XSimGCL seed=0 epoch=110 rec=0.2507 cl=7.7589 val_recall@20=0.0625
+2026-11-13 01:02:00,130 XSimGCL seed=0 epoch=120 rec=0.2407 cl=7.6229 val_recall@20=0.0620
+2026-11-13 01:02:20,258 XSimGCL seed=0 epoch=130 rec=0.2317 cl=7.5023 val_recall@20=0.0621
+2026-11-13 01:02:40,856 XSimGCL seed=0 epoch=140 rec=0.2240 cl=7.3849 val_recall@20=0.0623
+2026-11-13 01:03:01,138 XSimGCL seed=0 epoch=150 rec=0.2166 cl=7.2931 val_recall@20=0.0618
+2026-11-13 01:03:21,429 XSimGCL seed=0 epoch=160 rec=0.2098 cl=7.2055 val_recall@20=0.0612
+2026-11-13 01:03:21,429 XSimGCL seed=0 dừng sớm tại epoch 160 (tốt nhất 110)
+2026-11-13 01:03:21,509 TUNE XSimGCL {'cl_weight': 0.005, 'eps': 0.1, 'reg': 0.001} -> val_recall@20=0.0625 (443s)
+2026-11-13 01:03:41,561 XSimGCL seed=0 epoch=10 rec=0.4757 cl=12.7579 val_recall@20=0.0534
+2026-11-13 01:04:01,823 XSimGCL seed=0 epoch=20 rec=0.4175 cl=11.3161 val_recall@20=0.0596
+2026-11-13 01:04:22,204 XSimGCL seed=0 epoch=30 rec=0.3778 cl=10.4601 val_recall@20=0.0604
+2026-11-13 01:04:42,585 XSimGCL seed=0 epoch=40 rec=0.3509 cl=9.9273 val_recall@20=0.0621
+2026-11-13 01:05:03,104 XSimGCL seed=0 epoch=50 rec=0.3296 cl=9.4882 val_recall@20=0.0616
+2026-11-13 01:05:23,262 XSimGCL seed=0 epoch=60 rec=0.3082 cl=9.1040 val_recall@20=0.0620
+2026-11-13 01:05:43,471 XSimGCL seed=0 epoch=70 rec=0.2887 cl=8.7516 val_recall@20=0.0616
+2026-11-13 01:06:03,641 XSimGCL seed=0 epoch=80 rec=0.2695 cl=8.4225 val_recall@20=0.0621
+2026-11-13 01:06:23,871 XSimGCL seed=0 epoch=90 rec=0.2475 cl=8.1261 val_recall@20=0.0617
+2026-11-13 01:06:44,000 XSimGCL seed=0 epoch=100 rec=0.2307 cl=7.8422 val_recall@20=0.0607
+2026-11-13 01:07:04,335 XSimGCL seed=0 epoch=110 rec=0.2116 cl=7.6093 val_recall@20=0.0610
+2026-11-13 01:07:24,583 XSimGCL seed=0 epoch=120 rec=0.1948 cl=7.3982 val_recall@20=0.0612
+2026-11-13 01:07:44,805 XSimGCL seed=0 epoch=130 rec=0.1785 cl=7.2129 val_recall@20=0.0603
+2026-11-13 01:07:44,805 XSimGCL seed=0 dừng sớm tại epoch 130 (tốt nhất 80)
+2026-11-13 01:07:44,886 TUNE XSimGCL {'cl_weight': 0.005, 'eps': 0.2, 'reg': 0.0001} -> val_recall@20=0.0621 (263s)
+2026-11-13 01:08:05,047 XSimGCL seed=0 epoch=10 rec=0.4794 cl=12.8380 val_recall@20=0.0533
+2026-11-13 01:08:25,279 XSimGCL seed=0 epoch=20 rec=0.4278 cl=11.5105 val_recall@20=0.0592
+2026-11-13 01:08:45,511 XSimGCL seed=0 epoch=30 rec=0.3927 cl=10.7227 val_recall@20=0.0594
+2026-11-13 01:09:05,632 XSimGCL seed=0 epoch=40 rec=0.3704 cl=10.2599 val_recall@20=0.0599
+2026-11-13 01:09:25,796 XSimGCL seed=0 epoch=50 rec=0.3547 cl=9.9000 val_recall@20=0.0615
+2026-11-13 01:09:45,917 XSimGCL seed=0 epoch=60 rec=0.3394 cl=9.6007 val_recall@20=0.0613
+2026-11-13 01:10:06,064 XSimGCL seed=0 epoch=70 rec=0.3269 cl=9.3309 val_recall@20=0.0619
+2026-11-13 01:10:26,209 XSimGCL seed=0 epoch=80 rec=0.3150 cl=9.0831 val_recall@20=0.0620
+2026-11-13 01:10:46,550 XSimGCL seed=0 epoch=90 rec=0.3008 cl=8.8598 val_recall@20=0.0618
+2026-11-13 01:11:06,664 XSimGCL seed=0 epoch=100 rec=0.2913 cl=8.6329 val_recall@20=0.0625
+2026-11-13 01:11:27,118 XSimGCL seed=0 epoch=110 rec=0.2794 cl=8.4466 val_recall@20=0.0614
+2026-11-13 01:11:47,372 XSimGCL seed=0 epoch=120 rec=0.2685 cl=8.2671 val_recall@20=0.0622
+2026-11-13 01:12:07,785 XSimGCL seed=0 epoch=130 rec=0.2583 cl=8.1003 val_recall@20=0.0622
+2026-11-13 01:12:28,029 XSimGCL seed=0 epoch=140 rec=0.2493 cl=7.9372 val_recall@20=0.0616
+2026-11-13 01:12:48,419 XSimGCL seed=0 epoch=150 rec=0.2406 cl=7.8013 val_recall@20=0.0614
+2026-11-13 01:12:48,419 XSimGCL seed=0 dừng sớm tại epoch 150 (tốt nhất 100)
+2026-11-13 01:12:48,499 TUNE XSimGCL {'cl_weight': 0.005, 'eps': 0.2, 'reg': 0.001} -> val_recall@20=0.0625 (304s)
+2026-11-13 01:13:08,910 XSimGCL seed=0 epoch=10 rec=0.6100 cl=6.2094 val_recall@20=0.0513
+2026-11-13 01:13:29,353 XSimGCL seed=0 epoch=20 rec=0.3654 cl=7.6541 val_recall@20=0.0624
+2026-11-13 01:13:49,536 XSimGCL seed=0 epoch=30 rec=0.2902 cl=6.9689 val_recall@20=0.0635
+2026-11-13 01:14:09,987 XSimGCL seed=0 epoch=40 rec=0.2415 cl=6.5838 val_recall@20=0.0636
+2026-11-13 01:14:30,176 XSimGCL seed=0 epoch=50 rec=0.2062 cl=6.3204 val_recall@20=0.0625
+2026-11-13 01:14:50,505 XSimGCL seed=0 epoch=60 rec=0.1777 cl=6.1435 val_recall@20=0.0606
+2026-11-13 01:15:10,737 XSimGCL seed=0 epoch=70 rec=0.1563 cl=6.0200 val_recall@20=0.0598
+2026-11-13 01:15:30,950 XSimGCL seed=0 epoch=80 rec=0.1396 cl=5.9287 val_recall@20=0.0596
+2026-11-13 01:15:51,114 XSimGCL seed=0 epoch=90 rec=0.1241 cl=5.8589 val_recall@20=0.0592
+2026-11-13 01:15:51,114 XSimGCL seed=0 dừng sớm tại epoch 90 (tốt nhất 40)
+2026-11-13 01:15:51,187 TUNE XSimGCL {'cl_weight': 0.02, 'eps': 0.1, 'reg': 0.0001} -> val_recall@20=0.0636 (183s)
+2026-11-13 01:16:11,447 XSimGCL seed=0 epoch=10 rec=0.6181 cl=6.1240 val_recall@20=0.0470
+2026-11-13 01:16:32,150 XSimGCL seed=0 epoch=20 rec=0.3836 cl=7.8449 val_recall@20=0.0625
+2026-11-13 01:16:52,830 XSimGCL seed=0 epoch=30 rec=0.3202 cl=7.2140 val_recall@20=0.0633
+2026-11-13 01:17:13,572 XSimGCL seed=0 epoch=40 rec=0.2827 cl=6.8699 val_recall@20=0.0628
+2026-11-13 01:17:34,561 XSimGCL seed=0 epoch=50 rec=0.2571 cl=6.6304 val_recall@20=0.0626
+2026-11-13 01:17:55,185 XSimGCL seed=0 epoch=60 rec=0.2364 cl=6.4708 val_recall@20=0.0622
+2026-11-13 01:18:15,497 XSimGCL seed=0 epoch=70 rec=0.2215 cl=6.3554 val_recall@20=0.0613
+2026-11-13 01:18:35,881 XSimGCL seed=0 epoch=80 rec=0.2096 cl=6.2738 val_recall@20=0.0608
+2026-11-13 01:18:35,881 XSimGCL seed=0 dừng sớm tại epoch 80 (tốt nhất 30)
+2026-11-13 01:18:35,962 TUNE XSimGCL {'cl_weight': 0.02, 'eps': 0.1, 'reg': 0.001} -> val_recall@20=0.0633 (165s)
+2026-11-13 01:18:56,284 XSimGCL seed=0 epoch=10 rec=0.4337 cl=8.9598 val_recall@20=0.0604
+2026-11-13 01:19:17,083 XSimGCL seed=0 epoch=20 rec=0.3336 cl=7.6656 val_recall@20=0.0624
+2026-11-13 01:19:39,627 XSimGCL seed=0 epoch=30 rec=0.2785 cl=7.0589 val_recall@20=0.0623
+2026-11-13 01:20:00,416 XSimGCL seed=0 epoch=40 rec=0.2375 cl=6.6801 val_recall@20=0.0626
+2026-11-13 01:20:21,328 XSimGCL seed=0 epoch=50 rec=0.2057 cl=6.4116 val_recall@20=0.0613
+2026-11-13 01:20:44,315 XSimGCL seed=0 epoch=60 rec=0.1790 cl=6.2269 val_recall@20=0.0607
+2026-11-13 01:21:05,125 XSimGCL seed=0 epoch=70 rec=0.1587 cl=6.0963 val_recall@20=0.0602
+2026-11-13 01:21:25,824 XSimGCL seed=0 epoch=80 rec=0.1426 cl=5.9971 val_recall@20=0.0588
+2026-11-13 01:21:46,447 XSimGCL seed=0 epoch=90 rec=0.1273 cl=5.9196 val_recall@20=0.0577
+2026-11-13 01:21:46,447 XSimGCL seed=0 dừng sớm tại epoch 90 (tốt nhất 40)
+2026-11-13 01:21:46,516 TUNE XSimGCL {'cl_weight': 0.02, 'eps': 0.2, 'reg': 0.0001} -> val_recall@20=0.0626 (190s)
+2026-11-13 01:22:07,236 XSimGCL seed=0 epoch=10 rec=0.4408 cl=9.0702 val_recall@20=0.0593
+2026-11-13 01:22:28,103 XSimGCL seed=0 epoch=20 rec=0.3515 cl=7.8573 val_recall@20=0.0623
+2026-11-13 01:22:49,030 XSimGCL seed=0 epoch=30 rec=0.3075 cl=7.3103 val_recall@20=0.0624
+2026-11-13 01:23:09,707 XSimGCL seed=0 epoch=40 rec=0.2766 cl=6.9717 val_recall@20=0.0622
+2026-11-13 01:23:30,329 XSimGCL seed=0 epoch=50 rec=0.2538 cl=6.7258 val_recall@20=0.0615
+2026-11-13 01:23:51,083 XSimGCL seed=0 epoch=60 rec=0.2344 cl=6.5581 val_recall@20=0.0610
+2026-11-13 01:24:11,955 XSimGCL seed=0 epoch=70 rec=0.2204 cl=6.4345 val_recall@20=0.0614
+2026-11-13 01:24:35,576 XSimGCL seed=0 epoch=80 rec=0.2089 cl=6.3442 val_recall@20=0.0609
+2026-11-13 01:24:35,576 XSimGCL seed=0 dừng sớm tại epoch 80 (tốt nhất 30)
+2026-11-13 01:24:35,659 TUNE XSimGCL {'cl_weight': 0.02, 'eps': 0.2, 'reg': 0.001} -> val_recall@20=0.0624 (169s)
+2026-11-13 01:24:58,267 XSimGCL seed=0 epoch=10 rec=0.6803 cl=5.3550 val_recall@20=0.0174
+2026-11-13 01:25:20,044 XSimGCL seed=0 epoch=20 rec=0.6570 cl=5.3150 val_recall@20=0.0213
+2026-11-13 01:25:41,257 XSimGCL seed=0 epoch=30 rec=0.5627 cl=5.3912 val_recall@20=0.0362
+2026-11-13 01:26:02,553 XSimGCL seed=0 epoch=40 rec=0.4039 cl=5.5088 val_recall@20=0.0535
+2026-11-13 01:26:23,851 XSimGCL seed=0 epoch=50 rec=0.2861 cl=5.5173 val_recall@20=0.0550
+2026-11-13 01:26:45,174 XSimGCL seed=0 epoch=60 rec=0.2199 cl=5.4678 val_recall@20=0.0539
+2026-11-13 01:27:06,296 XSimGCL seed=0 epoch=70 rec=0.1788 cl=5.4269 val_recall@20=0.0526
+2026-11-13 01:27:27,403 XSimGCL seed=0 epoch=80 rec=0.1517 cl=5.3980 val_recall@20=0.0509
+2026-11-13 01:27:48,608 XSimGCL seed=0 epoch=90 rec=0.1313 cl=5.3769 val_recall@20=0.0505
+2026-11-13 01:28:10,210 XSimGCL seed=0 epoch=100 rec=0.1177 cl=5.3558 val_recall@20=0.0492
+2026-11-13 01:28:10,210 XSimGCL seed=0 dừng sớm tại epoch 100 (tốt nhất 50)
+2026-11-13 01:28:10,296 TUNE XSimGCL {'cl_weight': 0.1, 'eps': 0.1, 'reg': 0.0001} -> val_recall@20=0.0550 (214s)
+2026-11-13 01:28:31,652 XSimGCL seed=0 epoch=10 rec=0.6805 cl=5.3571 val_recall@20=0.0171
+2026-11-13 01:28:52,941 XSimGCL seed=0 epoch=20 rec=0.6607 cl=5.3133 val_recall@20=0.0208
+2026-11-13 01:29:14,395 XSimGCL seed=0 epoch=30 rec=0.5841 cl=5.3833 val_recall@20=0.0333
+2026-11-13 01:29:36,041 XSimGCL seed=0 epoch=40 rec=0.4522 cl=5.4825 val_recall@20=0.0511
+2026-11-13 01:29:57,464 XSimGCL seed=0 epoch=50 rec=0.3412 cl=5.5363 val_recall@20=0.0552
+2026-11-13 01:30:18,648 XSimGCL seed=0 epoch=60 rec=0.2796 cl=5.5119 val_recall@20=0.0550
+2026-11-13 01:30:40,020 XSimGCL seed=0 epoch=70 rec=0.2433 cl=5.4845 val_recall@20=0.0540
+2026-11-13 01:31:01,230 XSimGCL seed=0 epoch=80 rec=0.2204 cl=5.4656 val_recall@20=0.0531
+2026-11-13 01:31:22,398 XSimGCL seed=0 epoch=90 rec=0.2040 cl=5.4514 val_recall@20=0.0527
+2026-11-13 01:31:43,557 XSimGCL seed=0 epoch=100 rec=0.1931 cl=5.4359 val_recall@20=0.0520
+2026-11-13 01:31:43,557 XSimGCL seed=0 dừng sớm tại epoch 100 (tốt nhất 50)
+2026-11-13 01:31:43,637 TUNE XSimGCL {'cl_weight': 0.1, 'eps': 0.1, 'reg': 0.001} -> val_recall@20=0.0552 (213s)
+2026-11-13 01:32:05,315 XSimGCL seed=0 epoch=10 rec=0.6481 cl=5.4613 val_recall@20=0.0255
+2026-11-13 01:32:27,162 XSimGCL seed=0 epoch=20 rec=0.5407 cl=5.4760 val_recall@20=0.0428
+2026-11-13 01:32:49,058 XSimGCL seed=0 epoch=30 rec=0.3808 cl=5.5751 val_recall@20=0.0562
+2026-11-13 01:33:11,073 XSimGCL seed=0 epoch=40 rec=0.2741 cl=5.5443 val_recall@20=0.0558
+2026-11-13 01:33:32,394 XSimGCL seed=0 epoch=50 rec=0.2132 cl=5.4842 val_recall@20=0.0534
+2026-11-13 01:33:54,070 XSimGCL seed=0 epoch=60 rec=0.1746 cl=5.4379 val_recall@20=0.0512
+2026-11-13 01:34:15,824 XSimGCL seed=0 epoch=70 rec=0.1489 cl=5.4058 val_recall@20=0.0504
+2026-11-13 01:34:37,403 XSimGCL seed=0 epoch=80 rec=0.1307 cl=5.3840 val_recall@20=0.0494
+2026-11-13 01:34:37,403 XSimGCL seed=0 dừng sớm tại epoch 80 (tốt nhất 30)
+2026-11-13 01:34:37,493 TUNE XSimGCL {'cl_weight': 0.1, 'eps': 0.2, 'reg': 0.0001} -> val_recall@20=0.0562 (174s)
+2026-11-13 01:34:59,519 XSimGCL seed=0 epoch=10 rec=0.6497 cl=5.4635 val_recall@20=0.0248
+2026-11-13 01:35:21,013 XSimGCL seed=0 epoch=20 rec=0.5555 cl=5.4724 val_recall@20=0.0409
+2026-11-13 01:35:42,348 XSimGCL seed=0 epoch=30 rec=0.4174 cl=5.5671 val_recall@20=0.0547
+2026-11-13 01:36:03,993 XSimGCL seed=0 epoch=40 rec=0.3199 cl=5.5717 val_recall@20=0.0570
+2026-11-13 01:36:25,598 XSimGCL seed=0 epoch=50 rec=0.2662 cl=5.5322 val_recall@20=0.0551
+2026-11-13 01:36:47,081 XSimGCL seed=0 epoch=60 rec=0.2337 cl=5.4983 val_recall@20=0.0537
+2026-11-13 01:37:08,706 XSimGCL seed=0 epoch=70 rec=0.2129 cl=5.4751 val_recall@20=0.0515
+2026-11-13 01:37:30,609 XSimGCL seed=0 epoch=80 rec=0.1986 cl=5.4609 val_recall@20=0.0510
+2026-11-13 01:37:51,808 XSimGCL seed=0 epoch=90 rec=0.1875 cl=5.4500 val_recall@20=0.0509
+2026-11-13 01:37:51,808 XSimGCL seed=0 dừng sớm tại epoch 90 (tốt nhất 40)
+2026-11-13 01:37:51,885 TUNE XSimGCL {'cl_weight': 0.1, 'eps': 0.2, 'reg': 0.001} -> val_recall@20=0.0570 (194s)
+2026-11-13 01:38:31,113 LightGCL seed=0 epoch=10 rec=0.6812 cl=30.8662 val_recall@20=0.0123
+2026-11-13 01:39:10,843 LightGCL seed=0 epoch=20 rec=0.4472 cl=38.0682 val_recall@20=0.0536
+2026-11-13 01:39:50,458 LightGCL seed=0 epoch=30 rec=0.4098 cl=37.8744 val_recall@20=0.0534
+2026-11-13 01:40:30,542 LightGCL seed=0 epoch=40 rec=0.3948 cl=37.7635 val_recall@20=0.0534
+2026-11-13 01:41:09,415 LightGCL seed=0 epoch=50 rec=0.3803 cl=37.7623 val_recall@20=0.0531
+2026-11-13 01:41:48,045 LightGCL seed=0 epoch=60 rec=0.3610 cl=37.8385 val_recall@20=0.0527
+2026-11-13 01:42:26,702 LightGCL seed=0 epoch=70 rec=0.3381 cl=37.9447 val_recall@20=0.0536
+2026-11-13 01:43:05,373 LightGCL seed=0 epoch=80 rec=0.3128 cl=38.0295 val_recall@20=0.0536
+2026-11-13 01:43:44,197 LightGCL seed=0 epoch=90 rec=0.2913 cl=38.0869 val_recall@20=0.0546
+2026-11-13 01:44:23,160 LightGCL seed=0 epoch=100 rec=0.2723 cl=38.1202 val_recall@20=0.0546
+2026-11-13 01:45:02,644 LightGCL seed=0 epoch=110 rec=0.2523 cl=38.1308 val_recall@20=0.0553
+2026-11-13 01:45:42,097 LightGCL seed=0 epoch=120 rec=0.2331 cl=38.1085 val_recall@20=0.0548
+2026-11-13 01:46:20,872 LightGCL seed=0 epoch=130 rec=0.2155 cl=38.0575 val_recall@20=0.0551
+2026-11-13 01:46:59,512 LightGCL seed=0 epoch=140 rec=0.1992 cl=37.9839 val_recall@20=0.0550
+2026-11-13 01:47:37,962 LightGCL seed=0 epoch=150 rec=0.1824 cl=37.9460 val_recall@20=0.0540
+2026-11-13 01:48:16,755 LightGCL seed=0 epoch=160 rec=0.1683 cl=37.9450 val_recall@20=0.0537
+2026-11-13 01:48:16,756 LightGCL seed=0 dừng sớm tại epoch 160 (tốt nhất 110)
+2026-11-13 01:48:16,841 TUNE LightGCL {'cl_weight': 0.005, 'reg': 0.0001} -> val_recall@20=0.0553 (625s)
+2026-11-13 01:48:55,456 LightGCL seed=0 epoch=10 rec=0.6829 cl=30.8177 val_recall@20=0.0116
+2026-11-13 01:49:34,034 LightGCL seed=0 epoch=20 rec=0.4513 cl=38.0737 val_recall@20=0.0539
+2026-11-13 01:50:12,550 LightGCL seed=0 epoch=30 rec=0.4110 cl=37.9522 val_recall@20=0.0535
+2026-11-13 01:50:51,023 LightGCL seed=0 epoch=40 rec=0.3960 cl=37.8502 val_recall@20=0.0537
+2026-11-13 01:51:29,494 LightGCL seed=0 epoch=50 rec=0.3828 cl=37.8412 val_recall@20=0.0542
+2026-11-13 01:52:08,236 LightGCL seed=0 epoch=60 rec=0.3658 cl=37.8924 val_recall@20=0.0540
+2026-11-13 01:52:46,726 LightGCL seed=0 epoch=70 rec=0.3450 cl=37.9641 val_recall@20=0.0539
+2026-11-13 01:53:25,357 LightGCL seed=0 epoch=80 rec=0.3217 cl=38.0112 val_recall@20=0.0544
+2026-11-13 01:54:03,712 LightGCL seed=0 epoch=90 rec=0.3022 cl=38.0258 val_recall@20=0.0550
+2026-11-13 01:54:42,136 LightGCL seed=0 epoch=100 rec=0.2848 cl=38.0058 val_recall@20=0.0553
+2026-11-13 01:55:20,425 LightGCL seed=0 epoch=110 rec=0.2668 cl=37.9628 val_recall@20=0.0566
+2026-11-13 01:55:59,104 LightGCL seed=0 epoch=120 rec=0.2495 cl=37.9087 val_recall@20=0.0561
+2026-11-13 01:56:37,752 LightGCL seed=0 epoch=130 rec=0.2334 cl=37.8852 val_recall@20=0.0568
+2026-11-13 01:57:16,414 LightGCL seed=0 epoch=140 rec=0.2188 cl=37.9015 val_recall@20=0.0575
+2026-11-13 01:57:54,800 LightGCL seed=0 epoch=150 rec=0.2034 cl=37.9562 val_recall@20=0.0578
+2026-11-13 01:58:30,200 LightGCL seed=0 epoch=160 rec=0.1903 cl=38.0021 val_recall@20=0.0562
+2026-11-13 01:59:03,993 LightGCL seed=0 epoch=170 rec=0.1770 cl=38.0451 val_recall@20=0.0567
+2026-11-13 01:59:37,743 LightGCL seed=0 epoch=180 rec=0.1636 cl=38.1025 val_recall@20=0.0570
+2026-11-13 02:00:11,831 LightGCL seed=0 epoch=190 rec=0.1532 cl=38.1454 val_recall@20=0.0567
+2026-11-13 02:00:45,680 LightGCL seed=0 epoch=200 rec=0.1426 cl=38.1854 val_recall@20=0.0555
+2026-11-13 02:00:45,680 LightGCL seed=0 dừng sớm tại epoch 200 (tốt nhất 150)
+2026-11-13 02:00:45,757 TUNE LightGCL {'cl_weight': 0.005, 'reg': 0.001} -> val_recall@20=0.0578 (749s)
+2026-11-13 02:01:19,725 LightGCL seed=0 epoch=10 rec=0.6912 cl=30.3239 val_recall@20=0.0082
+2026-11-13 02:01:53,572 LightGCL seed=0 epoch=20 rec=0.6914 cl=29.2720 val_recall@20=0.0080
+2026-11-13 02:02:27,502 LightGCL seed=0 epoch=30 rec=0.6914 cl=29.1573 val_recall@20=0.0070
+2026-11-13 02:03:01,330 LightGCL seed=0 epoch=40 rec=0.6914 cl=29.1592 val_recall@20=0.0070
+2026-11-13 02:03:35,034 LightGCL seed=0 epoch=50 rec=0.6914 cl=29.1122 val_recall@20=0.0068
+2026-11-13 02:04:09,085 LightGCL seed=0 epoch=60 rec=0.6914 cl=29.0837 val_recall@20=0.0063
+2026-11-13 02:04:09,085 LightGCL seed=0 dừng sớm tại epoch 60 (tốt nhất 10)
+2026-11-13 02:04:09,165 TUNE LightGCL {'cl_weight': 0.02, 'reg': 0.0001} -> val_recall@20=0.0082 (203s)
+2026-11-13 02:04:42,970 LightGCL seed=0 epoch=10 rec=0.6912 cl=30.3326 val_recall@20=0.0082
+2026-11-13 02:05:16,896 LightGCL seed=0 epoch=20 rec=0.6914 cl=29.2725 val_recall@20=0.0081
+2026-11-13 02:05:50,666 LightGCL seed=0 epoch=30 rec=0.6914 cl=29.1684 val_recall@20=0.0071
+2026-11-13 02:06:24,563 LightGCL seed=0 epoch=40 rec=0.6914 cl=29.1131 val_recall@20=0.0068
+2026-11-13 02:06:58,377 LightGCL seed=0 epoch=50 rec=0.6914 cl=29.1155 val_recall@20=0.0068
+2026-11-13 02:07:32,048 LightGCL seed=0 epoch=60 rec=0.6914 cl=29.0900 val_recall@20=0.0065
+2026-11-13 02:07:32,048 LightGCL seed=0 dừng sớm tại epoch 60 (tốt nhất 10)
+2026-11-13 02:07:32,121 TUNE LightGCL {'cl_weight': 0.02, 'reg': 0.001} -> val_recall@20=0.0082 (203s)
+2026-11-13 02:08:06,150 LightGCL seed=0 epoch=10 rec=0.6913 cl=30.3471 val_recall@20=0.0084
+2026-11-13 02:08:39,997 LightGCL seed=0 epoch=20 rec=0.6914 cl=29.2968 val_recall@20=0.0076
+2026-11-13 02:09:13,939 LightGCL seed=0 epoch=30 rec=0.6914 cl=29.1540 val_recall@20=0.0076
+2026-11-13 02:09:47,911 LightGCL seed=0 epoch=40 rec=0.6914 cl=29.1078 val_recall@20=0.0072
+2026-11-13 02:10:21,904 LightGCL seed=0 epoch=50 rec=0.6914 cl=29.1025 val_recall@20=0.0070
+2026-11-13 02:10:55,772 LightGCL seed=0 epoch=60 rec=0.6914 cl=29.0795 val_recall@20=0.0069
+2026-11-13 02:10:55,772 LightGCL seed=0 dừng sớm tại epoch 60 (tốt nhất 10)
+2026-11-13 02:10:55,841 TUNE LightGCL {'cl_weight': 0.1, 'reg': 0.0001} -> val_recall@20=0.0084 (204s)
+2026-11-13 02:11:29,618 LightGCL seed=0 epoch=10 rec=0.6913 cl=30.3479 val_recall@20=0.0083
+2026-11-13 02:12:03,584 LightGCL seed=0 epoch=20 rec=0.6914 cl=29.2683 val_recall@20=0.0081
+2026-11-13 02:12:37,454 LightGCL seed=0 epoch=30 rec=0.6914 cl=29.1626 val_recall@20=0.0078
+2026-11-13 02:13:11,460 LightGCL seed=0 epoch=40 rec=0.6914 cl=29.1077 val_recall@20=0.0072
+2026-11-13 02:13:45,291 LightGCL seed=0 epoch=50 rec=0.6914 cl=29.1039 val_recall@20=0.0068
+2026-11-13 02:14:19,273 LightGCL seed=0 epoch=60 rec=0.6914 cl=29.0816 val_recall@20=0.0071
+2026-11-13 02:14:19,273 LightGCL seed=0 dừng sớm tại epoch 60 (tốt nhất 10)
+2026-11-13 02:14:19,360 TUNE LightGCL {'cl_weight': 0.1, 'reg': 0.001} -> val_recall@20=0.0083 (203s)
+2026-11-13 02:14:19,365 Tốt nhất: {'BPR-MF': {'reg': 0.001}, 'LightGCN': {'reg': 0.001}, 'SGL': {'cl_weight': 0.002, 'reg': 0.001}, 'SimGCL': {'cl_weight': 0.02, 'eps': 0.1, 'reg': 0.001}, 'XSimGCL': {'cl_weight': 0.02, 'eps': 0.1, 'reg': 0.0001}, 'LightGCL': {'cl_weight': 0.005, 'reg': 0.001}, 'GNN+GCL (CE)': {'cl_weight': 0.005, 'negatives': 10, 'reg': 0.0001}, 'GNN+GCL+Graph': {'cl_weight': 0.005, 'graph': 'attr', 'attr_w': 0.5, 'reg': 0.0001}}

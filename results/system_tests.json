@@ -1,0 +1,434 @@
+{
+ "run_at": "2026-11-29 00:43",
+ "backend": {
+  "tool": "JUnit 5 + Testcontainers (PostgreSQL 17, Redis 7.4)",
+  "exit_code": 1,
+  "cases": [
+   {
+    "suite": "BusinessFlowTests",
+    "name": "joinRequestRejectedOrCancelled",
+    "passed": true,
+    "seconds": 1.442
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "staffReservationLinksCustomerByPhone",
+    "passed": true,
+    "seconds": 0.371
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "customersOnlySeeTheirOwnRowsAndCannotEditMenu",
+    "passed": true,
+    "seconds": 0.369
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "kitchenLifecycleAndCancelReturnsStock",
+    "passed": true,
+    "seconds": 0.555
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "loggedInGuestOrderAppearsInHistoryAndReviewsOncePerOrder",
+    "passed": true,
+    "seconds": 0.67
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "passwordPolicyAndChangePassword",
+    "passed": true,
+    "seconds": 0.756
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "stocktakeAdjustsOnlyDifferencesInOneTransaction",
+    "passed": true,
+    "seconds": 0.313
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "transferWebhookIsIdempotentAndChecksKey",
+    "passed": true,
+    "seconds": 0.006
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "publicMenuHidesRecipe",
+    "passed": true,
+    "seconds": 0.454
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "goodReviewsAddToTrainingSignalButBadOnesDoNot",
+    "passed": true,
+    "seconds": 0.015
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "auditFieldsRecordWhoAndWhen",
+    "passed": true,
+    "seconds": 0.169
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "voucherPagesFilterByStateAndRejectBadValues",
+    "passed": true,
+    "seconds": 0.168
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "managerManagesStaffButNotAdminsAndLoginNeedsPassword",
+    "passed": true,
+    "seconds": 0.659
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "emptyOrderCannotBePaid",
+    "passed": true,
+    "seconds": 0.159
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "customerAndStaffSessionsInOneBrowserStaySeparate",
+    "passed": true,
+    "seconds": 0.325
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "waiterOpensTablesAndOrdersButCannotTakeMoneyOrCook",
+    "passed": true,
+    "seconds": 0.354
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "reservationOverlapIsRejected",
+    "passed": true,
+    "seconds": 0.332
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "staffWithoutRoleCannotLogIn",
+    "passed": true,
+    "seconds": 0.129
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "settingsAreValidatedAndSensitiveActionsAreLogged",
+    "passed": true,
+    "seconds": 0.46
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "joinByTableCodeOrderAndPayment",
+    "passed": true,
+    "seconds": 0.769
+   },
+   {
+    "suite": "BusinessFlowTests",
+    "name": "loginLocksAfterFiveFailures",
+    "passed": true,
+    "seconds": 0.636
+   },
+   {
+    "suite": "PaginationTests",
+    "name": "billFiltersAndRevenueMatchSql",
+    "passed": true,
+    "seconds": 1.501
+   },
+   {
+    "suite": "PaginationTests",
+    "name": "reservationsReviewsInventoryCustomersPage",
+    "passed": true,
+    "seconds": 35.806
+   },
+   {
+    "suite": "PaginationTests",
+    "name": "customerSeesOnlyOwnBillsAndCannotListCustomers",
+    "passed": true,
+    "seconds": 0.312
+   },
+   {
+    "suite": "PaginationTests",
+    "name": "reportSummaryMatchesSqlAndNeedsPermission",
+    "passed": true,
+    "seconds": 0.407
+   },
+   {
+    "suite": "PaginationTests",
+    "name": "billsPageThroughEveryRowOnceInOrder",
+    "passed": true,
+    "seconds": 0.7
+   },
+   {
+    "suite": "PaginationTests",
+    "name": "badCursorIsRejected",
+    "passed": true,
+    "seconds": 0.137
+   },
+   {
+    "suite": "RestaurantManagerBeApplicationTests",
+    "name": "apiIsProtected",
+    "passed": true,
+    "seconds": 0.003
+   },
+   {
+    "suite": "RestaurantManagerBeApplicationTests",
+    "name": "swaggerDocsArePublic",
+    "passed": true,
+    "seconds": 0.941
+   },
+   {
+    "suite": "RestaurantManagerBeApplicationTests",
+    "name": "healthIsUp",
+    "passed": true,
+    "seconds": 0.1
+   },
+   {
+    "suite": "BillCalculatorTest",
+    "name": "vipRoomAddsServiceFeeAndTopsUpToMinSpend",
+    "passed": true,
+    "seconds": 0.0
+   },
+   {
+    "suite": "BillCalculatorTest",
+    "name": "percentVoucherIsCappedAndChecksConditions",
+    "passed": true,
+    "seconds": 0.001
+   },
+   {
+    "suite": "BillCalculatorTest",
+    "name": "pointsNeverPushTotalBelowZero",
+    "passed": true,
+    "seconds": 0.002
+   },
+   {
+    "suite": "BillCalculatorTest",
+    "name": "cancelledLinesIgnoredAndVatAdded",
+    "passed": true,
+    "seconds": 0.001
+   },
+   {
+    "suite": "VnpayServiceTest",
+    "name": "acceptsGenuineSignatureAndRejectsTampering",
+    "passed": true,
+    "seconds": 0.007
+   },
+   {
+    "suite": "VnpayServiceTest",
+    "name": "unsignedReturnIsNeverSettled",
+    "passed": true,
+    "seconds": 0.001
+   }
+  ],
+  "wall_seconds": 0.0,
+  "total": 36,
+  "passed": 36
+ },
+ "frontend": {
+  "tool": "Vitest",
+  "exit_code": 0,
+  "cases": [
+   {
+    "suite": "cartStore.test.js",
+    "name": "cùng món cùng ghi chú thì cộng dồn, khác ghi chú thì tách dòng",
+    "passed": true
+   },
+   {
+    "suite": "cartStore.test.js",
+    "name": "sửa số lượng tối đa 50 phần; về 0 thì bỏ dòng",
+    "passed": true
+   },
+   {
+    "suite": "cartStore.test.js",
+    "name": "tạm tính theo giá hiện tại, bỏ món không còn trong thực đơn",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "caps percent discount at maxDiscount",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "returns 0 under min order amount",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "returns 0 when expired",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "returns 0 when usage limit reached",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "ignores cancelled lines and adds VAT",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "VIP room: service fee plus top-up to min spend",
+    "passed": true
+   },
+   {
+    "suite": "billing.test.js",
+    "name": "points never push total below zero",
+    "passed": true
+   },
+   {
+    "suite": "floor.test.js",
+    "name": "mỗi bàn nằm trong khu vực của nó",
+    "passed": true
+   },
+   {
+    "suite": "floor.test.js",
+    "name": "không có hai bàn chồng nhau",
+    "passed": true
+   },
+   {
+    "suite": "format.test.js",
+    "name": "đọc được ở mọi khoảng",
+    "passed": true
+   },
+   {
+    "suite": "password.test.js",
+    "name": "123456 thiếu gần hết điều kiện",
+    "passed": true
+   },
+   {
+    "suite": "password.test.js",
+    "name": "mật khẩu demo đạt đủ",
+    "passed": true
+   },
+   {
+    "suite": "password.test.js",
+    "name": "nhập lại mật khẩu phải khớp",
+    "passed": true
+   }
+  ],
+  "build_ok": true,
+  "total": 16,
+  "passed": 16
+ },
+ "ai_service": {
+  "tool": "pytest-style script (AI_DISABLE_LLM=1, không gọi Gemini)",
+  "exit_codes": {
+   "test_service.py": 0,
+   "test_constraints.py": 0,
+   "test_intent.py": 0
+  },
+  "cases": [
+   {
+    "suite": "test_service.py",
+    "name": "test_requires_internal_key",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_never_suggests_allergy_sold_out_or_constraint_violations",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_intents_route_without_llm",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_constraints_persist_across_turns",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_reference_to_previous_dish",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_sold_out_dish_is_marked_in_context",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_retrain_then_personal_ranking",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_retrain_with_menu_builds_attribute_graph",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_allergy_checked_on_recipe_ingredients",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_pregnant_off_topic_abusive_and_health",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_pregnant_flag_persists_in_session",
+    "passed": true
+   },
+   {
+    "suite": "test_service.py",
+    "name": "test_relax_drops_most_common_wanted_word_first",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_full_sentence",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_longest_match_and_negation_scope",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_no_false_positives",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_money_formats",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_filter_keeps_order_and_drops_violations",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_exclusion_matches_whole_words_only",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_post_generation_grounding",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_context_entities_and_special_cases",
+    "passed": true
+   },
+   {
+    "suite": "test_constraints.py",
+    "name": "test_unaccented_function_words_are_not_ingredients",
+    "passed": true
+   }
+  ],
+  "total": 21,
+  "passed": 21
+ }
+}

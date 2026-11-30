@@ -16,6 +16,15 @@
       "eps": 0.1,
       "reg": 0.001
     },
+    "XSimGCL": {
+      "cl_weight": 0.02,
+      "eps": 0.1,
+      "reg": 0.0001
+    },
+    "LightGCL": {
+      "cl_weight": 0.005,
+      "reg": 0.001
+    },
     "GNN+GCL (CE)": {
       "cl_weight": 0.005,
       "negatives": 10,
@@ -672,6 +681,216 @@
       "val_ndcg@20": 0.03422228277253913,
       "epochs": 120,
       "seconds": 1032.088974000013
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06289014735235371,
+      "val_ndcg@20": 0.0346418511268544,
+      "epochs": 100,
+      "seconds": 226.84042500000214
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.0625095512466351,
+      "val_ndcg@20": 0.03503593403873242,
+      "epochs": 160,
+      "seconds": 443.1033866000362
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.2,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06206639228571682,
+      "val_ndcg@20": 0.03481333704024611,
+      "epochs": 130,
+      "seconds": 263.2653166000382
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "eps": 0.2,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06248822545656881,
+      "val_ndcg@20": 0.03468299775858012,
+      "epochs": 150,
+      "seconds": 303.50272709998535
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06357361688438996,
+      "val_ndcg@20": 0.03537850204338095,
+      "epochs": 90,
+      "seconds": 182.58577639999567
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.06333689179881881,
+      "val_ndcg@20": 0.03503302111610741,
+      "epochs": 80,
+      "seconds": 164.66303940000944
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.2,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.06259158515389851,
+      "val_ndcg@20": 0.03503961592970439,
+      "epochs": 90,
+      "seconds": 190.454311999958
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "eps": 0.2,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.062393964838835886,
+      "val_ndcg@20": 0.03501531920312893,
+      "epochs": 80,
+      "seconds": 169.03599110001232
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.05503747842520524,
+      "val_ndcg@20": 0.031486922730911825,
+      "epochs": 100,
+      "seconds": 214.49697089998517
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.05520343396602168,
+      "val_ndcg@20": 0.031409823985147425,
+      "epochs": 100,
+      "seconds": 213.23384859994985
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.2,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.05620519326094705,
+      "val_ndcg@20": 0.031830013713663195,
+      "epochs": 80,
+      "seconds": 173.73625299998093
+    },
+    {
+      "model": "XSimGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "eps": 0.2,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.056957889282171964,
+      "val_ndcg@20": 0.03219580774746621,
+      "epochs": 90,
+      "seconds": 194.28483920003055
+    },
+    {
+      "model": "LightGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.05532610659914257,
+      "val_ndcg@20": 0.031411455199066886,
+      "epochs": 160,
+      "seconds": 624.590919499984
+    },
+    {
+      "model": "LightGCL",
+      "params": {
+        "cl_weight": 0.005,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.05781406728489416,
+      "val_ndcg@20": 0.03237567894217402,
+      "epochs": 200,
+      "seconds": 748.7813188
+    },
+    {
+      "model": "LightGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.00815005869059906,
+      "val_ndcg@20": 0.004078654893130326,
+      "epochs": 60,
+      "seconds": 203.2845939999679
+    },
+    {
+      "model": "LightGCL",
+      "params": {
+        "cl_weight": 0.02,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.008247867504317235,
+      "val_ndcg@20": 0.00418481340489374,
+      "epochs": 60,
+      "seconds": 202.84019229997648
+    },
+    {
+      "model": "LightGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "reg": 0.0001
+      },
+      "val_recall@20": 0.008374866970751028,
+      "val_ndcg@20": 0.004231614897321158,
+      "epochs": 60,
+      "seconds": 203.60821209999267
+    },
+    {
+      "model": "LightGCL",
+      "params": {
+        "cl_weight": 0.1,
+        "reg": 0.001
+      },
+      "val_recall@20": 0.008305638775271667,
+      "val_ndcg@20": 0.004132444819093053,
+      "epochs": 60,
+      "seconds": 203.38320050004404
     }
   ]
 }

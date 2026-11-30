@@ -1,0 +1,24 @@
+{
+ "note": "Kết quả tập TEST của python -m crs.run_vi_dialog chạy ngày 22/11/2026 với luật M5 TRƯỚC khi sửa theo lỗi tìm thấy trên tập dev (chép nguyên văn từ màn hình lần chạy đó). Các lỗi đã sửa: viết tắt và câu không dấu (crs/textnorm.py), 'cay'/'chay' bị coi là nguyên liệu, 'còn món nào' bị hiểu là hỏi một món, 'món đó' ghép tên mọi món vừa nhắc, chưa ưu tiên món được gọi đúng tên, khớp chuỗi con trong lọc ràng buộc. Bộ dữ liệu và nhãn không đổi.",
+ "test": {
+  "n_turns": 592,
+  "intent_accuracy": 0.643581081081081,
+  "branch_accuracy": 0.910472972972973,
+  "constraint_exact": 0.7359550561797753,
+  "rec_violation": 0.0793388429752066,
+  "rec_precision": 0.71267217630854,
+  "rec_hit": 0.7479338842975206,
+  "rec_empty": 0.1115702479338843,
+  "reference_top1": 0.26136363636363635,
+  "dish_info_top1": 0.7959183673469388,
+  "sold_out_not_suggested": 1.0,
+  "info_context_top3": 0.9305555555555556,
+  "table_party_size": 0.8461538461538461,
+  "feedback_sentiment": 0.7833333333333333,
+  "by_noise": {
+   "sach": {"n": 346, "intent_accuracy": 0.7947976878612717, "constraint_exact": 0.861904761904762, "rec_violation": 0.005298013245033113, "rec_precision": 0.7682119205298014},
+   "viet_tat": {"n": 149, "intent_accuracy": 0.6577181208053692, "constraint_exact": 0.5789473684210527, "rec_violation": 0.196551724137931, "rec_precision": 0.6689655172413793},
+   "khong_dau": {"n": 97, "intent_accuracy": 0.08247422680412371, "constraint_exact": 0.5098039215686274, "rec_violation": 0.21212121212121213, "rec_precision": 0.5353535353535352}
+  }
+ }
+}

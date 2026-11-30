@@ -1,0 +1,1001 @@
+customer_id,vegetarian,allergies,spice_tolerance,budget,usual_party_size,lunch_share,n_visits
+1,False,,2,vừa,3,0.05,18
+2,False,,0,vừa,3,0.31,11
+3,False,sữa,0,thấp,2,0.86,13
+4,False,,2,vừa,5,0.35,5
+5,False,,1,thấp,4,0.6,3
+6,False,,1,vừa,2,0.3,21
+7,False,,3,cao,6,0.35,3
+8,False,,1,vừa,2,0.66,7
+9,False,,0,cao,2,0.37,8
+10,False,,0,thấp,1,0.83,10
+11,False,đậu nành,3,thấp,4,0.33,11
+12,False,cua; tôm,0,vừa,2,0.63,9
+13,False,hải sản; sữa,3,cao,4,0.91,3
+14,False,,1,vừa,4,0.61,7
+15,False,,2,thấp,1,0.07,8
+16,False,,1,thấp,5,0.8,13
+17,False,,1,vừa,4,0.39,10
+18,False,,0,vừa,2,0.15,19
+19,False,,2,thấp,4,0.68,16
+20,False,,2,thấp,3,0.26,4
+21,False,tôm; đậu phộng,1,vừa,3,0.76,9
+22,False,,0,vừa,2,0.61,12
+23,False,,2,cao,3,0.94,6
+24,False,sữa,0,vừa,2,0.29,25
+25,False,,2,thấp,4,0.29,6
+26,False,cua,1,vừa,2,0.91,4
+27,False,,1,thấp,3,0.45,3
+28,False,cua; cá,0,vừa,4,0.37,6
+29,False,mè; đậu phộng,1,vừa,6,0.53,6
+30,False,,0,thấp,4,0.35,7
+31,False,mè; đậu phộng,0,cao,2,0.04,3
+32,False,,1,thấp,3,0.5,9
+33,False,,0,vừa,6,0.75,20
+34,False,tôm,1,thấp,5,0.45,6
+35,False,,0,vừa,3,0.39,13
+36,False,,2,cao,6,0.79,6
+37,False,,0,thấp,2,0.75,5
+38,False,,2,vừa,1,0.47,23
+39,False,hải sản,1,vừa,6,0.66,15
+40,False,,1,thấp,5,0.08,17
+41,False,,2,vừa,3,0.75,46
+42,False,trứng; đậu phộng,0,cao,1,0.61,9
+43,False,cá; tôm,1,cao,4,0.28,9
+44,False,sữa,0,vừa,4,0.6,10
+45,False,,1,thấp,2,0.18,25
+46,False,,2,thấp,2,0.4,17
+47,False,,2,cao,2,0.39,5
+48,False,,0,vừa,6,0.64,5
+49,False,,1,vừa,1,0.29,12
+50,False,,2,vừa,1,0.62,13
+51,False,tôm,1,thấp,2,0.17,13
+52,False,,2,vừa,3,0.6,13
+53,False,,0,vừa,2,0.71,8
+54,False,cua,2,thấp,2,0.46,14
+55,True,đậu phộng,0,vừa,4,0.45,14
+56,False,hải sản,1,vừa,2,0.26,5
+57,False,đậu phộng,1,thấp,3,0.3,4
+58,False,gluten; đậu phộng,1,thấp,3,0.32,11
+59,False,,2,thấp,2,0.59,7
+60,False,trứng,3,vừa,2,0.59,3
+61,False,,3,vừa,2,0.49,15
+62,False,,1,vừa,2,0.79,12
+63,False,hải sản,0,vừa,5,0.69,24
+64,False,,2,vừa,6,0.64,9
+65,False,hải sản,2,thấp,1,0.23,9
+66,False,,2,vừa,6,0.14,3
+67,False,,1,cao,2,0.8,24
+68,False,,1,vừa,2,0.21,14
+69,False,,3,vừa,1,0.38,17
+70,False,tôm,0,cao,2,0.66,8
+71,False,hải sản,2,thấp,1,0.8,9
+72,False,,1,vừa,2,0.17,11
+73,False,,2,vừa,6,0.65,5
+74,False,,3,vừa,6,0.53,5
+75,False,,3,cao,4,0.52,36
+76,True,,0,thấp,4,0.62,11
+77,False,,3,thấp,3,0.37,6
+78,False,,1,cao,2,0.56,3
+79,False,,0,vừa,2,0.39,4
+80,False,,0,cao,3,0.57,11
+81,False,,1,vừa,3,0.74,5
+82,False,cua,0,vừa,3,0.47,4
+83,False,,0,cao,2,0.7,8
+84,False,hải sản,3,vừa,2,0.58,11
+85,False,cua,0,thấp,3,0.02,22
+86,False,,2,vừa,4,0.29,5
+87,False,,1,thấp,6,0.65,5
+88,False,,0,cao,5,0.62,12
+89,False,,2,cao,4,0.88,6
+90,False,,0,thấp,3,0.51,16
+91,False,hải sản,0,vừa,2,0.91,6
+92,False,sữa,3,cao,3,0.45,4
+93,False,,1,thấp,1,0.75,5
+94,False,tôm,2,thấp,2,0.52,3
+95,False,,2,thấp,1,0.5,6
+96,True,tôm,2,cao,6,0.8,12
+97,False,,1,vừa,4,0.41,9
+98,False,,0,thấp,2,0.52,8
+99,False,hải sản,1,thấp,5,0.65,4
+100,False,mè,1,thấp,2,0.32,5
+101,False,,2,vừa,2,0.59,7
+102,False,trứng,2,thấp,4,0.17,11
+103,False,,1,vừa,2,0.72,52
+104,False,hải sản,3,cao,1,0.39,5
+105,False,hải sản,1,vừa,3,0.78,17
+106,False,,0,thấp,5,0.87,4
+107,False,tôm,3,thấp,2,0.69,4
+108,False,,2,thấp,3,0.67,3
+109,False,sữa; đậu nành,2,vừa,1,0.83,5
+110,False,cua; sữa,0,thấp,6,0.05,18
+111,False,hải sản,2,thấp,2,0.54,9
+112,False,cua,1,vừa,4,0.12,21
+113,True,,1,vừa,2,0.57,6
+114,False,,1,vừa,1,0.53,19
+115,False,đậu phộng,1,vừa,6,0.51,6
+116,False,,1,thấp,1,0.68,16
+117,False,,1,vừa,1,0.3,28
+118,False,,1,vừa,2,0.46,8
+119,False,,2,thấp,2,0.63,3
+120,True,trứng,2,cao,4,0.68,32
+121,False,,0,cao,6,0.29,5
+122,False,hải sản,0,vừa,2,0.43,6
+123,False,,3,cao,4,0.48,7
+124,False,,0,vừa,3,0.88,17
+125,False,,2,thấp,1,0.32,14
+126,False,,1,cao,2,0.35,14
+127,False,,3,vừa,3,0.88,7
+128,False,,1,thấp,2,0.63,8
+129,False,,0,cao,1,0.25,16
+130,False,,1,cao,3,0.76,28
+131,False,,2,vừa,5,0.33,4
+132,False,,0,vừa,2,0.29,21
+133,False,trứng,1,vừa,1,0.08,17
+134,False,hải sản,1,vừa,3,0.03,14
+135,False,hải sản; đậu phộng,3,thấp,6,0.26,5
+136,False,,1,thấp,6,0.67,10
+137,False,tôm,0,cao,5,0.22,12
+138,False,,3,vừa,1,0.21,6
+139,False,sữa; tôm,3,cao,3,0.71,20
+140,False,,2,vừa,3,0.58,6
+141,False,,0,vừa,2,0.58,26
+142,False,,1,cao,1,0.41,3
+143,False,cua,3,thấp,4,0.82,3
+144,False,,2,cao,1,0.65,3
+145,False,sữa; đậu nành,3,vừa,5,0.42,15
+146,True,,1,vừa,3,0.25,5
+147,False,cá,3,vừa,1,0.07,5
+148,False,,0,vừa,2,0.6,17
+149,False,,1,vừa,4,0.16,30
+150,False,,3,vừa,2,0.92,5
+151,False,,2,thấp,2,0.72,23
+152,False,,1,vừa,2,0.81,13
+153,False,,1,vừa,2,0.46,9
+154,False,,1,vừa,1,0.37,4
+155,False,,2,vừa,6,0.61,3
+156,False,,0,thấp,4,0.35,9
+157,False,,1,vừa,5,0.48,10
+158,False,mè; đậu nành,2,vừa,4,0.42,6
+159,False,,2,vừa,2,0.23,4
+160,False,,0,thấp,4,0.74,4
+161,False,mè,1,thấp,3,0.33,11
+162,False,,1,vừa,2,0.3,14
+163,False,,2,vừa,2,0.78,15
+164,False,,1,vừa,2,0.29,14
+165,False,,3,vừa,6,0.42,6
+166,False,gluten,1,vừa,5,0.54,27
+167,False,,1,vừa,2,0.26,4
+168,False,đậu nành,0,vừa,1,0.1,13
+169,True,,2,vừa,3,0.77,7
+170,False,,1,thấp,1,0.91,4
+171,False,,0,vừa,6,0.74,6
+172,False,,0,cao,6,0.66,13
+173,False,,2,vừa,3,0.69,19
+174,False,,1,thấp,2,0.62,11
+175,False,,3,vừa,4,0.53,3
+176,False,,0,vừa,5,0.17,15
+177,False,,3,vừa,3,0.61,3
+178,False,hải sản,1,thấp,4,0.25,35
+179,False,,2,vừa,4,0.7,10
+180,False,tôm,0,vừa,1,0.74,10
+181,False,,2,thấp,3,0.24,18
+182,False,mè,1,vừa,2,0.4,7
+183,False,hải sản,1,vừa,6,0.72,7
+184,False,cá,3,cao,4,0.49,7
+185,False,,1,vừa,1,0.4,10
+186,False,,3,vừa,2,0.35,9
+187,False,gluten,1,thấp,2,0.34,11
+188,False,,0,vừa,6,0.76,3
+189,False,,2,vừa,4,0.57,8
+190,False,,1,thấp,5,0.4,3
+191,False,,1,cao,2,0.63,61
+192,False,,0,cao,3,0.46,16
+193,False,,2,cao,4,0.59,17
+194,False,sữa,1,vừa,2,0.11,12
+195,False,,1,vừa,6,0.54,14
+196,False,,2,vừa,2,0.91,5
+197,True,,3,cao,5,0.21,16
+198,False,,0,vừa,4,0.4,16
+199,False,hải sản; sữa,0,thấp,6,0.25,10
+200,False,cá,3,cao,4,0.69,15
+201,False,,1,vừa,4,0.9,19
+202,False,,2,thấp,4,0.07,9
+203,False,,1,thấp,2,0.44,4
+204,False,cá; tôm,1,cao,1,0.77,16
+205,False,,2,vừa,2,0.19,26
+206,False,,2,vừa,2,0.4,4
+207,False,trứng,2,vừa,2,0.42,20
+208,False,,1,thấp,2,0.25,11
+209,False,,1,vừa,2,0.45,14
+210,False,,2,thấp,2,0.52,16
+211,False,mè,2,thấp,4,0.07,4
+212,False,,3,vừa,2,0.71,11
+213,False,hải sản,0,vừa,3,0.26,18
+214,False,,2,thấp,4,0.73,24
+215,False,,1,thấp,1,0.71,17
+216,False,,1,cao,5,0.43,5
+217,False,mè,1,vừa,6,0.43,10
+218,False,,3,thấp,3,0.35,8
+219,False,,1,vừa,3,0.05,9
+220,False,,1,vừa,2,0.24,20
+221,False,trứng; tôm,1,vừa,1,0.33,3
+222,False,,1,cao,4,0.59,13
+223,True,,2,thấp,1,0.69,12
+224,True,,3,vừa,6,0.72,5
+225,False,,2,vừa,1,0.85,20
+226,False,,3,cao,4,0.58,6
+227,False,mè,0,vừa,1,0.31,9
+228,False,đậu phộng,1,vừa,6,0.46,3
+229,False,,0,cao,1,0.53,20
+230,False,,2,thấp,2,0.17,7
+231,False,tôm,1,vừa,1,0.67,7
+232,False,,0,vừa,3,0.91,25
+233,False,đậu nành,1,vừa,4,0.38,3
+234,True,,2,vừa,2,0.15,17
+235,False,,0,vừa,2,0.56,19
+236,False,,1,thấp,3,0.67,3
+237,True,,1,vừa,4,0.24,11
+238,False,sữa,0,thấp,4,0.13,7
+239,False,,1,vừa,4,0.33,4
+240,False,,1,cao,4,0.59,4
+241,False,,3,thấp,5,0.38,15
+242,False,,2,cao,3,0.46,21
+243,False,,1,thấp,3,0.17,4
+244,False,hải sản,3,thấp,4,0.21,5
+245,False,,1,vừa,3,0.16,16
+246,False,mè,1,vừa,2,0.19,50
+247,False,cua,3,cao,2,0.49,3
+248,True,mè,3,vừa,1,0.84,3
+249,False,,1,thấp,6,0.51,4
+250,False,sữa,0,thấp,3,0.78,4
+251,False,,1,vừa,1,0.69,21
+252,False,,0,vừa,6,0.12,4
+253,False,,3,vừa,4,0.77,44
+254,False,,1,thấp,6,0.67,13
+255,False,,2,vừa,2,0.67,19
+256,False,sữa; tôm,1,vừa,2,0.86,14
+257,False,,1,thấp,2,0.4,4
+258,False,,3,vừa,2,0.61,3
+259,False,đậu phộng,3,vừa,2,0.35,18
+260,False,,2,vừa,2,0.43,22
+261,False,,3,vừa,4,0.39,12
+262,False,,1,vừa,1,0.6,9
+263,False,đậu phộng,2,vừa,2,0.15,10
+264,False,tôm,1,vừa,2,0.31,11
+265,False,hải sản,1,vừa,6,0.73,3
+266,False,hải sản,1,vừa,3,0.59,9
+267,False,,0,vừa,2,0.67,9
+268,False,,0,thấp,2,0.5,3
+269,False,,1,thấp,5,0.79,3
+270,False,,0,vừa,4,0.8,8
+271,False,tôm,2,thấp,3,0.82,3
+272,False,,3,vừa,4,0.45,3
+273,False,hải sản,1,thấp,3,0.26,3
+274,False,,2,thấp,6,0.74,10
+275,False,,2,cao,6,0.15,9
+276,False,,1,vừa,5,0.78,10
+277,False,,3,thấp,4,0.11,31
+278,False,,3,cao,1,0.08,13
+279,False,,0,cao,3,0.54,28
+280,False,đậu phộng,1,vừa,4,0.57,10
+281,False,,3,vừa,2,0.27,20
+282,False,,2,thấp,4,0.14,28
+283,False,trứng; đậu phộng,0,vừa,1,0.74,38
+284,False,,2,vừa,2,0.32,8
+285,False,,1,thấp,1,0.83,4
+286,False,tôm; đậu phộng,1,vừa,3,0.87,9
+287,False,,2,cao,2,0.93,24
+288,False,,0,vừa,2,0.81,28
+289,False,,2,thấp,4,0.11,10
+290,False,,1,thấp,4,0.49,12
+291,False,hải sản,1,thấp,4,0.57,29
+292,False,hải sản,0,vừa,3,0.08,10
+293,True,tôm,1,thấp,2,0.09,15
+294,False,,3,vừa,1,0.64,18
+295,False,,2,thấp,2,0.94,8
+296,True,,3,vừa,6,0.87,5
+297,False,hải sản; tôm,3,vừa,2,0.32,54
+298,False,cua; hải sản,2,vừa,4,0.26,6
+299,False,,0,thấp,3,0.74,4
+300,True,cua; hải sản,2,vừa,5,0.62,7
+301,False,cua,1,cao,4,0.65,10
+302,False,trứng,2,cao,4,0.53,11
+303,False,,1,cao,3,0.75,7
+304,False,sữa; tôm,0,cao,1,0.53,13
+305,False,cá,1,vừa,3,0.49,31
+306,False,,0,thấp,4,0.28,7
+307,False,,2,cao,5,0.28,9
+308,False,,1,thấp,4,0.38,25
+309,False,sữa,3,vừa,3,0.41,4
+310,False,,0,cao,3,0.53,4
+311,False,,1,cao,3,0.55,5
+312,False,đậu nành,0,vừa,4,0.63,8
+313,False,tôm,0,cao,4,0.08,17
+314,False,,0,thấp,3,0.6,3
+315,False,tôm,0,thấp,2,0.58,6
+316,False,,0,thấp,4,0.79,4
+317,False,,1,vừa,3,0.53,3
+318,False,,1,thấp,2,0.23,4
+319,False,,0,vừa,2,0.47,16
+320,False,mè,0,vừa,1,0.62,10
+321,False,hải sản,0,vừa,2,0.79,10
+322,False,,2,vừa,5,0.53,14
+323,False,,1,vừa,4,0.73,12
+324,False,đậu nành,2,vừa,2,0.5,12
+325,False,,1,thấp,1,0.15,36
+326,False,cua,2,cao,1,0.53,15
+327,False,,2,vừa,2,0.36,3
+328,False,,2,cao,5,0.71,14
+329,False,,1,thấp,2,0.7,18
+330,False,,1,cao,2,0.63,13
+331,False,hải sản,0,cao,4,0.78,6
+332,False,,0,cao,5,0.43,4
+333,True,,1,vừa,5,0.64,9
+334,False,sữa,3,vừa,6,0.13,15
+335,False,,0,vừa,4,0.75,17
+336,False,,2,cao,4,0.51,3
+337,False,cua; hải sản,1,thấp,6,0.69,11
+338,False,,3,vừa,6,0.86,23
+339,False,,2,thấp,1,0.42,16
+340,False,sữa; trứng,0,thấp,4,0.22,58
+341,False,hải sản,2,vừa,4,0.58,5
+342,False,hải sản; tôm,3,thấp,5,0.56,4
+343,False,,1,thấp,2,0.27,17
+344,False,,1,vừa,4,0.03,27
+345,False,,2,vừa,5,0.62,4
+346,False,,1,cao,1,0.35,9
+347,False,,2,cao,2,0.55,11
+348,False,,0,thấp,3,0.56,12
+349,False,,3,vừa,5,0.61,23
+350,False,trứng,0,thấp,6,0.52,50
+351,False,,1,vừa,2,0.36,6
+352,False,,2,thấp,6,0.65,7
+353,False,,1,thấp,5,0.62,3
+354,False,,3,cao,2,0.42,16
+355,False,,1,vừa,6,0.75,4
+356,False,,1,thấp,2,0.35,10
+357,False,,2,vừa,2,0.4,13
+358,False,mè,2,vừa,3,0.83,24
+359,False,,1,vừa,2,0.16,9
+360,False,,0,vừa,3,0.74,6
+361,False,,1,thấp,4,0.43,6
+362,False,,1,vừa,1,0.77,18
+363,False,hải sản; đậu phộng,3,vừa,4,0.55,7
+364,False,,3,vừa,5,0.59,9
+365,False,,1,thấp,6,0.33,16
+366,False,,3,vừa,4,0.53,23
+367,False,cá,1,vừa,4,0.37,21
+368,False,,2,thấp,4,0.55,3
+369,False,hải sản,1,vừa,2,0.43,4
+370,False,,0,thấp,3,0.16,12
+371,False,,0,vừa,6,0.37,14
+372,False,trứng,0,vừa,6,0.8,11
+373,False,,0,vừa,3,0.17,23
+374,False,,3,vừa,3,0.52,28
+375,False,cá,0,cao,3,0.94,9
+376,False,,3,cao,2,0.5,10
+377,False,sữa,3,thấp,2,0.59,20
+378,False,,1,vừa,2,0.2,17
+379,False,,1,vừa,3,0.39,4
+380,False,,2,vừa,2,0.69,4
+381,False,tôm,0,thấp,2,0.25,3
+382,False,,1,thấp,1,0.31,9
+383,False,sữa,0,vừa,2,0.75,6
+384,False,tôm,0,thấp,3,0.54,5
+385,False,hải sản,1,vừa,3,0.06,3
+386,False,,1,cao,2,0.41,9
+387,False,,2,vừa,5,0.92,3
+388,False,cá,2,thấp,4,0.86,4
+389,False,,1,cao,4,0.7,7
+390,False,,2,vừa,2,0.8,12
+391,False,trứng,2,vừa,4,0.27,9
+392,False,tôm,2,thấp,4,0.45,15
+393,False,trứng,3,cao,2,0.2,8
+394,False,,0,vừa,4,0.46,7
+395,False,sữa,1,thấp,2,0.64,7
+396,False,cua,1,vừa,3,0.42,5
+397,True,,0,thấp,2,0.46,9
+398,False,trứng,2,thấp,3,0.48,21
+399,False,cua; trứng,0,thấp,3,0.33,15
+400,False,,0,thấp,2,0.42,15
+401,False,,2,cao,2,0.48,12
+402,False,,3,vừa,2,0.39,10
+403,False,tôm,2,vừa,4,0.77,10
+404,False,,3,vừa,3,0.74,4
+405,False,tôm; đậu phộng,1,cao,3,0.24,4
+406,False,hải sản,1,vừa,2,0.45,5
+407,False,hải sản,1,vừa,5,0.71,17
+408,False,đậu phộng,0,thấp,2,0.37,6
+409,False,,0,thấp,4,0.33,14
+410,False,,0,thấp,2,0.11,4
+411,False,hải sản,3,vừa,1,0.47,7
+412,False,,0,vừa,2,0.81,4
+413,False,,1,vừa,4,0.55,14
+414,False,,3,vừa,6,0.37,36
+415,False,,3,thấp,5,0.35,4
+416,False,,0,vừa,4,0.46,11
+417,False,hải sản,2,cao,6,0.48,5
+418,False,,3,vừa,3,0.37,15
+419,False,cá,0,vừa,1,0.58,29
+420,False,,1,vừa,2,0.35,6
+421,False,tôm,2,thấp,4,0.45,18
+422,False,đậu phộng,2,cao,2,0.38,8
+423,False,,3,vừa,4,0.29,5
+424,False,,1,thấp,2,0.38,7
+425,False,sữa,0,vừa,2,0.25,20
+426,False,,3,thấp,2,0.67,12
+427,False,tôm,1,vừa,2,0.38,9
+428,False,đậu phộng,2,vừa,2,0.95,8
+429,False,cá; hải sản,3,thấp,3,0.63,6
+430,False,tôm,1,cao,6,0.77,14
+431,False,,1,thấp,6,0.59,42
+432,True,tôm,0,vừa,4,0.75,8
+433,False,,0,vừa,4,0.64,4
+434,False,,0,vừa,4,0.81,12
+435,False,trứng; đậu phộng,2,cao,4,0.64,13
+436,False,,0,vừa,2,0.82,20
+437,False,,1,vừa,5,0.56,4
+438,False,cá,1,vừa,4,0.7,11
+439,False,đậu nành; đậu phộng,3,vừa,4,0.43,5
+440,False,,1,thấp,2,0.23,24
+441,False,trứng; đậu nành,2,cao,2,0.57,16
+442,False,cá,2,vừa,5,0.25,8
+443,False,mè,1,thấp,6,0.51,4
+444,True,,2,vừa,5,0.44,35
+445,False,,0,vừa,3,0.64,8
+446,False,,0,cao,2,0.5,17
+447,False,,3,thấp,3,0.79,3
+448,False,,1,vừa,2,0.53,10
+449,False,,1,cao,5,0.81,16
+450,False,,0,cao,6,0.22,3
+451,False,,1,vừa,3,0.81,11
+452,False,,3,cao,4,0.73,22
+453,False,tôm,3,thấp,2,0.63,3
+454,False,,2,vừa,2,0.65,8
+455,False,,0,thấp,5,0.27,7
+456,False,cá,3,thấp,4,0.93,6
+457,False,sữa,2,cao,4,0.52,6
+458,False,,0,cao,1,0.6,5
+459,False,,2,vừa,2,0.2,5
+460,False,tôm,1,vừa,4,0.95,9
+461,False,,0,cao,4,0.26,10
+462,False,,0,vừa,2,0.37,3
+463,False,tôm,1,vừa,2,0.51,6
+464,False,,1,thấp,3,0.69,10
+465,False,tôm,3,vừa,1,0.18,21
+466,False,đậu phộng,1,thấp,2,0.1,21
+467,False,tôm,1,vừa,3,0.91,9
+468,False,,3,thấp,2,0.84,10
+469,False,hải sản,1,vừa,1,0.64,3
+470,False,tôm,1,vừa,3,0.63,9
+471,False,,0,cao,2,0.9,3
+472,False,,2,cao,2,0.91,7
+473,True,hải sản; tôm,2,thấp,2,0.44,4
+474,False,,1,cao,3,0.26,5
+475,False,,1,cao,2,0.43,10
+476,False,,1,vừa,2,0.53,10
+477,False,,2,vừa,6,0.81,22
+478,False,,2,thấp,2,0.09,10
+479,False,,3,thấp,6,0.26,6
+480,False,,1,vừa,3,0.86,14
+481,False,,2,vừa,4,0.29,3
+482,False,mè; sữa,1,thấp,5,0.39,29
+483,True,,2,cao,2,0.33,3
+484,False,sữa,1,cao,3,0.62,14
+485,True,,1,vừa,1,0.37,13
+486,False,,1,cao,6,0.94,6
+487,False,gluten,1,vừa,1,0.54,7
+488,False,,1,thấp,6,0.55,3
+489,False,đậu phộng,3,vừa,3,0.55,10
+490,False,,1,thấp,4,0.12,13
+491,False,mè,3,vừa,4,0.83,6
+492,False,,2,cao,4,0.58,12
+493,False,sữa; đậu phộng,2,thấp,4,0.3,14
+494,False,trứng; đậu phộng,2,thấp,2,0.12,5
+495,False,tôm,2,thấp,3,0.17,16
+496,True,tôm,2,thấp,2,0.78,12
+497,False,hải sản; mè,1,thấp,1,0.19,9
+498,False,cá,0,vừa,2,0.29,15
+499,False,,1,thấp,2,0.81,11
+500,False,,1,vừa,6,0.68,5
+501,False,,3,thấp,2,0.52,6
+502,False,,1,vừa,1,0.73,10
+503,False,,2,vừa,5,0.26,19
+504,False,,1,cao,3,0.57,10
+505,False,,3,vừa,1,0.43,7
+506,False,,3,vừa,2,0.55,9
+507,False,,1,vừa,6,0.48,4
+508,False,,3,thấp,2,0.12,20
+509,False,tôm; đậu phộng,1,thấp,2,0.45,24
+510,False,,0,thấp,5,0.22,29
+511,False,đậu phộng,3,thấp,6,0.83,17
+512,True,,1,vừa,6,0.69,6
+513,False,tôm,1,vừa,1,0.32,8
+514,False,,3,cao,1,0.62,7
+515,False,,0,thấp,5,0.22,12
+516,False,,1,vừa,4,0.36,23
+517,False,trứng,1,vừa,2,0.45,3
+518,False,,1,cao,2,0.76,12
+519,False,,2,cao,1,0.06,11
+520,False,hải sản,1,vừa,4,0.04,11
+521,False,cua,1,vừa,3,0.86,14
+522,True,,2,cao,5,0.33,5
+523,False,tôm,3,thấp,2,0.51,17
+524,True,,3,vừa,3,0.58,11
+525,False,,1,cao,3,0.71,8
+526,False,,1,cao,2,0.22,9
+527,False,tôm,1,thấp,2,0.3,7
+528,False,tôm,2,vừa,3,0.11,9
+529,False,đậu nành,2,vừa,6,0.44,13
+530,False,hải sản,0,thấp,6,0.39,4
+531,False,sữa,3,vừa,2,0.71,7
+532,False,hải sản,1,vừa,4,0.82,6
+533,False,,1,vừa,5,0.39,9
+534,False,,2,vừa,1,0.26,7
+535,False,trứng; tôm,1,thấp,3,0.53,3
+536,False,,2,cao,5,0.61,12
+537,False,,2,cao,3,0.29,20
+538,False,đậu nành; đậu phộng,3,thấp,3,0.44,5
+539,False,,2,vừa,3,0.71,10
+540,False,,3,thấp,2,0.47,5
+541,False,cua,0,thấp,2,0.24,10
+542,False,cua,1,thấp,4,0.3,8
+543,False,,1,vừa,3,0.41,19
+544,False,,2,vừa,4,0.46,6
+545,False,,2,vừa,2,0.25,14
+546,False,,1,thấp,5,0.61,5
+547,True,tôm,2,thấp,2,0.48,6
+548,False,,1,thấp,1,0.37,10
+549,False,đậu phộng,3,cao,3,0.63,3
+550,False,cá; tôm,1,vừa,4,0.25,5
+551,False,,1,thấp,3,0.28,16
+552,False,hải sản,1,cao,2,0.7,5
+553,False,đậu phộng,1,cao,2,0.47,3
+554,False,,1,vừa,5,0.83,3
+555,False,,2,vừa,1,0.32,9
+556,False,hải sản,1,thấp,2,0.59,6
+557,False,tôm,1,vừa,2,0.58,9
+558,False,đậu nành; đậu phộng,0,thấp,1,0.48,3
+559,False,,2,thấp,4,0.5,5
+560,False,,3,cao,3,0.31,5
+561,False,,2,thấp,3,0.4,15
+562,False,,3,thấp,3,0.81,16
+563,False,,1,thấp,3,0.43,14
+564,False,,3,thấp,3,0.45,3
+565,False,cua; đậu phộng,0,thấp,1,0.37,16
+566,False,đậu phộng,3,cao,4,0.94,20
+567,False,,3,cao,5,0.44,5
+568,False,cá,3,cao,2,0.73,11
+569,False,,1,vừa,2,0.1,12
+570,False,,0,cao,1,0.65,7
+571,False,cua,2,cao,2,0.32,9
+572,False,tôm,0,vừa,2,0.3,5
+573,False,đậu phộng,2,vừa,2,0.59,10
+574,False,,1,vừa,2,0.44,8
+575,False,,0,thấp,1,0.35,10
+576,False,,1,vừa,4,0.54,33
+577,True,tôm,0,vừa,2,0.15,4
+578,False,hải sản,1,vừa,3,0.47,20
+579,False,hải sản,1,vừa,2,0.87,9
+580,False,cua; hải sản,1,vừa,2,0.86,9
+581,False,,0,thấp,2,0.4,3
+582,False,sữa,2,vừa,2,0.55,17
+583,False,cua; đậu phộng,2,thấp,3,0.54,4
+584,True,,1,vừa,2,0.5,5
+585,False,,1,thấp,3,0.55,7
+586,False,,2,thấp,1,0.39,7
+587,False,cua,3,thấp,4,0.62,5
+588,False,tôm,2,thấp,2,0.76,24
+589,False,,1,vừa,3,0.72,14
+590,False,cua; tôm,3,cao,2,0.91,47
+591,False,,2,thấp,3,0.66,5
+592,False,sữa,1,vừa,1,0.16,5
+593,False,,2,cao,4,0.39,35
+594,False,tôm,2,vừa,1,0.16,4
+595,False,,3,vừa,4,0.32,11
+596,False,,1,vừa,2,0.28,7
+597,False,,1,vừa,2,0.75,7
+598,False,,0,cao,1,0.36,3
+599,False,tôm,1,thấp,2,0.16,6
+600,False,,1,thấp,4,0.26,35
+601,False,cá; mè,2,cao,3,0.73,10
+602,False,,3,vừa,2,0.6,26
+603,False,,3,vừa,4,0.62,6
+604,False,,0,cao,2,0.78,10
+605,False,,2,cao,6,0.31,14
+606,False,,2,cao,1,0.34,14
+607,False,đậu phộng,1,thấp,4,0.55,8
+608,False,,1,vừa,3,0.55,9
+609,False,,1,cao,2,0.32,19
+610,False,,1,vừa,4,0.74,11
+611,False,,1,vừa,3,0.59,3
+612,False,,2,cao,4,0.44,6
+613,False,,0,vừa,3,0.4,4
+614,False,,3,thấp,3,0.85,3
+615,False,tôm,2,vừa,4,0.43,16
+616,False,hải sản,3,cao,1,0.34,19
+617,False,,1,vừa,2,0.45,5
+618,False,,2,vừa,2,0.52,7
+619,False,hải sản,2,vừa,4,0.3,36
+620,False,,1,thấp,5,0.94,8
+621,False,,3,vừa,2,0.03,9
+622,False,hải sản; tôm,0,vừa,4,0.14,11
+623,False,,2,cao,2,0.17,23
+624,False,,1,vừa,3,0.55,13
+625,False,,3,cao,4,0.78,19
+626,False,,1,thấp,4,0.76,5
+627,False,hải sản,2,thấp,5,0.27,17
+628,False,tôm,1,cao,1,0.52,9
+629,False,,1,vừa,2,0.17,5
+630,False,,2,cao,5,0.63,13
+631,False,,0,vừa,2,0.47,54
+632,False,,1,thấp,5,0.62,11
+633,False,,1,vừa,2,0.27,19
+634,False,,2,thấp,3,0.67,8
+635,False,tôm,2,thấp,3,0.12,3
+636,True,,0,vừa,2,0.91,13
+637,False,cá,3,vừa,4,0.75,5
+638,False,,1,vừa,1,0.42,8
+639,False,,0,vừa,2,0.78,36
+640,False,,2,vừa,4,0.71,3
+641,False,trứng,2,cao,2,0.13,12
+642,False,,0,cao,3,0.59,13
+643,False,,2,vừa,3,0.19,11
+644,False,,1,vừa,5,0.31,6
+645,False,,1,thấp,4,0.26,10
+646,False,,2,vừa,2,0.42,5
+647,False,,1,vừa,6,0.28,27
+648,False,cua,2,thấp,2,0.38,10
+649,False,,3,thấp,6,0.17,23
+650,False,,0,thấp,2,0.48,7
+651,False,,1,vừa,3,0.7,17
+652,False,trứng,2,vừa,3,0.64,15
+653,False,hải sản,2,thấp,4,0.63,4
+654,False,sữa,0,cao,4,0.72,28
+655,False,,1,thấp,2,0.58,61
+656,False,,1,thấp,1,0.78,19
+657,False,,3,vừa,4,0.4,4
+658,False,,2,vừa,1,0.62,5
+659,False,cá,3,cao,2,0.93,3
+660,False,,1,cao,2,0.5,5
+661,False,,2,cao,4,0.77,32
+662,False,,3,vừa,2,0.58,19
+663,False,,1,vừa,2,0.04,5
+664,False,mè,3,thấp,4,0.72,4
+665,False,hải sản,1,vừa,5,0.17,6
+666,False,cá,1,thấp,5,0.92,20
+667,False,trứng; tôm,1,thấp,4,0.84,13
+668,True,đậu phộng,0,vừa,5,0.34,26
+669,False,,1,thấp,2,0.86,6
+670,False,hải sản,2,vừa,2,0.57,10
+671,False,,2,cao,3,0.72,6
+672,False,tôm; đậu phộng,3,vừa,2,0.19,8
+673,False,,0,vừa,3,0.34,7
+674,False,,2,thấp,6,0.75,7
+675,False,,2,vừa,3,0.11,14
+676,False,sữa; tôm,3,thấp,1,0.41,7
+677,False,,0,thấp,4,0.56,8
+678,False,hải sản,1,thấp,3,0.74,5
+679,False,,0,vừa,3,0.59,21
+680,False,cua; hải sản,0,vừa,4,0.24,31
+681,False,,2,vừa,2,0.27,36
+682,False,,2,cao,2,0.36,16
+683,False,hải sản,2,cao,4,0.61,9
+684,False,,3,vừa,2,0.43,5
+685,False,,1,vừa,3,0.34,4
+686,False,,0,vừa,6,0.71,9
+687,False,,1,thấp,2,0.29,4
+688,False,sữa,3,vừa,4,0.53,16
+689,False,,3,vừa,4,0.88,11
+690,False,cua,1,cao,4,0.23,4
+691,False,,1,thấp,2,0.32,8
+692,False,,1,cao,2,0.61,17
+693,False,mè,2,thấp,2,0.52,21
+694,False,tôm,2,thấp,6,0.41,11
+695,False,,1,vừa,1,0.69,14
+696,False,hải sản,1,vừa,2,0.43,12
+697,False,,1,vừa,1,0.04,7
+698,False,,3,vừa,2,0.33,10
+699,False,,0,thấp,2,0.85,10
+700,True,,1,cao,4,0.22,6
+701,False,,3,cao,3,0.52,11
+702,True,hải sản,2,thấp,2,0.29,9
+703,True,,0,vừa,2,0.13,12
+704,False,hải sản,0,vừa,2,0.25,9
+705,False,,3,vừa,3,0.7,9
+706,False,hải sản,2,vừa,2,0.66,3
+707,False,,3,cao,2,0.28,48
+708,False,trứng,3,cao,3,0.37,16
+709,False,,0,vừa,3,0.56,13
+710,False,,1,vừa,4,0.73,32
+711,False,,2,thấp,3,0.49,19
+712,False,tôm; đậu phộng,1,cao,4,0.36,13
+713,False,tôm,1,thấp,4,0.77,15
+714,False,,3,vừa,1,0.84,30
+715,False,,2,vừa,1,0.65,11
+716,False,,3,vừa,3,0.42,4
+717,False,,1,cao,1,0.32,3
+718,False,,3,vừa,1,0.72,25
+719,False,cua; hải sản,1,cao,2,0.57,8
+720,False,,2,thấp,4,0.84,14
+721,False,,2,vừa,2,0.57,9
+722,False,,0,thấp,1,0.81,13
+723,False,,1,thấp,3,0.45,5
+724,False,,3,vừa,2,0.86,13
+725,False,,2,cao,2,0.38,3
+726,False,,0,vừa,4,0.7,8
+727,False,tôm,0,vừa,3,0.4,4
+728,False,sữa; tôm,0,cao,1,0.75,9
+729,False,,3,thấp,2,0.12,10
+730,False,,0,cao,2,0.51,8
+731,True,tôm,0,vừa,4,0.91,10
+732,False,,1,vừa,1,0.11,3
+733,False,,0,vừa,3,0.55,4
+734,False,,1,cao,1,0.47,8
+735,False,trứng; tôm,0,cao,5,0.52,12
+736,False,sữa,1,vừa,2,0.82,11
+737,False,,2,vừa,4,0.27,3
+738,False,,2,vừa,4,0.78,23
+739,False,hải sản,2,vừa,5,0.51,9
+740,False,,0,thấp,2,0.39,29
+741,True,,3,cao,2,0.84,15
+742,False,tôm,1,vừa,5,0.63,21
+743,False,trứng,0,vừa,2,0.57,13
+744,False,,2,vừa,2,0.26,7
+745,False,,3,vừa,3,0.31,8
+746,False,,3,vừa,2,0.42,17
+747,False,cua; tôm,1,vừa,2,0.67,7
+748,False,,0,thấp,3,0.57,3
+749,False,,3,vừa,3,0.55,9
+750,False,,1,cao,4,0.93,11
+751,False,mè,3,thấp,6,0.82,13
+752,False,,2,vừa,5,0.94,15
+753,False,,2,vừa,2,0.11,37
+754,False,,3,vừa,4,0.85,3
+755,False,,3,thấp,2,0.54,31
+756,False,tôm,3,cao,3,0.67,15
+757,False,,1,thấp,2,0.69,9
+758,False,trứng; đậu phộng,2,thấp,6,0.66,4
+759,False,hải sản; sữa,0,thấp,2,0.24,10
+760,False,,3,vừa,2,0.49,14
+761,False,,2,vừa,5,0.67,9
+762,True,tôm,2,vừa,3,0.52,7
+763,False,hải sản,0,cao,4,0.41,6
+764,False,hải sản,1,vừa,5,0.56,5
+765,False,,0,thấp,1,0.44,14
+766,False,,3,thấp,3,0.65,14
+767,False,trứng,2,thấp,6,0.4,18
+768,False,,0,vừa,1,0.48,5
+769,False,,1,vừa,3,0.55,23
+770,False,,0,vừa,2,0.45,52
+771,False,sữa,2,thấp,3,0.6,10
+772,False,,2,vừa,2,0.67,20
+773,False,trứng,0,vừa,2,0.58,4
+774,False,,1,thấp,2,0.31,48
+775,False,cá,0,vừa,3,0.51,14
+776,False,,2,thấp,2,0.81,21
+777,False,mè; tôm,1,vừa,2,0.3,11
+778,False,,0,vừa,2,0.21,3
+779,False,sữa,0,vừa,2,0.72,13
+780,False,,2,vừa,4,0.65,9
+781,False,hải sản,3,vừa,6,0.86,17
+782,False,,0,cao,4,0.23,5
+783,False,,3,thấp,5,0.66,3
+784,True,hải sản,1,thấp,2,0.59,9
+785,False,,2,vừa,4,0.78,7
+786,False,,2,thấp,6,0.32,15
+787,False,,0,vừa,6,0.39,5
+788,False,,0,thấp,1,0.57,7
+789,False,cua,1,vừa,2,0.07,7
+790,False,tôm; đậu phộng,2,vừa,2,0.58,5
+791,False,,0,thấp,1,0.67,13
+792,False,trứng,2,thấp,6,0.68,7
+793,False,,2,vừa,1,0.41,6
+794,False,,2,vừa,3,0.36,6
+795,False,,0,thấp,6,0.89,7
+796,True,,2,vừa,6,0.89,27
+797,False,,1,thấp,3,0.46,8
+798,False,,2,vừa,2,0.57,6
+799,False,cá; sữa,1,vừa,3,0.06,10
+800,False,trứng,2,cao,2,0.23,16
+801,False,,0,cao,1,0.7,9
+802,False,,1,vừa,4,0.74,12
+803,False,,1,vừa,2,0.55,14
+804,False,,3,vừa,2,0.2,15
+805,False,tôm,2,vừa,6,0.31,11
+806,False,hải sản,3,vừa,1,0.42,3
+807,False,,1,vừa,4,0.77,8
+808,False,,1,thấp,2,0.33,6
+809,False,,2,vừa,3,0.32,15
+810,False,,2,vừa,2,0.66,22
+811,False,đậu phộng,1,thấp,3,0.7,7
+812,False,,1,thấp,3,0.59,15
+813,False,,0,thấp,5,0.26,12
+814,False,cua,3,thấp,1,0.16,8
+815,False,tôm,0,thấp,4,0.62,24
+816,False,,3,thấp,4,0.29,7
+817,False,,1,cao,4,0.61,6
+818,False,,2,thấp,6,0.58,5
+819,False,tôm,1,vừa,4,0.39,19
+820,False,đậu nành,0,cao,3,0.36,5
+821,False,,2,vừa,1,0.36,5
+822,False,,2,cao,3,0.46,19
+823,False,tôm,0,thấp,6,0.55,12
+824,False,,2,cao,4,0.77,8
+825,False,,3,vừa,2,0.79,5
+826,False,,1,vừa,3,0.67,11
+827,False,,2,vừa,4,0.14,4
+828,False,trứng,0,thấp,4,0.59,10
+829,False,,1,thấp,2,0.54,10
+830,False,,3,thấp,2,0.47,9
+831,False,hải sản,1,vừa,4,0.13,10
+832,False,cá,1,vừa,6,0.33,14
+833,False,tôm,0,vừa,1,0.59,3
+834,False,trứng,3,vừa,3,0.45,4
+835,False,đậu nành,1,thấp,6,0.41,15
+836,False,trứng,0,vừa,3,0.35,8
+837,False,,2,thấp,2,0.63,16
+838,False,,3,cao,2,0.51,29
+839,False,,0,vừa,1,0.26,27
+840,False,,0,vừa,5,0.37,18
+841,True,,0,thấp,3,0.69,10
+842,False,hải sản,1,vừa,4,0.75,21
+843,False,,2,thấp,2,0.22,6
+844,False,đậu nành,2,cao,4,0.27,10
+845,False,,0,vừa,2,0.37,8
+846,False,,3,vừa,4,0.51,7
+847,False,,1,thấp,2,0.29,5
+848,False,,3,vừa,5,0.68,12
+849,False,,3,thấp,4,0.78,3
+850,False,,1,vừa,1,0.5,3
+851,False,cua; trứng,1,cao,4,0.85,18
+852,False,,0,vừa,2,0.83,12
+853,False,,3,vừa,2,0.63,16
+854,False,,3,thấp,3,0.89,8
+855,False,,0,thấp,2,0.67,13
+856,False,,3,thấp,2,0.39,6
+857,True,,1,thấp,1,0.41,6
+858,False,,2,thấp,4,0.28,4
+859,True,,2,vừa,2,0.61,31
+860,False,hải sản,0,vừa,1,0.78,5
+861,False,cua; mè,1,vừa,3,0.6,27
+862,False,,2,vừa,1,0.42,4
+863,False,,3,vừa,4,0.38,5
+864,False,,2,cao,2,0.66,21
+865,False,,3,vừa,2,0.08,14
+866,False,,0,cao,2,0.51,12
+867,False,sữa,1,vừa,5,0.65,5
+868,False,,2,vừa,4,0.4,18
+869,True,hải sản,2,vừa,2,0.42,5
+870,False,,1,cao,6,0.26,11
+871,False,,1,vừa,5,0.56,5
+872,False,gluten,0,vừa,2,0.51,26
+873,False,,2,thấp,5,0.59,12
+874,False,tôm,0,vừa,4,0.42,23
+875,False,hải sản,2,vừa,2,0.64,8
+876,False,,2,thấp,2,0.9,6
+877,False,,1,vừa,4,0.3,3
+878,False,,1,vừa,1,0.54,11
+879,False,,0,thấp,2,0.92,21
+880,False,,2,thấp,3,0.56,13
+881,False,đậu nành,2,vừa,2,0.52,6
+882,False,sữa,1,thấp,4,0.49,7
+883,False,,1,thấp,2,0.26,7
+884,False,tôm,2,cao,1,0.41,9
+885,True,đậu phộng,0,vừa,5,0.35,15
+886,False,,0,vừa,2,0.19,10
+887,False,,0,vừa,4,0.38,15
+888,False,,2,thấp,3,0.08,12
+889,False,,2,vừa,3,0.38,4
+890,False,gluten,1,vừa,3,0.33,10
+891,False,mè,0,thấp,5,0.78,4
+892,False,,2,thấp,5,0.31,10
+893,False,hải sản,2,vừa,3,0.07,12
+894,False,,2,thấp,5,0.46,5
+895,False,,2,vừa,6,0.74,4
+896,False,,2,cao,5,0.95,10
+897,False,,0,cao,3,0.73,8
+898,False,hải sản,1,vừa,1,0.13,20
+899,False,,1,thấp,2,0.23,6
+900,False,,3,thấp,2,0.11,28
+901,False,hải sản,0,vừa,1,0.22,14
+902,False,tôm; đậu phộng,2,thấp,3,0.87,3
+903,False,,0,thấp,2,0.4,6
+904,False,cua,1,vừa,2,0.14,9
+905,False,hải sản; đậu phộng,1,thấp,2,0.42,8
+906,False,,1,vừa,3,0.25,5
+907,False,,3,vừa,2,0.45,3
+908,False,cá,0,thấp,3,0.44,7
+909,False,,2,vừa,2,0.58,8
+910,False,,3,vừa,6,0.71,13
+911,False,,2,vừa,2,0.62,10
+912,False,đậu phộng,1,vừa,1,0.26,4
+913,False,tôm,2,thấp,2,0.87,15
+914,True,,2,cao,2,0.27,6
+915,False,sữa,1,vừa,3,0.55,18
+916,False,tôm,1,thấp,2,0.78,7
+917,False,,2,thấp,5,0.73,6
+918,False,,2,thấp,1,0.39,9
+919,False,,1,cao,3,0.18,15
+920,False,tôm,3,thấp,2,0.73,11
+921,True,,1,vừa,2,0.34,4
+922,False,,1,cao,6,0.55,18
+923,False,cua,2,vừa,2,0.29,6
+924,False,hải sản; sữa,1,vừa,5,0.51,3
+925,False,đậu phộng,1,thấp,3,0.64,3
+926,False,,3,thấp,4,0.29,22
+927,False,,0,vừa,2,0.24,26
+928,True,,2,vừa,4,0.9,6
+929,False,,3,vừa,3,0.3,7
+930,False,,0,cao,2,0.8,9
+931,False,,1,vừa,6,0.36,4
+932,True,,3,vừa,4,0.58,10
+933,False,,0,vừa,5,0.39,13
+934,False,,1,vừa,1,0.36,7
+935,False,,3,vừa,4,0.76,11
+936,False,gluten; tôm,0,vừa,3,0.44,7
+937,False,,0,vừa,2,0.17,18
+938,False,gluten; trứng,1,thấp,2,0.74,5
+939,False,,0,cao,2,0.37,6
+940,False,,0,thấp,6,0.78,24
+941,False,,1,thấp,2,0.04,10
+942,False,,1,thấp,1,0.16,48
+943,False,gluten,3,vừa,1,0.71,15
+944,False,,3,vừa,2,0.5,20
+945,False,,0,vừa,1,0.57,14
+946,False,,1,vừa,1,0.49,5
+947,False,tôm,0,vừa,1,0.46,17
+948,False,,1,thấp,3,0.76,5
+949,False,,1,vừa,5,0.27,3
+950,False,,1,vừa,6,0.27,12
+951,False,,0,vừa,1,0.68,18
+952,False,hải sản,3,thấp,3,0.3,21
+953,False,,1,vừa,4,0.42,12
+954,False,,0,vừa,1,0.49,9
+955,False,,1,thấp,5,0.77,8
+956,False,,2,vừa,6,0.28,13
+957,False,gluten; tôm,1,vừa,2,0.57,18
+958,False,hải sản,1,cao,6,0.14,9
+959,False,,3,vừa,3,0.21,14
+960,False,,0,vừa,2,0.63,20
+961,False,,3,thấp,2,0.44,21
+962,False,,3,vừa,4,0.3,20
+963,False,hải sản,1,cao,2,0.64,16
+964,False,,1,thấp,2,0.22,30
+965,False,,2,vừa,4,0.68,5
+966,False,đậu phộng,3,cao,4,0.6,29
+967,False,,0,vừa,4,0.75,10
+968,False,,1,vừa,2,0.88,3
+969,False,,3,vừa,2,0.15,10
+970,False,,3,thấp,2,0.8,11
+971,False,,2,vừa,5,0.21,4
+972,False,,1,vừa,4,0.48,9
+973,False,cá; đậu phộng,1,thấp,1,0.08,3
+974,False,,3,vừa,1,0.67,30
+975,False,,1,vừa,2,0.39,8
+976,False,tôm,3,vừa,2,0.26,9
+977,False,,2,vừa,2,0.67,18
+978,False,hải sản,1,thấp,3,0.62,9
+979,False,,0,vừa,2,0.34,4
+980,False,,1,vừa,2,0.15,3
+981,True,sữa; đậu phộng,2,vừa,3,0.69,14
+982,False,hải sản; tôm,3,vừa,4,0.32,16
+983,False,,1,vừa,4,0.16,7
+984,False,,3,vừa,4,0.85,3
+985,False,,1,cao,6,0.31,11
+986,False,,3,vừa,4,0.31,9
+987,False,,1,vừa,2,0.58,14
+988,False,,1,thấp,6,0.16,5
+989,False,đậu phộng,2,vừa,4,0.5,3
+990,False,,3,thấp,4,0.62,6
+991,False,,0,vừa,5,0.54,15
+992,False,tôm,1,thấp,6,0.73,19
+993,False,sữa,1,thấp,2,0.47,7
+994,False,,3,cao,2,0.45,6
+995,False,,1,vừa,4,0.41,3
+996,False,,1,thấp,4,0.69,21
+997,False,cá,0,thấp,2,0.42,7
+998,True,,1,vừa,2,0.78,5
+999,False,tôm,0,vừa,1,0.36,5
+1000,False,,3,vừa,3,0.6,7

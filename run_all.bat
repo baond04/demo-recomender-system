@@ -20,32 +20,32 @@ echo [2/8] Kiem thu cong thuc
 "%PY%" tests\test_core.py || exit /b 1
 
 echo [3/8] Chuan bi du lieu
-"%PY%" -m pcrs.data --k 10 || exit /b 1
-"%PY%" -m pcrs.run_redial stats || exit /b 1
+if not exist "data_processed\foodcom_k10.npz" "%PY%" -m crs.data --k 10 || exit /b 1
+"%PY%" -m crs.run_redial stats || exit /b 1
 
 if /i "%~1"=="smoke" (
-  "%PY%" -m pcrs.run_rec train --k 10 --smoke --seeds 0 || exit /b 1
+  "%PY%" -m crs.run_rec train --k 10 --smoke --seeds 0 || exit /b 1
   echo Smoke test xong.
   exit /b 0
 )
 
 echo [4/8] Do sieu tham so tren validation (bo qua neu da co results\tuning_foodcom_k10.json)
-if not exist "results\tuning_foodcom_k10.json" "%PY%" -u -m pcrs.run_rec tune --k 10 || exit /b 1
+if not exist "results\tuning_foodcom_k10.json" "%PY%" -u -m crs.run_rec tune --k 10 || exit /b 1
 
 echo [5/8] Huan luyen va danh gia Food.com, nhieu seed
-"%PY%" -u -m pcrs.run_rec train --k 10 --seeds 0 1 2 3 4 || exit /b 1
-"%PY%" -u -m pcrs.run_rec ablation --k 10 --seeds 0 1 2 3 4 || exit /b 1
-"%PY%" -m pcrs.run_rec report --k 10 || exit /b 1
+"%PY%" -u -m crs.run_rec train --k 10 --seeds 0 1 2 3 4 || exit /b 1
+"%PY%" -u -m crs.run_rec ablation --k 10 --seeds 0 1 2 3 4 || exit /b 1
+"%PY%" -m crs.run_rec report --k 10 || exit /b 1
 
 echo [6/8] ReDial: do thi hoi thoai-phim va Recall@K khong dung LLM
-if not exist "results\redial\graph\SimGCL_seed4.json" "%PY%" -u -m pcrs.run_redial train --seeds 0 1 2 3 4 || exit /b 1
-"%PY%" -u -m pcrs.run_redial offline --seeds 0 1 2 3 4 || exit /b 1
+if not exist "results\redial\graph\SimGCL_seed4.json" "%PY%" -u -m crs.run_redial train --seeds 0 1 2 3 4 || exit /b 1
+"%PY%" -u -m crs.run_redial offline --seeds 0 1 2 3 4 || exit /b 1
 
 echo [7/8] ReDial: sinh phan hoi Gemini (can GOOGLE_API_KEY trong .env; co cache, chay lai se tiep tuc)
-"%PY%" -u -m pcrs.run_redial generate --n 200
-"%PY%" -m pcrs.run_redial evaluate --n 200 || exit /b 1
+"%PY%" -u -m crs.run_redial generate --n 200
+"%PY%" -m crs.run_redial evaluate --n 200 || exit /b 1
 
 echo [8/8] Ve bieu do vao results\figures\
-"%PY%" -m pcrs.plots --k 10 || exit /b 1
+"%PY%" -m crs.plots --k 10 || exit /b 1
 echo Xong. Ket qua trong results\
 endlocal

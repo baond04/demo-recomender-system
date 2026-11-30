@@ -7,6 +7,7 @@ matplotlib
 # transformers 5.x không tương thích torch 2.5.1
 transformers>=4.46,<4.60
 sentence-transformers>=3.3,<5.2
+pyvi>=0.1.1  # tách từ tiếng Việt cho vietnamese-bi-encoder (crs/run_vi_rag.py)
 chromadb
 google-genai
 python-dotenv

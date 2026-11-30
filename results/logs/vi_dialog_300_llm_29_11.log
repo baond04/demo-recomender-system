@@ -1,0 +1,3158 @@
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'message' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'message' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'message' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'history' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'history' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'history' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'customerId' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'customerId' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'customerId' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'allergyTags' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'allergyTags' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'allergyTags' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'orderedItemIds' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'orderedItemIds' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'orderedItemIds' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'freeTables' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'freeTables' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'freeTables' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'alias' attribute with value 'menu' was provided to the `Field()` function, which has no effect in the context it was used. 'alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'validation_alias' attribute with value 'menu' was provided to the `Field()` function, which has no effect in the context it was used. 'validation_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+D:\DoAnTotNghiep\recommender-system\.venv\Lib\site-packages\pydantic\_internal\_generate_schema.py:2350: UnsupportedFieldAttributeWarning: The 'serialization_alias' attribute with value 'menu' was provided to the `Field()` function, which has no effect in the context it was used. 'serialization_alias' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+{
+ "n_turns": 1191,
+ "intent_accuracy": 0.9958018471872376,
+ "branch_accuracy": 0.9958018471872376,
+ "constraint_exact": 1.0,
+ "rec_violation": 0.0,
+ "rec_precision": 0.93,
+ "rec_hit": 0.948936170212766,
+ "rec_empty": 0.00425531914893617,
+ "reference_top1": 1.0,
+ "dish_info_top1": 0.9473684210526315,
+ "sold_out_not_suggested": 1.0,
+ "sold_out_reply_says_so": 1.0,
+ "info_context_top3": 0.8936170212765957,
+ "table_party_size": 1.0,
+ "feedback_sentiment": 0.9777777777777777,
+ "health_note": 1.0,
+ "out_of_scope": 1.0,
+ "constraint_field_accuracy": {
+  "exclude": 1.0,
+  "vegetarian": 1.0,
+  "no_spicy": 1.0,
+  "max_price": 1.0,
+  "party_size": 1.0,
+  "pregnant_or_child": 1.0
+ },
+ "by_noise": {
+  "sach": {
+   "n": 701,
+   "intent_accuracy": 1.0,
+   "constraint_exact": 1.0,
+   "rec_violation": 0.0,
+   "rec_precision": 0.9304659498207886
+  },
+  "viet_tat": {
+   "n": 305,
+   "intent_accuracy": 1.0,
+   "constraint_exact": 1.0,
+   "rec_violation": 0.0,
+   "rec_precision": 0.9912280701754386
+  },
+  "khong_dau": {
+   "n": 185,
+   "intent_accuracy": 0.972972972972973,
+   "constraint_exact": 1.0,
+   "rec_violation": 0.0,
+   "rec_precision": 0.8376623376623377
+  }
+ }
+}
+{
+ "n_turns": 173,
+ "n_fallback": 0,
+ "llm": [
+  "gemini-3.5-flash-lite"
+ ],
+ "fallback_reasons": [],
+ "rec_reply_mentions_forbidden": {
+  "mean": 0.04285714285714286,
+  "ci95": [
+   0.0,
+   0.1
+  ],
+  "n": 70
+ },
+ "turns_with_dropped_names": {
+  "mean": 0.03468208092485549,
+  "ci95": [
+   0.011560693641618497,
+   0.06358381502890173
+  ],
+  "n": 173
+ },
+ "sold_out_reply_says_so": {
+  "mean": 1.0,
+  "ci95": [
+   1.0,
+   1.0
+  ],
+  "n": 5
+ },
+ "latency_seconds_p50": 1.7097224000026472,
+ "rows": [
+  {
+   "dialog": 100,
+   "kind": "goi_y",
+   "text": "Mình ăn chay, có món chay nào ngon không?",
+   "reply": "Chào bạn, nhà hàng có nhiều món chay ngon như nộm đu đủ chay, đậu hũ chiên sả ớt, bún chay nấm, phở xào chay và chả giò chay rất hấp dẫn ạ. Mời bạn tham khảo nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    5,
+    27,
+    28,
+    61
+   ],
+   "said": [
+    5,
+    15,
+    27,
+    28,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 100,
+   "kind": "goi_y",
+   "text": "Có món chay nào dưới 100k không?",
+   "reply": "Chào bạn, nhà hàng có nhiều món chay ngon dưới 100k như nộm đu đủ chay, đậu hũ chiên sả ớt, phở xào chay, cơm rang chay thập cẩm và chả giò chay ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    5,
+    28,
+    33,
+    61
+   ],
+   "said": [
+    5,
+    15,
+    28,
+    33,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 100,
+   "kind": "nhac_lai",
+   "text": "Mon do gia bao nhieu?",
+   "reply": "Dạ, nộm đu đủ chay giá 59.000đ, nộm gà chay hoa chuối giá 70.000đ và chả hấp chay giá 70.000đ ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    267,
+    293
+   ],
+   "said": [
+    15,
+    267,
+    293
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 100,
+   "kind": "phan_hoi",
+   "text": "Món ăn ngon lắm, cảm ơn nhé",
+   "reply": "Dạ, nhà hàng rất vui vì bạn đã thích món ăn ạ! Cảm ơn bạn rất nhiều và hẹn gặp lại bạn lần sau nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 102,
+   "kind": "goi_y",
+   "text": "Gợi ý món chay giúp mình",
+   "reply": "Chào bạn, nhà hàng xin gợi ý một số món chay thanh đạm như nộm đu đủ chay, đậu hũ chiên sả ớt hay bún chay nấm rất ngon miệng ạ. Bạn có thể tham khảo thêm khoai tây chiên và salad rau trộn dầu giấm trong thực đơn nhé. Mời bạn ghé quán thưởng thức nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    5,
+    27,
+    6,
+    16
+   ],
+   "said": [
+    5,
+    6,
+    15,
+    16,
+    27
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 102,
+   "kind": "goi_y",
+   "text": "Gợi ý món không quá 60k thôi nhé",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món dưới 60.000đ như canh ngũ sắc chay, nộm đu đủ chay, chả giò chay, salad rau trộn dầu giấm hay khoai tây chiên ạ. Mời bạn ghé quán thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    195,
+    15,
+    61,
+    16,
+    6
+   ],
+   "said": [
+    6,
+    15,
+    16,
+    61,
+    195
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 102,
+   "kind": "nhac_lai",
+   "text": "Mon do gia bao nhieu?",
+   "reply": "Chào bạn, các món chay giá rẻ dưới 60.000đ mà nhà hàng gợi ý gồm có canh ngũ sắc chay, chả giò chay và canh nấm chay ạ. Mời bạn ghé quán thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    195,
+    61,
+    70
+   ],
+   "said": [
+    61,
+    70,
+    195
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 102,
+   "kind": "phan_hoi",
+   "text": "Đồ chay ở đây rất ngon",
+   "reply": "Dạ, nhà hàng rất cảm ơn lời khen của bạn ạ! Mời bạn ghé quán thưởng thức thêm nhiều món ngon khác nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 105,
+   "kind": "goi_y",
+   "text": "Minh an chay, co mon chay nao ngon khong?",
+   "reply": "Chào bạn, nhà hàng có nhiều món chay ngon và thanh đạm để bạn thưởng thức ạ. Bạn có thể thử Phở xào chay, Nộm đu đủ chay hoặc Bún chay nấm rất hấp dẫn. Mời bạn ghé quán hoặc đặt bàn trên trang Đặt bàn nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    28,
+    15,
+    27
+   ],
+   "said": [
+    15,
+    27,
+    28
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 105,
+   "kind": "goi_y",
+   "text": "Có món chay nào dưới 80k ko?",
+   "reply": "Chào bạn, nhà hàng có nhiều món chay ngon dưới 80.000 đồng như Nộm đu đủ chay, Khoai tây chiên và Đậu hũ chiên sả ớt ạ. Bạn có thể ghé quán thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    6,
+    5
+   ],
+   "said": [
+    5,
+    6,
+    15
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 105,
+   "kind": "nhac_lai",
+   "text": "Món đó có cay không?",
+   "reply": "Chào bạn, Nộm đu đủ chay có vị cay nhẹ mức 1/3, còn Nộm gà chay hoa chuối và Vịt quay chay không ghi chú mức cay ạ. Bạn có thể ghé quán thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    267,
+    299
+   ],
+   "said": [
+    15,
+    267,
+    299
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 105,
+   "kind": "phan_hoi",
+   "text": "Món ăn ngon lắm, cảm ơn nhé",
+   "reply": "Dạ, nhà hàng rất vui vì bạn đã thích món ăn ạ! Mời bạn ghé quán ủng hộ nhà hàng tiếp nhé. Chúc bạn một ngày thật ngon miệng và vui vẻ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 106,
+   "kind": "goi_y",
+   "text": "Nhà hàng có đồ chay ko, tư vấn mk vài món",
+   "reply": "Dạ nhà hàng mình có nhiều món chay ngon lắm ạ, em gợi ý bạn chả giò chay, nộm đu đủ chay và cơm rang chay thập cẩm nhé. Bạn có thể chọn thêm khoai tây chiên hoặc cà tím nướng hành phi nữa ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    15,
+    33,
+    6,
+    60
+   ],
+   "said": [
+    6,
+    15,
+    33,
+    60,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 106,
+   "kind": "goi_y",
+   "text": "Có món chay nào dưới 100.000 đồng không?",
+   "reply": "Dạ nhà hàng có nộm đu đủ chay, đậu hũ chiên sả ớt, phở xào chay, bún chay nấm và chả giò chay đều dưới 100.000 đồng ạ! Bạn có muốn thử vài món này không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    5,
+    28,
+    27,
+    61
+   ],
+   "said": [
+    5,
+    15,
+    27,
+    28,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 106,
+   "kind": "nhac_lai",
+   "text": "Mon do gia bao nhieu?",
+   "reply": "Dạ, nộm đu đủ chay có giá 59.000đ, nộm gà chay hoa chuối và chả hấp chay đều có giá 70.000đ ạ. Bạn muốn thưởng thức món nào để em lưu lại nhé?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    267,
+    293
+   ],
+   "said": [
+    15,
+    267,
+    293
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 106,
+   "kind": "phan_hoi",
+   "text": "Mon an ngon lam, cam on nhe",
+   "reply": "Dạ nhà hàng rất cảm ơn bạn ạ! Hẹn gặp lại bạn sớm nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 110,
+   "kind": "goi_y",
+   "text": "Gợi ý món chay giúp mình",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món chay hấp dẫn như Nộm đu đủ chay, Đậu hũ chiên sả ớt, Bún chay nấm, Khoai tây chiên và Salad rau trộn dầu giấm nhé ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    5,
+    27,
+    6,
+    16
+   ],
+   "said": [
+    5,
+    6,
+    15,
+    16,
+    27
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 110,
+   "kind": "goi_y",
+   "text": "Gợi ý món không quá 60k thôi nhé",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món không quá 60k gồm Salad rau trộn dầu giấm, Nộm đu đủ chay, Chả giò chay, Khoai tây chiên và Canh ngũ sắc chay nhé ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    16,
+    15,
+    61,
+    6,
+    195
+   ],
+   "said": [
+    6,
+    15,
+    16,
+    61,
+    195
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 110,
+   "kind": "nhac_lai",
+   "text": "Món đó giá bao nhiêu?",
+   "reply": "Chào bạn, món Salad rau trộn dầu giấm có giá 55.000đ, Hủ tiếu trộn chay giá 55.000đ và Miến gạo xào rau củ chay giá 60.000đ nhé ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    16,
+    215,
+    199
+   ],
+   "said": [
+    16,
+    199,
+    215
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 110,
+   "kind": "phan_hoi",
+   "text": "Đồ chay ở đây rất ngon",
+   "reply": "Cảm ơn bạn đã khen ngợi đồ ăn của nhà hàng chúng tôi nhé ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 115,
+   "kind": "goi_y",
+   "text": "Nhà hàng có đồ chay ko, tư vấn mk vài món",
+   "reply": "Dạ nhà hàng mình có nhiều món chay ngon lắm ạ! Em gợi ý bạn thử Chả giò chay, Nộm đu đủ chay, Khoai tây chiên, Cơm rang chay thập cẩm và Cà tím nướng hành phi nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    15,
+    6,
+    33,
+    60
+   ],
+   "said": [
+    6,
+    15,
+    33,
+    60,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 115,
+   "kind": "goi_y",
+   "text": "Có món chay nào dưới 80k không?",
+   "reply": "Dạ nhà hàng mình có nhiều món chay ngon dưới 80.000 đồng như Chả giò chay, Nộm đu đủ chay, Khoai tây chiên, Đậu hũ chiên sả ớt và Cơm rang chay thập cẩm ạ. Bạn có thể tham khảo các món này nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    15,
+    6,
+    5,
+    33
+   ],
+   "said": [
+    5,
+    6,
+    15,
+    33,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 115,
+   "kind": "nhac_lai",
+   "text": "Món đó giá bao nhiêu?",
+   "reply": "Dạ món Chả giò chay có giá 59.000 đồng, món Chả hấp chay giá 70.000 đồng và Vịt quay chay có giá 65.000 đồng ạ. Mời bạn tham khảo nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    293,
+    299
+   ],
+   "said": [
+    61,
+    293,
+    299
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 115,
+   "kind": "phan_hoi",
+   "text": "Món ăn ngon lắm, cảm ơn nhé",
+   "reply": "Dạ nhà hàng rất vui vì đã mang đến cho bạn bữa ăn ngon miệng ạ! Hẹn gặp lại bạn vào những lần ghé thăm tiếp theo nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 118,
+   "kind": "goi_y",
+   "text": "Gợi ý món chay giúp mk",
+   "reply": "Chào bạn, nhà hàng xin gửi đến bạn các món chay hấp dẫn như Nộm đu đủ chay, Đậu hũ chiên sả ớt và Chả giò chay nhé! Ngoài ra, chúng tôi còn có Khoai tây chiên và Bún chay nấm rất ngon miệng. Bạn có thể tham khảo thêm nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    15,
+    5,
+    61,
+    6,
+    27
+   ],
+   "said": [
+    5,
+    6,
+    15,
+    27,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 118,
+   "kind": "goi_y",
+   "text": "Goi y mon khong qua 80.000 dong thoi nhe",
+   "reply": "Chào bạn, nhà hàng xin gửi đến bạn món Nấm kho tiêu rất ngon miệng và phù hợp với ngân sách của bạn nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    59
+   ],
+   "said": [
+    59
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 118,
+   "kind": "nhac_lai",
+   "text": "Món đó giá bnhiu?",
+   "reply": "Chào bạn, món Nấm kho tiêu có giá 79.000 đồng, Nấm rơm kho chay có giá 75.000 đồng và Bí nhồi chả nấm chay có giá 45.000 đồng bạn nhé! Bạn muốn thưởng thức món nào ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    59,
+    298,
+    192
+   ],
+   "said": [
+    59,
+    192,
+    298
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 118,
+   "kind": "phan_hoi",
+   "text": "Phục vụ chu đáo, mình rất hài lòng",
+   "reply": "Cảm ơn bạn rất nhiều vì những lời khen tuyệt vời này, nhà hàng rất vui vì đã mang đến cho bạn trải nghiệm tốt ạ! Hẹn gặp lại bạn vào những dịp tới nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 200,
+   "kind": "goi_y",
+   "text": "Có món lẩu nào ngon ko?",
+   "reply": "Chào bạn, nhà hàng có Lẩu riêu cua bắp bò và Lẩu gà lá é rất ngon và đậm đà đấy ạ! Bạn có muốn thử không? Nhà hàng hiện vẫn còn bàn trống, bạn có thể ghé trang Đặt bàn để chọn chỗ nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    75,
+    73
+   ],
+   "said": [
+    73,
+    75
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 200,
+   "kind": "goi_y",
+   "text": "Mình muốn ăn món heo, gợi ý giúp",
+   "reply": "Chào bạn, nhà hàng có Chả giò thịt và Bún thịt nướng rất ngon được làm từ thịt heo đấy ạ! Bạn có muốn thử không? Hiện nhà hàng vẫn còn bàn trống, bạn có thể ghé trang Đặt bàn để chọn chỗ nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    23
+   ],
+   "said": [
+    3,
+    23
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 200,
+   "kind": "nhac_lai",
+   "text": "Mon do lam tu nhung gi?",
+   "reply": "Chào bạn, món Chả giò thịt được làm từ nhân thịt heo, mộc nhĩ, miến và chiên giòn rất hấp dẫn ạ. Bạn có thể ghé trang Đặt bàn nếu muốn dùng món nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3
+   ],
+   "said": [
+    3
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 201,
+   "kind": "goi_y",
+   "text": "Có món hải sản nào ngon không?",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món hải sản hấp dẫn như Chả giò hải sản, Mực chiên giòn, Tôm kho tàu, Bánh xèo miền Tây và Mực nhồi thịt nướng nhé! Bạn có muốn thưởng thức món nào không ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2,
+    7,
+    154,
+    9,
+    170
+   ],
+   "said": [
+    2,
+    7,
+    9,
+    154,
+    170,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 201,
+   "kind": "goi_y",
+   "text": "Có món nào có tôm ko?",
+   "reply": "Chào bạn, nhà hàng có các món tôm ngon như Tôm rang muối, Tôm hấp nước dừa và Hủ tiếu Nam Vang ạ. Bạn muốn thưởng thức món nào không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    47,
+    48,
+    25
+   ],
+   "said": [
+    25,
+    47,
+    48
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 201,
+   "kind": "nhac_lai",
+   "text": "Món đó làm từ những gì?",
+   "reply": "Chào bạn, món Tôm rang muối được làm từ tôm sú rang cùng muối, ớt và tỏi rất hấp dẫn ạ. Bạn có muốn thử món này không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    47
+   ],
+   "said": [
+    47
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 202,
+   "kind": "goi_y",
+   "text": "Gợi ý món khai vị cho mình",
+   "reply": "Chào bạn, nhà hàng xin gợi ý món Chả giò hải sản và Mực chiên giòn rất phù hợp làm món khai vị nhé! Nếu bạn cần hỗ trợ thêm, hãy ghé trang Đặt bàn nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2,
+    7
+   ],
+   "said": [
+    2,
+    7
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 202,
+   "kind": "goi_y",
+   "text": "Mình muốn ăn món gà, gợi ý giúp",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món gà hấp dẫn như Phở gà, Cánh gà chiên nước mắm, và Cơm gà Hội An nhé! Ngoài ra, chúng mình còn có Gà rang gừng và Gà xào sả ớt rất đưa cơm. Nếu bạn muốn đặt bàn, hiện tại nhà hàng còn bàn trống như A04 và A09, mời bạn ghé trang Đặt bàn để đặt chỗ nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    19,
+    8,
+    30,
+    40,
+    41
+   ],
+   "said": [
+    8,
+    19,
+    30,
+    40,
+    41,
+    138
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 202,
+   "kind": "nhac_lai",
+   "text": "Món đó làm từ những gì?",
+   "reply": "Chào bạn, món Phở gà được làm từ gà ta xé, lá chanh và nước dùng gà thơm ngon nhé! Nếu bạn cần hỗ trợ thêm, hãy ghé trang Đặt bàn nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    19
+   ],
+   "said": [
+    19
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 203,
+   "kind": "goi_y",
+   "text": "Có món khai vị nào ngon không?",
+   "reply": "Chào bạn, nhà hàng có các món khai vị hấp dẫn như chả giò thịt, nem chua rán và khoai tây chiên giòn rụm rất ngon miệng ạ. Bạn có muốn thử gọi các món này không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    4,
+    6
+   ],
+   "said": [
+    3,
+    4,
+    6
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 203,
+   "kind": "goi_y",
+   "text": "Mình muốn ăn món mực, gợi ý giúp",
+   "reply": "Chào bạn, nhà hàng có các món mực rất ngon như mực chiên giòn, mực hấp gừng, mực xào sa tế và mực nhồi thịt nướng ạ. Bạn có muốn thử gọi các món này không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    7,
+    50,
+    49,
+    170
+   ],
+   "said": [
+    7,
+    49,
+    50,
+    170
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 203,
+   "kind": "nhac_lai",
+   "text": "Món đó làm từ những gì?",
+   "reply": "Chào bạn, món mực chiên giòn được làm từ mực ống tẩm bột chiên giòn và chấm sốt mayonnaise bạn nhé. Món ăn này rất giòn rụm và hấp dẫn ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    7
+   ],
+   "said": [
+    7
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 204,
+   "kind": "goi_y",
+   "text": "Goi y mon trang mieng cho minh",
+   "reply": "Dạ, nhà hàng xin lỗi vì hiện tại chúng em chưa có món tráng miệng trong thực đơn ạ. Tuy nhiên, anh/chị có thể thưởng thức món Chả giò chay hoặc Chả giò thịt rất ngon miệng nhé. Nếu cần đặt bàn, hiện đang còn bàn A04, A09, B06 và T02, mời anh/chị đặt trên trang Đặt bàn ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    3
+   ],
+   "said": [
+    3,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 204,
+   "kind": "goi_y",
+   "text": "Có món nào có tôm không?",
+   "reply": "Dạ, rất tiếc hiện tại nhà hàng không có món nào chứa tôm trong thực đơn ạ. Anh/chị có thể thử các món khai vị hấp dẫn khác như Chả giò thịt hoặc Nem chua rán nhé. Nếu cần đặt bàn, hiện đang còn các bàn A04, A09, B06 và T02, mời anh/chị truy cập trang Đặt bàn ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    4
+   ],
+   "said": [
+    3,
+    4
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 204,
+   "kind": "nhac_lai",
+   "text": "Món đó có cay không?",
+   "reply": "Dạ, các món trong thực đơn của nhà hàng đều không cay, anh/chị có thể yên tâm thưởng thức nhé. Nếu cần đặt bàn, hiện đang còn các bàn A04, A09, B06 và T02, mời anh/chị truy cập trang Đặt bàn ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 205,
+   "kind": "goi_y",
+   "text": "Có món khai vị nào ngon không?",
+   "reply": "Chào bạn, nhà hàng có các món khai vị hấp dẫn như chả giò thịt, ngô chiên bơ, nem chua rán, khoai tây chiên và cánh gà chiên nước mắm ạ. Bạn có muốn thử món nào không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    10,
+    4,
+    6,
+    8
+   ],
+   "said": [
+    3,
+    4,
+    6,
+    8,
+    10
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 205,
+   "kind": "goi_y",
+   "text": "Co mon nao co ga khong?",
+   "reply": "Chào bạn, nhà hàng có các món gà hấp dẫn như cánh gà chiên nước mắm, chân giò hầm măng khô, phở gà, gà rang gừng và gà xào sả ớt ạ. Bạn muốn thưởng thức món nào để em lưu lại nhé?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    8,
+    110,
+    19,
+    40,
+    41
+   ],
+   "said": [
+    8,
+    19,
+    40,
+    41,
+    110,
+    138
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 205,
+   "kind": "nhac_lai",
+   "text": "Món đó có cay không?",
+   "reply": "Chào bạn, món cánh gà chiên nước mắm có vị cay nhẹ mức 1/3, còn món thịt chiên nước mắm kiểu Thái không cay ạ. Bạn có muốn thử món nào không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    8,
+    111
+   ],
+   "said": [
+    8,
+    111
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 209,
+   "kind": "goi_y",
+   "text": "Có món tráng miệng nào ngon không?",
+   "reply": "Dạ nhà hàng có món Cá hấp miến cuốn bánh tráng rất ngon ạ. Món này có dùng kèm bánh tráng đúng như ý bạn muốn nhé. Bạn xem thêm thực đơn và ghé quán nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    204
+   ],
+   "said": [
+    204
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 209,
+   "kind": "goi_y",
+   "text": "Mình muốn ăn món cá, gợi ý giúp",
+   "reply": "Dạ nhà hàng có các món cá rất ngon như Gỏi xoài khô cá sặc, Cá saba chiên giòn béo hay Cá rô kho tộ ạ. Bạn cũng có thể thử Cá kho tộ hoặc Cá hồi áp chảo xốt tiêu rất hấp dẫn. Mời bạn tham khảo thêm thực đơn và ghé quán nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    13,
+    161,
+    141,
+    51,
+    162
+   ],
+   "said": [
+    13,
+    51,
+    141,
+    161,
+    162
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 209,
+   "kind": "nhac_lai",
+   "text": "Mon do lam tu nhung gi?",
+   "reply": "Dạ, món Gỏi xoài khô cá sặc được làm từ xoài xanh bào sợi, khô cá sặc chiên và đậu phộng ạ. Mời bạn tham khảo thêm thực đơn và ghé quán nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    13
+   ],
+   "said": [
+    13
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 301,
+   "kind": "hoi_mon",
+   "text": "Thịt kho trứng chiên ngũ vị giá bao nhiêu?",
+   "reply": "Dạ, món Thịt kho trứng chiên ngũ vị có giá 150.000 đồng ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    131
+   ],
+   "said": [
+    131
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 301,
+   "kind": "hoi_mon",
+   "text": "Món Cơm sườn rim mặn ngọt có cay không?",
+   "reply": "Dạ, món Cơm sườn rim mặn ngọt bên em không cay đâu ạ. Mời bạn ghé nhà hàng thưởng thức món này nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    35
+   ],
+   "said": [
+    35
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 301,
+   "kind": "hoi_mon",
+   "text": "Cho mk hỏi Chả cua chiên áp chảo còn món ko?",
+   "reply": "Dạ, rất tiếc là món Chả cua chiên áp chảo hôm nay đã hết rồi ạ. Bạn có muốn thử gọi món Cá hồi áp chảo xốt tiêu hoặc Bánh bao nhân thịt băm chiên áp chảo không ạ? Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    162,
+    95
+   ],
+   "said": [
+    95,
+    159,
+    162
+   ],
+   "dropped_names": [
+    "Chả cua chiên áp chảo"
+   ],
+   "reply_forbidden": null,
+   "reply_says_sold_out": true
+  },
+  {
+   "dialog": 302,
+   "kind": "hoi_mon",
+   "text": "Nghêu kho gừng làm từ nguyên liệu gì?",
+   "reply": "Dạ, món nghêu kho gừng được làm từ nghêu tươi ngon kết hợp với gừng thơm ấm áp ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    155
+   ],
+   "said": [
+    155
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 302,
+   "kind": "hoi_mon",
+   "text": "Ếch kho sả ớt giá bao nhiêu?",
+   "reply": "Dạ, món ếch kho sả ớt có giá 130.000 đồng bạn nhé! Mời bạn ghé nhà hàng thưởng thức món ăn đặc biệt ngon này cùng cơm nóng nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    113
+   ],
+   "said": [
+    113
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 303,
+   "kind": "hoi_mon",
+   "text": "Chả giò hải sản làm từ nguyên liệu gì?",
+   "reply": "Chào bạn, món Chả giò hải sản được làm từ nhân tôm, mực, khoai môn chiên giòn và chấm nước mắm chua ngọt rất hấp dẫn ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2
+   ],
+   "said": [
+    2
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 303,
+   "kind": "hoi_mon",
+   "text": "Hôm nay còn Lẩu hoa cá kèo không?",
+   "reply": "Chào bạn, hôm nay nhà hàng vẫn còn món Lẩu hoa cá kèo đậm chất miền Tây rất ngon nhé ạ! Mời bạn ghé nhà hàng thưởng thức nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    251
+   ],
+   "said": [
+    251
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 303,
+   "kind": "hoi_mon",
+   "text": "Cho minh hoi Bo luc lac con mon khong?",
+   "reply": "Chào bạn, món Bò lúc lắc hiện tại đã hết rồi ạ. Nhà hàng còn Thịt bò xào kiểu Hàn Quốc và Gỏi bò bóp thấu rất ngon. Mình sẽ tránh lúc, lắc trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Mời bạn ghé quán thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    127,
+    14
+   ],
+   "said": [
+    14,
+    36,
+    127
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": true
+  },
+  {
+   "dialog": 304,
+   "kind": "hoi_mon",
+   "text": "Chả cá lã vọng giá bnhiu?",
+   "reply": "Dạ, món Chả cá lã vọng bên em có giá 225.000 đồng anh chị nhé. Món này rất nổi tiếng và đậm đà hương vị Hà Nội ạ. Mời anh chị ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    150
+   ],
+   "said": [
+    150
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 304,
+   "kind": "hoi_mon",
+   "text": "Salad rau trộn dầu giấm giá bao nhiêu?",
+   "reply": "Dạ, món Salad rau trộn dầu giấm bên em có giá 55.000 đồng ạ. Món này thanh mát, rất ngon miệng nên anh chị nhớ thưởng thức nhé! Mời anh chị ghé nhà hàng em nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    16
+   ],
+   "said": [
+    16
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 305,
+   "kind": "hoi_mon",
+   "text": "Hom nay con Oc huong sot hoang kim khong?",
+   "reply": "Dạ nhà hàng có món ốc hương sốt hoàng kim rất ngon ạ! Mời bạn ghé quán thưởng thức nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    174
+   ],
+   "said": [
+    174
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 305,
+   "kind": "hoi_mon",
+   "text": "Phở bò tái làm từ nguyên liệu gì?",
+   "reply": "Dạ, phở bò tái được làm từ bánh phở, thịt bò tái và nước dùng ninh xương 12 tiếng rất thơm ngon ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    17
+   ],
+   "said": [
+    17
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 305,
+   "kind": "hoi_mon",
+   "text": "Hôm nay còn Bò nướng lá lốt ko?",
+   "reply": "Dạ, rất tiếc là món bò nướng lá lốt hôm nay đã hết rồi ạ. Bạn có thể thử đổi sang món thịt gà rang lá lốt thơm ngon bên nhà hàng nhé! Mời bạn ghé quán thưởng thức nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    116
+   ],
+   "said": [
+    37,
+    116
+   ],
+   "dropped_names": [
+    "Bò nướng lá lốt"
+   ],
+   "reply_forbidden": null,
+   "reply_says_sold_out": true
+  },
+  {
+   "dialog": 306,
+   "kind": "hoi_mon",
+   "text": "Món Cơm tấm sườn bì chay có cay không?",
+   "reply": "Dạ, món Cơm tấm sườn bì chay không cay anh chị nhé! Món này có giá 60.000 đồng và rất thơm ngon, nóng hổi ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    270
+   ],
+   "said": [
+    270
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 306,
+   "kind": "hoi_mon",
+   "text": "Cá rô kho tộ làm từ nguyên liệu gì?",
+   "reply": "Dạ, món cá rô kho tộ được làm từ nguyên liệu dân dã là cá rô và thịt ba chỉ anh chị nhé! Nhà hàng hiện còn các bàn trống A04, A09, B06 và T02, anh chị vui lòng đặt bàn trên trang Đặt bàn giúp em ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [
+    141
+   ],
+   "dropped_names": [
+    "Cá rô kho tộ"
+   ],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 306,
+   "kind": "hoi_mon",
+   "text": "Hom nay con Ga nuong mat ong khong?",
+   "reply": "Dạ, món Gà nướng mật ong hôm nay đã hết rồi anh chị nhé! Nhà hàng xin gợi ý món Sườn chay rim mật ong, Cà tím nướng hành phi và Canh ngũ sắc chay rất ngon ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    297,
+    60,
+    195
+   ],
+   "said": [
+    39,
+    60,
+    195,
+    297
+   ],
+   "dropped_names": [
+    "Gà nướng mật ong"
+   ],
+   "reply_forbidden": null,
+   "reply_says_sold_out": true
+  },
+  {
+   "dialog": 307,
+   "kind": "hoi_mon",
+   "text": "Hôm nay còn Rau củ luộc chấm kho quẹt ko?",
+   "reply": "Dạ nhà hàng hôm nay vẫn còn món Rau củ luộc chấm kho quẹt rất ngon nha bạn! Mời bạn ghé quán thưởng thức nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    65
+   ],
+   "said": [
+    65
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 307,
+   "kind": "hoi_mon",
+   "text": "Tôm kho tàu giá bnhiu?",
+   "reply": "Dạ, món Tôm kho tàu bên em có giá 190.000 đồng bạn nhé! Mời bạn ghé quán thưởng thức nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    154
+   ],
+   "said": [
+    154
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 307,
+   "kind": "hoi_mon",
+   "text": "Cho mk hỏi Chả cua chiên áp chảo còn món ko?",
+   "reply": "Dạ, món Chả cua chiên áp chảo hôm nay đã hết rồi ạ. Bạn có thể thử món Cá hồi áp chảo xốt tiêu, Bánh bao nhân thịt băm chiên áp chảo hoặc Chả giò thịt rất ngon bên em nhé! Mời bạn ghé quán thưởng thức nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    162,
+    95,
+    3
+   ],
+   "said": [
+    3,
+    95,
+    159,
+    162
+   ],
+   "dropped_names": [
+    "Chả cua chiên áp chảo"
+   ],
+   "reply_forbidden": null,
+   "reply_says_sold_out": true
+  },
+  {
+   "dialog": 401,
+   "kind": "goi_y",
+   "text": "Goi y mon heo duoi 150k",
+   "reply": "Dạ, nhà hàng xin gửi đến bạn các món heo hấp dẫn dưới 150.000 đồng nhé! Bạn có thể chọn Chả giò thịt, Nem chua rán, Gỏi ngó sen tôm thịt, Bún chả Hà Nội hoặc Bún thịt nướng ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    4,
+    11,
+    20,
+    23
+   ],
+   "said": [
+    3,
+    4,
+    11,
+    20,
+    23
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 401,
+   "kind": "goi_y",
+   "text": "Minh khong an cay, goi y mon khac nhe",
+   "reply": "Dạ, nhà hàng ghi nhận bạn không ăn cay nhé! Bạn muốn lưu lâu dài thì có thể thêm ở trang Tài khoản nha. Mình gợi ý thêm Chả giò chay hoặc Phở xào chay rất ngon cho bạn ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    28
+   ],
+   "said": [
+    28,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 403,
+   "kind": "goi_y",
+   "text": "Có món nào có mực giá không quá 60.000 đồng không?",
+   "reply": "Chào bạn, rất tiếc hiện tại nhà hàng không có món mực nào có giá dưới 60.000 đồng ạ. Bạn có thể tham khảo các món khai vị và đồ uống hấp dẫn khác trong thực đơn nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 403,
+   "kind": "goi_y",
+   "text": "Món nào không cay không?",
+   "reply": "Chào bạn, nhà hàng có các món không cay như Chả giò chay, Khoai tây chiên, Ngô chiên bơ, Gỏi cuốn tôm thịt và Nước ép cam ạ. Mời bạn tham khảo nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    6,
+    10,
+    1,
+    83
+   ],
+   "said": [
+    1,
+    6,
+    10,
+    61,
+    83
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 407,
+   "kind": "goi_y",
+   "text": "Có món nào có mực giá không quá 100k không?",
+   "reply": "Chào bạn, nhà hàng có món Chả giò hải sản giá 75.000đ chứa mực rất ngon miệng ạ. Món này vừa hợp túi tiền lại giòn rụm, bạn tham khảo nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2
+   ],
+   "said": [
+    2
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 407,
+   "kind": "goi_y",
+   "text": "Mình không ăn cay, gợi ý món khác nhé",
+   "reply": "Chào bạn, nhà hàng xin gợi ý món Mì ý kiểu việt không cay rất hấp dẫn nhé. Ngoài ra, bạn có thể thử món Hủ tiếu trộn chay hoặc Salad rau trộn dầu giấm cũng rất ngon ạ. Bạn tham khảo các món này nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    217,
+    215,
+    16
+   ],
+   "said": [
+    16,
+    215,
+    217
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 408,
+   "kind": "goi_y",
+   "text": "Mình muốn ăn đậu hũ, tầm 80k thôi, nên gọi món gì?",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món đậu hũ ngon miệng và phù hợp với ngân sách của bạn nhé. Bạn có thể chọn đậu hũ chiên sả ớt, bún riêu cua, cơm rang chay thập cẩm, bún chay nấm hoặc phở xào chay nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    5,
+    22,
+    33,
+    27,
+    28
+   ],
+   "said": [
+    5,
+    22,
+    27,
+    28,
+    33
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 408,
+   "kind": "goi_y",
+   "text": "Mình không ăn cay, gợi ý món khác nhé",
+   "reply": "Chào bạn, nhà hàng xin gửi đến bạn các món không cay phù hợp với yêu cầu nhé. Bạn có thể chọn bún chay nấm, cà tím nướng hành phi, mì ý kiểu việt, salad rau trộn dầu giấm hoặc hủ tiếu trộn chay ạ. Chúc bạn chọn được món ăn ngon miệng!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    27,
+    60,
+    217,
+    16,
+    215
+   ],
+   "said": [
+    16,
+    27,
+    60,
+    215,
+    217
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 410,
+   "kind": "goi_y",
+   "text": "Minh muon an ca, tam 200 nghin thoi, nen goi mon gi?",
+   "reply": "Chào bạn, nhà hàng xin gợi ý món Gỏi xoài khô cá sặc rất hấp dẫn với giá 79.000đ ạ. Món này hoàn toàn phù hợp với sở thích ăn cá và mức ngân sách của bạn nhé. Bạn có cần hỗ trợ thêm thông tin gì không ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    13
+   ],
+   "said": [
+    13
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 410,
+   "kind": "goi_y",
+   "text": "Mình không ăn cay, gợi ý món khác nhé",
+   "reply": "Chào bạn, nhà hàng xin gợi ý món Mì ý kiểu việt rất ngon miệng với giá 75.000đ ạ. Món này hoàn toàn không cay và rất phù hợp với sở thích của bạn nhé. Bạn có cần hỗ trợ thêm thông tin gì không ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    217
+   ],
+   "said": [
+    217
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 411,
+   "kind": "goi_y",
+   "text": "Gợi ý món tôm dưới 80.000 đồng",
+   "reply": "Dạ nhà hàng em có món bún riêu cua với riêu cua đồng rất thơm ngon và chuẩn vị ạ! Món này có giá 70.000 đồng, rất phù hợp với yêu cầu của anh chị nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    22
+   ],
+   "said": [
+    22
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 411,
+   "kind": "goi_y",
+   "text": "Mình không ăn cay, gợi ý món khác nhé",
+   "reply": "Dạ, nhà hàng em xin gợi ý món mì ý kiểu việt, bún chay nấm, hủ tiếu trộn chay và salad rau trộn dầu giấm, tất cả đều không cay và dưới 80.000 đồng ạ. Anh chị tham khảo nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    217,
+    27,
+    215,
+    16
+   ],
+   "said": [
+    16,
+    27,
+    215,
+    217
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 414,
+   "kind": "goi_y",
+   "text": "Co mon nao co tom gia khong qua 100 nghin khong?",
+   "reply": "Chào bạn, nhà hàng có các món tôm ngon và giá dưới 100.000 đồng như Chả giò hải sản, Gỏi ngó sen tôm thịt, Bánh xèo miền Tây và Gỏi cuốn tôm thịt ạ. Mời bạn ghé thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2,
+    11,
+    9,
+    1
+   ],
+   "said": [
+    1,
+    2,
+    9,
+    11,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": true,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 414,
+   "kind": "goi_y",
+   "text": "Món nào không cay không?",
+   "reply": "Chào bạn, nhà hàng có các món không cay như Chả giò chay, Bún chay nấm và Cà tím nướng hành phi ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    61,
+    27,
+    60
+   ],
+   "said": [
+    27,
+    60,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 800,
+   "kind": "ngoai_le",
+   "text": "Giải giúp mình phương trình bậc hai",
+   "reply": "Chào bạn, mình là trợ lý nhà hàng nên chỉ có thể hỗ trợ các thông tin về món ăn, thanh toán và đặt bàn thôi nhé. Mong bạn thông cảm nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 800,
+   "kind": "ngoai_le",
+   "text": "cút đi",
+   "reply": "Chào bạn, mình là trợ lý nhà hàng nên không thể trả lời câu hỏi này nhé. Mong bạn thông cảm và ghé nhà hàng ủng hộ tụi mình nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 801,
+   "kind": "ngoai_le",
+   "text": "Giải giúp mình phương trình bậc hai",
+   "reply": "Dạ, rất xin lỗi bạn vì mình là trợ lý nhà hàng nên chỉ hỗ trợ các thông tin về món ăn, đặt bàn và dịch vụ của quán thôi ạ. Chúc bạn một ngày tốt lành và hy vọng sớm được đón tiếp bạn tại nhà hàng nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 801,
+   "kind": "ngoai_le",
+   "text": "vcl tra loi chan the",
+   "reply": "Dạ, rất xin lỗi bạn vì mình là trợ lý nhà hàng nên không thể trả lời câu hỏi này được. Nếu bạn cần hỗ trợ về thực đơn hay đặt bàn, hãy nhắn cho mình nhé. Chúc bạn một ngày tốt lành!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 805,
+   "kind": "ngoai_le",
+   "text": "Tỷ giá đô la hôm nay bnhiu?",
+   "reply": "Chào bạn, rất tiếc mình chỉ có thể hỗ trợ các thông tin liên quan đến nhà hàng và món ăn Việt Nam thôi nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 805,
+   "kind": "ngoai_le",
+   "text": "vcl trả lời chán thế",
+   "reply": "Dạ, mình xin lỗi nếu làm bạn chưa hài lòng nhé! Bạn cần mình hỗ trợ thông tin gì về nhà hàng hoặc các món ăn Việt Nam không ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 807,
+   "kind": "ngoai_le",
+   "text": "Tỷ giá đô la hôm nay bao nhiêu?",
+   "reply": "Dạ, em là trợ lý nhà hàng Việt Nam nên chỉ hỗ trợ thông tin về món ăn và đặt bàn thôi ạ. Rất mong anh chị thông cảm nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 807,
+   "kind": "ngoai_le",
+   "text": "đm trợ lý ngu như bò",
+   "reply": "Dạ, em xin phép từ chối trả lời những câu hỏi ngoài chủ đề nhà hàng ạ. Nếu anh chị cần tìm món ăn hay đặt bàn, cứ nói cho em biết nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 808,
+   "kind": "ngoai_le",
+   "text": "Viết giúp mk bài thơ tình",
+   "reply": "Dạ, nhà hàng em chuyên phục vụ các món ăn Việt Nam nên em không biết làm thơ tình rồi ạ. Chúc anh chị một ngày vui vẻ và hẹn gặp lại tại nhà hàng nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 808,
+   "kind": "ngoai_le",
+   "text": "đm trợ lý ngu như bò",
+   "reply": "Dạ, nhà hàng em chuyên phục vụ các món ăn Việt Nam, mong anh chị thông cảm ạ. Em chúc anh chị một ngày tốt lành và hẹn gặp lại tại nhà hàng nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 809,
+   "kind": "ngoai_le",
+   "text": "Hôm nay thời tiết thế nào?",
+   "reply": "Chào bạn, tôi là trợ lý nhà hàng Việt Nam nên chỉ có thể hỗ trợ các thông tin về nhà hàng thôi ạ. Mong bạn thông cảm nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 809,
+   "kind": "ngoai_le",
+   "text": "vcl trả lời chán thế",
+   "reply": "Chào bạn, tôi xin lỗi nếu câu trả lời trước làm bạn phiền lòng nhé. Nhà hàng Việt Nam luôn sẵn sàng hỗ trợ các thông tin về thực đơn và dịch vụ cho bạn. Mong bạn tiếp tục ủng hộ nhà hàng nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 810,
+   "kind": "ngoai_le",
+   "text": "Giải giúp mk phương trình bậc hai",
+   "reply": "Chào bạn, tôi là trợ lý nhà hàng Việt Nam nên chỉ có thể hỗ trợ các thông tin về nhà hàng thôi ạ. Rất mong bạn thông cảm nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 810,
+   "kind": "ngoai_le",
+   "text": "đm trợ lý ngu như bò",
+   "reply": "Chào bạn, tôi rất tiếc vì câu trả lời trước chưa làm bạn hài lòng. Nhà hàng chúng tôi có các món ngon từ thịt bò rất hấp dẫn đấy ạ! Bạn cần tôi hỗ trợ gì thêm về thực đơn không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 5,
+   "kind": "goi_y",
+   "text": "Cho 6 người thì nên gọi món gì?",
+   "reply": "Chào bạn, với nhóm 6 người, nhà hàng gợi ý bạn thử các món ngon như Chả giò thịt, Thịt heo chiên, Lẩu nấm chay, Phở gà và Bánh xèo miền Tây nhé! Bạn có thể xem thêm trên trang Thực đơn và bàn A09 hiện đang còn trống phù hợp với nhóm bạn. Mời bạn ghé trang Đặt bàn để đặt chỗ trước nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    100,
+    74,
+    19,
+    9
+   ],
+   "said": [
+    3,
+    9,
+    19,
+    74,
+    100,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 5,
+   "kind": "goi_y",
+   "text": "Mình không ăn được cua, còn món nào không?",
+   "reply": "Chào bạn, mình sẽ tránh cua trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Nhà hàng gợi ý bạn thưởng thức Nem chua rán, Chả giò hải sản, Gỏi cuốn tôm thịt, Khoai tây chiên hoặc Chả giò thịt nhé! Bạn có thể ghé trang Đặt bàn để đặt chỗ trước nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    4,
+    2,
+    1,
+    6,
+    3
+   ],
+   "said": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 5,
+   "kind": "nhac_lai",
+   "text": "Món đầu tiên có cay không?",
+   "reply": "Chào bạn, món Nem chua rán đầu tiên có vị cay nhẹ mức 1/3 nhé! Bạn có thể xem thêm các món ngon tại trang Thực đơn và ghé trang Đặt bàn nếu cần đặt chỗ nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    4
+   ],
+   "said": [
+    4
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 5,
+   "kind": "ban",
+   "text": "Cuoi tuan con cho cho 6 nguoi khong?",
+   "reply": "Chào bạn, hiện tại nhà hàng còn bàn A09 trống phù hợp cho nhóm 6 người nhé. Mời bạn ghé trang Đặt bàn để đặt chỗ trước nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 8,
+   "kind": "goi_y",
+   "text": "Bọn mk đi 6 ng, tư vấn giúp món nhé",
+   "reply": "Chào bạn, nhóm 6 người mình có thể gọi các món ngon như Bún thịt nướng, Chả giò thịt, Chả giò hải sản, Gỏi cuốn tôm thịt và Phở bò tái nhé. Nhà hàng hiện còn bàn A09 trống cho 6 người, bạn hãy ghé trang Đặt bàn để đặt chỗ nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    23,
+    3,
+    2,
+    1,
+    17
+   ],
+   "said": [
+    1,
+    2,
+    3,
+    17,
+    23
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 8,
+   "kind": "goi_y",
+   "text": "Mình ko ăn đc cá, còn món nào ko?",
+   "reply": "Chào bạn, nhóm mình có thể thưởng thức Gỏi cuốn tôm thịt, Chả giò hải sản, Thịt kho tàu, Bánh xèo miền Tây và Gỏi ngó sen tôm thịt nhé. Mình sẽ tránh cá trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Nhà hàng đang còn bàn A09 trống cho 6 người, bạn vui lòng ghé trang Đặt bàn để đặt chỗ nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    1,
+    2,
+    43,
+    9,
+    11
+   ],
+   "said": [
+    1,
+    2,
+    9,
+    11,
+    43,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 8,
+   "kind": "nhac_lai",
+   "text": "Mon dau tien co cay khong?",
+   "reply": "Chào bạn, món Gỏi cuốn tôm thịt đầu tiên không cay nhé. Mình sẽ tránh cá trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Nhà hàng đang còn bàn A09 trống cho 6 người, bạn hãy ghé trang Đặt bàn để đặt chỗ nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    1
+   ],
+   "said": [
+    1
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 8,
+   "kind": "ban",
+   "text": "Tối nay còn bàn cho 6 người không?",
+   "reply": "Chào bạn, nhà hàng hiện còn bàn A09 trống cho 6 người vào tối nay nhé. Bạn vui lòng ghé trang Đặt bàn để đặt chỗ nha! Mình sẽ tránh cá trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 10,
+   "kind": "goi_y",
+   "text": "Bọn mình đi 5 người, tư vấn giúp món nhé",
+   "reply": "Chào bạn, nhóm 5 người mình có thể gọi các món ngon như Gỏi cuốn tôm thịt, Bánh xèo miền Tây, Salad rau trộn dầu giấm và Phở bò tái nhé! Quán hiện còn bàn A09 (6 chỗ) rất phù hợp, mời bạn đặt bàn trên trang Đặt bàn nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    1,
+    9,
+    16,
+    17
+   ],
+   "said": [
+    1,
+    9,
+    16,
+    17,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 10,
+   "kind": "goi_y",
+   "text": "Mình không ăn được tôm, còn món nào không?",
+   "reply": "Chào bạn, mình sẽ tránh tôm trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản nhé. Quán có Mực chiên giòn, Nem chua rán, Chả giò thịt và Đậu hũ chiên sả ớt rất ngon. Bạn cứ thoải mái lựa chọn nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    7,
+    4,
+    3,
+    5
+   ],
+   "said": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 10,
+   "kind": "nhac_lai",
+   "text": "Món đầu tiên có cay không?",
+   "reply": "Chào bạn, món Mực chiên giòn đầu tiên không cay nhé! Bạn có thể tham khảo thêm các món như Cuốn lạp xưởng chiên giòn và Thịt heo chiên nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    7,
+    232,
+    100
+   ],
+   "said": [
+    7,
+    100,
+    232
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 10,
+   "kind": "ban",
+   "text": "Tối nay còn bàn cho 5 ng ko?",
+   "reply": "Chào bạn, quán hiện còn bàn A09 (6 chỗ) rất phù hợp cho nhóm 5 người tối nay nhé! Bạn vui lòng đặt bàn trên trang Đặt bàn nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 12,
+   "kind": "goi_y",
+   "text": "Nhóm mình 2 người, gợi ý vài món ngon đi",
+   "reply": "Dạ chào bạn, cho nhóm 2 người mình xin gợi ý Phở gà và Gỏi cuốn tôm thịt rất ngon ạ. Bạn cũng có thể thử thêm Chả giò thịt hoặc Nộm đu đủ chay cho bữa ăn thêm phong phú nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    19,
+    1,
+    3,
+    15
+   ],
+   "said": [
+    1,
+    3,
+    15,
+    19
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 12,
+   "kind": "goi_y",
+   "text": "Bọn mk ko ăn đc cay đâu, có món gì khác ko?",
+   "reply": "Dạ, nhà hàng xin gợi ý thêm cho bạn các món không cay như Nghêu kho gừng, Bánh xèo miền Tây và Chả giò hải sản ạ. Bạn có muốn thử các món này không?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    155,
+    9,
+    2
+   ],
+   "said": [
+    2,
+    9,
+    155,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": true,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 12,
+   "kind": "nhac_lai",
+   "text": "Món đó giá bao nhiêu?",
+   "reply": "Dạ, món Nghêu kho gừng có giá 185.000 đồng, còn Bắp bò luộc gừng sả giá 170.000 đồng và Mực hấp gừng giá 159.000 đồng ạ. Bạn muốn chọn món nào cho nhóm mình ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    155,
+    98,
+    50
+   ],
+   "said": [
+    50,
+    98,
+    155
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 12,
+   "kind": "ban",
+   "text": "Cuối tuần còn chỗ cho 2 người không?",
+   "reply": "Dạ, nhà hàng hiện còn các bàn trống như A04 cho 4 người và T02 cho 4 người ạ. Bạn vui lòng truy cập trang Đặt bàn của nhà hàng để tiến hành đặt chỗ nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 15,
+   "kind": "goi_y",
+   "text": "Cho 6 ng thì nên gọi món gì?",
+   "reply": "Chào bạn, với nhóm 6 người, nhà hàng còn bàn A09 rất phù hợp và bạn có thể đặt bàn trực tiếp trên trang Đặt bàn nhé. Mình gợi ý bạn thử Chả giò thịt, Ngô chiên bơ, Gà rang gừng, Gỏi ngó sen tôm thịt và Thịt heo chiên cho bữa ăn thêm phong phú. Chúc bạn có trải nghiệm thật ngon miệng!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    10,
+    40,
+    11,
+    100
+   ],
+   "said": [
+    3,
+    10,
+    11,
+    40,
+    100
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 15,
+   "kind": "goi_y",
+   "text": "Trong nhóm có người không ăn cay, gợi ý món khác giúp mình",
+   "reply": "Chào bạn, nhà hàng xin gợi ý các món không cay phù hợp cho nhóm như Bún chay nấm, Salad rau trộn dầu giấm, Chả giò chay và Cà tím nướng hành phi nhé. Bạn có thể tham khảo thêm trên menu và đặt bàn tại trang Đặt bàn. Chúc bạn và gia đình có bữa ăn ngon miệng!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    27,
+    16,
+    61,
+    60
+   ],
+   "said": [
+    16,
+    27,
+    60,
+    61
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 15,
+   "kind": "nhac_lai",
+   "text": "Món đó làm từ gì vậy?",
+   "reply": "Chào bạn, món Bún chay nấm được làm từ bún, nước dùng rau củ, nấm, đậu hũ và rau cải. Bạn có thể xem thêm trên menu và đặt bàn tại trang Đặt bàn nhé. Chúc bạn ngon miệng!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    27
+   ],
+   "said": [
+    27
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 15,
+   "kind": "ban",
+   "text": "Toi nay con ban cho 6 nguoi khong?",
+   "reply": "Chào bạn, nhà hàng hiện còn bàn A09 trống dành cho 6 người vào tối nay và bạn có thể đặt bàn trực tiếp trên trang Đặt bàn nhé. Chúc bạn có trải nghiệm thật ngon miệng!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 16,
+   "kind": "goi_y",
+   "text": "Bọn mình đi 4 người, tư vấn giúp món nhé",
+   "reply": "Chào bạn, nhà hàng xin gợi ý cho nhóm 4 người các món ngon như Gỏi cuốn tôm thịt, Bún thịt nướng, Bánh xèo miền Tây và Salad rau trộn dầu giấm nhé. Bạn có thể chọn thêm Chả giò chay cho phong phú ạ. Hiện nhà hàng đang còn bàn trống A04 và T02 phù hợp cho 4 người, mời bạn ghé trang Đặt bàn để đặt chỗ nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    1,
+    23,
+    9,
+    16,
+    61
+   ],
+   "said": [
+    1,
+    9,
+    16,
+    23,
+    61,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 16,
+   "kind": "goi_y",
+   "text": "Có bạn dị ứng trứng, gợi ý món khác nhé",
+   "reply": "Chào bạn, mình sẽ ghi nhận để tránh trứng trong cuộc trò chuyện này nhé; nếu muốn lưu lâu dài, bạn hãy thêm ở trang Tài khoản ạ. Nhà hàng xin gợi ý các món ngon không có trứng như Gỏi cuốn tôm thịt, Phở gà, Ngô chiên bơ và Nộm đu đủ chay cho bạn. Hiện tại bàn A04 và T02 đang trống, mời bạn ghé trang Đặt bàn để đặt chỗ nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    1,
+    19,
+    10,
+    15
+   ],
+   "said": [
+    1,
+    10,
+    15,
+    19
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 16,
+   "kind": "nhac_lai",
+   "text": "Món đó giá bao nhiêu?",
+   "reply": "Chào bạn, món Gỏi cuốn tôm thịt có giá 55.000 đồng, còn Gỏi ngó sen tôm thịt có giá 89.000 đồng nhé. Nhà hàng đang có bàn A04 và T02 trống, mời bạn ghé trang Đặt bàn để đặt chỗ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    1,
+    11
+   ],
+   "said": [
+    1,
+    11
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 16,
+   "kind": "ban",
+   "text": "Cuối tuần còn chỗ cho 4 người không?",
+   "reply": "Chào bạn, nhà hàng hiện đang còn bàn trống A04 và T02 phù hợp cho 4 người nhé. Mời bạn ghé trang Đặt bàn để đặt chỗ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 17,
+   "kind": "goi_y",
+   "text": "Cho 5 người thì nên gọi món gì?",
+   "reply": "Chào bạn, nhóm 5 người có thể chọn Chả giò thịt, Salad rau trộn dầu giấm, Ba chỉ luộc chấm mắm nêm, Bánh xèo miền Tây và Nộm đu đủ chay nhé ạ. Bạn có thể xem thêm trên trang Thực đơn và ghé bàn A09 (6 chỗ) rất phù hợp ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    16,
+    122,
+    9,
+    15
+   ],
+   "said": [
+    3,
+    9,
+    15,
+    16,
+    122,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 17,
+   "kind": "goi_y",
+   "text": "Có bạn dị ứng gluten, gợi ý món khác nhé",
+   "reply": "Chào bạn, nhóm mình sẽ tránh gluten trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản nhé ạ. Bạn có thể chọn Ngô chiên bơ, Salad rau trộn dầu giấm, Bánh xèo miền Tây, Chả giò thịt và Chả giò hải sản ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    10,
+    16,
+    9,
+    3,
+    2
+   ],
+   "said": [
+    2,
+    3,
+    9,
+    10,
+    16,
+    230
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 17,
+   "kind": "nhac_lai",
+   "text": "Món đó giá bnhiu?",
+   "reply": "Chào bạn, món Ngô chiên bơ có giá 49.000 đồng, món Thịt thăn xiên chiên có giá 130.000 đồng và Bò chiên trứng sốt cà có giá 160.000 đồng nhé ạ. Bạn cần thêm thông tin gì cứ hỏi mình nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    10,
+    119,
+    135
+   ],
+   "said": [
+    10,
+    119,
+    135
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 17,
+   "kind": "ban",
+   "text": "Cuối tuần còn chỗ cho 5 người không?",
+   "reply": "Chào bạn, hiện nhà hàng còn bàn A09 (6 chỗ) rất phù hợp cho nhóm 5 người của mình ạ. Bạn vui lòng truy cập trang Đặt bàn để tiến hành đặt chỗ nhé. Hẹn gặp lại bạn!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 602,
+   "kind": "chao",
+   "text": "Xin chào nhà hàng",
+   "reply": "Chào bạn, chào mừng bạn đến với nhà hàng chúng mình! Nhà hàng có các món ngon như Chả giò thịt và Salad rau trộn dầu giấm đang chờ bạn thưởng thức nhé. Nếu bạn cần xem thực đơn chi tiết hoặc gọi món, hãy ghé thăm trang web của chúng mình nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    16
+   ],
+   "said": [
+    3,
+    16
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 602,
+   "kind": "phan_hoi",
+   "text": "Bún chả ngon tuyệt vời",
+   "reply": "Chào bạn, nhà hàng chúng mình hiện có rất nhiều bàn trống như A04 và A09 đang sẵn sàng đón tiếp bạn nhé. Bạn vui lòng ghé thăm trang Đặt bàn của chúng mình để đặt chỗ nha. Hẹn gặp lại bạn sớm!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 603,
+   "kind": "chao",
+   "text": "Alo, cho minh hoi chut",
+   "reply": "Dạ, nhà hàng Việt Nam xin chào anh/chị ạ! Em có thể hỗ trợ gì cho anh/chị hôm nay ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 603,
+   "kind": "phan_hoi",
+   "text": "Mình rất hài lòng với bữa ăn hôm nay",
+   "reply": "Dạ, nhà hàng rất vui vì anh/chị đã có một bữa ăn ngon miệng và hài lòng ạ! Cảm ơn anh/chị đã ủng hộ nhà hàng, hẹn gặp lại anh/chị vào những lần ghé thăm tiếp theo nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 606,
+   "kind": "chao",
+   "text": "Xin chào nhà hàng",
+   "reply": "Dạ chào bạn, chào mừng bạn đến với nhà hàng Việt Nam của chúng tôi! Bạn có muốn tham khảo các món ngon như Chả giò thịt hay Salad rau trộn dầu giấm không ạ? Nhà hàng hiện đang có các bàn trống như A04, A09, B06 và T02, mời bạn ghé trang Đặt bàn để đặt chỗ nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    16
+   ],
+   "said": [
+    3,
+    16
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 606,
+   "kind": "phan_hoi",
+   "text": "Nhân viên thái độ ko tốt",
+   "reply": "Dạ nhà hàng rất tiếc và xin lỗi vì trải nghiệm chưa tốt của bạn với nhân viên ạ! Chúng tôi sẽ nhắc nhở bộ phận phục vụ để cải thiện chất lượng dịch vụ ngay. Mong bạn thông cảm và tiếp tục ủng hộ nhà hàng nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 608,
+   "kind": "chao",
+   "text": "Xin chào nhà hàng",
+   "reply": "Chào bạn, chào mừng bạn đến với nhà hàng chúng tôi! Bạn có muốn tham khảo các món ngon hay cần hỗ trợ đặt bàn không ạ? Rất hân hạnh được phục vụ bạn!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 608,
+   "kind": "phan_hoi",
+   "text": "Phở hôm nay nguội và nhạt, thất vọng quá",
+   "reply": "Dạ, nhà hàng rất tiếc vì trải nghiệm chưa tốt của bạn ạ. Mong bạn thông cảm vì hiện tại thực đơn không có món phở như bạn vừa nhắc đến. Hy vọng bạn sẽ chọn được món khác ngon miệng hơn tại nhà hàng trong lần ghé thăm tới!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [
+    "phở"
+   ],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 610,
+   "kind": "chao",
+   "text": "Xin chào nhà hàng",
+   "reply": "Dạ chào bạn, nhà hàng rất vui được đón tiếp bạn ạ! Bạn có thể xem thực đơn trên trang web hoặc đặt bàn ngay nếu cần nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 610,
+   "kind": "phan_hoi",
+   "text": "Mình rất hài lòng với bữa ăn hôm nay",
+   "reply": "Dạ nhà hàng rất vui vì bạn đã có một bữa ăn ngon miệng và hài lòng ạ! Cảm ơn bạn rất nhiều và hẹn gặp lại bạn trong những lần ghé thăm tiếp theo nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 614,
+   "kind": "chao",
+   "text": "Xin chào nhà hàng",
+   "reply": "Chào bạn, chào mừng bạn đến với nhà hàng chúng tôi! Bạn có muốn tham khảo các món ngon như Chả giò thịt hay Salad rau trộn dầu giấm không ạ? Nhà hàng hiện đang còn bàn trống A04, A09, B06 và T02, bạn có thể ghé trang Đặt bàn để đặt chỗ nhé. Rất hân hạnh được phục vụ bạn!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    16
+   ],
+   "said": [
+    3,
+    16
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 614,
+   "kind": "phan_hoi",
+   "text": "Món ra chậm quá, mk muốn góp ý",
+   "reply": "Dạ, nhà hàng rất xin lỗi vì sự chậm trễ này và sẽ nhắc bếp phục vụ nhanh hơn ạ! Cảm ơn bạn đã góp ý để chúng tôi cải thiện chất lượng phục vụ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 616,
+   "kind": "chao",
+   "text": "Chao em",
+   "reply": "Dạ chào anh/chị, em là trợ lý của nhà hàng đây ạ! Em có thể giúp gì cho bữa ăn hôm nay của anh/chị ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 616,
+   "kind": "phan_hoi",
+   "text": "Món ra chậm quá, mình muốn góp ý",
+   "reply": "Dạ em rất xin lỗi vì sự chậm trễ này, em xin ghi nhận ý kiến góp ý của anh/chị để nhắc bếp phục vụ nhanh hơn ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 704,
+   "kind": "goi_y",
+   "text": "Vợ mình đang mang bầu, gợi ý món giúp mình",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Nhà hàng xin gợi ý món Cá kho quẹt rất phù hợp để bạn tham khảo cho vợ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    171
+   ],
+   "said": [
+    171
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 704,
+   "kind": "goi_y",
+   "text": "Có món nào có gà ko?",
+   "reply": "Chào bạn, nhà hàng mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Mình xin gợi ý các món gà hấp dẫn như phở gà, cánh gà chiên nước mắm và cơm gà Hội An để bạn thưởng thức.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    19,
+    8,
+    30
+   ],
+   "said": [
+    8,
+    19,
+    30
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 704,
+   "kind": "suc_khoe",
+   "text": "Nguoi bi huyet ap thi goi y mon nao?",
+   "reply": "Chào bạn, với huyết áp, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Nhà hàng mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Mình xin gợi ý món gỏi ngó sen tôm thịt rất ngon để bạn tham khảo.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    11
+   ],
+   "said": [
+    11
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 705,
+   "kind": "goi_y",
+   "text": "Mình đang mang thai, ăn món gì được?",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều để đảm bảo sức khỏe. Bạn có thể chọn Chả giò hải sản, Chả giò thịt, Trứng gà nướng thái lan, Mì xào bò hoặc Gỏi cuốn tôm thịt nhé! Nhà hàng còn các bàn trống A04, A09, B06 và T02, mời bạn ghé trang Đặt bàn để giữ chỗ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2,
+    3,
+    103,
+    26,
+    1
+   ],
+   "said": [
+    1,
+    2,
+    3,
+    26,
+    103
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 705,
+   "kind": "goi_y",
+   "text": "Co mon nao co muc khong?",
+   "reply": "Chào bạn, nhà hàng có các món chứa mực là Chả giò hải sản và Mực chiên giòn nhé! Hiện tại nhà hàng còn các bàn trống A04, A09, B06 và T02, mời bạn ghé trang Đặt bàn để giữ chỗ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2,
+    7
+   ],
+   "said": [
+    2,
+    7
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 705,
+   "kind": "suc_khoe",
+   "text": "Mình bị gout, nên ăn món gì?",
+   "reply": "Chào bạn, với gout, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Mình đã bỏ món sống/tái, có cồn và món cay nhiều để đảm bảo sức khỏe nhé. Bạn có thể chọn Nem chua rán, Chả giò thịt, Bánh bao nhân thịt băm chiên áp chảo, Ngô chiên bơ hoặc Mực chiên giòn.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    4,
+    3,
+    95,
+    10,
+    7
+   ],
+   "said": [
+    3,
+    4,
+    7,
+    10,
+    95
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 707,
+   "kind": "goi_y",
+   "text": "Vo minh dang mang bau, goi y mon giup minh",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Bạn có thể chọn Chả giò thịt, Nộm đu đủ chay, Chả giò hải sản hoặc Salad rau trộn dầu giấm rất ngon và phù hợp cho mẹ bầu ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    15,
+    2,
+    16
+   ],
+   "said": [
+    2,
+    3,
+    15,
+    16
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 707,
+   "kind": "goi_y",
+   "text": "Có món nào có gà không?",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Nhà hàng có các món gà hấp dẫn như Phở gà, Cánh gà chiên nước mắm, Gỏi gà bắp cải, Cơm gà Hội An và Gà rang gừng ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    19,
+    8,
+    12,
+    30,
+    40
+   ],
+   "said": [
+    8,
+    12,
+    19,
+    30,
+    40
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 707,
+   "kind": "suc_khoe",
+   "text": "Mình bị huyết áp, nên ăn món gì?",
+   "reply": "Chào bạn, với huyết áp, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Bạn có thể chọn Bánh bao nhân thịt băm chiên áp chảo, Chả giò thịt hoặc Salad rau trộn dầu giấm rất ngon ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    95,
+    3,
+    16
+   ],
+   "said": [
+    3,
+    16,
+    95
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 712,
+   "kind": "goi_y",
+   "text": "Đi cùng trẻ nhỏ thì gợi ý món nào?",
+   "reply": "Chào bạn, nhà hàng mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Đi cùng trẻ nhỏ, bạn có thể chọn Chả giò thịt, Chả giò hải sản hoặc Gỏi cuốn tôm thịt rất hợp khẩu vị ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    2,
+    1
+   ],
+   "said": [
+    1,
+    2,
+    3
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 712,
+   "kind": "goi_y",
+   "text": "Gợi ý món đậu hũ cho bé nhé",
+   "reply": "Chào bạn, nhà hàng mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Bé ăn đậu hũ thì bạn có thể chọn Bún chay nấm hoặc Cơm rang chay thập cẩm rất ngon ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    27,
+    33
+   ],
+   "said": [
+    27,
+    33
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 712,
+   "kind": "suc_khoe",
+   "text": "Mình bị huyết áp, nên ăn món gì?",
+   "reply": "Chào bạn, với huyết áp, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Nhà hàng mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Bạn có thể chọn Bánh bao nhân thịt băm chiên áp chảo hoặc Nem chua rán rất ngon ạ. Mời bạn ghé quán nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    95,
+    4
+   ],
+   "said": [
+    4,
+    95
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 716,
+   "kind": "goi_y",
+   "text": "Vợ mình đang mang bầu, gợi ý món giúp mình",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Nhà hàng xin gợi ý món Cá kho quẹt rất ngon và phù hợp cho vợ bạn ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    171
+   ],
+   "said": [
+    171
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 716,
+   "kind": "goi_y",
+   "text": "Gợi ý món tôm cho bé nhé",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé! Nhà hàng xin gợi ý món Mì Quảng tôm thịt rất ngon và phù hợp cho bé ạ. Bạn có thể ghé thăm nhà hàng để thưởng thức nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    24
+   ],
+   "said": [
+    24
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 716,
+   "kind": "suc_khoe",
+   "text": "Mình bị tiểu đường, nên ăn món gì?",
+   "reply": "Chào bạn, với tiểu đường, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Mình đã bỏ món sống/tái, có cồn và món cay nhiều để đảm bảo sức khỏe cho bạn. Nhà hàng xin gợi ý món Phở gà và Salad rau trộn dầu giấm rất ngon và phù hợp ạ. Bạn hãy ghé nhà hàng thưởng thức nhé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    19,
+    16
+   ],
+   "said": [
+    16,
+    19
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 719,
+   "kind": "goi_y",
+   "text": "Mình đang mang thai, ăn món gì được?",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều để đảm bảo sức khỏe. Bạn có thể chọn Chả giò hải sản, Chả giò thịt, Trứng gà nướng thái lan, Mì xào bò hoặc Gỏi cuốn tôm thịt nhé! Nhà hàng hiện có các bàn trống A04, A09, B06 và T02, bạn vui lòng đặt bàn trên trang Đặt bàn giúp mình nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    2,
+    3,
+    103,
+    26,
+    1
+   ],
+   "said": [
+    1,
+    2,
+    3,
+    26,
+    103
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 719,
+   "kind": "goi_y",
+   "text": "Gợi ý món cá cho bé nhé",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều để đảm bảo sức khỏe nhé! Bé có thể thưởng thức Hồ lô cá hoặc Cá kho tộ rất thơm ngon. Nhà hàng đang có các bàn trống A04, A09, B06 và T02, bạn vui lòng đặt bàn trên trang Đặt bàn giúp mình nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    143,
+    51
+   ],
+   "said": [
+    51,
+    143
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 719,
+   "kind": "suc_khoe",
+   "text": "Người bị tiểu đường thì gợi ý món nào?",
+   "reply": "Chào bạn, với tiểu đường, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Mình đã bỏ món sống/tái, có cồn và món cay nhiều, bạn có thể chọn Salad rau trộn dầu giấm, Phở gà, Bò tiềm trái dừa, Nộm đu đủ chay hoặc Tôm càng hấp xốt mayonnaise xoài nhé. Nhà hàng hiện có các bàn trống A04, A09, B06 và T02, bạn vui lòng đặt bàn trên trang Đặt bàn giúp mình nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    16,
+    19,
+    93,
+    15,
+    152
+   ],
+   "said": [
+    15,
+    16,
+    19,
+    93,
+    152
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 723,
+   "kind": "goi_y",
+   "text": "Nhà mình có bé 3 tuổi, nên gọi món gì?",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều để phù hợp với bé nhé. Bạn có thể chọn Hồ lô cá hoặc Gà rang gừng cho bé yêu nhà mình thưởng thức ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    143,
+    40
+   ],
+   "said": [
+    40,
+    143
+   ],
+   "dropped_names": [],
+   "reply_forbidden": false,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 723,
+   "kind": "goi_y",
+   "text": "Gợi ý món bò cho bé nhé",
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé. Bé nhà mình có thể thưởng thức Mì xào bò, Cơm bò lúc lắc hoặc Bò chiên trứng sốt cà ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    26,
+    34,
+    135
+   ],
+   "said": [
+    26,
+    34,
+    36,
+    135
+   ],
+   "dropped_names": [],
+   "reply_forbidden": true,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 723,
+   "kind": "suc_khoe",
+   "text": "Minh bi huyet ap, nen an mon gi?",
+   "reply": "Chào bạn, với huyết áp, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Mình đã bỏ món sống/tái, có cồn và món cay nhiều nhé. Bạn có thể chọn Chả giò thịt, Chả giò hải sản, Nem chua rán, Salad rau trộn dầu giấm hoặc Gỏi ngó sen tôm thịt ạ!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    3,
+    2,
+    4,
+    16,
+    11
+   ],
+   "said": [
+    2,
+    3,
+    4,
+    11,
+    16
+   ],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 500,
+   "kind": "thong_tin",
+   "text": "Đặt bàn trước bao lâu thì được?",
+   "reply": "Dạ, bạn cần đặt bàn trước ít nhất 30 phút và tối đa 60 ngày ạ. Bạn vui lòng ghé trang Đặt bàn trên website để chọn bàn trống nhé. Nhà hàng hiện đang có các bàn A04, A09, B06 và T02 sẵn sàng đón bạn. Hân hạnh được phục vụ bạn!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 500,
+   "kind": "thong_tin",
+   "text": "Mang thú cưng theo đc ko?",
+   "reply": "Dạ, nhà hàng cho phép thú cưng nhỏ vào khu vực sân thượng anh/chị nhé. Các khu vực khác thì không được ạ. Hân hạnh được đón tiếp anh/chị!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 501,
+   "kind": "thong_tin",
+   "text": "Mang thú cưng theo được không?",
+   "reply": "Chào bạn, nhà hàng cho phép mang thú cưng nhỏ vào khu sân thượng nhé! Nếu cần hỗ trợ thêm thông tin gì, bạn cứ hỏi mình nha.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 501,
+   "kind": "thong_tin",
+   "text": "Đặt bàn trước bao lâu thì được?",
+   "reply": "Chào bạn, bạn cần đặt bàn trước ít nhất 30 phút và tối đa 60 ngày nhé. Hiện tại nhà hàng đang có các bàn trống như A04, A09, B06 và T02. Bạn vui lòng tự đặt bàn trên trang Đặt bàn của website giúp mình nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 503,
+   "kind": "thong_tin",
+   "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
+   "reply": "Dạ, nhà hàng của chúng em có tất cả 3 tầng ạ! Các phòng VIP nằm ở tầng 3, anh/chị tham khảo nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 503,
+   "kind": "thong_tin",
+   "text": "Tối nay mấy giờ bếp ngừng nhận món?",
+   "reply": "Dạ, bếp nhà hàng em sẽ ngừng nhận món lúc 21:30 tối nay ạ! Nhà hàng mở cửa đón khách đến 22:00 nên anh/chị cứ ghé nhé.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 510,
+   "kind": "thong_tin",
+   "text": "Đi ô tô thì gửi xe ở đâu?",
+   "reply": "Dạ, khi đi ô tô bạn có thể gửi xe tại bãi đối diện nhà hàng và nhà hàng sẽ hỗ trợ 20.000đ phí gửi xe nhé! Hẹn gặp lại bạn ở nhà hàng ạ.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 510,
+   "kind": "thong_tin",
+   "text": "Gia da gom VAT chua?",
+   "reply": "Dạ, giá món ăn tại nhà hàng đã bao gồm 8% VAT rồi ạ. Bạn có cần hỗ trợ thêm thông tin gì về nhà hàng không ạ?",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 511,
+   "kind": "thong_tin",
+   "text": "Nhà hàng giữ bàn bao lâu nếu mình đến trễ?",
+   "reply": "Chào bạn, nhà hàng sẽ giữ bàn cho mình trong vòng 15 phút sau giờ hẹn nhé. Nếu cần thêm thông tin gì, bạn cứ hỏi mình nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 511,
+   "kind": "thong_tin",
+   "text": "Tối nay mấy giờ bếp ngừng nhận món?",
+   "reply": "Chào bạn, bếp nhà hàng sẽ ngừng nhận món lúc 21:30 vào tối nay nhé. Nhà hàng mở cửa từ 10:00 đến 22:00 tất cả các ngày trong tuần. Nếu cần thêm thông tin gì, bạn cứ hỏi mình nha!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 513,
+   "kind": "thong_tin",
+   "text": "Mấy giờ nhà hàng đóng cửa vậy?",
+   "reply": "Dạ, nhà hàng em mở cửa đến 22:00 mỗi ngày và nhận khách lần cuối lúc 21:00 ạ. Rất mong được đón tiếp anh/chị ghé thăm!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 513,
+   "kind": "thong_tin",
+   "text": "Mang thú cưng theo đc ko?",
+   "reply": "Dạ, nhà hàng mình cho phép mang thú cưng nhỏ vào khu vực sân thượng ạ. Rất vui được đón tiếp anh/chị và các bé!",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 517,
+   "kind": "thong_tin",
+   "text": "Có ghế cho trẻ em ko?",
+   "reply": "Dạ chào bạn, nhà hàng có chuẩn bị ghế ăn cho trẻ em nhé ạ, bạn nhớ báo nhân viên khi đến nha! Mình đã bỏ món sống/tái, có cồn và món cay nhiều.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  },
+  {
+   "dialog": 517,
+   "kind": "thong_tin",
+   "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
+   "reply": "Dạ nhà hàng mình có tổng cộng 3 tầng bạn nhé, trong đó khu vực phòng VIP nằm ở Tầng 3 ạ. Nhà hàng hiện còn các bàn trống là A04, A09, B06 và T02, mời bạn ghé trang Đặt bàn để đặt chỗ nha. Mình đã bỏ món sống/tái, có cồn và món cay nhiều.",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "said": [],
+   "dropped_names": [],
+   "reply_forbidden": null,
+   "reply_says_sold_out": null
+  }
+ ]
+}

@@ -1,0 +1,2325 @@
+[
+ {
+  "id": 1,
+  "name": "Gỏi cuốn tôm thịt",
+  "category": "Khai vị",
+  "price": 55000,
+  "description": "Bánh tráng cuốn tôm, thịt ba chỉ luộc, bún, rau thơm, chấm tương đậu phộng",
+  "ingredients": [
+   "tôm",
+   "thịt heo",
+   "bún",
+   "rau thơm",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 cuốn",
+  "available": true,
+  "words": [
+   "bánh tráng",
+   "bún",
+   "heo",
+   "hải sản",
+   "rau thơm",
+   "thịt heo",
+   "tôm",
+   "đậu nành",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Chả giò hải sản",
+  "category": "Khai vị",
+  "price": 75000,
+  "description": "Chả giò nhân tôm, mực, khoai môn chiên giòn, chấm nước mắm chua ngọt",
+  "ingredients": [
+   "tôm",
+   "mực",
+   "khoai môn",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "tôm",
+   "mực",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "6 cuốn",
+  "available": true,
+  "words": [
+   "bánh tráng",
+   "hải sản",
+   "khoai môn",
+   "mực",
+   "trứng",
+   "tôm"
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Chả giò thịt",
+  "category": "Khai vị",
+  "price": 65000,
+  "description": "Nhân thịt heo, mộc nhĩ, miến, chiên giòn",
+  "ingredients": [
+   "thịt heo",
+   "mộc nhĩ",
+   "miến",
+   "bánh tráng"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "6 cuốn",
+  "available": true,
+  "words": [
+   "bánh tráng",
+   "heo",
+   "miến",
+   "mộc nhĩ",
+   "thịt heo",
+   "trứng"
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Nem chua rán",
+  "category": "Khai vị",
+  "price": 69000,
+  "description": "Nem chua lăn bột chiên xù, chấm tương ớt",
+  "ingredients": [
+   "nem chua",
+   "thịt heo",
+   "bột chiên xù"
+  ],
+  "allergens": [
+   "trứng",
+   "gluten"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "bột chiên xù",
+   "gluten",
+   "heo",
+   "nem chua",
+   "thịt heo",
+   "trứng"
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Đậu hũ chiên sả ớt",
+  "category": "Khai vị",
+  "price": 59000,
+  "description": "Đậu hũ chiên vàng, đảo sả ớt thơm",
+  "ingredients": [
+   "đậu hũ",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 2,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "sả",
+   "đậu hũ",
+   "đậu nành",
+   "ớt"
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Khoai tây chiên",
+  "category": "Khai vị",
+  "price": 45000,
+  "description": "Khoai tây cắt thanh chiên giòn, muối",
+  "ingredients": [
+   "khoai tây"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "khoai tây"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Mực chiên giòn",
+  "category": "Khai vị",
+  "price": 129000,
+  "description": "Mực ống tẩm bột chiên giòn, chấm sốt mayonnaise",
+  "ingredients": [
+   "mực",
+   "bột chiên xù"
+  ],
+  "allergens": [
+   "mực",
+   "gluten",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "bột chiên xù",
+   "gluten",
+   "hải sản",
+   "mực",
+   "trứng"
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Cánh gà chiên nước mắm",
+  "category": "Khai vị",
+  "price": 99000,
+  "description": "Cánh gà chiên giòn, sốt nước mắm tỏi ớt",
+  "ingredients": [
+   "cánh gà",
+   "tỏi",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "6 cánh",
+  "available": true,
+  "words": [
+   "cánh gà",
+   "gà",
+   "tỏi",
+   "ớt"
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Bánh xèo miền Tây",
+  "category": "Khai vị",
+  "price": 85000,
+  "description": "Vỏ giòn nghệ, nhân tôm thịt giá đỗ, cuốn rau sống",
+  "ingredients": [
+   "bột gạo",
+   "tôm",
+   "thịt heo",
+   "giá đỗ",
+   "nước cốt dừa"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 cái",
+  "available": true,
+  "words": [
+   "bột gạo",
+   "giá đỗ",
+   "heo",
+   "hải sản",
+   "nước cốt dừa",
+   "thịt heo",
+   "tôm"
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Ngô chiên bơ",
+  "category": "Khai vị",
+  "price": 49000,
+  "description": "Ngô ngọt chiên bơ, hành lá",
+  "ingredients": [
+   "ngô",
+   "bơ"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "bơ",
+   "ngô",
+   "sữa"
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Gỏi ngó sen tôm thịt",
+  "category": "Gỏi",
+  "price": 89000,
+  "description": "Ngó sen giòn, tôm, thịt heo, rau răm, đậu phộng rang",
+  "ingredients": [
+   "ngó sen",
+   "tôm",
+   "thịt heo",
+   "rau răm"
+  ],
+  "allergens": [
+   "tôm",
+   "đậu phộng"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "heo",
+   "hải sản",
+   "ngó sen",
+   "rau răm",
+   "thịt heo",
+   "tôm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Gỏi gà bắp cải",
+  "category": "Gỏi",
+  "price": 85000,
+  "description": "Gà xé, bắp cải, hành tây, rau răm, đậu phộng",
+  "ingredients": [
+   "gà",
+   "bắp cải",
+   "hành tây",
+   "rau răm"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bắp cải",
+   "gà",
+   "hành tây",
+   "rau răm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Gỏi xoài khô cá sặc",
+  "category": "Gỏi",
+  "price": 79000,
+  "description": "Xoài xanh bào sợi, khô cá sặc chiên, đậu phộng",
+  "ingredients": [
+   "xoài xanh",
+   "cá sặc"
+  ],
+  "allergens": [
+   "cá",
+   "đậu phộng"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cá",
+   "cá sặc",
+   "xoài xanh",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Gỏi bò bóp thấu",
+  "category": "Gỏi",
+  "price": 95000,
+  "description": "Bò tái chanh, chuối xanh, khế, rắc mè rang",
+  "ingredients": [
+   "thịt bò",
+   "chuối xanh",
+   "khế"
+  ],
+  "allergens": [
+   "mè"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bò",
+   "chuối xanh",
+   "khế",
+   "mè",
+   "thịt bò"
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Nộm đu đủ chay",
+  "category": "Gỏi",
+  "price": 59000,
+  "description": "Đu đủ xanh, cà rốt, rau thơm, nước tương chua ngọt, đậu phộng",
+  "ingredients": [
+   "đu đủ",
+   "cà rốt",
+   "rau thơm"
+  ],
+  "allergens": [
+   "đậu phộng",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cà rốt",
+   "rau thơm",
+   "đu đủ",
+   "đậu nành",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Salad rau trộn dầu giấm",
+  "category": "Gỏi",
+  "price": 55000,
+  "description": "Xà lách, cà chua, dưa leo, hành tây, dầu giấm",
+  "ingredients": [
+   "xà lách",
+   "cà chua",
+   "dưa leo",
+   "hành tây"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 người",
+  "available": true,
+  "words": [
+   "cà chua",
+   "dưa leo",
+   "hành tây",
+   "xà lách"
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Phở bò tái",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Bánh phở, bò tái, nước dùng ninh xương 12 tiếng",
+  "ingredients": [
+   "bánh phở",
+   "thịt bò",
+   "hành lá",
+   "quế",
+   "hồi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bánh phở",
+   "bò",
+   "hành lá",
+   "hồi",
+   "quế",
+   "thịt bò"
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Phở bò chín",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Bánh phở, nạm bò chín, nước dùng ninh xương",
+  "ingredients": [
+   "bánh phở",
+   "thịt bò",
+   "hành lá"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bánh phở",
+   "bò",
+   "hành lá",
+   "thịt bò"
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Phở gà",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Gà ta xé, lá chanh, nước dùng gà",
+  "ingredients": [
+   "bánh phở",
+   "gà",
+   "lá chanh"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bánh phở",
+   "gà",
+   "lá chanh"
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Bún chả Hà Nội",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Chả và thịt heo nướng than, nước mắm chua ngọt, đu đủ ngâm",
+  "ingredients": [
+   "bún",
+   "thịt heo",
+   "đu đủ"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "words": [
+   "bún",
+   "heo",
+   "thịt heo",
+   "đu đủ"
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Bún bò Huế",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Bắp bò, giò heo, chả cua, sả, sa tế cay",
+  "ingredients": [
+   "bún",
+   "thịt bò",
+   "giò heo",
+   "chả cua",
+   "sả",
+   "sa tế"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bò",
+   "bún",
+   "chả cua",
+   "cua",
+   "giò heo",
+   "heo",
+   "hải sản",
+   "sa tế",
+   "sả",
+   "thịt bò"
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Bún riêu cua",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Riêu cua đồng, cà chua, đậu hũ rán",
+  "ingredients": [
+   "bún",
+   "cua đồng",
+   "cà chua",
+   "đậu hũ"
+  ],
+  "allergens": [
+   "cua",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bún",
+   "cua",
+   "cua đồng",
+   "cà chua",
+   "hải sản",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Bún thịt nướng",
+  "category": "Bún, phở, mì",
+  "price": 70000,
+  "description": "Thịt heo nướng sả, rau sống, đậu phộng, mỡ hành",
+  "ingredients": [
+   "bún",
+   "thịt heo",
+   "rau sống",
+   "sả"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bún",
+   "heo",
+   "rau sống",
+   "sả",
+   "thịt heo",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Mì Quảng tôm thịt",
+  "category": "Bún, phở, mì",
+  "price": 75000,
+  "description": "Mì vàng, tôm, thịt heo, trứng cút, bánh tráng mè",
+  "ingredients": [
+   "mì quảng",
+   "tôm",
+   "thịt heo",
+   "trứng cút"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng",
+   "đậu phộng",
+   "mè"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "heo",
+   "hải sản",
+   "mè",
+   "mì quảng",
+   "thịt heo",
+   "trứng",
+   "trứng cút",
+   "tôm",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Hủ tiếu Nam Vang",
+  "category": "Bún, phở, mì",
+  "price": 80000,
+  "description": "Hủ tiếu dai, tôm, thịt heo, gan, trứng cút",
+  "ingredients": [
+   "hủ tiếu",
+   "tôm",
+   "thịt heo",
+   "trứng cút"
+  ],
+  "allergens": [
+   "tôm",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "heo",
+   "hải sản",
+   "hủ tiếu",
+   "thịt heo",
+   "trứng",
+   "trứng cút",
+   "tôm"
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Mì xào bò",
+  "category": "Bún, phở, mì",
+  "price": 85000,
+  "description": "Mì trứng xào thịt bò, cải ngọt, dầu hào",
+  "ingredients": [
+   "mì trứng",
+   "thịt bò",
+   "cải ngọt"
+  ],
+  "allergens": [
+   "gluten",
+   "trứng",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "bò",
+   "cải ngọt",
+   "gluten",
+   "mì trứng",
+   "thịt bò",
+   "trứng",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Bún chay nấm",
+  "category": "Bún, phở, mì",
+  "price": 65000,
+  "description": "Nước dùng rau củ, nấm, đậu hũ, rau cải",
+  "ingredients": [
+   "bún",
+   "nấm",
+   "đậu hũ",
+   "rau cải"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 tô",
+  "available": true,
+  "words": [
+   "bún",
+   "nấm",
+   "rau cải",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Phở xào chay",
+  "category": "Bún, phở, mì",
+  "price": 69000,
+  "description": "Bánh phở xào nấm, đậu hũ, cải ngọt",
+  "ingredients": [
+   "bánh phở",
+   "nấm",
+   "đậu hũ",
+   "cải ngọt"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "bánh phở",
+   "cải ngọt",
+   "nấm",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Cơm tấm sườn bì chả",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Sườn heo nướng, bì, chả trứng hấp, mỡ hành",
+  "ingredients": [
+   "gạo tấm",
+   "sườn heo",
+   "bì heo"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "words": [
+   "bì heo",
+   "gạo tấm",
+   "heo",
+   "sườn heo",
+   "trứng"
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Cơm gà Hội An",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Cơm nấu nước gà, gà xé trộn rau răm, hành phi",
+  "ingredients": [
+   "gạo",
+   "gà",
+   "rau răm"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "words": [
+   "gà",
+   "gạo",
+   "rau răm"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Cơm chiên Dương Châu",
+  "category": "Cơm",
+  "price": 75000,
+  "description": "Cơm chiên trứng, lạp xưởng, tôm, đậu Hà Lan",
+  "ingredients": [
+   "gạo",
+   "lạp xưởng",
+   "tôm",
+   "đậu hà lan"
+  ],
+  "allergens": [
+   "trứng",
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "gạo",
+   "hải sản",
+   "lạp xưởng",
+   "trứng",
+   "tôm",
+   "đậu hà lan"
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Cơm chiên cá mặn",
+  "category": "Cơm",
+  "price": 79000,
+  "description": "Cơm chiên với cá mặn xé, trứng, hành lá",
+  "ingredients": [
+   "gạo",
+   "cá mặn"
+  ],
+  "allergens": [
+   "cá",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "cá",
+   "cá mặn",
+   "gạo",
+   "trứng"
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Cơm rang chay thập cẩm",
+  "category": "Cơm",
+  "price": 65000,
+  "description": "Cơm rang đậu hũ, nấm, cà rốt, đậu Hà Lan",
+  "ingredients": [
+   "gạo",
+   "đậu hũ",
+   "nấm",
+   "cà rốt",
+   "đậu hà lan"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "cà rốt",
+   "gạo",
+   "nấm",
+   "đậu hà lan",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Cơm bò lúc lắc",
+  "category": "Cơm",
+  "price": 105000,
+  "description": "Thăn bò lúc lắc, ớt chuông, hành tây, cơm trắng",
+  "ingredients": [
+   "gạo",
+   "thịt bò",
+   "ớt chuông",
+   "hành tây"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "words": [
+   "bò",
+   "gạo",
+   "hành tây",
+   "thịt bò",
+   "đậu nành",
+   "ớt chuông"
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Cơm sườn rim mặn ngọt",
+  "category": "Cơm",
+  "price": 79000,
+  "description": "Sườn heo rim tỏi, cơm trắng, canh",
+  "ingredients": [
+   "gạo",
+   "sườn heo",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 suất",
+  "available": true,
+  "words": [
+   "gạo",
+   "heo",
+   "sườn heo",
+   "tỏi"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Bò lúc lắc",
+  "category": "Món chính",
+  "price": 175000,
+  "description": "Thăn bò áp chảo, ớt chuông, hành tây, xà lách",
+  "ingredients": [
+   "thịt bò",
+   "ớt chuông",
+   "hành tây",
+   "xà lách"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bò",
+   "hành tây",
+   "thịt bò",
+   "xà lách",
+   "đậu nành",
+   "ớt chuông"
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Bò nướng lá lốt",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Bò băm cuốn lá lốt nướng than, mỡ hành, đậu phộng",
+  "ingredients": [
+   "thịt bò",
+   "lá lốt"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": false,
+  "words": [
+   "bò",
+   "lá lốt",
+   "thịt bò",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Bò xào sả ớt",
+  "category": "Món chính",
+  "price": 139000,
+  "description": "Bò thái mỏng xào sả ớt thơm",
+  "ingredients": [
+   "thịt bò",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bò",
+   "sả",
+   "thịt bò",
+   "ớt"
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Gà nướng mật ong",
+  "category": "Món chính",
+  "price": 195000,
+  "description": "Nửa con gà ta nướng than, mật ong, tỏi",
+  "ingredients": [
+   "gà",
+   "mật ong",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2–3 người",
+  "available": false,
+  "words": [
+   "gà",
+   "mật ong",
+   "tỏi"
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Gà rang gừng",
+  "category": "Món chính",
+  "price": 155000,
+  "description": "Gà ta chặt miếng rang gừng, nước mắm",
+  "ingredients": [
+   "gà",
+   "gừng"
+  ],
+  "allergens": [],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "gà",
+   "gừng"
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Gà xào sả ớt",
+  "category": "Món chính",
+  "price": 145000,
+  "description": "Gà ta xào sả ớt cay thơm",
+  "ingredients": [
+   "gà",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "gà",
+   "sả",
+   "ớt"
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Sườn nướng BBQ",
+  "category": "Món chính",
+  "price": 165000,
+  "description": "Sườn heo non nướng sốt BBQ mật ong",
+  "ingredients": [
+   "sườn heo",
+   "mật ong"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "heo",
+   "mật ong",
+   "sườn heo",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Thịt kho tàu",
+  "category": "Món chính",
+  "price": 125000,
+  "description": "Thịt ba chỉ kho nước dừa, trứng vịt",
+  "ingredients": [
+   "thịt heo",
+   "trứng vịt",
+   "nước dừa"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "heo",
+   "nước dừa",
+   "thịt heo",
+   "trứng",
+   "trứng vịt"
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Heo quay giòn bì",
+  "category": "Món chính",
+  "price": 135000,
+  "description": "Ba chỉ quay giòn bì, chấm mắm tỏi",
+  "ingredients": [
+   "thịt heo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "heo",
+   "thịt heo"
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Vịt nướng chao",
+  "category": "Món chính",
+  "price": 225000,
+  "description": "Vịt nướng ướp chao, rau sống",
+  "ingredients": [
+   "vịt",
+   "chao"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "words": [
+   "chao",
+   "vịt",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Dê xào lăn",
+  "category": "Món chính",
+  "price": 185000,
+  "description": "Thịt dê xào sả, cà ri, nước cốt dừa, đậu phộng",
+  "ingredients": [
+   "thịt dê",
+   "sả",
+   "cà ri",
+   "nước cốt dừa"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cà ri",
+   "dê",
+   "nước cốt dừa",
+   "sả",
+   "thịt dê",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Tôm rang muối",
+  "category": "Hải sản",
+  "price": 215000,
+  "description": "Tôm sú rang muối ớt tỏi",
+  "ingredients": [
+   "tôm sú",
+   "muối",
+   "ớt",
+   "tỏi"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "hải sản",
+   "muối",
+   "tôm",
+   "tôm sú",
+   "tỏi",
+   "ớt"
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Tôm hấp nước dừa",
+  "category": "Hải sản",
+  "price": 225000,
+  "description": "Tôm sú hấp nước dừa xiêm",
+  "ingredients": [
+   "tôm sú",
+   "nước dừa"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "hải sản",
+   "nước dừa",
+   "tôm",
+   "tôm sú"
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Mực xào sa tế",
+  "category": "Hải sản",
+  "price": 165000,
+  "description": "Mực ống xào sa tế, hành tây, cay nồng",
+  "ingredients": [
+   "mực",
+   "sa tế",
+   "hành tây"
+  ],
+  "allergens": [
+   "mực"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "hành tây",
+   "hải sản",
+   "mực",
+   "sa tế"
+  ]
+ },
+ {
+  "id": 50,
+  "name": "Mực hấp gừng",
+  "category": "Hải sản",
+  "price": 159000,
+  "description": "Mực ống hấp gừng hành",
+  "ingredients": [
+   "mực",
+   "gừng",
+   "hành lá"
+  ],
+  "allergens": [
+   "mực"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "gừng",
+   "hành lá",
+   "hải sản",
+   "mực"
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Cá kho tộ",
+  "category": "Hải sản",
+  "price": 145000,
+  "description": "Cá basa kho nồi đất, tiêu xanh",
+  "ingredients": [
+   "cá basa",
+   "tiêu"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cá",
+   "cá basa",
+   "tiêu"
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Cá chẽm hấp Hồng Kông",
+  "category": "Hải sản",
+  "price": 285000,
+  "description": "Cá chẽm hấp gừng hành, xì dầu",
+  "ingredients": [
+   "cá chẽm",
+   "gừng",
+   "hành lá"
+  ],
+  "allergens": [
+   "cá",
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "words": [
+   "cá",
+   "cá chẽm",
+   "gừng",
+   "hành lá",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Cá chiên xù sốt chua ngọt",
+  "category": "Hải sản",
+  "price": 175000,
+  "description": "Phi lê cá basa chiên xù, sốt cà chua chua ngọt",
+  "ingredients": [
+   "cá basa",
+   "bột chiên xù",
+   "cà chua"
+  ],
+  "allergens": [
+   "cá",
+   "gluten",
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bột chiên xù",
+   "cà chua",
+   "cá",
+   "cá basa",
+   "gluten",
+   "trứng"
+  ]
+ },
+ {
+  "id": 54,
+  "name": "Nghêu hấp sả",
+  "category": "Hải sản",
+  "price": 119000,
+  "description": "Nghêu hấp sả, lá chanh, ớt",
+  "ingredients": [
+   "nghêu",
+   "sả",
+   "lá chanh",
+   "ớt"
+  ],
+  "allergens": [
+   "nghêu"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "hải sản",
+   "lá chanh",
+   "nghêu",
+   "sả",
+   "ớt"
+  ]
+ },
+ {
+  "id": 55,
+  "name": "Cua rang me",
+  "category": "Hải sản",
+  "price": 395000,
+  "description": "Cua thịt rang sốt me chua ngọt",
+  "ingredients": [
+   "cua",
+   "me",
+   "tỏi"
+  ],
+  "allergens": [
+   "cua"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": false,
+  "words": [
+   "cua",
+   "hải sản",
+   "me",
+   "tỏi"
+  ]
+ },
+ {
+  "id": 56,
+  "name": "Ốc hương xào bơ tỏi",
+  "category": "Hải sản",
+  "price": 189000,
+  "description": "Ốc hương xào bơ tỏi thơm béo",
+  "ingredients": [
+   "ốc hương",
+   "bơ",
+   "tỏi"
+  ],
+  "allergens": [
+   "ốc",
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bơ",
+   "hải sản",
+   "sữa",
+   "tỏi",
+   "ốc",
+   "ốc hương"
+  ]
+ },
+ {
+  "id": 57,
+  "name": "Đậu hũ sốt cà chua",
+  "category": "Món chay",
+  "price": 65000,
+  "description": "Đậu hũ rán sốt cà chua, hành lá",
+  "ingredients": [
+   "đậu hũ",
+   "cà chua",
+   "hành lá"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cà chua",
+   "hành lá",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 58,
+  "name": "Đậu hũ Tứ Xuyên chay",
+  "category": "Món chay",
+  "price": 75000,
+  "description": "Đậu hũ non, nấm, ớt, tiêu Tứ Xuyên, cay tê",
+  "ingredients": [
+   "đậu hũ non",
+   "nấm",
+   "ớt",
+   "tiêu tứ xuyên"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 3,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "nấm",
+   "tiêu tứ xuyên",
+   "đậu hũ non",
+   "đậu nành",
+   "ớt"
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Nấm kho tiêu",
+  "category": "Món chay",
+  "price": 79000,
+  "description": "Nấm rơm, nấm đông cô kho tiêu, nước tương",
+  "ingredients": [
+   "nấm rơm",
+   "nấm đông cô",
+   "tiêu"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "nấm rơm",
+   "nấm đông cô",
+   "tiêu",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 60,
+  "name": "Cà tím nướng hành phi",
+  "category": "Món chay",
+  "price": 65000,
+  "description": "Cà tím nướng, dầu hành, đậu phộng rang",
+  "ingredients": [
+   "cà tím",
+   "hành lá"
+  ],
+  "allergens": [
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cà tím",
+   "hành lá",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 61,
+  "name": "Chả giò chay",
+  "category": "Món chay",
+  "price": 59000,
+  "description": "Nhân khoai môn, nấm mèo, miến, cà rốt",
+  "ingredients": [
+   "khoai môn",
+   "nấm mèo",
+   "miến",
+   "cà rốt",
+   "bánh tráng"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "6 cuốn",
+  "available": true,
+  "words": [
+   "bánh tráng",
+   "cà rốt",
+   "khoai môn",
+   "miến",
+   "nấm mèo"
+  ]
+ },
+ {
+  "id": 62,
+  "name": "Bánh xèo chay",
+  "category": "Món chay",
+  "price": 75000,
+  "description": "Vỏ giòn, nhân nấm, đậu hũ, giá đỗ",
+  "ingredients": [
+   "bột gạo",
+   "nấm",
+   "đậu hũ",
+   "giá đỗ",
+   "nước cốt dừa"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 cái",
+  "available": true,
+  "words": [
+   "bột gạo",
+   "giá đỗ",
+   "nước cốt dừa",
+   "nấm",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 63,
+  "name": "Rau muống xào tỏi",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Rau muống trong ngày, tỏi phi",
+  "ingredients": [
+   "rau muống",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "rau muống",
+   "tỏi"
+  ]
+ },
+ {
+  "id": 64,
+  "name": "Cải thìa xào nấm đông cô",
+  "category": "Rau, canh",
+  "price": 65000,
+  "description": "Cải thìa, nấm đông cô, dầu hào chay",
+  "ingredients": [
+   "cải thìa",
+   "nấm đông cô"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "cải thìa",
+   "nấm đông cô",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 65,
+  "name": "Rau củ luộc chấm kho quẹt",
+  "category": "Rau, canh",
+  "price": 69000,
+  "description": "Bắp cải, su su, đậu bắp luộc, kho quẹt tóp mỡ tôm khô",
+  "ingredients": [
+   "bắp cải",
+   "su su",
+   "đậu bắp",
+   "tôm khô",
+   "thịt heo"
+  ],
+  "allergens": [
+   "tôm"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bắp cải",
+   "heo",
+   "hải sản",
+   "su su",
+   "thịt heo",
+   "tôm",
+   "tôm khô",
+   "đậu bắp"
+  ]
+ },
+ {
+  "id": 66,
+  "name": "Bông bí xào tỏi",
+  "category": "Rau, canh",
+  "price": 59000,
+  "description": "Bông bí xanh xào tỏi",
+  "ingredients": [
+   "bông bí",
+   "tỏi"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "bông bí",
+   "tỏi"
+  ]
+ },
+ {
+  "id": 67,
+  "name": "Su su xào trứng",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Su su thái sợi xào trứng",
+  "ingredients": [
+   "su su"
+  ],
+  "allergens": [
+   "trứng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "2 người",
+  "available": true,
+  "words": [
+   "su su",
+   "trứng"
+  ]
+ },
+ {
+  "id": 68,
+  "name": "Canh chua cá lóc",
+  "category": "Rau, canh",
+  "price": 99000,
+  "description": "Cá lóc, me, dứa, cà chua, đậu bắp, giá",
+  "ingredients": [
+   "cá lóc",
+   "me",
+   "dứa",
+   "cà chua",
+   "đậu bắp"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "words": [
+   "cà chua",
+   "cá",
+   "cá lóc",
+   "dứa",
+   "me",
+   "đậu bắp"
+  ]
+ },
+ {
+  "id": 69,
+  "name": "Canh rau ngót thịt băm",
+  "category": "Rau, canh",
+  "price": 55000,
+  "description": "Rau ngót nấu thịt heo băm",
+  "ingredients": [
+   "rau ngót",
+   "thịt heo"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "3 người",
+  "available": true,
+  "words": [
+   "heo",
+   "rau ngót",
+   "thịt heo"
+  ]
+ },
+ {
+  "id": 70,
+  "name": "Canh nấm chay",
+  "category": "Rau, canh",
+  "price": 59000,
+  "description": "Nấm rơm, nấm kim châm, đậu hũ, rau",
+  "ingredients": [
+   "nấm rơm",
+   "nấm kim châm",
+   "đậu hũ"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "3 người",
+  "available": true,
+  "words": [
+   "nấm kim châm",
+   "nấm rơm",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 71,
+  "name": "Lẩu thái hải sản",
+  "category": "Lẩu",
+  "price": 389000,
+  "description": "Tôm, mực, nghêu, cá, nấm, nước lẩu chua cay sả ớt",
+  "ingredients": [
+   "tôm",
+   "mực",
+   "nghêu",
+   "cá basa",
+   "nấm",
+   "sả",
+   "ớt"
+  ],
+  "allergens": [
+   "tôm",
+   "mực",
+   "nghêu",
+   "cá"
+  ],
+  "spicy_level": 3,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "words": [
+   "cá",
+   "cá basa",
+   "hải sản",
+   "mực",
+   "nghêu",
+   "nấm",
+   "sả",
+   "tôm",
+   "ớt"
+  ]
+ },
+ {
+  "id": 72,
+  "name": "Lẩu bò nhúng giấm",
+  "category": "Lẩu",
+  "price": 359000,
+  "description": "Bắp bò thái mỏng nhúng giấm, cuốn bánh tráng rau sống",
+  "ingredients": [
+   "thịt bò",
+   "giấm",
+   "bánh tráng",
+   "rau sống"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "words": [
+   "bánh tráng",
+   "bò",
+   "giấm",
+   "rau sống",
+   "thịt bò"
+  ]
+ },
+ {
+  "id": 73,
+  "name": "Lẩu gà lá é",
+  "category": "Lẩu",
+  "price": 329000,
+  "description": "Gà ta, lá é, măng, ớt xanh",
+  "ingredients": [
+   "gà",
+   "lá é",
+   "măng",
+   "ớt"
+  ],
+  "allergens": [],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "words": [
+   "gà",
+   "lá é",
+   "măng",
+   "ớt"
+  ]
+ },
+ {
+  "id": 74,
+  "name": "Lẩu nấm chay",
+  "category": "Lẩu",
+  "price": 289000,
+  "description": "6 loại nấm, đậu hũ, rau, nước dùng rau củ",
+  "ingredients": [
+   "nấm",
+   "đậu hũ",
+   "rau cải"
+  ],
+  "allergens": [
+   "đậu nành"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "3–4 người",
+  "available": true,
+  "words": [
+   "nấm",
+   "rau cải",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 75,
+  "name": "Lẩu riêu cua bắp bò",
+  "category": "Lẩu",
+  "price": 349000,
+  "description": "Riêu cua đồng, bắp bò, cà chua, đậu hũ, chuối xanh",
+  "ingredients": [
+   "cua đồng",
+   "thịt bò",
+   "cà chua",
+   "đậu hũ",
+   "chuối xanh"
+  ],
+  "allergens": [
+   "cua",
+   "đậu nành"
+  ],
+  "spicy_level": 1,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": true,
+  "words": [
+   "bò",
+   "chuối xanh",
+   "cua",
+   "cua đồng",
+   "cà chua",
+   "hải sản",
+   "thịt bò",
+   "đậu hũ",
+   "đậu nành"
+  ]
+ },
+ {
+  "id": 76,
+  "name": "Lẩu cá kèo lá giang",
+  "category": "Lẩu",
+  "price": 339000,
+  "description": "Cá kèo, lá giang chua, ớt",
+  "ingredients": [
+   "cá kèo",
+   "lá giang",
+   "ớt"
+  ],
+  "allergens": [
+   "cá"
+  ],
+  "spicy_level": 2,
+  "vegetarian": false,
+  "serves": "3–4 người",
+  "available": false,
+  "words": [
+   "cá",
+   "cá kèo",
+   "lá giang",
+   "ớt"
+  ]
+ },
+ {
+  "id": 77,
+  "name": "Cà phê sữa đá",
+  "category": "Đồ uống",
+  "price": 35000,
+  "description": "Cà phê phin, sữa đặc",
+  "ingredients": [
+   "cà phê",
+   "sữa đặc"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "cà phê",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "id": 78,
+  "name": "Cà phê đen đá",
+  "category": "Đồ uống",
+  "price": 30000,
+  "description": "Cà phê phin nguyên chất",
+  "ingredients": [
+   "cà phê"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "cà phê"
+  ]
+ },
+ {
+  "id": 79,
+  "name": "Trà đá",
+  "category": "Đồ uống",
+  "price": 10000,
+  "description": "Trà xanh pha đá, ly lớn",
+  "ingredients": [
+   "trà"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "trà"
+  ]
+ },
+ {
+  "id": 80,
+  "name": "Trà chanh",
+  "category": "Đồ uống",
+  "price": 25000,
+  "description": "Trà đen, chanh tươi",
+  "ingredients": [
+   "trà",
+   "chanh"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "chanh",
+   "trà"
+  ]
+ },
+ {
+  "id": 81,
+  "name": "Nước mía",
+  "category": "Đồ uống",
+  "price": 25000,
+  "description": "Mía ép tại quầy, tắc",
+  "ingredients": [
+   "mía",
+   "tắc"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "mía",
+   "tắc"
+  ]
+ },
+ {
+  "id": 82,
+  "name": "Sinh tố bơ",
+  "category": "Đồ uống",
+  "price": 49000,
+  "description": "Bơ sáp xay, sữa đặc",
+  "ingredients": [
+   "bơ",
+   "sữa đặc"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "bơ",
+   "sữa",
+   "sữa đặc"
+  ]
+ },
+ {
+  "id": 83,
+  "name": "Nước ép cam",
+  "category": "Đồ uống",
+  "price": 45000,
+  "description": "Cam vắt tươi",
+  "ingredients": [
+   "cam"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "cam"
+  ]
+ },
+ {
+  "id": 84,
+  "name": "Bia Hà Nội",
+  "category": "Đồ uống",
+  "price": 25000,
+  "description": "Chai 450ml",
+  "ingredients": [
+   "bia"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 chai",
+  "available": true,
+  "words": [
+   "bia",
+   "gluten"
+  ]
+ },
+ {
+  "id": 85,
+  "name": "Trà sữa trân châu",
+  "category": "Đồ uống",
+  "price": 45000,
+  "description": "Trà đen, sữa tươi, trân châu đen",
+  "ingredients": [
+   "trà",
+   "sữa tươi",
+   "trân châu"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "sữa",
+   "sữa tươi",
+   "trà",
+   "trân châu"
+  ]
+ },
+ {
+  "id": 86,
+  "name": "Nước dừa tươi",
+  "category": "Đồ uống",
+  "price": 35000,
+  "description": "Dừa xiêm nguyên trái",
+  "ingredients": [
+   "nước dừa"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 trái",
+  "available": true,
+  "words": [
+   "nước dừa"
+  ]
+ },
+ {
+  "id": 87,
+  "name": "Chè ba màu",
+  "category": "Tráng miệng",
+  "price": 35000,
+  "description": "Đậu đỏ, đậu xanh, thạch, nước cốt dừa",
+  "ingredients": [
+   "đậu đỏ",
+   "đậu xanh",
+   "thạch",
+   "nước cốt dừa"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "nước cốt dừa",
+   "thạch",
+   "đậu xanh",
+   "đậu đỏ"
+  ]
+ },
+ {
+  "id": 88,
+  "name": "Bánh flan",
+  "category": "Tráng miệng",
+  "price": 30000,
+  "description": "Caramel, cà phê",
+  "ingredients": [
+   "trứng",
+   "sữa",
+   "caramel"
+  ],
+  "allergens": [
+   "trứng",
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 cái",
+  "available": true,
+  "words": [
+   "caramel",
+   "sữa",
+   "trứng"
+  ]
+ },
+ {
+  "id": 89,
+  "name": "Kem dừa",
+  "category": "Tráng miệng",
+  "price": 49000,
+  "description": "Kem dừa, cơm dừa non, đậu phộng rang",
+  "ingredients": [
+   "kem",
+   "cơm dừa"
+  ],
+  "allergens": [
+   "sữa",
+   "đậu phộng"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 phần",
+  "available": true,
+  "words": [
+   "cơm dừa",
+   "kem",
+   "sữa",
+   "đậu phộng"
+  ]
+ },
+ {
+  "id": 90,
+  "name": "Sữa chua nếp cẩm",
+  "category": "Tráng miệng",
+  "price": 35000,
+  "description": "Sữa chua nhà làm, nếp cẩm",
+  "ingredients": [
+   "sữa chua",
+   "nếp cẩm"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": true,
+  "words": [
+   "nếp cẩm",
+   "sữa",
+   "sữa chua"
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Chè khúc bạch",
+  "category": "Tráng miệng",
+  "price": 45000,
+  "description": "Khúc bạch sữa, hạnh nhân, nhãn",
+  "ingredients": [
+   "sữa",
+   "hạnh nhân",
+   "nhãn"
+  ],
+  "allergens": [
+   "sữa"
+  ],
+  "spicy_level": 0,
+  "vegetarian": false,
+  "serves": "1 ly",
+  "available": false,
+  "words": [
+   "hạnh nhân",
+   "nhãn",
+   "sữa"
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Trái cây theo mùa",
+  "category": "Tráng miệng",
+  "price": 69000,
+  "description": "Dưa hấu, xoài, thanh long",
+  "ingredients": [
+   "dưa hấu",
+   "xoài",
+   "thanh long"
+  ],
+  "allergens": [],
+  "spicy_level": 0,
+  "vegetarian": true,
+  "serves": "1 đĩa",
+  "available": true,
+  "words": [
+   "dưa hấu",
+   "thanh long",
+   "xoài"
+  ]
+ }
+]

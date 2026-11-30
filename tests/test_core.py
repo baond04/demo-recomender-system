@@ -9,11 +9,11 @@ import numpy as np
 import pandas as pd
 import torch
 
-from pcrs.data import kcore, split_per_user
-from pcrs.metrics import ranking_metrics, rows_to_mask
-from pcrs.entities import Extractor, normalize
-from pcrs.models import SimGCLGraph, info_nce, normalized_adjacency, simgcl_noise, weighted_adjacency
-from pcrs.train import rec_loss
+from crs.data import kcore, split_per_user
+from crs.metrics import ranking_metrics, rows_to_mask
+from crs.entities import Extractor, normalize
+from crs.models import AttrGCL, info_nce, normalized_adjacency, simgcl_noise, weighted_adjacency
+from crs.train import rec_loss
 
 
 def close(a, b, tol=1e-5):
@@ -97,11 +97,11 @@ def test_graph_model_shapes_and_attr_effect():
     graph = {"n_attr": 2, "attr_item": torch.tensor([0, 1]), "attr_node": torch.tensor([0, 0]),
              "attr_weight": torch.tensor([1.0, 1.0]), "sim_i": torch.tensor([0]), "sim_j": torch.tensor([1]), "sim_w": torch.tensor([0.9])}
     ds = SimpleNamespace(n_users=2, n_items=3, train_u=torch.tensor([0, 1]), train_i=torch.tensor([0, 2]), device=dev, graph=graph)
-    m = SimGCLGraph(ds, dim=8, n_layers=2, graph="attr+sim")
+    m = AttrGCL(ds, dim=8, n_layers=2, graph="attr+sim")
     U, I = m.encode()
     assert U.shape == (2, 8) and I.shape == (3, 8)
     # Item 0 và 1 chung nút thuộc tính 0 nên biểu diễn Item 1 (không có cạnh người dùng) vẫn nhận tín hiệu từ người dùng 0
-    only_ui = SimGCLGraph(ds, dim=8, n_layers=2, graph="none")
+    only_ui = AttrGCL(ds, dim=8, n_layers=2, graph="none")
     only_ui.load_state_dict({k: v for k, v in m.state_dict().items() if k in only_ui.state_dict()}, strict=False)
     _, I0 = only_ui.encode()
     assert not torch.allclose(I[1], I0[1])

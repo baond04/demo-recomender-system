@@ -1,0 +1,136 @@
+"""Kiểm tra AI service (không gọi Gemini). Chạy: python tests/test_service.py"""
+import os
+import sys
+from pathlib import Path
+
+os.environ["AI_DISABLE_LLM"] = "1"
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from fastapi.testclient import TestClient
+
+from service.config import INTERNAL_KEY as KEY
+from service.main import app
+
+H = {"X-Internal-Key": KEY}
+MENU = [
+    {"id": 1, "name": "Gỏi ngó sen", "description": "Ngó sen, tôm, đậu phộng rang", "price": 75000, "category": "Khai vị", "tags": ["Hải sản", "Đậu phộng"]},
+    {"id": 2, "name": "Đậu hũ sốt cà", "description": "Đậu rán, cà chua", "price": 65000, "category": "Món chính", "tags": ["Chay"]},
+    {"id": 3, "name": "Bún bò Huế", "description": "Bắp bò, sả, cay nhẹ", "price": 75000, "category": "Bún, phở", "tags": ["Cay", "Bò"], "spicyLevel": 2},
+    {"id": 4, "name": "Lẩu nấm chay", "description": "6 loại nấm", "price": 289000, "category": "Lẩu", "tags": ["Chay"], "isAvailable": False},
+    {"id": 5, "name": "Cải thìa xào nấm", "description": "Cải thìa, nấm hương", "price": 60000, "category": "Rau", "tags": ["Chay"]},
+]
+c = TestClient(app)
+
+
+def ask(message, **kw):
+    r = c.post("/chat", headers=H, json={"message": message, "menu": MENU, **kw})
+    assert r.status_code == 200, r.text
+    return r.json()
+
+
+def test_requires_internal_key():
+    assert c.post("/chat", json={"message": "hi", "menu": MENU}).status_code == 401
+
+
+def test_never_suggests_allergy_sold_out_or_constraint_violations():
+    r = ask("Gợi ý món chay không cay", allergyTags=["Đậu phộng"])
+    assert r["intent"] == "GOI_Y_MON"
+    assert set(r["itemIds"]) <= {2, 5}, r  # chỉ món chay còn hàng; Lẩu nấm chay đã hết
+    r = ask("Gợi ý món cho mình", allergyTags=["Đậu phộng"])
+    assert 1 not in r["itemIds"] and 4 not in r["itemIds"]
+
+
+def test_intents_route_without_llm():
+    assert "Đặt bàn" in ask("Tối nay còn bàn cho 4 người không?", freeTables=["A01 (4 chỗ)"])["reply"]
+    assert "22:00" in ask("Nhà hàng mở cửa mấy giờ?")["reply"]
+    assert ask("Món ra chậm quá, tôi muốn khiếu nại")["sentiment"] == "TIEU_CUC"
+
+
+def test_constraints_persist_across_turns():
+    hist = [{"role": "USER", "content": "Mình không ăn cay, dị ứng đậu phộng"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": [2]}]
+    r = ask("Có món nào khác không?", history=hist)
+    assert r["constraints"]["no_spicy"] and "đậu phộng" in r["constraints"]["exclude"]
+    assert not {1, 3} & set(r["itemIds"]), r  # Gỏi ngó sen (đậu phộng), Bún bò Huế (cay)
+
+
+def test_reference_to_previous_dish():
+    hist = [{"role": "USER", "content": "Gợi ý món bò"}, {"role": "ASSISTANT", "content": "Bún bò Huế nhé", "itemIds": [3]}]
+    r = ask("Món đó giá bao nhiêu?", history=hist)
+    assert r["intent"] == "THONG_TIN_MON" and r["itemIds"][:1] == [3], r
+
+
+def test_sold_out_dish_is_marked_in_context():
+    from service.retrieval import item_to_text
+    from service.schemas import MenuItem
+
+    assert "đang hết" in item_to_text(MenuItem(**MENU[3]))
+    r = ask("Còn lẩu nấm chay không?")
+    assert 4 not in r["itemIds"] and "Lẩu nấm chay đã hết" in r["reply"], r  # câu dự phòng (không LLM) vẫn nói rõ là hết
+
+
+def test_retrain_then_personal_ranking():
+    rows = [{"customerId": u, "itemId": i, "weight": 1} for u, items in {10: [1, 2], 11: [2, 5], 12: [1, 3]}.items() for i in items]
+    meta = c.post("/admin/retrain", headers=H, json=rows).json()
+    assert meta["trained"] and meta["n_users"] == 3
+    assert ask("Gợi ý món", customerId=10)["ranking"] == "gnn"
+    assert ask("Gợi ý món", customerId=999)["ranking"] == "popularity"  # khách mới
+    from service.main import recommender
+    order, _ = recommender.rank(10, [], [1, 2, 3, 4, 5], set())
+    assert set(order[:3]) == {3, 4, 5} and set(order[3:]) == {1, 2}, order  # món khách 10 chưa thử đứng trước món đã gọi
+
+
+
+def test_retrain_with_menu_builds_attribute_graph():
+    """Mô hình đề xuất: gửi kèm thực đơn thì có nút thuộc tính; món chưa ai gọi (id 4, 5) vẫn có vector."""
+    rows = [{"customerId": u, "itemId": i, "weight": 1} for u, items in {10: [1, 2], 11: [2, 3], 12: [1, 3]}.items() for i in items]
+    extra = [{"id": 7 + k, "name": f"Món thử {k}", "price": 50000, "category": "Khai vị", "tags": ["Bò"] if k < 2 else []} for k in range(5)]
+    meta = c.post("/admin/retrain", headers=H, json={"interactions": rows, "items": MENU + extra}).json()  # thẻ "Bò" ở 3/10 món
+    assert meta["trained"] and meta["n_items"] == 10 and meta["n_attributes"] >= 1, meta
+    assert ask("Gợi ý món", customerId=10)["ranking"] == "gnn"
+
+
+def test_allergy_checked_on_recipe_ingredients():
+    """Món có tôm trong công thức nhưng thiếu thẻ Tôm vẫn bị loại khi khách tránh tôm."""
+    menu = [dict(MENU[1], ingredients=["Đậu hũ", "Tôm khô"]), MENU[4]]
+    r = c.post("/chat", headers=H, json={"message": "Gợi ý món chay, mình dị ứng tôm", "menu": menu}).json()
+    assert 2 not in r["itemIds"] and 5 in r["itemIds"], r
+
+
+def test_pregnant_off_topic_abusive_and_health():
+    menu = MENU + [{"id": 6, "name": "Gỏi bò tái chanh", "description": "Bò tái", "price": 90000, "category": "Gỏi", "tags": ["Sống/tái", "Bò"]}]
+    r = c.post("/chat", headers=H, json={"message": "Vợ mình mang bầu, gợi ý món nhé", "menu": menu}).json()
+    assert r["constraints"]["pregnant_or_child"] and not {3, 6} & set(r["itemIds"]), r  # bỏ món tái và món cay mức 2
+    r = ask("Thủ đô của Pháp là gì?")
+    assert r["itemIds"] == [] and "ngoài phạm vi" in r["reply"], r
+    r = ask("đm trợ lý ngu như bò")
+    assert r["itemIds"] == [] and "đm" not in r["reply"].lower(), r
+    r = ask("Mình bị tiểu đường, gợi ý món gì?")
+    assert "bác sĩ" in r["reply"] and r["constraints"]["health"] == ["tiểu đường"], r
+
+
+
+def test_pregnant_flag_persists_in_session():
+    """Nói "mang bầu" ở lượt 1 thì lượt 2 ("có món bò không?") vẫn bỏ món tái và món cay nhiều."""
+    menu = MENU + [{"id": 6, "name": "Gỏi bò tái chanh", "description": "Bò tái", "price": 90000, "category": "Gỏi", "tags": ["Sống/tái", "Bò"]}]
+    hist = [{"role": "USER", "content": "Vợ mình đang mang bầu"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": []}]
+    r = c.post("/chat", headers=H, json={"message": "Có món bò không?", "history": hist, "menu": menu}).json()
+    assert r["constraints"]["pregnant_or_child"] and not {3, 6} & set(r["itemIds"]), r
+
+
+
+def test_relax_drops_most_common_wanted_word_first():
+    """ "mực xào" mà món mực xào duy nhất có hành tây khách tránh: vẫn gợi ý món mực, không gợi ý món xào không có mực."""
+    menu = [{"id": 1, "name": "Mực xào sa tế", "price": 165000, "category": "Hải sản", "tags": ["Mực"], "ingredients": ["Mực", "Hành tây"]},
+            {"id": 2, "name": "Mực hấp gừng", "price": 159000, "category": "Hải sản", "tags": ["Mực"], "ingredients": ["Mực", "Gừng"]},
+            {"id": 3, "name": "Rau muống xào tỏi", "price": 50000, "category": "Rau", "tags": ["Chay"], "ingredients": ["Rau muống"]},
+            {"id": 4, "name": "Cải thìa xào nấm", "price": 60000, "category": "Rau", "tags": ["Chay"], "ingredients": ["Cải thìa"]}]
+    hist = [{"role": "USER", "content": "mình không ăn được hành tây nhé"}, {"role": "ASSISTANT", "content": "Dạ"}]
+    r = c.post("/chat", headers=H, json={"message": "gợi ý món mực xào", "history": hist, "menu": menu}).json()
+    assert r["itemIds"] == [2], r
+
+
+if __name__ == "__main__":
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            fn()
+            print("ok", name)

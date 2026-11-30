@@ -1,0 +1,171 @@
+{
+  "n_requested": 200,
+  "n_success_per_system": {
+    "Vanilla LLM": 200,
+    "Vanilla RAG": 200,
+    "GNN+GCL+RAG": 200
+  },
+  "n_evaluated_common": 200,
+  "systems": {
+    "Vanilla LLM": {
+      "BLEU-4": 0.007204523598073904,
+      "ROUGE-L": {
+        "mean": 0.08399416477983401,
+        "ci95": [
+          0.07511609104806145,
+          0.09338174852693522
+        ]
+      },
+      "Distinct-1": 0.22403003754693368,
+      "Distinct-2": 0.5903352198519809,
+      "Recall@1": {
+        "mean": 0.05916666666666666,
+        "ci95": [
+          0.03247916666666667,
+          0.08918749999999998
+        ]
+      },
+      "Recall@5": {
+        "mean": 0.15791666666666665,
+        "ci95": [
+          0.11375,
+          0.2075
+        ]
+      },
+      "Recall@10": {
+        "mean": 0.16833333333333336,
+        "ci95": [
+          0.12333333333333332,
+          0.21670833333333328
+        ]
+      },
+      "movie_titles_in_catalog_pct": 88.41832324978392,
+      "avg_movies_listed": 5.785,
+      "share_from_gnn_list_pct": null,
+      "avg_reply_words": 23.97,
+      "latency_seconds_p50": 1.4995347000003676,
+      "latency_seconds_p95": 4.967967415000748
+    },
+    "Vanilla RAG": {
+      "BLEU-4": 0.008849248208147862,
+      "ROUGE-L": {
+        "mean": 0.09500056884615303,
+        "ci95": [
+          0.08627952124828236,
+          0.10512078204122122
+        ]
+      },
+      "Distinct-1": 0.2588989608666814,
+      "Distinct-2": 0.6060606060606061,
+      "Recall@1": {
+        "mean": 0.06041666666666666,
+        "ci95": [
+          0.03247916666666667,
+          0.09167708333333331
+        ]
+      },
+      "Recall@5": {
+        "mean": 0.1379166666666667,
+        "ci95": [
+          0.09665625,
+          0.185
+        ]
+      },
+      "Recall@10": {
+        "mean": 0.15208333333333332,
+        "ci95": [
+          0.10875,
+          0.20041666666666663
+        ]
+      },
+      "movie_titles_in_catalog_pct": 90.54276315789474,
+      "avg_movies_listed": 6.08,
+      "share_from_gnn_list_pct": null,
+      "avg_reply_words": 22.615,
+      "latency_seconds_p50": 1.1982228999841027,
+      "latency_seconds_p95": 1.4378720900116604
+    },
+    "GNN+GCL+RAG": {
+      "BLEU-4": 0.011964537947156071,
+      "ROUGE-L": {
+        "mean": 0.09395937249919432,
+        "ci95": [
+          0.08471248131139944,
+          0.1046692495200339
+        ]
+      },
+      "Distinct-1": 0.23680036256514841,
+      "Distinct-2": 0.5817707097080466,
+      "Recall@1": {
+        "mean": 0.045,
+        "ci95": [
+          0.022437500000000003,
+          0.0725
+        ]
+      },
+      "Recall@5": {
+        "mean": 0.11,
+        "ci95": [
+          0.0675,
+          0.15
+        ]
+      },
+      "Recall@10": {
+        "mean": 0.1375,
+        "ci95": [
+          0.095,
+          0.185
+        ]
+      },
+      "movie_titles_in_catalog_pct": 99.93573264781492,
+      "avg_movies_listed": 7.78,
+      "share_from_gnn_list_pct": 93.86666666666667,
+      "avg_reply_words": 22.065,
+      "latency_seconds_p50": 0.9899478000006638,
+      "latency_seconds_p95": 1.2344955149776065
+    }
+  },
+  "meta": {
+    "llm": "gemini-3.5-flash-lite",
+    "temperature": 0.2,
+    "max_output_tokens": 800,
+    "n_requested": 200,
+    "gnn": "GNN+GCL (CE)",
+    "gnn_seed": 0,
+    "top_n": 10,
+    "rag": {
+      "candidates": 20,
+      "selected": 3,
+      "mmr_lambda": 0.7
+    },
+    "sample_seed": 2026
+  },
+  "reference": {
+    "Distinct-1": 0.31819656179046385,
+    "Distinct-2": 0.7568505029483177,
+    "avg_reply_words": 15.415
+  },
+  "gnn_list_only": {
+    "Recall@1": {
+      "mean": 0.01625,
+      "ci95": [
+        0.00375,
+        0.03375
+      ]
+    },
+    "Recall@5": {
+      "mean": 0.0925,
+      "ci95": [
+        0.0575,
+        0.13006249999999994
+      ]
+    },
+    "Recall@10": {
+      "mean": 0.1475,
+      "ci95": [
+        0.1,
+        0.195
+      ]
+    }
+  }
+}

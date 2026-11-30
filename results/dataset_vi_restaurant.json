@@ -1,0 +1,164 @@
+{
+  "dataset": "Nhà hàng Việt mô phỏng (tự xây dựng)",
+  "seed": 2026,
+  "generator": "crs/vi_restaurant.py",
+  "menu": {
+    "n_items": 300,
+    "from_handwritten": 92,
+    "from_vifoodrec": 208,
+    "by_category": {
+      "Món chính": 59,
+      "Hải sản": 44,
+      "Bún, phở, mì": 34,
+      "Rau, canh": 30,
+      "Khai vị": 28,
+      "Gỏi": 22,
+      "Lẩu": 22,
+      "Cơm": 19,
+      "Món chay": 16,
+      "Tráng miệng": 16,
+      "Đồ uống": 10
+    },
+    "vegetarian": 44,
+    "spicy": 120,
+    "sold_out": 14,
+    "price_min_median_max": [
+      10000,
+      92500,
+      470000
+    ]
+  },
+  "customers": {
+    "n": 1000,
+    "vegetarian": 51,
+    "with_allergy": 358,
+    "visits_mean": 11.631,
+    "visits_min_max": [
+      3,
+      61
+    ]
+  },
+  "orders": 11631,
+  "order_lines": 46128,
+  "lines_per_order": 3.9659530564869745,
+  "reviews": 13775,
+  "rating_counts": {
+    "1": 551,
+    "2": 827,
+    "3": 2479,
+    "4": 4132,
+    "5": 5786
+  },
+  "interactions": {
+    "n": 18018,
+    "density": 0.06006,
+    "per_user_min_median_max": [
+      3,
+      17,
+      62
+    ],
+    "repeat_pairs_share": 0.3961038961038961
+  },
+  "time_range": [
+    "2025-11-21 11:07:00",
+    "2026-11-20 20:57:00"
+  ],
+  "signal": {
+    "top10pct_items_share_of_interactions": 0.38866688866688864,
+    "item_mean_rating_std_observed": 0.6039397392407383,
+    "item_mean_rating_std_if_noise": 0.24021151018888168,
+    "split_half_item_popularity_corr": 0.9828262158965332,
+    "note": "Nếu không có tín hiệu: top 10% món ≈ 10% tương tác, độ lệch trung bình theo món ≈ mức nhiễu, tương quan nửa–nửa ≈ 0"
+  },
+  "signal_vifoodrec_same_checks": {
+    "top10pct_items_share_of_interactions": 0.1495637138606297,
+    "item_mean_rating_std_observed": 0.23131113347141868,
+    "item_mean_rating_std_if_noise": 0.2348626256652418,
+    "split_half_item_popularity_corr": -0.0010097447031646475,
+    "note": "Nếu không có tín hiệu: top 10% món ≈ 10% tương tác, độ lệch trung bình theo món ≈ mức nhiễu, tương quan nửa–nửa ≈ 0"
+  },
+  "config": {
+    "customer": {
+      "n": 1000,
+      "vegetarian": 0.06,
+      "allergy_count_p": [
+        0.68,
+        0.25,
+        0.07
+      ],
+      "allergies": {
+        "tôm": 0.22,
+        "hải sản": 0.2,
+        "đậu phộng": 0.15,
+        "sữa": 0.1,
+        "trứng": 0.08,
+        "cua": 0.08,
+        "cá": 0.06,
+        "mè": 0.05,
+        "đậu nành": 0.03,
+        "gluten": 0.03
+      },
+      "spice_p": [
+        0.25,
+        0.35,
+        0.25,
+        0.15
+      ],
+      "budget": {
+        "thấp": 0.3,
+        "vừa": 0.5,
+        "cao": 0.2
+      },
+      "price_sensitivity": {
+        "thấp": 1.6,
+        "vừa": 0.8,
+        "cao": 0.2
+      },
+      "visits_median": 9,
+      "visits_sigma": 0.7,
+      "visits_min": 3,
+      "visits_max": 80,
+      "party_p": {
+        "1": 0.12,
+        "2": 0.33,
+        "3": 0.17,
+        "4": 0.2,
+        "5": 0.08,
+        "6": 0.1
+      },
+      "latent_dim": 8
+    },
+    "utility_weights": {
+      "quality": 1.0,
+      "popular": 0.6,
+      "protein": 1.0,
+      "category": 0.7,
+      "latent": 1.2,
+      "spice": 1.2,
+      "price": 1.0,
+      "meal": 0.5,
+      "repeat": 0.8,
+      "pair": 1.0
+    },
+    "rated_share": 0.3,
+    "rating_share": [
+      0.04,
+      0.06,
+      0.18,
+      0.3,
+      0.42
+    ],
+    "quota_vifoodrec": {
+      "Món chính": 48,
+      "Hải sản": 34,
+      "Rau, canh": 22,
+      "Bún, phở, mì": 22,
+      "Khai vị": 18,
+      "Lẩu": 16,
+      "Gỏi": 16,
+      "Cơm": 12,
+      "Tráng miệng": 10,
+      "Món chay": 10
+    }
+  }
+}
