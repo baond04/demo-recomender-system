@@ -50,3 +50,6 @@ results/redial_e5/cache/
 results/logs/*smoke*
 results/logs/*.err
 results/logs/*.out
+
+# ảnh chụp, nhật ký của Playwright MCP khi thử giao diện
+.playwright-mcp/

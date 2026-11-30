@@ -206,9 +206,12 @@ def llm_config(model: str):
     return cfg
 
 
+GEMINI_ORDER = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.5-flash"]
+
+
 def choose_model(client, wanted: str | None) -> str:
     """Danh sách của API có thể còn model đã ngừng phục vụ, nên phải gọi thử mới biết model dùng được."""
-    order = [wanted] if wanted else ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.5-flash"]
+    order = [wanted] if wanted else GEMINI_ORDER
     tried = {}
     for name in order:
         try:

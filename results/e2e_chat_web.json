@@ -1,0 +1,1032 @@
+{
+ "turns": 50,
+ "passed": 50,
+ "rows": [
+  {
+   "scenario": "10_mon_nuoc",
+   "text": "Gợi ý 10 món nước",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở bò tái",
+    "Phở gà",
+    "Bún bò Huế",
+    "Bún riêu cua",
+    "Lẩu bò nhúng giấm",
+    "Lẩu nấm chay",
+    "Lẩu thái hải sản"
+   ],
+   "constraints": {
+    "include": [
+     "món nước"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý một số món nước hấp dẫn như phở bò tái, phở gà và bún bò Huế nhé. Ngoài ra, nhà hàng còn có bún riêu cua, lẩu bò nhúng giấm, lẩu nấm chay và lẩu thái hải sản rất ngon để bạn thưởng thức.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "10_do_uong",
+   "text": "Gợi ý 10 đồ uống",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Trà đá",
+    "Cà phê sữa đá",
+    "Trà chanh",
+    "Bia Hà Nội",
+    "Nước mía",
+    "Sinh tố bơ",
+    "Cà phê đen đá",
+    "Nước dừa tươi",
+    "Trà sữa trân châu",
+    "Nước ép cam"
+   ],
+   "constraints": {
+    "include": [
+     "đồ uống"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý danh sách đồ uống gồm Trà đá, Cà phê sữa đá, Trà chanh, Bia Hà Nội, Nước mía, Sinh tố bơ, Cà phê đen đá, Nước dừa tươi, Trà sữa trân châu và Nước ép cam nhé! Bạn có muốn chọn món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "10_mon_bo",
+   "text": "Gợi ý 10 món bò",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở bò tái",
+    "Bún bò Huế",
+    "Lẩu bò nhúng giấm",
+    "Bò lúc lắc",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Salad bò dưa kiệu",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Gỏi bò bóp thấu",
+    "Bắp bò luộc gừng sả",
+    "Bắp rim khô bò lá chanh"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, mình gửi bạn danh sách các món bò hấp dẫn bên mình nhé: Phở bò tái, Bún bò Huế, Lẩu bò nhúng giấm, Bò lúc lắc, Bánh bò nướng bằng nồi cơm điện, Salad bò dưa kiệu, Thịt bò xào kiểu Hàn Quốc, Gỏi bò bóp thấu, Bắp bò luộc gừng sả và Bắp rim khô bò lá chanh. Bạn thích món nào để mình giới thiệu thêm cho bạn nha!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "thit_lon_khong_hanh_tay",
+   "text": "Gợi ý tôi món thịt lợn không có hành tây",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bánh cuốn nóng nhân thịt",
+    "Cơm tấm sườn bì chả",
+    "Thịt heo chiên",
+    "Gỏi cuốn tôm thịt",
+    "Bánh da heo khoai môn"
+   ],
+   "constraints": {
+    "include": [
+     "heo"
+    ],
+    "exclude": [
+     "hành tây"
+    ]
+   },
+   "reply": "Chào bạn, mình sẽ tránh hành tây trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Gợi ý bạn món Bánh cuốn nóng nhân thịt, Cơm tấm sườn bì chả, Thịt heo chiên, Gỏi cuốn tôm thịt và Bánh da heo khoai môn nhé! Bạn có muốn chọn món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "bo_mang_bau_mien_nam",
+   "text": "Gợi ý 10 món bò",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở bò tái",
+    "Bún bò Huế",
+    "Lẩu bò nhúng giấm",
+    "Bò lúc lắc",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Salad bò dưa kiệu",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Gỏi bò bóp thấu",
+    "Bắp bò luộc gừng sả",
+    "Bắp rim khô bò lá chanh"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý các món bò ngon như Phở bò tái, Bún bò Huế, Lẩu bò nhúng giấm và Bò lúc lắc nhé. Nhà hàng mình còn có Bánh bò nướng bằng nồi cơm điện, Salad bò dưa kiệu, Thịt bò xào kiểu Hàn Quốc và Gỏi bò bóp thấu. Ngoài ra, bạn có thể thưởng thức Bắp bò luộc gừng sả hoặc Bắp rim khô bò lá chanh nha!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "bo_mang_bau_mien_nam",
+   "text": "Tôi đang mang bầu",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Lẩu bò nhúng giấm",
+    "Lẩu bò viên khổng lồ",
+    "Mì xào bò",
+    "Phở bò chín",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Salad bò dưa kiệu",
+    "Bò lúc lắc",
+    "Bắp rim khô bò lá chanh",
+    "Bắp bò luộc gừng sả",
+    "Phở cuộn trứng sốt bò bằm tứ xuyên"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ],
+    "pregnant_or_child": true
+   },
+   "reply": "Chào bạn, mình đã bỏ món sống/tái, có cồn và món cay nhiều để đảm bảo sức khỏe nhé. Bạn có thể tham khảo các món như Lẩu bò nhúng giấm, Mì xào bò hoặc Phở bò chín rất ngon và phù hợp nè.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "bo_mang_bau_mien_nam",
+   "text": "Tôi thích ăn món miền Nam",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bò lúc lắc"
+   ],
+   "constraints": {
+    "include": [
+     "bò",
+     "miền nam"
+    ],
+    "pregnant_or_child": true
+   },
+   "reply": "Chào bạn, mình xin gợi ý món Bò lúc lắc mang hương vị miền Nam rất thơm ngon và hấp dẫn nhé! Món này có giá 165.000đ và không cay nên rất phù hợp với sở thích của bạn.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "so_sanh_theo_thu_tu",
+   "text": "Gợi ý 10 món bò",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở bò tái",
+    "Bún bò Huế",
+    "Lẩu bò nhúng giấm",
+    "Bò lúc lắc",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Salad bò dưa kiệu",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Gỏi bò bóp thấu",
+    "Bắp bò luộc gừng sả",
+    "Bắp rim khô bò lá chanh"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý các món bò hấp dẫn như Phở bò tái, Bún bò Huế, Lẩu bò nhúng giấm, Bò lúc lắc và Bánh bò nướng bằng nồi cơm điện nhé. Bạn cũng có thể thử Salad bò dưa kiệu, Thịt bò xào kiểu Hàn Quốc, Gỏi bò bóp thấu, Bắp bò luộc gừng sả hoặc Bắp rim khô bò lá chanh nha. Bạn muốn chọn món nào để thưởng thức ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "so_sanh_theo_thu_tu",
+   "text": "So sánh món thứ 2 và món thứ 5",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế",
+    "Bánh bò nướng bằng nồi cơm điện"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, Bún bò Huế là món nước miền Trung có giá 75.000đ, cay mức 2/3 với bắp bò và giò heo. Trong khi đó, Bánh bò nướng bằng nồi cơm điện là món cơm dân dã miền Nam không cay, có giá 105.000đ. Bạn thích thưởng thức món nào hơn ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "so_sanh_theo_thu_tu",
+   "text": "Món nào rẻ hơn?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, trong các món đang so sánh thì Bún bò Huế có giá 75.000đ nhé. Bạn muốn thưởng thức món này không ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "so_sanh_theo_ten",
+   "text": "So sánh Phở bò tái và Bò lúc lắc",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở bò tái",
+    "Bò lúc lắc"
+   ],
+   "constraints": {
+    "include": [
+     "phở",
+     "bò",
+     "tái",
+     "lúc",
+     "lắc"
+    ]
+   },
+   "reply": "Chào bạn, Phở bò tái là món nước với bò tái và nước dùng ninh xương, còn Bò lúc lắc là món chính gồm thăn bò áp chảo ăn kèm salad nhé! Cả hai món này đều không cay và rất ngon miệng.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "hoi_mon_theo_thu_tu",
+   "text": "Gợi ý 5 món gà",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở gà",
+    "Gỏi gà bắp cải",
+    "Gà chiên giòn",
+    "Cánh gà nướng",
+    "Cơm gà Hội An"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ]
+   },
+   "reply": "Chào bạn, bên mình có các món gà hấp dẫn như Phở gà, Gỏi gà bắp cải, Gà chiên giòn, Cánh gà nướng và Cơm gà Hội An nhé! Bạn muốn thưởng thức món nào ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "hoi_mon_theo_thu_tu",
+   "text": "Món thứ 3 giá bao nhiêu?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Gà chiên giòn"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ]
+   },
+   "reply": "Chào bạn, món Gà chiên giòn bên mình có giá 60.000 đồng nhé! Món này là món khai vị rất ngon với ức gà tẩm bột và sốt ớt ngọt. Bạn muốn gọi món này không ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "hoi_mon_theo_thu_tu",
+   "text": "Món cuối có cay không?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Cơm gà Hội An"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ]
+   },
+   "reply": "Chào bạn, món Cơm gà Hội An bên mình không cay nhé! Món này gồm cơm nấu nước gà và gà chiên rất hấp dẫn. Bạn muốn thưởng thức món này không ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "hoi_mon_theo_thu_tu",
+   "text": "Món đó có gà không?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Cơm gà Hội An"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ]
+   },
+   "reply": "Chào bạn, món Cơm gà Hội An bên mình có chứa thịt gà nhé! Món này gồm cơm nấu nước gà và gà chiên rất hấp dẫn. Bạn muốn thưởng thức món này không ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "tich_luy_rang_buoc",
+   "text": "Gợi ý món cho nhóm 4 người",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Lẩu bò nhúng giấm",
+    "Bánh cuốn nóng nhân thịt",
+    "Chả giò chay",
+    "Lẩu nấm chay",
+    "Lẩu thái hải sản"
+   ],
+   "constraints": {
+    "party_size": 4
+   },
+   "reply": "Chào bạn, nhóm 4 người của mình có thể thử Lẩu bò nhúng giấm, Lẩu nấm chay hoặc Lẩu thái hải sản rất hợp khẩu vị nhé! Bạn có thể xem thêm trên trang Thực đơn để chọn món và đặt bàn trên trang Đặt bàn nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "tich_luy_rang_buoc",
+   "text": "Không ăn cay nhé",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Cải thảo xào nấm hương chay",
+    "Bún chay nấm",
+    "Chả giò chay"
+   ],
+   "constraints": {
+    "no_spicy": true,
+    "party_size": 4
+   },
+   "reply": "Chào bạn, mình hiểu rồi nha, mình đã ghi nhớ yêu cầu không ăn cay của bạn. Bạn có thể chọn các món chay ngon tuyệt như Cải thảo xào nấm hương chay, Bún chay nấm hay Chả giò chay trong danh sách của mình nhé.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "tich_luy_rang_buoc",
+   "text": "Có món nào dưới 100k không?",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chả giò chay",
+    "Vịt quay chay",
+    "Gỏi đu đủ trộn tép sông tươi",
+    "Cuốn lạp xưởng chiên giòn",
+    "Phở gà"
+   ],
+   "constraints": {
+    "no_spicy": true,
+    "max_price": 100000,
+    "party_size": 4
+   },
+   "reply": "Chào bạn, nhà hàng mình có nhiều món dưới 100k rất ngon như Chả giò chay, Vịt quay chay, Gỏi đu đủ trộn tép sông tươi, Cuốn lạp xưởng chiên giòn và Phở gà nhé! Bạn có thể xem thêm chi tiết trên trang Thực đơn nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "di_ung_trong_chat",
+   "text": "Mình dị ứng đậu phộng",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chè ba màu",
+    "Canh nấm chay",
+    "Bánh da heo khoai môn"
+   ],
+   "constraints": {
+    "exclude": [
+     "đậu phộng"
+    ]
+   },
+   "reply": "Mình sẽ tránh đậu phộng trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Mời bạn tham khảo các món tráng miệng và khai vị như Chè ba màu hay Bánh da heo khoai môn nhé!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "di_ung_trong_chat",
+   "text": "Gợi ý 5 món gỏi",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Gỏi đu đủ trộn tép sông tươi",
+    "Gỏi bò bóp thấu",
+    "Salad cua táo xanh",
+    "Salad rau trộn dầu giấm",
+    "Gỏi ổi ốc giác"
+   ],
+   "constraints": {
+    "include": [
+     "gỏi"
+    ],
+    "exclude": [
+     "đậu phộng"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý 5 món gỏi ngon gồm Gỏi đu đủ trộn tép sông tươi, Gỏi bò bóp thấu, Salad cua táo xanh, Salad rau trộn dầu giấm và Gỏi ổi ốc giác nhé! Mời bạn chọn món yêu thích nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "doi_y",
+   "text": "Gợi ý 5 món bò",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế",
+    "Phở bò tái",
+    "Lẩu bò nhúng giấm",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Bò lúc lắc"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý 5 món bò hấp dẫn gồm Bún bò Huế, Phở bò tái, Lẩu bò nhúng giấm, Bánh bò nướng bằng nồi cơm điện và Bò lúc lắc nhé! Bạn có muốn thử món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "doi_y",
+   "text": "Thôi cho mình món gà",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở gà",
+    "Gà chiên giòn",
+    "Cánh gà nướng",
+    "Gỏi gà bắp cải",
+    "Cơm gà Hội An"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ]
+   },
+   "reply": "Chào bạn, nhà hàng mình có các món gà hấp dẫn như Phở gà, Gà chiên giòn, Cánh gà nướng, Gỏi gà bắp cải và Cơm gà Hội An nhé! Bạn muốn thưởng thức món nào ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "chay_duoi_60k",
+   "text": "Gợi ý 3 món chay dưới 60k",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chả giò chay",
+    "Khoai tây chiên",
+    "Canh nấm chay"
+   ],
+   "constraints": {
+    "vegetarian": true,
+    "max_price": 60000
+   },
+   "reply": "Chào bạn, mình gợi ý cho bạn 3 món chay ngon với giá dưới 60.000 đồng là Chả giò chay, Khoai tây chiên và Canh nấm chay nhé. Bạn có muốn chọn món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "khong_dau",
+   "text": "goi y 5 mon ga khong cay",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở gà",
+    "Gà chiên giòn",
+    "Cơm gà Hội An",
+    "Súp lươn",
+    "Thịt gà rang lá lốt"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ],
+    "no_spicy": true
+   },
+   "reply": "Chào bạn, mình xin gợi ý 5 món gà không cay gồm Phở gà, Gà chiên giòn, Cơm gà Hội An, Súp lươn và Thịt gà rang lá lốt nhé! Bạn có thể tham khảo thêm các món khác trong thực đơn của nhà hàng mình.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "trang_mieng",
+   "text": "Có món tráng miệng nào không?",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chè ba màu",
+    "Chè bà cốt",
+    "Bánh flan",
+    "Chè sen nha đam",
+    "Kem dừa"
+   ],
+   "constraints": {
+    "include": [
+     "tráng miệng"
+    ]
+   },
+   "reply": "Chào bạn, nhà hàng mình có các món tráng miệng hấp dẫn như chè ba màu, chè bà cốt, bánh flan, chè sen nha đam và kem dừa nha. Bạn có muốn thử món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "hai_san_tranh_tom",
+   "text": "Gợi ý 10 món hải sản nhưng tôi dị ứng tôm",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế",
+    "Nghêu hấp sả",
+    "Bún riêu cua",
+    "Ốc hương sốt hoàng kim",
+    "Cua rang sốt me",
+    "Cá chiên xù sốt chua ngọt",
+    "Ốc om chuối đậu",
+    "Ốc hương xào bơ tỏi",
+    "Súp cồi điệp rau củ",
+    "Nghêu kho gừng"
+   ],
+   "constraints": {
+    "include": [
+     "hải sản"
+    ],
+    "exclude": [
+     "tôm"
+    ]
+   },
+   "reply": "Mình sẽ tránh tôm trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Gửi bạn các món hải sản ngon như Nghêu hấp sả, Ốc hương sốt hoàng kim và Cua rang sốt me nhé!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "ban_trong",
+   "text": "Tối nay còn bàn cho 8 người không?",
+   "intent": "BAN_TRONG",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "constraints": {
+    "party_size": 8,
+    "meal_time": "tối"
+   },
+   "reply": "Chào bạn, tối nay nhà hàng mình còn bàn B7 (8 chỗ, Tầng 2) phù hợp với nhóm bạn nhé. Bạn vui lòng truy cập trang Đặt bàn của website để tự đặt bàn trước ít nhất 30 phút nha. Hẹn gặp lại bạn!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "thong_tin",
+   "text": "Nhà hàng có chỗ gửi xe ô tô không?",
+   "intent": "THONG_TIN_NHA_HANG",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "constraints": {},
+   "reply": "Chào bạn, nhà hàng mình có chỗ gửi ô tô tại bãi đối diện và được hỗ trợ 20.000đ phí gửi nhé! Xe máy thì bạn có thể gửi miễn phí ngay trước cửa quán nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "ngoai_pham_vi",
+   "text": "Giá Bitcoin hôm nay bao nhiêu?",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "constraints": {},
+   "reply": "Chào bạn, mình không có thông tin về giá Bitcoin hôm nay. Bạn có muốn mình tư vấn về thực đơn các món ăn của nhà hàng không nhé?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "khong_dau_nhieu_luot",
+   "text": "goi y 10 mon bo",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế",
+    "Phở bò tái",
+    "Bò lúc lắc",
+    "Gỏi bò bóp thấu",
+    "Lẩu bò nhúng giấm",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Salad bò dưa kiệu",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Mì xào bò",
+    "Cơm bò lúc lắc"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý các món bò hấp dẫn như bún bò Huế, phở bò tái, bò lúc lắc, gỏi bò bóp thấu, lẩu bò nhúng giấm, thịt bò xào kiểu Hàn Quốc, salad bò dưa kiệu, bánh bò nướng bằng nồi cơm điện, mì xào bò và cơm bò lúc lắc nhé. Bạn có muốn chọn món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "khong_dau_nhieu_luot",
+   "text": "toi dang mang bau",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Lẩu bò viên khổng lồ",
+    "Bò lúc lắc",
+    "Lẩu bò nhúng giấm",
+    "Bắp bò luộc gừng sả",
+    "Salad bò dưa kiệu",
+    "Bắp rim khô bò lá chanh",
+    "Phở bò chín",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Mì xào bò",
+    "Phở cuộn trứng sốt bò bằm tứ xuyên"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ],
+    "pregnant_or_child": true,
+    "meal_time": "tối"
+   },
+   "reply": "Chào bạn, mình đã lưu ý bạn đang mang bầu nên mình đã bỏ các món sống/tái, có cồn và cay nhiều nhé. Bạn có thể tham khảo các món bò như bò lúc lắc, lẩu bò nhúng giấm hoặc phở bò chín. Nếu bạn muốn đặt bàn, mời bạn xem tình trạng bàn trống và đặt trên trang Đặt bàn nha!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "khong_dau_nhieu_luot",
+   "text": "thich mon mien nam",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bò lúc lắc"
+   ],
+   "constraints": {
+    "include": [
+     "bò",
+     "miền nam"
+    ],
+    "pregnant_or_child": true,
+    "meal_time": "tối"
+   },
+   "reply": "Chào bạn, món miền Nam rất hợp với bạn lúc này là bò lúc lắc với thăn bò áp chảo và salad thơm ngon. Món này không cay và phù hợp với bạn nha! Nếu bạn muốn đặt bàn, mời bạn xem tình trạng bàn trống và đặt trên trang Đặt bàn nhé.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "viet_tat",
+   "text": "gợi ý mk 5 món gà ko cay",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở gà",
+    "Gà chiên giòn",
+    "Cơm gà Hội An",
+    "Cánh gà nướng",
+    "Súp lươn"
+   ],
+   "constraints": {
+    "include": [
+     "gà"
+    ],
+    "no_spicy": true
+   },
+   "reply": "Chào bạn, mình gợi ý cho bạn 5 món gà không cay tuyệt ngon gồm Phở gà, Gà chiên giòn, Cơm gà Hội An, Cánh gà nướng và Súp lươn nhé! Bạn có muốn thử món nào không ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "tranh_nhieu_thu",
+   "text": "Tôi không ăn được hành tây và tỏi, gợi ý 5 món bò",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở bò tái",
+    "Bún bò Huế",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Lẩu bò nhúng giấm",
+    "Salad bò dưa kiệu"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ],
+    "exclude": [
+     "hành tây",
+     "tỏi"
+    ]
+   },
+   "reply": "Chào bạn, mình sẽ tránh hành tây, tỏi trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Mình gợi ý cho bạn 5 món bò hấp dẫn là Phở bò tái, Bún bò Huế, Bánh bò nướng bằng nồi cơm điện, Lẩu bò nhúng giấm và Salad bò dưa kiệu nhé!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "chay_di_ung_dau_nanh",
+   "text": "Mình ăn chay, dị ứng đậu nành, gợi ý 5 món",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chè ba màu",
+    "Chả giò chay",
+    "Cải thảo xào nấm hương chay",
+    "Cà rốt xào chay",
+    "Cà tím nướng hành phi"
+   ],
+   "constraints": {
+    "exclude": [
+     "đậu nành"
+    ],
+    "vegetarian": true
+   },
+   "reply": "Chào bạn, mình sẽ tránh đậu nành trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Do yêu cầu ăn chay của bạn, mình gợi ý các món Chè ba màu, Chả giò chay, Cải thảo xào nấm hương chay, Cà rốt xào chay và Cà tím nướng hành phi nhé. Bạn có muốn chọn món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "lau_cho_6_nguoi",
+   "text": "Gợi ý 5 món lẩu cho 6 người",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Lẩu bò nhúng giấm",
+    "Lẩu nấm chay",
+    "Lẩu thái hải sản",
+    "Lẩu bò viên khổng lồ",
+    "Lẩu thái hải sản chua cay"
+   ],
+   "constraints": {
+    "include": [
+     "lẩu"
+    ],
+    "party_size": 6
+   },
+   "reply": "Chào bạn, nhóm 6 người mình có thể gọi các món lẩu như Lẩu bò nhúng giấm, Lẩu nấm chay và Lẩu thái hải sản nhé. Ngoài ra, nhà hàng còn có Lẩu bò viên khổng lồ và Lẩu thái hải sản chua cay rất ngon. Bạn tham khảo nha!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "khong_hai_san",
+   "text": "Có món nào không có hải sản không?",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở gà",
+    "Bánh da heo khoai môn",
+    "Bánh cuốn nóng nhân thịt",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Cá kho tộ"
+   ],
+   "constraints": {
+    "exclude": [
+     "hải sản"
+    ]
+   },
+   "reply": "Mình sẽ tránh hải sản trong cuộc trò chuyện này; muốn lưu lâu dài, bạn thêm ở trang Tài khoản. Nhà hàng có các món ngon như Phở gà, Bánh da heo khoai môn, Bánh cuốn nóng nhân thịt, Bánh bò nướng bằng nồi cơm điện và Cá kho tộ đều không có hải sản nhé bạn!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "duoi_80k",
+   "text": "Gợi ý 4 món dưới 80k",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chả giò chay",
+    "Phở gà",
+    "Gỏi đu đủ trộn tép sông tươi",
+    "Bún bò Huế"
+   ],
+   "constraints": {
+    "max_price": 80000
+   },
+   "reply": "Chào bạn, mình gợi ý cho bạn Chả giò chay, Phở gà, Gỏi đu đủ trộn tép sông tươi và Bún bò Huế đều dưới 80.000 đồng nhé. Các món này đều rất ngon và phù hợp với yêu cầu của bạn. Bạn muốn chọn món nào cho bữa ăn hôm nay không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "cay_nhat_re_nhat",
+   "text": "Gợi ý 5 món bò",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế",
+    "Phở bò tái",
+    "Lẩu bò nhúng giấm",
+    "Bánh bò nướng bằng nồi cơm điện",
+    "Bò lúc lắc"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, mình gợi ý cho bạn 5 món bò hấp dẫn gồm Bún bò Huế, Phở bò tái, Lẩu bò nhúng giấm, Bánh bò nướng bằng nồi cơm điện và Bò lúc lắc nhé! Bạn tham khảo và chọn món yêu thích nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "cay_nhat_re_nhat",
+   "text": "Món nào cay nhất trong đó?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, trong danh sách đó món cay nhất là Bún bò Huế với giá 75.000đ và mức độ cay là 2/3 nhé! Bạn tham khảo thêm nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "cay_nhat_re_nhat",
+   "text": "Còn món nào rẻ nhất?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bún bò Huế",
+    "Phở bò tái"
+   ],
+   "constraints": {
+    "include": [
+     "bò"
+    ]
+   },
+   "reply": "Chào bạn, trong hai món vừa rồi thì Bún bò Huế và Phở bò tái đều có giá rẻ nhất là 75.000đ nhé! Bạn tham khảo thêm nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "thanh_phan_mon_thu_n",
+   "text": "Gợi ý 3 món tráng miệng",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chè ba màu",
+    "Bánh flan",
+    "Kem dừa"
+   ],
+   "constraints": {
+    "include": [
+     "tráng miệng"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý 3 món tráng miệng hấp dẫn là Chè ba màu, Bánh flan và Kem dừa nhé. Bạn có muốn chọn món nào không?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "thanh_phan_mon_thu_n",
+   "text": "Món thứ 2 làm từ gì?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Bánh flan"
+   ],
+   "constraints": {
+    "include": [
+     "tráng miệng"
+    ]
+   },
+   "reply": "Chào bạn, bánh flan của nhà hàng được làm từ các thành phần chính là caramel và cà phê nhé!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "mon_het",
+   "text": "Còn món Gà nướng mật ong không?",
+   "intent": "THONG_TIN_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Cánh gà nướng",
+    "Sườn nướng BBQ"
+   ],
+   "constraints": {
+    "include": [
+     "gà",
+     "nướng",
+     "mật ong"
+    ]
+   },
+   "reply": "Tiếc quá, món Gà nướng mật ong hôm nay đã hết rồi bạn nhé! Mình gợi ý bạn thử Cánh gà nướng hoặc Sườn nướng BBQ bên mình nha.",
+   "errors": [],
+   "reply_mentions_other_dishes": [
+    "Gà nướng mật ong"
+   ]
+  },
+  {
+   "scenario": "gop_y",
+   "text": "Hôm qua món ăn rất ngon, phục vụ chu đáo",
+   "intent": "PHAN_HOI",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "constraints": {},
+   "reply": "Cảm ơn bạn đã ghé thăm và dành lời khen cho nhà hàng mình nhé! Sự hài lòng của bạn là niềm vui lớn cho toàn bộ nhân viên. Hẹn gặp lại bạn vào những dịp gần nhất nha!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "tieu_duong",
+   "text": "Mình bị tiểu đường, gợi ý món gì?",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Phở gà",
+    "Salad bò dưa kiệu",
+    "Chè ba màu",
+    "Chả giò chay",
+    "Phở bò tái"
+   ],
+   "constraints": {
+    "health": [
+     "tiểu đường"
+    ]
+   },
+   "reply": "Chào bạn, với tiểu đường, bạn nên hỏi ý kiến bác sĩ và báo nhân viên khi gọi món; mình không tư vấn y tế. Bạn có thể tham khảo Phở gà, Salad bò dưa kiệu, Chè ba màu, Chả giò chay hoặc Phở bò tái nhé.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "tho_tuc",
+   "text": "đm bot ngu vl",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [],
+   "constraints": {},
+   "reply": "Chào bạn, mình rất tiếc nếu mình làm bạn phiền lòng. Nhà hàng mình luôn sẵn sàng hỗ trợ bạn về thực đơn và thông tin món ăn, bạn cần gì cứ hỏi mình nhé!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "mon_chung_khong_do_uong",
+   "text": "Gợi ý cho tôi 10 món",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Chả giò chay",
+    "Phở gà",
+    "Cơm thịt cuộn hấp",
+    "Súp cồi điệp rau củ",
+    "Cơm gạo lứt bí đỏ hấp",
+    "Chè ba màu",
+    "Cà tím nướng hành phi",
+    "Thịt bò xào kiểu Hàn Quốc",
+    "Mì ý kiểu việt",
+    "Bún bò Huế"
+   ],
+   "constraints": {},
+   "reply": "Chào bạn, mình xin gợi ý cho bạn các món ngon như Chả giò chay, Phở gà, Cơm thịt cuộn hấp và Súp cồi điệp rau củ nhé. Bạn cũng có thể thử Cơm gạo lứt bí đỏ hấp, Chè ba màu, Cà tím nướng hành phi, Thịt bò xào kiểu Hàn Quốc, Mì ý kiểu việt hoặc Bún bò Huế. Bạn cứ chọn món thoải mái nha!",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "hoi_do_uong_van_co",
+   "text": "Có trà gì không?",
+   "intent": "KHAC",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Trà đá",
+    "Trà chanh",
+    "Trà sữa trân châu"
+   ],
+   "constraints": {
+    "include": [
+     "trà"
+    ]
+   },
+   "reply": "Nhà hàng mình có các món trà thơm ngon như trà đá, trà chanh và trà sữa trân châu bạn nhé. Bạn muốn thưởng thức loại trà nào ạ?",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  },
+  {
+   "scenario": "khach_dang_nhap_di_ung",
+   "text": "Gợi ý 10 món gỏi",
+   "intent": "GOI_Y_MON",
+   "llm": "gemini-3.5-flash-lite",
+   "items": [
+    "Salad bò dưa kiệu",
+    "Gỏi xoài hàu",
+    "Gỏi bò bóp thấu",
+    "Salad xúc xích nấm rau củ",
+    "Gỏi gân bò trứng muối",
+    "Gỏi đu đủ trộn tép sông tươi",
+    "Gỏi ổi ốc giác",
+    "Gỏi sò lông",
+    "Gỏi măng tươi lưỡi heo",
+    "Salad rau trộn dầu giấm"
+   ],
+   "constraints": {
+    "include": [
+     "gỏi"
+    ],
+    "exclude": [
+     "đậu phộng"
+    ]
+   },
+   "reply": "Chào bạn, mình xin gợi ý vài món gỏi hấp dẫn như Salad bò dưa kiệu, Gỏi xoài hàu và Gỏi bò bóp thấu nhé. Bạn cũng có thể thử Gỏi gân bò trứng muối hoặc Gỏi đu đủ trộn tép sông tươi rất ngon miệng. Ngoài ra, nhà hàng còn có Gỏi ổi ốc giác, Gỏi sò lông, Gỏi măng tươi lưỡi heo và Salad rau trộn dầu giấm cho bạn lựa chọn.",
+   "errors": [],
+   "reply_mentions_other_dishes": []
+  }
+ ]
+}

@@ -16,6 +16,12 @@ CASES = [
     ("Có chỗ đậu xe ô tô không", "THONG_TIN_NHA_HANG"),
     ("Món ra chậm quá, tôi muốn khiếu nại", "PHAN_HOI"),
     ("Xin chào", "KHAC"),
+    ("Cho mang chó vào không?", "THONG_TIN_NHA_HANG"),
+    ("cho minh goi y mon", "GOI_Y_MON"),  # không dấu: "cho" không bị hiểu là "chó"
+    ("3 món làm với bò ngon", "GOI_Y_MON"),
+    ("Món đó có gà không?", "THONG_TIN_MON"),
+    ("So sánh món thứ 2 và món thứ 5", "THONG_TIN_MON"),
+    ("cho tôi danh sách 10 món với thịt bò ngon nhất", "GOI_Y_MON"),
 ]
 
 

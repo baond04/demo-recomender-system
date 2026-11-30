@@ -22,17 +22,26 @@ INTENTS = {
 # Cụm chỉ dùng khi câu CÓ dấu: bỏ dấu thì trùng từ thường gặp (sửa theo lỗi trên tập dev của bộ hội thoại 300 món):
 # "nguội" -> "nguoi" trùng "người"; "bẩn" -> "ban" trùng "bàn", "bằng"; "dở lắm" -> "do lam" trùng "món đó làm".
 PHAN_HOI_ACCENTED_ONLY = r"|nguội|bẩn|(quá|rất) (dở|tệ)|(dở|tệ) (quá|thật|lắm)"
+# "chó" bỏ dấu là "cho" (gặp trong hầu hết câu), "mèo" là "meo": chỉ dùng khi câu có dấu
+PET_ACCENTED_ONLY = r"|chó|mèo|\bpet\b"
 RULES = [  # (ý định, mẫu); mẫu viết trên câu đã chuẩn hóa chữ thường; luật đầu tiên khớp thì thắng
     ("PHAN_HOI", r"khiếu nại|phàn nàn|góp ý|chậm quá|lâu quá|không ngon|ngon quá|rất ngon|ngon lắm|ngon tuyệt|tuyệt vời|hài lòng|"
                  r"thất vọng|thái độ|cảm ơn|chu đáo|phục vụ (nhanh|tốt|chậm)" + PHAN_HOI_ACCENTED_ONLY),
     # Câu hỏi về quy định có chữ "bàn" ("giữ bàn bao lâu", "đặt bàn trước bao lâu", "phòng VIP ở đâu") là thông tin, không phải xin bàn
-    ("THONG_TIN_NHA_HANG", r"bao lâu|mấy tầng|ở đâu|nội quy|thú cưng|chó mèo|mang (đồ|thức ăn|đồ uống|rượu|bia)|ghế (cho )?(trẻ em|em bé)|\bvat\b|hóa đơn đỏ"),
+    ("THONG_TIN_NHA_HANG", r"bao lâu|mấy tầng|ở đâu|nội quy|thú cưng|chó mèo|mang (đồ|thức ăn|đồ uống|rượu|bia)|ghế (cho )?(trẻ em|em bé)|\bvat\b|hóa đơn đỏ"
+                           + PET_ACCENTED_ONLY),
     ("BAN_TRONG", r"còn bàn|bàn trống|đặt bàn|giữ bàn|book bàn|đặt chỗ|còn chỗ|phòng (riêng|vip)"),
     ("THONG_TIN_NHA_HANG", r"mấy giờ|giờ mở cửa|giờ đóng cửa|mở cửa|đóng cửa|địa chỉ|đậu xe|gửi xe|wifi|thanh toán bằng|quẹt thẻ|chuyển khoản"),
+    # so sánh món ("so sánh món thứ 2 và thứ 5", "món nào cay hơn"): hỏi thông tin các món đó, xét trước luật "món ... nào"
+    ("THONG_TIN_MON", r"so sánh|khác (nhau|gì)|giống (nhau|gì)|(món|cái) nào (ngon|rẻ|đắt|cay|nhiều|ít|no|nhẹ|hợp)[\w ]{0,15}(hơn|nhất)"),
+    # trỏ tới một món cụ thể ("món đó có gà không", "món thứ 3 giá bao nhiêu", "món cuối có cay không"): hỏi thông tin món đó
+    ("THONG_TIN_MON", r"(món|cái) (đó|này|kia|ấy|vừa rồi)|(món|cái) (thứ|số) (\d+|nhất|hai|ba|bốn|tư|năm|sáu|bảy|tám|chín|mười)|món (đầu tiên|cuối)"),
     # "còn món nào", "có món chay nào": nhờ gợi ý, nên xét trước THONG_TIN_MON (vốn bắt "còn món")
     ("GOI_Y_MON", r"(còn|có) món(\s+\w+){0,3}\s+(gì|nào)|món(\s+\w+){0,2}\s+nào"),
     ("THONG_TIN_MON", r"bao nhiêu tiền|giá (bao nhiêu|thế nào)|giá bao nhiêu|bao nhiêu calo|có (cay|chay) không|làm từ|nguyên liệu|thành phần|còn món|hết (món|chưa)|còn (không|ko)\b|còn .{2,40}? không\b"),
-    ("GOI_Y_MON", r"gợi ý|tư vấn|nên (ăn|gọi|chọn)|món (gì|nào)|combo|ăn gì|muốn ăn|đề xuất|giới thiệu"),
+    # "3 món làm với bò", "danh sách 10 món ngon nhất": xin danh sách món cũng là nhờ gợi ý (lỗi thấy khi chạy thử 01/12)
+    ("GOI_Y_MON", r"gợi ý|tư vấn|nên (ăn|gọi|chọn)|món (gì|nào)|combo|ăn gì|muốn ăn|đề xuất|giới thiệu|"
+                  r"\d+ món|(vài|mấy|một số|những|các) món|danh sách|ngon nhất|bán chạy|đặc sản"),
 ]
 POS = r"ngon|tuyệt|hài lòng|thích|nhanh|chu đáo|sạch|tốt|vui"
 NEG = r"dở|tệ|chậm|lâu quá|nguội|bẩn|thất vọng|khó chịu|mặn quá|nhạt|đắt quá|khiếu nại|phàn nàn"
@@ -58,8 +67,8 @@ def is_abusive(text: str) -> bool:
 def classify(text: str) -> str:
     t = normalize(text)
     for intent, pat in RULES:
-        if is_unaccented(t) and intent == "PHAN_HOI":
-            pat = pat.replace(PHAN_HOI_ACCENTED_ONLY, "")
+        if is_unaccented(t):
+            pat = pat.replace(PHAN_HOI_ACCENTED_ONLY, "").replace(PET_ACCENTED_ONLY, "")
         if re.search(pattern_for(t, pat), t):
             return intent
     return "KHAC"

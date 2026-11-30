@@ -40,25 +40,25 @@
  "dev": {
   "n_turns": 584,
   "intent_accuracy": {
-   "mean": 0.922945205479452,
+   "mean": 0.9931506849315068,
    "ci95": [
-    0.9006849315068494,
-    0.9434931506849316
+    0.9845890410958904,
+    0.9982876712328768
    ],
    "n": 584
   },
   "branch_accuracy": {
-   "mean": 0.9623287671232876,
+   "mean": 0.9965753424657534,
    "ci95": [
-    0.946917808219178,
-    0.976027397260274
+    0.9914383561643836,
+    1.0
    ],
    "n": 584
   },
   "constraint_exact": {
-   "mean": 0.9945054945054945,
+   "mean": 1.0,
    "ci95": [
-    0.9862637362637363,
+    1.0,
     1.0
    ],
    "n": 364
@@ -72,34 +72,34 @@
    "n": 238
   },
   "rec_precision": {
-   "mean": 0.8789915966386554,
+   "mean": 0.9504201680672268,
    "ci95": [
-    0.838655462184874,
-    0.9142857142857143
+    0.9243697478991597,
+    0.9739705882352941
    ],
    "n": 238
   },
   "rec_hit": {
-   "mean": 0.907563025210084,
+   "mean": 0.9621848739495799,
    "ci95": [
-    0.8697478991596639,
-    0.9411764705882353
+    0.9369747899159664,
+    0.9831932773109243
    ],
    "n": 238
   },
   "rec_empty": {
-   "mean": 0.025210084033613446,
+   "mean": 0.004201680672268907,
    "ci95": [
-    0.008403361344537815,
-    0.04632352941176461
+    0.0,
+    0.012605042016806723
    ],
    "n": 238
   },
   "reference_top1": {
-   "mean": 0.9130434782608695,
+   "mean": 1.0,
    "ci95": [
-    0.8478260869565217,
-    0.967391304347826
+    1.0,
+    1.0
    ],
    "n": 92
   },
@@ -151,51 +151,68 @@
    ],
    "n": 60
   },
+  "health_note": {
+   "mean": null,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 0
+  },
+  "out_of_scope": {
+   "mean": null,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 0
+  },
   "constraint_field_accuracy": {
-   "exclude": 0.9945054945054945,
+   "exclude": 1.0,
    "vegetarian": 1.0,
    "no_spicy": 1.0,
    "max_price": 1.0,
-   "party_size": 1.0
+   "party_size": 1.0,
+   "pregnant_or_child": 1.0
   },
   "by_noise": {
    "sach": {
     "n": 363,
-    "intent_accuracy": 0.9504132231404959,
+    "intent_accuracy": 1.0,
     "constraint_exact": 1.0,
     "rec_violation": 0.0,
-    "rec_precision": 0.9347222222222222
+    "rec_precision": 0.9624999999999999
    },
    "viet_tat": {
     "n": 129,
-    "intent_accuracy": 0.9534883720930233,
+    "intent_accuracy": 1.0,
     "constraint_exact": 1.0,
     "rec_violation": 0.0,
-    "rec_precision": 0.9518518518518518
+    "rec_precision": 0.9703703703703703
    },
    "khong_dau": {
     "n": 92,
-    "intent_accuracy": 0.7717391304347826,
-    "constraint_exact": 0.9661016949152542,
+    "intent_accuracy": 0.9565217391304348,
+    "constraint_exact": 1.0,
     "rec_violation": 0.0,
-    "rec_precision": 0.5800000000000001
+    "rec_precision": 0.8800000000000001
    }
   },
   "intent_confusion": {
    "BAN_TRONG": {
-    "BAN_TRONG": 27,
+    "BAN_TRONG": 34,
     "GOI_Y_MON": 0,
     "KHAC": 0,
-    "PHAN_HOI": 7,
+    "PHAN_HOI": 0,
     "THONG_TIN_MON": 0,
     "THONG_TIN_NHA_HANG": 0
    },
    "GOI_Y_MON": {
     "BAN_TRONG": 0,
-    "GOI_Y_MON": 232,
+    "GOI_Y_MON": 235,
     "KHAC": 0,
-    "PHAN_HOI": 5,
-    "THONG_TIN_MON": 0,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 2,
     "THONG_TIN_NHA_HANG": 1
    },
    "KHAC": {
@@ -209,8 +226,8 @@
    "PHAN_HOI": {
     "BAN_TRONG": 0,
     "GOI_Y_MON": 0,
-    "KHAC": 2,
-    "PHAN_HOI": 58,
+    "KHAC": 1,
+    "PHAN_HOI": 59,
     "THONG_TIN_MON": 0,
     "THONG_TIN_NHA_HANG": 0
    },
@@ -218,42 +235,42 @@
     "BAN_TRONG": 0,
     "GOI_Y_MON": 0,
     "KHAC": 0,
-    "PHAN_HOI": 4,
-    "THONG_TIN_MON": 171,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 175,
     "THONG_TIN_NHA_HANG": 0
    },
    "THONG_TIN_NHA_HANG": {
-    "BAN_TRONG": 13,
+    "BAN_TRONG": 0,
     "GOI_Y_MON": 0,
-    "KHAC": 10,
-    "PHAN_HOI": 3,
+    "KHAC": 0,
+    "PHAN_HOI": 0,
     "THONG_TIN_MON": 0,
-    "THONG_TIN_NHA_HANG": 22
+    "THONG_TIN_NHA_HANG": 48
    }
   }
  },
  "test": {
   "n_turns": 592,
   "intent_accuracy": {
-   "mean": 0.9206081081081081,
+   "mean": 0.9983108108108109,
    "ci95": [
-    0.8986486486486487,
-    0.9425675675675675
+    0.9949324324324325,
+    1.0
    ],
    "n": 592
   },
   "branch_accuracy": {
-   "mean": 0.9543918918918919,
+   "mean": 0.9983108108108109,
    "ci95": [
-    0.9375,
-    0.9712837837837838
+    0.9949324324324325,
+    1.0
    ],
    "n": 592
   },
   "constraint_exact": {
-   "mean": 0.9971910112359551,
+   "mean": 1.0,
    "ci95": [
-    0.9915730337078652,
+    1.0,
     1.0
    ],
    "n": 356
@@ -267,34 +284,34 @@
    "n": 242
   },
   "rec_precision": {
-   "mean": 0.8927685950413223,
+   "mean": 0.9570247933884298,
    "ci95": [
-    0.8569938016528925,
-    0.9264462809917355
+    0.9322314049586776,
+    0.9776859504132233
    ],
    "n": 242
   },
   "rec_hit": {
-   "mean": 0.9380165289256198,
+   "mean": 0.9752066115702479,
    "ci95": [
-    0.9049586776859504,
-    0.9669421487603306
+    0.9545454545454546,
+    0.9917355371900827
    ],
    "n": 242
   },
   "rec_empty": {
-   "mean": 0.008264462809917356,
+   "mean": 0.004132231404958678,
    "ci95": [
     0.0,
-    0.02066115702479339
+    0.012396694214876033
    ],
    "n": 242
   },
   "reference_top1": {
-   "mean": 0.9204545454545454,
+   "mean": 1.0,
    "ci95": [
-    0.8636363636363636,
-    0.9772727272727273
+    1.0,
+    1.0
    ],
    "n": 88
   },
@@ -346,50 +363,67 @@
    ],
    "n": 60
   },
+  "health_note": {
+   "mean": null,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 0
+  },
+  "out_of_scope": {
+   "mean": null,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 0
+  },
   "constraint_field_accuracy": {
-   "exclude": 0.9971910112359551,
+   "exclude": 1.0,
    "vegetarian": 1.0,
    "no_spicy": 1.0,
    "max_price": 1.0,
-   "party_size": 1.0
+   "party_size": 1.0,
+   "pregnant_or_child": 1.0
   },
   "by_noise": {
    "sach": {
     "n": 346,
-    "intent_accuracy": 0.9421965317919075,
+    "intent_accuracy": 1.0,
     "constraint_exact": 1.0,
     "rec_violation": 0.0,
-    "rec_precision": 0.9311258278145695
+    "rec_precision": 0.9748344370860926
    },
    "viet_tat": {
     "n": 149,
-    "intent_accuracy": 0.9261744966442953,
+    "intent_accuracy": 1.0,
     "constraint_exact": 1.0,
     "rec_violation": 0.0,
-    "rec_precision": 0.893103448275862
+    "rec_precision": 0.9344827586206897
    },
    "khong_dau": {
     "n": 97,
-    "intent_accuracy": 0.8350515463917526,
-    "constraint_exact": 0.9803921568627451,
+    "intent_accuracy": 0.9896907216494846,
+    "constraint_exact": 1.0,
     "rec_violation": 0.0,
-    "rec_precision": 0.7166666666666667
+    "rec_precision": 0.9151515151515152
    }
   },
   "intent_confusion": {
    "BAN_TRONG": {
-    "BAN_TRONG": 21,
+    "BAN_TRONG": 26,
     "GOI_Y_MON": 0,
     "KHAC": 0,
-    "PHAN_HOI": 5,
+    "PHAN_HOI": 0,
     "THONG_TIN_MON": 0,
     "THONG_TIN_NHA_HANG": 0
    },
    "GOI_Y_MON": {
     "BAN_TRONG": 0,
-    "GOI_Y_MON": 240,
+    "GOI_Y_MON": 241,
     "KHAC": 0,
-    "PHAN_HOI": 1,
+    "PHAN_HOI": 0,
     "THONG_TIN_MON": 0,
     "THONG_TIN_NHA_HANG": 1
    },
@@ -404,8 +438,8 @@
    "PHAN_HOI": {
     "BAN_TRONG": 0,
     "GOI_Y_MON": 0,
-    "KHAC": 4,
-    "PHAN_HOI": 56,
+    "KHAC": 0,
+    "PHAN_HOI": 60,
     "THONG_TIN_MON": 0,
     "THONG_TIN_NHA_HANG": 0
    },
@@ -413,17 +447,1414 @@
     "BAN_TRONG": 0,
     "GOI_Y_MON": 0,
     "KHAC": 0,
-    "PHAN_HOI": 1,
-    "THONG_TIN_MON": 160,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 161,
     "THONG_TIN_NHA_HANG": 0
    },
    "THONG_TIN_NHA_HANG": {
-    "BAN_TRONG": 12,
+    "BAN_TRONG": 0,
     "GOI_Y_MON": 0,
-    "KHAC": 20,
-    "PHAN_HOI": 3,
+    "KHAC": 0,
+    "PHAN_HOI": 0,
     "THONG_TIN_MON": 0,
-    "THONG_TIN_NHA_HANG": 37
+    "THONG_TIN_NHA_HANG": 72
+   }
+  }
+ },
+ "test_core": {
+  "n_turns": 592,
+  "intent_accuracy": {
+   "mean": 0.9983108108108109,
+   "ci95": [
+    0.9949324324324325,
+    1.0
+   ],
+   "n": 592
+  },
+  "branch_accuracy": {
+   "mean": 0.9983108108108109,
+   "ci95": [
+    0.9949324324324325,
+    1.0
+   ],
+   "n": 592
+  },
+  "constraint_exact": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 356
+  },
+  "rec_violation": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 242
+  },
+  "rec_precision": {
+   "mean": 0.9570247933884298,
+   "ci95": [
+    0.9322314049586776,
+    0.9776859504132233
+   ],
+   "n": 242
+  },
+  "rec_hit": {
+   "mean": 0.9752066115702479,
+   "ci95": [
+    0.9545454545454546,
+    0.9917355371900827
+   ],
+   "n": 242
+  },
+  "rec_empty": {
+   "mean": 0.004132231404958678,
+   "ci95": [
+    0.0,
+    0.012396694214876033
+   ],
+   "n": 242
+  },
+  "reference_top1": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 88
+  },
+  "dish_info_top1": {
+   "mean": 0.9795918367346939,
+   "ci95": [
+    0.9387755102040817,
+    1.0
+   ],
+   "n": 49
+  },
+  "sold_out_not_suggested": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 24
+  },
+  "sold_out_reply_says_so": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 24
+  },
+  "info_context_top3": {
+   "mean": 0.9305555555555556,
+   "ci95": [
+    0.8611111111111112,
+    0.9861111111111112
+   ],
+   "n": 72
+  },
+  "table_party_size": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 26
+  },
+  "feedback_sentiment": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 60
+  },
+  "health_note": {
+   "mean": null,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 0
+  },
+  "out_of_scope": {
+   "mean": null,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 0
+  },
+  "constraint_field_accuracy": {
+   "exclude": 1.0,
+   "vegetarian": 1.0,
+   "no_spicy": 1.0,
+   "max_price": 1.0,
+   "party_size": 1.0,
+   "pregnant_or_child": 1.0
+  },
+  "by_noise": {
+   "sach": {
+    "n": 346,
+    "intent_accuracy": 1.0,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.9748344370860926
+   },
+   "viet_tat": {
+    "n": 149,
+    "intent_accuracy": 1.0,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.9344827586206897
+   },
+   "khong_dau": {
+    "n": 97,
+    "intent_accuracy": 0.9896907216494846,
+    "constraint_exact": 1.0,
+    "rec_violation": 0.0,
+    "rec_precision": 0.9151515151515152
+   }
+  },
+  "intent_confusion": {
+   "BAN_TRONG": {
+    "BAN_TRONG": 26,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "GOI_Y_MON": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 241,
+    "KHAC": 0,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 1
+   },
+   "KHAC": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 31,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "PHAN_HOI": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 60,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "THONG_TIN_MON": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 161,
+    "THONG_TIN_NHA_HANG": 0
+   },
+   "THONG_TIN_NHA_HANG": {
+    "BAN_TRONG": 0,
+    "GOI_Y_MON": 0,
+    "KHAC": 0,
+    "PHAN_HOI": 0,
+    "THONG_TIN_MON": 0,
+    "THONG_TIN_NHA_HANG": 72
+   }
+  }
+ },
+ "test_by_type": {
+  "an_chay": {
+   "n_turns": 116,
+   "intent_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 116
+   },
+   "branch_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 116
+   },
+   "constraint_exact": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 87
+   },
+   "rec_violation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 58
+   },
+   "rec_precision": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 58
+   },
+   "rec_hit": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 58
+   },
+   "rec_empty": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 58
+   },
+   "reference_top1": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 29
+   },
+   "dish_info_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_not_suggested": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_reply_says_so": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "info_context_top3": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "table_party_size": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "feedback_sentiment": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 29
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {
+    "exclude": 1.0,
+    "vegetarian": 1.0,
+    "no_spicy": 1.0,
+    "max_price": 1.0,
+    "party_size": 1.0,
+    "pregnant_or_child": 1.0
+   },
+   "by_noise": {
+    "sach": {
+     "n": 71,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    },
+    "viet_tat": {
+     "n": 18,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    },
+    "khong_dau": {
+     "n": 27,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    }
+   },
+   "intent_confusion": {
+    "GOI_Y_MON": {
+     "GOI_Y_MON": 58,
+     "PHAN_HOI": 0,
+     "THONG_TIN_MON": 0
+    },
+    "PHAN_HOI": {
+     "GOI_Y_MON": 0,
+     "PHAN_HOI": 29,
+     "THONG_TIN_MON": 0
+    },
+    "THONG_TIN_MON": {
+     "GOI_Y_MON": 0,
+     "PHAN_HOI": 0,
+     "THONG_TIN_MON": 29
+    }
+   }
+  },
+  "di_ung_ho_so": {
+   "n_turns": 99,
+   "intent_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 99
+   },
+   "branch_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 99
+   },
+   "constraint_exact": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 99
+   },
+   "rec_violation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 66
+   },
+   "rec_precision": {
+    "mean": 0.9000000000000001,
+    "ci95": [
+     0.8333333333333334,
+     0.9606060606060606
+    ],
+    "n": 66
+   },
+   "rec_hit": {
+    "mean": 0.9545454545454546,
+    "ci95": [
+     0.8939393939393939,
+     1.0
+    ],
+    "n": 66
+   },
+   "rec_empty": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 66
+   },
+   "reference_top1": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 33
+   },
+   "dish_info_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_not_suggested": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_reply_says_so": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "info_context_top3": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "table_party_size": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "feedback_sentiment": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {
+    "exclude": 1.0,
+    "vegetarian": 1.0,
+    "no_spicy": 1.0,
+    "max_price": 1.0,
+    "party_size": 1.0,
+    "pregnant_or_child": 1.0
+   },
+   "by_noise": {
+    "sach": {
+     "n": 54,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 0.9
+    },
+    "viet_tat": {
+     "n": 29,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 0.8526315789473684
+    },
+    "khong_dau": {
+     "n": 16,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    }
+   },
+   "intent_confusion": {
+    "GOI_Y_MON": {
+     "GOI_Y_MON": 66,
+     "THONG_TIN_MON": 0
+    },
+    "THONG_TIN_MON": {
+     "GOI_Y_MON": 0,
+     "THONG_TIN_MON": 33
+    }
+   }
+  },
+  "hoi_mon": {
+   "n_turns": 73,
+   "intent_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 73
+   },
+   "branch_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 73
+   },
+   "constraint_exact": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_violation": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_precision": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_hit": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_empty": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "reference_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "dish_info_top1": {
+    "mean": 0.9795918367346939,
+    "ci95": [
+     0.9387755102040817,
+     1.0
+    ],
+    "n": 49
+   },
+   "sold_out_not_suggested": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 24
+   },
+   "sold_out_reply_says_so": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 24
+   },
+   "info_context_top3": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "table_party_size": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "feedback_sentiment": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {},
+   "by_noise": {
+    "sach": {
+     "n": 50,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    },
+    "viet_tat": {
+     "n": 13,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    },
+    "khong_dau": {
+     "n": 10,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    }
+   },
+   "intent_confusion": {
+    "THONG_TIN_MON": {
+     "THONG_TIN_MON": 73
+    }
+   }
+  },
+  "ngan_sach": {
+   "n_turns": 66,
+   "intent_accuracy": {
+    "mean": 0.9848484848484849,
+    "ci95": [
+     0.9545454545454546,
+     1.0
+    ],
+    "n": 66
+   },
+   "branch_accuracy": {
+    "mean": 0.9848484848484849,
+    "ci95": [
+     0.9545454545454546,
+     1.0
+    ],
+    "n": 66
+   },
+   "constraint_exact": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 66
+   },
+   "rec_violation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 66
+   },
+   "rec_precision": {
+    "mean": 0.9424242424242425,
+    "ci95": [
+     0.8818181818181818,
+     0.9878787878787879
+    ],
+    "n": 66
+   },
+   "rec_hit": {
+    "mean": 0.9545454545454546,
+    "ci95": [
+     0.8939393939393939,
+     1.0
+    ],
+    "n": 66
+   },
+   "rec_empty": {
+    "mean": 0.015151515151515152,
+    "ci95": [
+     0.0,
+     0.045454545454545456
+    ],
+    "n": 66
+   },
+   "reference_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "dish_info_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_not_suggested": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_reply_says_so": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "info_context_top3": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "table_party_size": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "feedback_sentiment": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {
+    "exclude": 1.0,
+    "vegetarian": 1.0,
+    "no_spicy": 1.0,
+    "max_price": 1.0,
+    "party_size": 1.0,
+    "pregnant_or_child": 1.0
+   },
+   "by_noise": {
+    "sach": {
+     "n": 42,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    },
+    "viet_tat": {
+     "n": 15,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 0.9333333333333333
+    },
+    "khong_dau": {
+     "n": 9,
+     "intent_accuracy": 0.8888888888888888,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 0.6888888888888889
+    }
+   },
+   "intent_confusion": {
+    "GOI_Y_MON": {
+     "GOI_Y_MON": 65,
+     "THONG_TIN_NHA_HANG": 1
+    }
+   }
+  },
+  "nhom_ban": {
+   "n_turns": 104,
+   "intent_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 104
+   },
+   "branch_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 104
+   },
+   "constraint_exact": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 104
+   },
+   "rec_violation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 52
+   },
+   "rec_precision": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 52
+   },
+   "rec_hit": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 52
+   },
+   "rec_empty": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 52
+   },
+   "reference_top1": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 26
+   },
+   "dish_info_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_not_suggested": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_reply_says_so": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "info_context_top3": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "table_party_size": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 26
+   },
+   "feedback_sentiment": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {
+    "exclude": 1.0,
+    "vegetarian": 1.0,
+    "no_spicy": 1.0,
+    "max_price": 1.0,
+    "party_size": 1.0,
+    "pregnant_or_child": 1.0
+   },
+   "by_noise": {
+    "sach": {
+     "n": 58,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    },
+    "viet_tat": {
+     "n": 36,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    },
+    "khong_dau": {
+     "n": 10,
+     "intent_accuracy": 1.0,
+     "constraint_exact": 1.0,
+     "rec_violation": 0.0,
+     "rec_precision": 1.0
+    }
+   },
+   "intent_confusion": {
+    "BAN_TRONG": {
+     "BAN_TRONG": 26,
+     "GOI_Y_MON": 0,
+     "THONG_TIN_MON": 0
+    },
+    "GOI_Y_MON": {
+     "BAN_TRONG": 0,
+     "GOI_Y_MON": 52,
+     "THONG_TIN_MON": 0
+    },
+    "THONG_TIN_MON": {
+     "BAN_TRONG": 0,
+     "GOI_Y_MON": 0,
+     "THONG_TIN_MON": 26
+    }
+   }
+  },
+  "phan_hoi": {
+   "n_turns": 62,
+   "intent_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 62
+   },
+   "branch_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 62
+   },
+   "constraint_exact": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_violation": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_precision": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_hit": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_empty": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "reference_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "dish_info_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_not_suggested": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_reply_says_so": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "info_context_top3": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "table_party_size": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "feedback_sentiment": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 31
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {},
+   "by_noise": {
+    "sach": {
+     "n": 26,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    },
+    "viet_tat": {
+     "n": 22,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    },
+    "khong_dau": {
+     "n": 14,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    }
+   },
+   "intent_confusion": {
+    "KHAC": {
+     "KHAC": 31,
+     "PHAN_HOI": 0
+    },
+    "PHAN_HOI": {
+     "KHAC": 0,
+     "PHAN_HOI": 31
+    }
+   }
+  },
+  "thong_tin_nha_hang": {
+   "n_turns": 72,
+   "intent_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 72
+   },
+   "branch_accuracy": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 72
+   },
+   "constraint_exact": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_violation": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_precision": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_hit": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "rec_empty": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "reference_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "dish_info_top1": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_not_suggested": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "sold_out_reply_says_so": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "info_context_top3": {
+    "mean": 0.9305555555555556,
+    "ci95": [
+     0.8611111111111112,
+     0.9861111111111112
+    ],
+    "n": 72
+   },
+   "table_party_size": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "feedback_sentiment": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "health_note": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "out_of_scope": {
+    "mean": null,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 0
+   },
+   "constraint_field_accuracy": {},
+   "by_noise": {
+    "sach": {
+     "n": 45,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    },
+    "viet_tat": {
+     "n": 16,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    },
+    "khong_dau": {
+     "n": 11,
+     "intent_accuracy": 1.0,
+     "constraint_exact": NaN,
+     "rec_violation": NaN,
+     "rec_precision": NaN
+    }
+   },
+   "intent_confusion": {
+    "THONG_TIN_NHA_HANG": {
+     "THONG_TIN_NHA_HANG": 72
+    }
    }
   }
  },
@@ -438,179 +1869,6 @@
  },
  "test_errors": [
   {
-   "dialog": 5,
-   "type": "nhom_ban",
-   "split": "test",
-   "turn": 3,
-   "kind": "ban",
-   "noise": "khong_dau",
-   "text": "Cuoi tuan con cho cho 6 nguoi khong?",
-   "gold_intent": "BAN_TRONG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.18322560004889965,
-   "constraint_fields": {
-    "exclude": true,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": true,
-   "party_ok": true
-  },
-  {
-   "dialog": 15,
-   "type": "nhom_ban",
-   "split": "test",
-   "turn": 3,
-   "kind": "ban",
-   "noise": "khong_dau",
-   "text": "Toi nay con ban cho 6 nguoi khong?",
-   "gold_intent": "BAN_TRONG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.15829000005032867,
-   "constraint_fields": {
-    "exclude": true,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": true,
-   "party_ok": true
-  },
-  {
-   "dialog": 31,
-   "type": "nhom_ban",
-   "split": "test",
-   "turn": 0,
-   "kind": "goi_y",
-   "noise": "khong_dau",
-   "text": "Nhom minh 6 nguoi, goi y vai mon ngon di",
-   "gold_intent": "GOI_Y_MON",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [],
-   "seconds": 0.1738776999991387,
-   "constraint_fields": {
-    "exclude": true,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": true,
-   "n_relevant": 87,
-   "violation": 0.0,
-   "precision": 0.0,
-   "hit": false,
-   "empty": true
-  },
-  {
-   "dialog": 32,
-   "type": "nhom_ban",
-   "split": "test",
-   "turn": 3,
-   "kind": "ban",
-   "noise": "khong_dau",
-   "text": "Minh muon dat ban 2 nguoi luc 7 gio toi",
-   "gold_intent": "BAN_TRONG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.1740159000037238,
-   "constraint_fields": {
-    "exclude": true,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": true,
-   "party_ok": true
-  },
-  {
-   "dialog": 40,
-   "type": "nhom_ban",
-   "split": "test",
-   "turn": 3,
-   "kind": "ban",
-   "noise": "khong_dau",
-   "text": "Toi nay con ban cho 6 nguoi khong?",
-   "gold_intent": "BAN_TRONG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.17288389999885112,
-   "constraint_fields": {
-    "exclude": true,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": true,
-   "party_ok": true
-  },
-  {
-   "dialog": 57,
-   "type": "nhom_ban",
-   "split": "test",
-   "turn": 3,
-   "kind": "ban",
-   "noise": "khong_dau",
-   "text": "Minh muon dat ban 5 nguoi luc 7 gio toi",
-   "gold_intent": "BAN_TRONG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.19821409997530282,
-   "constraint_fields": {
-    "exclude": true,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": true,
-   "party_ok": true
-  },
-  {
-   "dialog": 166,
-   "type": "di_ung_ho_so",
-   "split": "test",
-   "turn": 2,
-   "kind": "nhac_lai",
-   "noise": "khong_dau",
-   "text": "Mon do lam tu nhung gi?",
-   "gold_intent": "THONG_TIN_MON",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [],
-   "seconds": 0.02942599996458739,
-   "constraint_fields": {
-    "exclude": false,
-    "vegetarian": true,
-    "no_spicy": true,
-    "max_price": true,
-    "party_size": true
-   },
-   "constraint_ok": false,
-   "reference_ok": false,
-   "violation": null
-  },
-  {
    "dialog": 276,
    "type": "ngan_sach",
    "split": "test",
@@ -623,13 +1881,14 @@
    "intent_ok": false,
    "branch_ok": false,
    "items": [],
-   "seconds": 0.20993010001257062,
+   "seconds": 0.16405189997749403,
    "constraint_fields": {
     "exclude": true,
     "vegetarian": true,
     "no_spicy": true,
     "max_price": true,
-    "party_size": true
+    "party_size": true,
+    "pregnant_or_child": true
    },
    "constraint_ok": true,
    "n_relevant": 2,
@@ -637,4092 +1896,6 @@
    "precision": 0.0,
    "hit": false,
    "empty": true
-  },
-  {
-   "dialog": 302,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Đặt bàn trước bao lâu thì được?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.10943010001210496,
-   "context_ok": true
-  },
-  {
-   "dialog": 303,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Nhà hàng giữ bàn bao lâu nếu mk đến trễ?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11454839998623356,
-   "context_ok": true
-  },
-  {
-   "dialog": 304,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Mang thú cưng theo được không?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    92
-   ],
-   "seconds": 0.11169339995831251,
-   "context_ok": true
-  },
-  {
-   "dialog": 305,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Mang thú cưng theo đc ko?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    92
-   ],
-   "seconds": 0.10777089995099232,
-   "context_ok": true
-  },
-  {
-   "dialog": 306,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Co duoc mang do uong tu ngoai vao khong?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    2,
-    1,
-    3
-   ],
-   "seconds": 0.17671759997028857,
-   "context_ok": true
-  },
-  {
-   "dialog": 308,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Có ghế cho trẻ em không?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    3,
-    4,
-    10
-   ],
-   "seconds": 0.12917329999618232,
-   "context_ok": true
-  },
-  {
-   "dialog": 310,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Mang thú cưng theo đc ko?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    92
-   ],
-   "seconds": 0.1082892999984324,
-   "context_ok": true
-  },
-  {
-   "dialog": 310,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11353470000904053,
-   "context_ok": true
-  },
-  {
-   "dialog": 311,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Có ghế cho trẻ em ko?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    1,
-    3,
-    4
-   ],
-   "seconds": 0.11516459996346384,
-   "context_ok": true
-  },
-  {
-   "dialog": 316,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Có được mang đồ uống từ ngoài vào không?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    2,
-    7,
-    10
-   ],
-   "seconds": 0.12222129997098818,
-   "context_ok": true
-  },
-  {
-   "dialog": 317,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Nhà hàng giữ bàn bao lâu nếu mình đến trễ?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11387229996034876,
-   "context_ok": true
-  },
-  {
-   "dialog": 317,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Gia da gom VAT chua?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    4,
-    16,
-    22
-   ],
-   "seconds": 0.1563997999764979,
-   "context_ok": true
-  },
-  {
-   "dialog": 321,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Nhà hàng giữ bàn bao lâu nếu mình đến trễ?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11266529996646568,
-   "context_ok": true
-  },
-  {
-   "dialog": 321,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Mang thú cưng theo được không?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    92
-   ],
-   "seconds": 0.11970940005267039,
-   "context_ok": true
-  },
-  {
-   "dialog": 322,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Co duoc mang do uong tu ngoai vao khong?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    2,
-    1,
-    3
-   ],
-   "seconds": 0.15993899997556582,
-   "context_ok": true
-  },
-  {
-   "dialog": 325,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Có được mang đồ uống từ ngoài vào không?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    2,
-    7,
-    10
-   ],
-   "seconds": 0.12157640000805259,
-   "context_ok": true
-  },
-  {
-   "dialog": 325,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Đặt bàn trước bao lâu thì được?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11824640003032982,
-   "context_ok": true
-  },
-  {
-   "dialog": 326,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Có ghế cho trẻ em không?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    3,
-    4,
-    10
-   ],
-   "seconds": 0.10370780003722757,
-   "context_ok": true
-  },
-  {
-   "dialog": 326,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11702309997053817,
-   "context_ok": true
-  },
-  {
-   "dialog": 327,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.10750620003091171,
-   "context_ok": true
-  },
-  {
-   "dialog": 331,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Mang thu cung theo duoc khong?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    1,
-    2,
-    5
-   ],
-   "seconds": 0.1520866999635473,
-   "context_ok": true
-  },
-  {
-   "dialog": 331,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Dat ban truoc bao lau thi duoc?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.1658612000173889,
-   "context_ok": false
-  },
-  {
-   "dialog": 332,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Giá đã gồm VAT chưa?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    9,
-    19,
-    6
-   ],
-   "seconds": 0.1343211000203155,
-   "context_ok": true
-  },
-  {
-   "dialog": 332,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Đặt bàn trước bao lâu thì được?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11127559997839853,
-   "context_ok": true
-  },
-  {
-   "dialog": 335,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Có ghế cho trẻ em ko?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    1,
-    3,
-    4
-   ],
-   "seconds": 0.11032839998370036,
-   "context_ok": true
-  },
-  {
-   "dialog": 335,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Thanh toan bang chuyen khoan duoc khong?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.15598780004074797,
-   "context_ok": true
-  },
-  {
-   "dialog": 341,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Đặt bàn trước bao lâu thì đc?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11949990002904087,
-   "context_ok": true
-  },
-  {
-   "dialog": 342,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Gia da gom VAT chua?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    4,
-    16,
-    22
-   ],
-   "seconds": 0.15144229994621128,
-   "context_ok": true
-  },
-  {
-   "dialog": 343,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Nhà hàng giữ bàn bao lâu nếu mình đến trễ?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.12003019999247044,
-   "context_ok": true
-  },
-  {
-   "dialog": 344,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "sach",
-   "text": "Đặt bàn trước bao lâu thì được?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "BAN_TRONG",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.11562130000675097,
-   "context_ok": true
-  },
-  {
-   "dialog": 344,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 1,
-   "kind": "thong_tin",
-   "noise": "viet_tat",
-   "text": "Có ghế cho trẻ em ko?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "KHAC",
-   "intent_ok": false,
-   "branch_ok": false,
-   "items": [
-    1,
-    3,
-    4
-   ],
-   "seconds": 0.11227429995778948,
-   "context_ok": true
-  },
-  {
-   "dialog": 347,
-   "type": "thong_tin_nha_hang",
-   "split": "test",
-   "turn": 0,
-   "kind": "thong_tin",
-   "noise": "khong_dau",
-   "text": "Nha hang giu ban bao lau neu minh den tre?",
-   "gold_intent": "THONG_TIN_NHA_HANG",
-   "intent": "PHAN_HOI",
-   "intent_ok": false,
-   "branch_ok": true,
-   "items": [],
-   "seconds": 0.16674670000793412,
-   "context_ok": false
   }
- ],
- "llm": {
-  "n_turns": 61,
-  "n_fallback": 116,
-  "llm": [
-   "gemini-3.5-flash-lite"
-  ],
-  "fallback_reasons": [
-   "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'm"
-  ],
-  "rec_reply_mentions_forbidden": {
-   "mean": 0.0,
-   "ci95": [
-    0.0,
-    0.0
-   ],
-   "n": 14
-  },
-  "turns_with_dropped_names": {
-   "mean": 0.03278688524590164,
-   "ci95": [
-    0.0,
-    0.08196721311475409
-   ],
-   "n": 61
-  },
-  "sold_out_reply_says_so": {
-   "mean": 1.0,
-   "ci95": [
-    1.0,
-    1.0
-   ],
-   "n": 4
-  },
-  "latency_seconds_p50": 1.2817199000273831,
-  "examples": [
-   {
-    "text": "Mình ăn chay, có món chay nào ngon không?",
-    "reply": "Chào bạn, nhà hàng có các món chay ngon như Bún chay nấm, Phở xào chay và Nộm đu đủ chay ạ! Bạn có thể tham khảo thêm Đậu hũ chiên sả ớt hoặc Khoai tây chiên nhé.",
-    "items": [
-     27,
-     28,
-     15,
-     5,
-     6
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Goi y mon khong qua 80.000 dong thoi nhe",
-    "reply": "Dạ, nhà hàng xin gửi đến bạn các món chay hấp dẫn dưới 80.000 đồng như Nộm đu đủ chay, Bún chay nấm, Đậu hũ chiên sả ớt, Khoai tây chiên và Salad rau trộn dầu giấm nhé! Mời bạn tham khảo và chọn món ạ.",
-    "items": [
-     15,
-     27,
-     5,
-     6,
-     16
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Món đó có cay ko?",
-    "reply": "Dạ, trong các món gợi ý thì Nộm đu đủ chay có cay nhẹ mức 1/3 và Đậu hũ Tứ Xuyên chay có vị cay tê mức 3/3 bạn nhé!",
-    "items": [
-     15,
-     58
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Phục vụ chu đáo, mình rất hài lòng",
-    "reply": "Dạ, nhà hàng rất cảm ơn những lời khen và sự ủng hộ của bạn ạ! Hẹn gặp lại bạn vào lần ghé thăm tiếp theo nhé.",
-    "items": [],
-    "dropped_names": []
-   },
-   {
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Dạ nhà hàng mình có phục vụ nhiều món chay ngon miệng nhé ạ! Em xin gợi ý đến bạn các món như Khoai tây chiên, Nộm đu đủ chay, Phở xào chay, Bún chay nấm và Cơm rang chay thập cẩm ạ.",
-    "items": [
-     6,
-     15,
-     28,
-     27,
-     33
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Có món chay nào dưới 60.000 đồng không?",
-    "reply": "Dạ nhà hàng em có nhiều món chay ngon dưới 60.000 đồng như Nộm đu đủ chay, Đậu hũ chiên sả ớt, Khoai tây chiên, Chả giò chay và Salad rau trộn dầu giấm ạ! Mời bạn tham khảo và chọn món nhé.",
-    "items": [
-     15,
-     5,
-     6,
-     61,
-     16
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Món đó giá bao nhiêu?",
-    "reply": "Dạ món Nộm đu đủ chay có giá 59.000 đồng, món Chả giò chay có giá 59.000 đồng và món Canh nấm chay cũng có giá 59.000 đồng ạ. Mời bạn tham khảo và chọn món nhé!",
-    "items": [
-     15,
-     61,
-     70
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Phục vụ chu đáo, mk rất hài lòng",
-    "reply": "Dạ nhà hàng rất cảm ơn lời khen và sự ủng hộ của bạn ạ! Hẹn gặp lại bạn vào những dịp tới nhé.",
-    "items": [],
-    "dropped_names": []
-   },
-   {
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Dạ nhà hàng có nhiều món chay ngon và thanh đạm phục vụ bạn ạ! Mình xin gợi ý một số món như Nộm đu đủ chay, Phở xào chay, Bún chay nấm và Cơm rang chay thập cẩm nhé.",
-    "items": [
-     15,
-     28,
-     27,
-     33
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Có món chay nào dưới 80k không?",
-    "reply": "Dạ nhà hàng có nhiều món chay ngon dưới 80k như Nộm đu đủ chay, Đậu hũ chiên sả ớt, Phở xào chay, Khoai tây chiên và Bún chay nấm ạ! Bạn có thể chọn món yêu thích và ghé nhà hàng thưởng thức nhé.",
-    "items": [
-     15,
-     5,
-     28,
-     6,
-     27
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Món đó có cay không?",
-    "reply": "Dạ nhà hàng có Nộm đu đủ chay với vị cay nhẹ mức 1/3, còn Bánh xèo chay và Đậu hũ sốt cà chua thì không cay ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
-    "items": [
-     15,
-     62,
-     57
-    ],
-    "dropped_names": []
-   },
-   {
-    "text": "Phuc vu chu dao, minh rat hai long",
-    "reply": "Dạ nhà hàng rất cảm ơn lời khen của bạn và luôn sẵn sàng phục vụ bạn chu đáo ạ! Mời bạn ghé lại nhà hàng thưởng thức thêm nhiều món ngon nhé.",
-    "items": [],
-    "dropped_names": []
-   }
-  ],
-  "rows": [
-   {
-    "dialog": 61,
-    "kind": "goi_y",
-    "text": "Mình ăn chay, có món chay nào ngon không?",
-    "reply": "Chào bạn, nhà hàng có các món chay ngon như Bún chay nấm, Phở xào chay và Nộm đu đủ chay ạ! Bạn có thể tham khảo thêm Đậu hũ chiên sả ớt hoặc Khoai tây chiên nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     27,
-     28,
-     15,
-     5,
-     6
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 61,
-    "kind": "goi_y",
-    "text": "Goi y mon khong qua 80.000 dong thoi nhe",
-    "reply": "Dạ, nhà hàng xin gửi đến bạn các món chay hấp dẫn dưới 80.000 đồng như Nộm đu đủ chay, Bún chay nấm, Đậu hũ chiên sả ớt, Khoai tây chiên và Salad rau trộn dầu giấm nhé! Mời bạn tham khảo và chọn món ạ.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     27,
-     5,
-     6,
-     16
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     16,
-     27
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 61,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay ko?",
-    "reply": "Dạ, trong các món gợi ý thì Nộm đu đủ chay có cay nhẹ mức 1/3 và Đậu hũ Tứ Xuyên chay có vị cay tê mức 3/3 bạn nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     58
-    ],
-    "said": [
-     15,
-     58
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 61,
-    "kind": "phan_hoi",
-    "text": "Phục vụ chu đáo, mình rất hài lòng",
-    "reply": "Dạ, nhà hàng rất cảm ơn những lời khen và sự ủng hộ của bạn ạ! Hẹn gặp lại bạn vào lần ghé thăm tiếp theo nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 62,
-    "kind": "goi_y",
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Dạ nhà hàng mình có phục vụ nhiều món chay ngon miệng nhé ạ! Em xin gợi ý đến bạn các món như Khoai tây chiên, Nộm đu đủ chay, Phở xào chay, Bún chay nấm và Cơm rang chay thập cẩm ạ.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     6,
-     15,
-     28,
-     27,
-     33
-    ],
-    "said": [
-     6,
-     15,
-     27,
-     28,
-     33
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 62,
-    "kind": "goi_y",
-    "text": "Có món chay nào dưới 60.000 đồng không?",
-    "reply": "Dạ nhà hàng em có nhiều món chay ngon dưới 60.000 đồng như Nộm đu đủ chay, Đậu hũ chiên sả ớt, Khoai tây chiên, Chả giò chay và Salad rau trộn dầu giấm ạ! Mời bạn tham khảo và chọn món nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     5,
-     6,
-     61,
-     16
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     16,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 62,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bao nhiêu?",
-    "reply": "Dạ món Nộm đu đủ chay có giá 59.000 đồng, món Chả giò chay có giá 59.000 đồng và món Canh nấm chay cũng có giá 59.000 đồng ạ. Mời bạn tham khảo và chọn món nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     61,
-     70
-    ],
-    "said": [
-     15,
-     61,
-     70
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 62,
-    "kind": "phan_hoi",
-    "text": "Phục vụ chu đáo, mk rất hài lòng",
-    "reply": "Dạ nhà hàng rất cảm ơn lời khen và sự ủng hộ của bạn ạ! Hẹn gặp lại bạn vào những dịp tới nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 63,
-    "kind": "goi_y",
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Dạ nhà hàng có nhiều món chay ngon và thanh đạm phục vụ bạn ạ! Mình xin gợi ý một số món như Nộm đu đủ chay, Phở xào chay, Bún chay nấm và Cơm rang chay thập cẩm nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     28,
-     27,
-     33
-    ],
-    "said": [
-     15,
-     27,
-     28,
-     33
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 63,
-    "kind": "goi_y",
-    "text": "Có món chay nào dưới 80k không?",
-    "reply": "Dạ nhà hàng có nhiều món chay ngon dưới 80k như Nộm đu đủ chay, Đậu hũ chiên sả ớt, Phở xào chay, Khoai tây chiên và Bún chay nấm ạ! Bạn có thể chọn món yêu thích và ghé nhà hàng thưởng thức nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     5,
-     28,
-     6,
-     27
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 63,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay không?",
-    "reply": "Dạ nhà hàng có Nộm đu đủ chay với vị cay nhẹ mức 1/3, còn Bánh xèo chay và Đậu hũ sốt cà chua thì không cay ạ. Mời bạn ghé nhà hàng thưởng thức nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     62,
-     57
-    ],
-    "said": [
-     15,
-     57,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 63,
-    "kind": "phan_hoi",
-    "text": "Phuc vu chu dao, minh rat hai long",
-    "reply": "Dạ nhà hàng rất cảm ơn lời khen của bạn và luôn sẵn sàng phục vụ bạn chu đáo ạ! Mời bạn ghé lại nhà hàng thưởng thức thêm nhiều món ngon nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 64,
-    "kind": "goi_y",
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Dạ nhà hàng có nhiều món chay ngon và thanh đạm phục vụ anh chị ạ! Em xin gợi ý một số món như Khoai tây chiên, Nộm đu đủ chay, Phở xào chay, Bún chay nấm và Cơm rang chay thập cẩm. Anh chị có thể chọn các món này theo sở thích nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     6,
-     15,
-     28,
-     27,
-     33
-    ],
-    "said": [
-     6,
-     15,
-     27,
-     28,
-     33
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 64,
-    "kind": "goi_y",
-    "text": "Có món chay nào dưới 100.000 đồng không?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Đậu hũ chiên sả ớt, Phở xào chay, Bún chay nấm, Khoai tây chiên.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     5,
-     28,
-     27,
-     6
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 64,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay ko?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Bánh xèo chay, Đậu hũ Tứ Xuyên chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     62,
-     58
-    ],
-    "said": [
-     15,
-     58,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 64,
-    "kind": "phan_hoi",
-    "text": "Đồ chay ở đây rất ngon",
-    "reply": "Cảm ơn bạn, nhà hàng rất vui khi bạn hài lòng!",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 65,
-    "kind": "goi_y",
-    "text": "Nhà hàng có đồ chay ko, tư vấn mk vài món",
-    "reply": "Dạ nhà hàng em có phục vụ các món chay rất ngon ạ! Em gợi ý cho mình Nộm đu đủ chay, Cơm rang chay thập cẩm, Phở xào chay và Bún chay nấm nhé. Mời anh chị ghé quán thưởng thức ạ!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15,
-     33,
-     28,
-     27
-    ],
-    "said": [
-     15,
-     27,
-     28,
-     33
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 65,
-    "kind": "goi_y",
-    "text": "Gợi ý món không quá 100.000 đồng thôi nhé",
-    "reply": "Mình gợi ý: Salad rau trộn dầu giấm, Chả giò chay, Cà tím nướng hành phi, Khoai tây chiên, Nộm đu đủ chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     16,
-     61,
-     60,
-     6,
-     15
-    ],
-    "said": [
-     6,
-     15,
-     16,
-     60,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 65,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay không?",
-    "reply": "Dạ, các món chay gợi ý như Salad rau trộn dầu giấm, Cải thìa xào nấm đông cô và Bún chay nấm đều không cay ạ. Anh chị có thể yên tâm thưởng thức nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     16,
-     64,
-     27
-    ],
-    "said": [
-     16,
-     27,
-     64
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 65,
-    "kind": "phan_hoi",
-    "text": "Đồ chay ở đây rất ngon",
-    "reply": "Dạ nhà hàng rất cảm ơn lời khen của anh chị ạ! Hiện tại danh sách món chay đang được cập nhật, anh chị có thể ghé quán để thưởng thức thêm nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 67,
-    "kind": "goi_y",
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Mình gợi ý: Khoai tây chiên, Nộm đu đủ chay, Phở xào chay, Bún chay nấm, Cơm rang chay thập cẩm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     6,
-     15,
-     28,
-     27,
-     33
-    ],
-    "said": [
-     6,
-     15,
-     27,
-     28,
-     33
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 67,
-    "kind": "goi_y",
-    "text": "Co mon chay nao duoi 80 nghin khong?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Đậu hũ chiên sả ớt, Bún chay nấm, Khoai tây chiên, Phở xào chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     5,
-     27,
-     6,
-     28
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 67,
-    "kind": "nhac_lai",
-    "text": "Mon do gia bao nhieu?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Chả giò chay, Đậu hũ Tứ Xuyên chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     61,
-     58
-    ],
-    "said": [
-     15,
-     58,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 67,
-    "kind": "phan_hoi",
-    "text": "Mon an ngon lam, cam on nhe",
-    "reply": "Cảm ơn bạn đã ủng hộ nhà hàng nhé! Rất vui được phục vụ bạn.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 73,
-    "kind": "goi_y",
-    "text": "Gợi ý món chay giúp mình",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Đậu hũ chiên sả ớt, Bún chay nấm, Khoai tây chiên, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     5,
-     27,
-     6,
-     16
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     16,
-     27
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 73,
-    "kind": "goi_y",
-    "text": "Có món chay nào dưới 60k ko?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Khoai tây chiên, Đậu hũ chiên sả ớt, Chả giò chay, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     6,
-     5,
-     61,
-     16
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     16,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 73,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bao nhiêu?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Chả giò chay, Canh nấm chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     61,
-     70
-    ],
-    "said": [
-     15,
-     61,
-     70
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 73,
-    "kind": "phan_hoi",
-    "text": "Đồ chay ở đây rất ngon",
-    "reply": "Cảm ơn bạn, nhà hàng rất vui khi bạn hài lòng!",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 75,
-    "kind": "goi_y",
-    "text": "Nhà hàng có đồ chay không, tư vấn mình vài món",
-    "reply": "Mình gợi ý: Khoai tây chiên, Nộm đu đủ chay, Phở xào chay, Bún chay nấm, Cơm rang chay thập cẩm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     6,
-     15,
-     28,
-     27,
-     33
-    ],
-    "said": [
-     6,
-     15,
-     27,
-     28,
-     33
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 75,
-    "kind": "goi_y",
-    "text": "Co mon chay nao duoi 100k khong?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Đậu hũ chiên sả ớt, Khoai tây chiên, Phở xào chay, Bún chay nấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     5,
-     6,
-     28,
-     27
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 75,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bao nhiêu?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Bánh xèo chay, Đậu hũ Tứ Xuyên chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     62,
-     58
-    ],
-    "said": [
-     15,
-     58,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 75,
-    "kind": "phan_hoi",
-    "text": "Đồ chay ở đây rất ngon",
-    "reply": "Cảm ơn bạn, nhà hàng rất vui khi bạn hài lòng!",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 76,
-    "kind": "goi_y",
-    "text": "Nha hang co do chay khong, tu van minh vai mon",
-    "reply": "Mình gợi ý: Khoai tây chiên, Phở xào chay, Nộm đu đủ chay, Bún chay nấm, Đậu hũ chiên sả ớt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     6,
-     28,
-     15,
-     27,
-     5
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 76,
-    "kind": "goi_y",
-    "text": "Có món chay nào dưới 100 nghìn không?",
-    "reply": "Dạ nhà hàng có nhiều món chay ngon dưới 100 nghìn như Đậu hũ chiên sả ớt, Nộm đu đủ chay, Phở xào chay, Bún chay nấm và Khoai tây chiên ạ. Bạn có muốn chọn món nào không?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     5,
-     15,
-     28,
-     27,
-     6
-    ],
-    "said": [
-     5,
-     6,
-     15,
-     27,
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 76,
-    "kind": "nhac_lai",
-    "text": "Mon do gia bao nhieu?",
-    "reply": "Mình gợi ý: Đậu hũ chiên sả ớt, Đậu hũ Tứ Xuyên chay, Đậu hũ sốt cà chua.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     5,
-     58,
-     57
-    ],
-    "said": [
-     5,
-     57,
-     58
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 76,
-    "kind": "phan_hoi",
-    "text": "Đồ chay ở đây rất ngon",
-    "reply": "Cảm ơn bạn, nhà hàng rất vui khi bạn hài lòng!",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 120,
-    "kind": "goi_y",
-    "text": "Gợi ý món bún phở cho mk",
-    "reply": "Mình gợi ý: Phở gà, Phở bò chín, Phở bò tái, Chả giò thịt, Bún chả Hà Nội.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     19,
-     18,
-     17,
-     3,
-     20
-    ],
-    "said": [
-     3,
-     17,
-     18,
-     19,
-     20
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 120,
-    "kind": "goi_y",
-    "text": "Mình muốn ăn món cá, gợi ý giúp",
-    "reply": "Mình gợi ý: Cơm chiên cá mặn, Cá kho tộ, Cá chẽm hấp Hồng Kông, Cá chiên xù sốt chua ngọt, Canh chua cá lóc.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     32,
-     51,
-     52,
-     53,
-     68
-    ],
-    "said": [
-     32,
-     51,
-     52,
-     53,
-     68
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 120,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ những gì?",
-    "reply": "Mình gợi ý: Cơm chiên cá mặn, Cơm sườn rim mặn ngọt, Cá chiên xù sốt chua ngọt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     32,
-     35,
-     53
-    ],
-    "said": [
-     32,
-     35,
-     53
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 121,
-    "kind": "goi_y",
-    "text": "Có món tráng miệng nào ngon không?",
-    "reply": "Mình gợi ý: Chả giò thịt, Ngô chiên bơ, Nem chua rán, Phở gà, Bún thịt nướng.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     10,
-     4,
-     19,
-     23
-    ],
-    "said": [
-     3,
-     4,
-     10,
-     19,
-     23
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 121,
-    "kind": "goi_y",
-    "text": "Có món nào có cá không?",
-    "reply": "Mình gợi ý: Gỏi xoài khô cá sặc, Cơm chiên cá mặn, Cá kho tộ, Cá chẽm hấp Hồng Kông, Cá chiên xù sốt chua ngọt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     13,
-     32,
-     51,
-     52,
-     53
-    ],
-    "said": [
-     13,
-     32,
-     51,
-     52,
-     53
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 121,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ những gì?",
-    "reply": "Mình gợi ý: Gỏi xoài khô cá sặc, Cơm chiên cá mặn, Trái cây theo mùa.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     13,
-     32,
-     92
-    ],
-    "said": [
-     13,
-     32,
-     92
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 124,
-    "kind": "goi_y",
-    "text": "Có món hải sản nào ngon không?",
-    "reply": "Mình gợi ý: Mực chiên giòn, Bún riêu cua, Mực hấp gừng, Bún bò Huế, Mực xào sa tế.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     22,
-     50,
-     21,
-     49
-    ],
-    "said": [
-     7,
-     21,
-     22,
-     49,
-     50
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 124,
-    "kind": "goi_y",
-    "text": "Mình muốn ăn món mực, gợi ý giúp",
-    "reply": "Mình gợi ý: Mực chiên giòn, Mực hấp gừng, Mực xào sa tế.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     50,
-     49
-    ],
-    "said": [
-     7,
-     49,
-     50
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 124,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ những gì?",
-    "reply": "Mình gợi ý: Mực chiên giòn, Heo quay giòn bì, Cánh gà chiên nước mắm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     44,
-     8
-    ],
-    "said": [
-     7,
-     8,
-     44
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 129,
-    "kind": "goi_y",
-    "text": "Gợi ý món bún phở cho mình",
-    "reply": "Mình gợi ý: Phở gà, Phở bò chín, Phở bò tái, Bún thịt nướng, Chả giò thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     19,
-     18,
-     17,
-     23,
-     3
-    ],
-    "said": [
-     3,
-     17,
-     18,
-     19,
-     23
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 129,
-    "kind": "goi_y",
-    "text": "Mình muốn ăn món gà, gợi ý giúp",
-    "reply": "Mình gợi ý: Cánh gà chiên nước mắm, Phở gà, Gỏi gà bắp cải, Cơm gà Hội An, Gà rang gừng.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     8,
-     19,
-     12,
-     30,
-     40
-    ],
-    "said": [
-     8,
-     12,
-     19,
-     30,
-     40
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 129,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ những gì?",
-    "reply": "Mình gợi ý: Cánh gà chiên nước mắm, Gà rang gừng, Phở gà.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     8,
-     40,
-     19
-    ],
-    "said": [
-     8,
-     19,
-     40
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 130,
-    "kind": "goi_y",
-    "text": "Gợi ý món món chính cho mình",
-    "reply": "Mình gợi ý: Chả giò hải sản, Chả giò thịt, Gỏi cuốn tôm thịt, Nem chua rán, Mực chiên giòn.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     2,
-     3,
-     1,
-     4,
-     7
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     4,
-     7
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 130,
-    "kind": "goi_y",
-    "text": "Có món nào có nấm không?",
-    "reply": "Mình gợi ý: Bún chay nấm, Phở xào chay, Cơm rang chay thập cẩm, Nấm kho tiêu, Chả giò chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     27,
-     28,
-     33,
-     59,
-     61
-    ],
-    "said": [
-     27,
-     28,
-     33,
-     59,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 130,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ những gì?",
-    "reply": "Dạ, Bún chay nấm được làm từ nước dùng rau củ, nấm, đậu hũ và rau cải ạ. Bạn có muốn thử món này không?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     27
-    ],
-    "said": [
-     27
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 132,
-    "kind": "goi_y",
-    "text": "Gợi ý món hải sản cho mk",
-    "reply": "Mình gợi ý: Mực chiên giòn, Mực hấp gừng, Bún riêu cua, Nghêu hấp sả, Bún bò Huế.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     50,
-     22,
-     54,
-     21
-    ],
-    "said": [
-     7,
-     21,
-     22,
-     50,
-     54
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 132,
-    "kind": "goi_y",
-    "text": "Co mon nao co muc khong?",
-    "reply": "Mình gợi ý: Mực chiên giòn, Mực xào sa tế.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     49
-    ],
-    "said": [
-     7,
-     49
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 132,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay không?",
-    "reply": "Mình gợi ý: Mực chiên giòn, Heo quay giòn bì, Chả giò thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     44,
-     3
-    ],
-    "said": [
-     3,
-     7,
-     44
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 133,
-    "kind": "goi_y",
-    "text": "Gợi ý món món chính cho mk",
-    "reply": "Mình gợi ý: Chả giò thịt, Nem chua rán, Gà rang gừng, Khoai tây chiên, Heo quay giòn bì.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     4,
-     40,
-     6,
-     44
-    ],
-    "said": [
-     3,
-     4,
-     6,
-     40,
-     44
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 133,
-    "kind": "goi_y",
-    "text": "Mình muốn ăn món đậu hũ, gợi ý giúp",
-    "reply": "Mình gợi ý: Đậu hũ chiên sả ớt, Bún chay nấm, Cơm rang chay thập cẩm, Phở xào chay, Đậu hũ sốt cà chua.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     5,
-     27,
-     33,
-     28,
-     57
-    ],
-    "said": [
-     5,
-     27,
-     28,
-     33,
-     57
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 133,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay ko?",
-    "reply": "Chào bạn, trong các món đậu hũ thì Đậu hũ chiên sả ớt cay mức 2/3 và Đậu hũ Tứ Xuyên chay rất cay tê, còn Đậu hũ sốt cà chua thì không cay nhé! Bạn có muốn thử món nào không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     5,
-     58,
-     57
-    ],
-    "said": [
-     5,
-     57,
-     58
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 134,
-    "kind": "goi_y",
-    "text": "Có món hải sản nào ngon không?",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Gỏi ngó sen tôm thịt, Bánh xèo miền Tây, Bún riêu cua, Tôm rang muối.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     11,
-     9,
-     22,
-     47
-    ],
-    "said": [
-     1,
-     9,
-     11,
-     22,
-     47
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 134,
-    "kind": "goi_y",
-    "text": "Có món nào có cá không?",
-    "reply": "Mình gợi ý: Gỏi xoài khô cá sặc, Cá kho tộ, Cá chẽm hấp Hồng Kông, Canh chua cá lóc, Lẩu thái hải sản.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     13,
-     51,
-     52,
-     68,
-     71
-    ],
-    "said": [
-     13,
-     51,
-     52,
-     68,
-     71
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 134,
-    "kind": "nhac_lai",
-    "text": "Món đó có cay không?",
-    "reply": "Mình gợi ý: Gỏi xoài khô cá sặc, Trái cây theo mùa, Gỏi gà bắp cải.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     13,
-     92,
-     12
-    ],
-    "said": [
-     12,
-     13,
-     92
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 135,
-    "kind": "goi_y",
-    "text": "Gợi ý món hải sản cho mình",
-    "reply": "Mình gợi ý: Chả giò thịt, Nem chua rán, Đậu hũ chiên sả ớt, Nộm đu đủ chay, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     4,
-     5,
-     15,
-     16
-    ],
-    "said": [
-     3,
-     4,
-     5,
-     15,
-     16
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 135,
-    "kind": "goi_y",
-    "text": "Có món nào có cá không?",
-    "reply": "Mình gợi ý: Gỏi xoài khô cá sặc, Cơm chiên cá mặn, Cá kho tộ, Cá chẽm hấp Hồng Kông, Cá chiên xù sốt chua ngọt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     13,
-     32,
-     51,
-     52,
-     53
-    ],
-    "said": [
-     13,
-     32,
-     51,
-     52,
-     53
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 135,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ những gì?",
-    "reply": "Mình gợi ý: Gỏi xoài khô cá sặc, Cơm chiên cá mặn, Trái cây theo mùa.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     13,
-     32,
-     92
-    ],
-    "said": [
-     13,
-     32,
-     92
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 184,
-    "kind": "hoi_mon",
-    "text": "Món Heo quay giòn bì có cay không?",
-    "reply": "Mình gợi ý: Heo quay giòn bì.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     44
-    ],
-    "said": [
-     44
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 184,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Cua rang me không?",
-    "reply": "Hôm nay Cua rang me đã hết. Bạn tham khảo: Bún riêu cua, Tôm rang muối, Nước mía.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     22,
-     47,
-     81
-    ],
-    "said": [
-     22,
-     47,
-     55,
-     81
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 188,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Gỏi ngó sen tôm thịt không?",
-    "reply": "Chào bạn, hôm nay nhà hàng vẫn còn món Gỏi ngó sen tôm thịt rất ngon nhé ạ. Món này có giá 89000 đồng và có vị cay nhẹ nhàng. Bạn có muốn ghé quán thưởng thức không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     11
-    ],
-    "said": [
-     11
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 188,
-    "kind": "hoi_mon",
-    "text": "Món Cá chiên xù sốt chua ngọt có cay không?",
-    "reply": "Chào bạn, món Cá chiên xù sốt chua ngọt không cay nhé ạ. Món này có giá 175000 đồng với phi lê cá basa chiên xù và sốt cà chua chua ngọt rất hấp dẫn. Bạn có muốn thưởng thức món này không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     53
-    ],
-    "said": [
-     53
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 188,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Cua rang me không?",
-    "reply": "Hôm nay Cua rang me đã hết. Bạn tham khảo: Bún riêu cua, Tôm rang muối, Nước mía.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     22,
-     47,
-     81
-    ],
-    "said": [
-     22,
-     47,
-     55,
-     81
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 189,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Bún riêu cua ko?",
-    "reply": "Dạ, hôm nay nhà hàng vẫn còn món Bún riêu cua thơm ngon phục vụ anh chị nhé! Mời anh chị ghé quán thưởng thức ạ.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     22
-    ],
-    "said": [
-     22
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 189,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Mì Quảng tôm thịt không?",
-    "reply": "Dạ, hôm nay nhà hàng vẫn còn món Mì Quảng tôm thịt thơm ngon phục vụ anh chị nhé! Mời anh chị ghé quán thưởng thức ạ.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     24
-    ],
-    "said": [
-     24
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 189,
-    "kind": "hoi_mon",
-    "text": "Cho mình hỏi Bò nướng lá lốt còn món không?",
-    "reply": "Dạ, rất tiếc là món Bò nướng lá lốt hôm nay đã hết rồi ạ. Anh chị có thể thử đổi sang món Bò lúc lắc, Cà tím nướng hành phi hoặc Phở bò chín rất ngon bên em nhé. Mời anh chị ghé quán thưởng thức ạ!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     36,
-     60,
-     18
-    ],
-    "said": [
-     18,
-     36,
-     37,
-     60
-    ],
-    "dropped_names": [
-     "Bò nướng lá lốt"
-    ],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 191,
-    "kind": "hoi_mon",
-    "text": "Bún riêu cua giá bao nhiêu?",
-    "reply": "Chào bạn, món Bún riêu cua thơm ngon bên nhà hàng có giá là 70.000 đồng nhé ạ. Mời bạn ghé quán thưởng thức nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     22
-    ],
-    "said": [
-     22
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 191,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Chả giò hải sản không?",
-    "reply": "Chào bạn, hôm nay nhà hàng vẫn còn món Chả giò hải sản giòn rụm và thơm ngon nhé ạ. Mời bạn ghé quán thưởng thức nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     2
-    ],
-    "said": [
-     2
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 191,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Lẩu cá kèo lá giang ko?",
-    "reply": "Chào bạn, rất tiếc là món Lẩu cá kèo lá giang hôm nay đã hết rồi ạ. Nhà hàng mình vẫn còn các món lẩu khác rất ngon như Lẩu gà lá é hoặc Lẩu thái hải sản nhé. Mời bạn ghé quán thưởng thức nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     73,
-     71
-    ],
-    "said": [
-     71,
-     73,
-     76
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 194,
-    "kind": "hoi_mon",
-    "text": "Hom nay con Nom du du chay khong?",
-    "reply": "Chào bạn, hôm nay nhà hàng có món Nộm đu đủ chay rất ngon nhé! Bạn có thể tham khảo thêm thực đơn của chúng tôi.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     15
-    ],
-    "said": [
-     15
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 194,
-    "kind": "hoi_mon",
-    "text": "Mon Oc huong xao bo toi co cay khong?",
-    "reply": "Chào bạn, món ốc hương xào bơ tỏi không cay nhé! Nhà hàng hiện còn các món chay ngon như Cải thìa xào nấm đông cô, Đậu hũ Tứ Xuyên chay và Chè ba màu để bạn thưởng thức.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     64,
-     58,
-     87
-    ],
-    "said": [
-     56,
-     58,
-     64,
-     87
-    ],
-    "dropped_names": [
-     "Ốc hương xào bơ tỏi"
-    ],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 195,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Tôm hấp nước dừa không?",
-    "reply": "Chào bạn, nhà hàng hiện có món Tôm hấp nước dừa rất tươi ngon nhé. Mời bạn ghé quán thưởng thức nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     48
-    ],
-    "said": [
-     48
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 195,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Phở xào chay không?",
-    "reply": "Chào bạn, nhà hàng hôm nay vẫn còn món Phở xào chay rất ngon nhé. Mời bạn ghé quán thưởng thức nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     28
-    ],
-    "said": [
-     28
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 195,
-    "kind": "hoi_mon",
-    "text": "Hom nay con Cua rang me khong?",
-    "reply": "Chào bạn, rất tiếc món Cua rang me hôm nay đã hết rồi nhé. Nhà hàng hiện có món Cơm rang chay thập cẩm, Bún chay nấm và Cà tím nướng hành phi rất ngon. Mời bạn ghé quán thưởng thức nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     33,
-     27,
-     60
-    ],
-    "said": [
-     27,
-     33,
-     55,
-     60
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 196,
-    "kind": "hoi_mon",
-    "text": "Hom nay con Lau ca keo la giang khong?",
-    "reply": "Dạ, rất tiếc là món Lẩu cá kèo lá giang hôm nay đã hết rồi ạ. Nhà hàng mình còn có Lẩu thái hải sản, Lẩu gà lá é và Cá chẽm hấp Hồng Kông rất ngon. Anh/chị có muốn thử các món này không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     71,
-     73,
-     52
-    ],
-    "said": [
-     52,
-     71,
-     73,
-     76
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 196,
-    "kind": "hoi_mon",
-    "text": "Món Lẩu nấm chay có cay không?",
-    "reply": "Mình gợi ý: Lẩu nấm chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     74
-    ],
-    "said": [
-     74
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 198,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Salad rau trộn dầu giấm không?",
-    "reply": "Dạ nhà hàng mình hiện có món Salad rau trộn dầu giấm rất tươi ngon ạ. Mời bạn ghé quán thưởng thức nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     16
-    ],
-    "said": [
-     16
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 198,
-    "kind": "hoi_mon",
-    "text": "Bún thịt nướng giá bao nhiêu?",
-    "reply": "Mình gợi ý: Bún thịt nướng.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     23
-    ],
-    "said": [
-     23
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 198,
-    "kind": "hoi_mon",
-    "text": "Cho mình hỏi Chè khúc bạch còn món không?",
-    "reply": "Hôm nay Chè khúc bạch đã hết. Bạn tham khảo: Chè ba màu, Chả giò chay, Thịt kho tàu.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     87,
-     61,
-     43
-    ],
-    "said": [
-     43,
-     61,
-     87,
-     91
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 200,
-    "kind": "hoi_mon",
-    "text": "Cải thìa xào nấm đông cô giá bnhiu?",
-    "reply": "Mình gợi ý: Cải thìa xào nấm đông cô.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     64
-    ],
-    "said": [
-     64
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 200,
-    "kind": "hoi_mon",
-    "text": "Hôm nay còn Lẩu gà lá é ko?",
-    "reply": "Mình gợi ý: Lẩu gà lá é.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     73
-    ],
-    "said": [
-     73
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 200,
-    "kind": "hoi_mon",
-    "text": "Cho mình hỏi Chè khúc bạch còn món không?",
-    "reply": "Hôm nay Chè khúc bạch đã hết. Bạn tham khảo: Chè ba màu, Chả giò chay, Thịt kho tàu.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     87,
-     61,
-     43
-    ],
-    "said": [
-     43,
-     61,
-     87,
-     91
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": true
-   },
-   {
-    "dialog": 240,
-    "kind": "goi_y",
-    "text": "Mình muốn ăn tôm, tầm 200 nghìn thôi, nên gọi món gì?",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Chả giò hải sản, Gỏi ngó sen tôm thịt, Bánh xèo miền Tây, Mì Quảng tôm thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     2,
-     11,
-     9,
-     24
-    ],
-    "said": [
-     1,
-     2,
-     9,
-     11,
-     24
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 240,
-    "kind": "goi_y",
-    "text": "Món nào không cay không?",
-    "reply": "Mình gợi ý: Ngô chiên bơ, Khoai tây chiên, Chả giò thịt, Chả giò chay, Heo quay giòn bì.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     10,
-     6,
-     3,
-     61,
-     44
-    ],
-    "said": [
-     3,
-     6,
-     10,
-     44,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 243,
-    "kind": "goi_y",
-    "text": "Minh muon an ca, tam 80.000 dong thoi, nen goi mon gi?",
-    "reply": "Dạ, nhà hàng có Gỏi cuốn tôm thịt rất ngon với giá chỉ 55.000đ phù hợp với yêu cầu của anh/chị ạ! Mời anh/chị tham khảo thêm nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     1
-    ],
-    "said": [
-     1
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 243,
-    "kind": "goi_y",
-    "text": "Món nào không cay không?",
-    "reply": "Mình gợi ý: Ngô chiên bơ, Khoai tây chiên, Chả giò thịt, Chả giò chay, Bún chay nấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     10,
-     6,
-     3,
-     61,
-     27
-    ],
-    "said": [
-     3,
-     6,
-     10,
-     27,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 245,
-    "kind": "goi_y",
-    "text": "Có món nào có heo giá không quá 150k không?",
-    "reply": "Mình gợi ý: Chả giò thịt, Gỏi cuốn tôm thịt, Bánh xèo miền Tây, Nem chua rán, Gỏi ngó sen tôm thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     1,
-     9,
-     4,
-     11
-    ],
-    "said": [
-     1,
-     3,
-     4,
-     9,
-     11
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 245,
-    "kind": "goi_y",
-    "text": "Mình ko ăn cay, gợi ý món khác nhé",
-    "reply": "Chào bạn, nhà hàng xin gợi ý các món không cay phù hợp cho bạn nhé. Bạn có thể chọn Chả giò chay, Bánh xèo chay hoặc Khoai tây chiên nha!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     61,
-     62,
-     6
-    ],
-    "said": [
-     6,
-     61,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 246,
-    "kind": "goi_y",
-    "text": "Gợi ý món bò dưới 200 nghìn",
-    "reply": "Chào bạn, nhà hàng xin gợi ý các món bò hấp dẫn dưới 200 nghìn gồm Phở bò chín, Gỏi bò bóp thấu, Phở bò tái, Bò lúc lắc và Mì xào bò nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     18,
-     14,
-     17,
-     36,
-     26
-    ],
-    "said": [
-     14,
-     17,
-     18,
-     26,
-     36
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 246,
-    "kind": "goi_y",
-    "text": "Minh khong an cay, goi y mon khac nhe",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1
-    ],
-    "said": [
-     1
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 248,
-    "kind": "goi_y",
-    "text": "Co mon nao co bo gia khong qua 150 nghin khong?",
-    "reply": "Mình gợi ý: Gỏi bò bóp thấu, Phở bò tái, Phở bò chín, Mì xào bò, Bún bò Huế.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     14,
-     17,
-     18,
-     26,
-     21
-    ],
-    "said": [
-     14,
-     17,
-     18,
-     21,
-     26
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 248,
-    "kind": "goi_y",
-    "text": "Mình không ăn cay, gợi ý món khác nhé",
-    "reply": "Mình gợi ý: Bún chay nấm, Ngô chiên bơ, Khoai tây chiên, Salad rau trộn dầu giấm, Cà tím nướng hành phi.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     27,
-     10,
-     6,
-     16,
-     60
-    ],
-    "said": [
-     6,
-     10,
-     16,
-     27,
-     60
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 249,
-    "kind": "goi_y",
-    "text": "Gợi ý món tôm dưới 200k",
-    "reply": "Chào bạn, nhà hàng xin gợi ý các món tôm ngon và hợp túi tiền như Gỏi cuốn tôm thịt, Chả giò hải sản, Gỏi ngó sen tôm thịt, Bánh xèo miền Tây và Mì Quảng tôm thịt nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     1,
-     2,
-     11,
-     9,
-     24
-    ],
-    "said": [
-     1,
-     2,
-     9,
-     11,
-     24
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 249,
-    "kind": "goi_y",
-    "text": "Món nào không cay không?",
-    "reply": "Mình gợi ý: Ngô chiên bơ, Khoai tây chiên, Chả giò thịt, Chả giò chay, Heo quay giòn bì.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     10,
-     6,
-     3,
-     61,
-     44
-    ],
-    "said": [
-     3,
-     6,
-     10,
-     44,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 253,
-    "kind": "goi_y",
-    "text": "Mình muốn ăn bò, tầm 100k thôi, nên gọi món gì?",
-    "reply": "Mình gợi ý: Phở bò chín, Gỏi bò bóp thấu, Phở bò tái, Bún bò Huế, Mì xào bò.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     18,
-     14,
-     17,
-     21,
-     26
-    ],
-    "said": [
-     14,
-     17,
-     18,
-     21,
-     26
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 253,
-    "kind": "goi_y",
-    "text": "Món nào không cay không?",
-    "reply": "Dạ, nhà hàng mình có các món không cay như Ngô chiên bơ, Khoai tây chiên, Chả giò thịt, Chả giò chay và Bún chay nấm ạ. Bạn chọn món nào nhé?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     10,
-     6,
-     3,
-     61,
-     27
-    ],
-    "said": [
-     3,
-     6,
-     10,
-     27,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 256,
-    "kind": "goi_y",
-    "text": "Có món nào có tôm giá không quá 100.000 đồng không?",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Chả giò hải sản, Gỏi ngó sen tôm thịt, Bánh xèo miền Tây, Mì Quảng tôm thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     2,
-     11,
-     9,
-     24
-    ],
-    "said": [
-     1,
-     2,
-     9,
-     11,
-     24
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 256,
-    "kind": "goi_y",
-    "text": "Mình ko ăn cay, gợi ý món khác nhé",
-    "reply": "Mình gợi ý: Cà tím nướng hành phi, Chả giò chay, Khoai tây chiên, Bún chay nấm, Bánh xèo chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     60,
-     61,
-     6,
-     27,
-     62
-    ],
-    "said": [
-     6,
-     27,
-     60,
-     61,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 257,
-    "kind": "goi_y",
-    "text": "Có món nào có mực giá ko quá 100k ko?",
-    "reply": "Mình gợi ý: Chả giò hải sản.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     2
-    ],
-    "said": [
-     2
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 257,
-    "kind": "goi_y",
-    "text": "Mình ko ăn cay, gợi ý món khác nhé",
-    "reply": "Mình gợi ý: Cà tím nướng hành phi, Chả giò chay, Khoai tây chiên, Bún chay nấm, Bánh xèo chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     60,
-     61,
-     6,
-     27,
-     62
-    ],
-    "said": [
-     6,
-     27,
-     60,
-     61,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 5,
-    "kind": "goi_y",
-    "text": "Cho 6 người thì nên gọi món gì?",
-    "reply": "Mình gợi ý: Chả giò thịt, Chả giò hải sản, Bánh xèo miền Tây, Gà rang gừng, Phở gà.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     2,
-     9,
-     40,
-     19
-    ],
-    "said": [
-     2,
-     3,
-     9,
-     19,
-     40
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 5,
-    "kind": "goi_y",
-    "text": "Mình không ăn được cua, còn món nào không?",
-    "reply": "Mình gợi ý: Khoai tây chiên, Nem chua rán, Chả giò hải sản, Bò lúc lắc, Ngô chiên bơ.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     6,
-     4,
-     2,
-     36,
-     10
-    ],
-    "said": [
-     2,
-     4,
-     6,
-     10,
-     36
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 5,
-    "kind": "nhac_lai",
-    "text": "Món đầu tiên có cay không?",
-    "reply": "Mình gợi ý: Khoai tây chiên, Chả giò chay, Gỏi gà bắp cải.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     6,
-     61,
-     12
-    ],
-    "said": [
-     6,
-     12,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 5,
-    "kind": "ban",
-    "text": "Cuoi tuan con cho cho 6 nguoi khong?",
-    "reply": "Cảm ơn bạn đã góp ý, nhà hàng đã ghi nhận và quản lý sẽ xử lý sớm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 8,
-    "kind": "goi_y",
-    "text": "Bọn mk đi 6 ng, tư vấn giúp món nhé",
-    "reply": "Mình gợi ý: Chả giò hải sản, Chả giò thịt, Gỏi cuốn tôm thịt, Phở bò tái, Bún thịt nướng.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     2,
-     3,
-     1,
-     17,
-     23
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     17,
-     23
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 8,
-    "kind": "goi_y",
-    "text": "Mình ko ăn đc cá, còn món nào ko?",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Chả giò hải sản, Bún riêu cua, Gỏi ngó sen tôm thịt, Bánh xèo miền Tây.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     2,
-     22,
-     11,
-     9
-    ],
-    "said": [
-     1,
-     2,
-     9,
-     11,
-     22
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 8,
-    "kind": "nhac_lai",
-    "text": "Mon dau tien co cay khong?",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Gỏi ngó sen tôm thịt, Gỏi bò bóp thấu.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     11,
-     14
-    ],
-    "said": [
-     1,
-     11,
-     14
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 8,
-    "kind": "ban",
-    "text": "Tối nay còn bàn cho 6 người không?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 10,
-    "kind": "goi_y",
-    "text": "Bọn mình đi 5 người, tư vấn giúp món nhé",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Bánh xèo miền Tây, Chả giò hải sản, Chả giò thịt, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     9,
-     2,
-     3,
-     16
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     9,
-     16
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 10,
-    "kind": "goi_y",
-    "text": "Mình không ăn được tôm, còn món nào không?",
-    "reply": "Mình gợi ý: Mực chiên giòn, Nem chua rán, Cơm chiên cá mặn, Chả giò thịt, Phở gà.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     4,
-     32,
-     3,
-     19
-    ],
-    "said": [
-     3,
-     4,
-     7,
-     19,
-     32
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 10,
-    "kind": "nhac_lai",
-    "text": "Món đầu tiên có cay không?",
-    "reply": "Mình gợi ý: Mực chiên giòn, Heo quay giòn bì, Chả giò thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     7,
-     44,
-     3
-    ],
-    "said": [
-     3,
-     7,
-     44
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 10,
-    "kind": "ban",
-    "text": "Tối nay còn bàn cho 5 ng ko?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 12,
-    "kind": "goi_y",
-    "text": "Nhóm mình 2 người, gợi ý vài món ngon đi",
-    "reply": "Mình gợi ý: Chả giò thịt, Gỏi cuốn tôm thịt, Chả giò hải sản, Phở gà, Nộm đu đủ chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     1,
-     2,
-     19,
-     15
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     15,
-     19
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 12,
-    "kind": "goi_y",
-    "text": "Bọn mk ko ăn đc cay đâu, có món gì khác ko?",
-    "reply": "Mình gợi ý: Thịt kho tàu, Chả giò chay, Bánh xèo miền Tây, Chả giò hải sản, Bún chay nấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     43,
-     61,
-     9,
-     2,
-     27
-    ],
-    "said": [
-     2,
-     9,
-     27,
-     43,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 12,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bao nhiêu?",
-    "reply": "Mình gợi ý: Thịt kho tàu, Chả giò thịt, Bò lúc lắc.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     43,
-     3,
-     36
-    ],
-    "said": [
-     3,
-     36,
-     43
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 12,
-    "kind": "ban",
-    "text": "Cuối tuần còn chỗ cho 2 người không?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 15,
-    "kind": "goi_y",
-    "text": "Cho 6 ng thì nên gọi món gì?",
-    "reply": "Mình gợi ý: Chả giò thịt, Ngô chiên bơ, Chả giò hải sản, Gà rang gừng, Gỏi ngó sen tôm thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     10,
-     2,
-     40,
-     11
-    ],
-    "said": [
-     2,
-     3,
-     10,
-     11,
-     40
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 15,
-    "kind": "goi_y",
-    "text": "Trong nhóm có người không ăn cay, gợi ý món khác giúp mình",
-    "reply": "Mình gợi ý: Phở gà, Bún chay nấm, Ngô chiên bơ, Chả giò thịt, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     19,
-     27,
-     10,
-     3,
-     16
-    ],
-    "said": [
-     3,
-     10,
-     16,
-     19,
-     27
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 15,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ gì vậy?",
-    "reply": "Dạ, Phở gà được làm từ bánh phở, gà ta xé, lá chanh và nước dùng gà ngọt thanh ạ. Món này rất phù hợp cho người không ăn cay. Bạn có muốn gọi món này không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     19
-    ],
-    "said": [
-     19
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 15,
-    "kind": "ban",
-    "text": "Toi nay con ban cho 6 nguoi khong?",
-    "reply": "Cảm ơn bạn đã góp ý, nhà hàng đã ghi nhận và quản lý sẽ xử lý sớm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 16,
-    "kind": "goi_y",
-    "text": "Bọn mình đi 4 người, tư vấn giúp món nhé",
-    "reply": "Mình gợi ý: Gỏi cuốn tôm thịt, Bánh xèo miền Tây, Chả giò hải sản, Chả giò thịt, Bún thịt nướng.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     1,
-     9,
-     2,
-     3,
-     23
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     9,
-     23
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 16,
-    "kind": "goi_y",
-    "text": "Có bạn dị ứng trứng, gợi ý món khác nhé",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Phở gà, Gỏi cuốn tôm thịt, Phở bò chín, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     19,
-     1,
-     18,
-     16
-    ],
-    "said": [
-     1,
-     15,
-     16,
-     18,
-     19
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 16,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bao nhiêu?",
-    "reply": "Mình gợi ý: Nộm đu đủ chay, Bánh xèo chay, Đậu hũ Tứ Xuyên chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     15,
-     62,
-     58
-    ],
-    "said": [
-     15,
-     58,
-     62
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 16,
-    "kind": "ban",
-    "text": "Cuối tuần còn chỗ cho 4 người không?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 17,
-    "kind": "goi_y",
-    "text": "Cho 5 người thì nên gọi món gì?",
-    "reply": "Mình gợi ý: Chả giò thịt, Bánh xèo miền Tây, Chả giò hải sản, Gỏi cuốn tôm thịt, Phở gà.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     9,
-     2,
-     1,
-     19
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     9,
-     19
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 17,
-    "kind": "goi_y",
-    "text": "Có bạn dị ứng gluten, gợi ý món khác nhé",
-    "reply": "Mình gợi ý: Chả giò thịt, Ngô chiên bơ, Salad rau trộn dầu giấm, Chả giò hải sản, Bánh xèo miền Tây.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     10,
-     16,
-     2,
-     9
-    ],
-    "said": [
-     2,
-     3,
-     9,
-     10,
-     16
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 17,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bnhiu?",
-    "reply": "Mình gợi ý: Chả giò thịt, Chả giò hải sản, Chả giò chay.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     2,
-     61
-    ],
-    "said": [
-     2,
-     3,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 17,
-    "kind": "ban",
-    "text": "Cuối tuần còn chỗ cho 5 người không?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 20,
-    "kind": "goi_y",
-    "text": "Nhóm mình 3 người, gợi ý vài món ngon đi",
-    "reply": "Mình gợi ý: Chả giò thịt, Gỏi cuốn tôm thịt, Nộm đu đủ chay, Chả giò hải sản, Gỏi bò bóp thấu.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     1,
-     15,
-     2,
-     14
-    ],
-    "said": [
-     1,
-     2,
-     3,
-     14,
-     15
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 20,
-    "kind": "goi_y",
-    "text": "Món nào ko cay ko?",
-    "reply": "Mình gợi ý: Thịt kho tàu, Khoai tây chiên, Chả giò chay, Cà tím nướng hành phi, Chả giò hải sản.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     43,
-     6,
-     61,
-     60,
-     2
-    ],
-    "said": [
-     2,
-     6,
-     43,
-     60,
-     61
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 20,
-    "kind": "nhac_lai",
-    "text": "Món đó làm từ gì vậy?",
-    "reply": "Mình gợi ý: Thịt kho tàu, Chả giò thịt, Bún thịt nướng.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     43,
-     3,
-     23
-    ],
-    "said": [
-     3,
-     23,
-     43
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 20,
-    "kind": "ban",
-    "text": "Mình muốn đặt bàn 3 ng lúc 7 giờ tối",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 26,
-    "kind": "goi_y",
-    "text": "Cho 4 người thì nên gọi món gì?",
-    "reply": "Mình gợi ý: Chả giò thịt, Chả giò hải sản, Khoai tây chiên, Nộm đu đủ chay, Phở gà.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     2,
-     6,
-     15,
-     19
-    ],
-    "said": [
-     2,
-     3,
-     6,
-     15,
-     19
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 26,
-    "kind": "goi_y",
-    "text": "Trong nhóm có người không ăn cay, gợi ý món khác giúp mình",
-    "reply": "Mình gợi ý: Phở gà, Bún chay nấm, Ngô chiên bơ, Chả giò thịt, Salad rau trộn dầu giấm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     19,
-     27,
-     10,
-     3,
-     16
-    ],
-    "said": [
-     3,
-     10,
-     16,
-     19,
-     27
-    ],
-    "dropped_names": [],
-    "reply_forbidden": false,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 26,
-    "kind": "nhac_lai",
-    "text": "Món đó giá bnhiu?",
-    "reply": "Mình gợi ý: Phở gà, Phở bò chín, Phở bò tái.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     19,
-     18,
-     17
-    ],
-    "said": [
-     17,
-     18,
-     19
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 26,
-    "kind": "ban",
-    "text": "Mình muốn đặt bàn 4 người lúc 7 giờ tối",
-    "reply": "Hiện tại nhà hàng còn bàn A04 và T02 phù hợp cho 4 người ạ. Bạn vui lòng truy cập trang Đặt bàn trên website để tiến hành đặt chỗ nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 361,
-    "kind": "chao",
-    "text": "Xin chào nhà hàng",
-    "reply": "Mình gợi ý: Chả giò thịt, Chả giò hải sản, Gỏi cuốn tôm thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     3,
-     2,
-     1
-    ],
-    "said": [
-     1,
-     2,
-     3
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 361,
-    "kind": "phan_hoi",
-    "text": "Món ra chậm quá, mk muốn góp ý",
-    "reply": "Dạ, nhà hàng rất xin lỗi vì sự bất tiện này và sẽ kiểm tra ngay với bếp ạ! Bạn có thể gọi nhân viên trực tiếp để được hỗ trợ nhanh nhất nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 362,
-    "kind": "chao",
-    "text": "Xin chào nhà hàng",
-    "reply": "Chào bạn, nhà hàng rất vui được đón tiếp bạn ạ! Chúng ta có các món ngon như Chả giò thịt, Chả giò hải sản và Gỏi cuốn tôm thịt. Nếu bạn muốn đặt bàn, hiện tại chúng tôi còn các bàn trống như A04, A09, B06, T02, mời bạn ghé trang Đặt bàn để đặt nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     3,
-     2,
-     1
-    ],
-    "said": [
-     1,
-     2,
-     3
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 362,
-    "kind": "phan_hoi",
-    "text": "Bún chả ngon tuyệt vời",
-    "reply": "Chào bạn, rất tiếc hiện tại nhà hàng không có món bạn vừa nhắc trong thực đơn rồi ạ. Nhà hàng còn rất nhiều món ngon khác đang chờ bạn khám phá nhé! Nếu bạn muốn ghé dùng bữa, hiện tại chúng tôi còn các bàn trống như A04, A09, B06, T02, mời bạn ghé trang Đặt bàn để đặt chỗ.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 363,
-    "kind": "chao",
-    "text": "Xin chao nha hang",
-    "reply": "Dạ, chào quý khách! Nhà hàng rất vui được đón tiếp quý khách ạ. Hiện tại nhà hàng đang có món Vịt nướng chao rất ngon. Nếu quý khách muốn đặt bàn, mời quý khách qua trang Đặt bàn nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     45
-    ],
-    "said": [
-     45
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 363,
-    "kind": "phan_hoi",
-    "text": "Món ra chậm quá, mình muốn góp ý",
-    "reply": "Dạ, nhà hàng rất xin lỗi vì trải nghiệm chưa tốt này và xin ghi nhận góp ý của quý khách để phục vụ nhanh hơn ạ. Nếu quý khách cần hỗ trợ thêm, vui lòng gọi nhân viên trực tiếp nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 364,
-    "kind": "chao",
-    "text": "Chào em",
-    "reply": "Dạ chào anh/chị, nhà hàng rất vui được đón tiếp ạ! Nhà hàng hiện đang còn các bàn trống A04, A09, B06 và T02. Anh/chị vui lòng đặt bàn trực tiếp trên trang Đặt bàn giúp em nhé. Chúc anh/chị có một buổi ăn thật ngon miệng!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 364,
-    "kind": "phan_hoi",
-    "text": "Nhân viên phục vụ nhanh và chu đáo",
-    "reply": "Dạ, nhà hàng luôn cố gắng phục vụ anh/chị thật nhanh chóng và chu đáo ạ! Anh/chị có thể thưởng thức thêm các món như Chả giò hải sản, Chả giò thịt hay Bánh xèo miền Tây rất ngon nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     2,
-     3,
-     9
-    ],
-    "said": [
-     2,
-     3,
-     9
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 365,
-    "kind": "chao",
-    "text": "Xin chào nhà hàng",
-    "reply": "Dạ, nhà hàng xin chào quý khách! Nhà hàng mở cửa từ 10:00 đến 22:00 tất cả các ngày để phục vụ quý khách ạ.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 365,
-    "kind": "phan_hoi",
-    "text": "Mình rất hài lòng với bữa ăn hôm nay",
-    "reply": "Dạ, nhà hàng rất vui khi quý khách hài lòng với bữa ăn hôm nay ạ! Hẹn gặp lại quý khách vào những lần ghé thăm tiếp theo nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 366,
-    "kind": "chao",
-    "text": "Alo, cho mình hỏi chút",
-    "reply": "Dạ, nhà hàng xin chào anh/chị ạ! Em có thể giúp gì cho mình về thực đơn hoặc thông tin đặt bàn ạ? Nhà hàng hiện còn các bàn trống như A04, A09, B06 và T02, anh/chị vui lòng đặt bàn trực tiếp trên trang Đặt bàn giúp em nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 366,
-    "kind": "phan_hoi",
-    "text": "Phở hôm nay nguội và nhạt, thất vọng quá",
-    "reply": "Dạ, nhà hàng rất tiếc vì trải nghiệm chưa tốt của anh/chị với món ăn hôm nay ạ! Em sẽ ghi nhận góp ý này để bếp cải thiện chất lượng phục vụ tốt hơn. Anh/chị có cần em hỗ trợ thêm thông tin gì về thực đơn hay đặt bàn không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 367,
-    "kind": "chao",
-    "text": "Chao em",
-    "reply": "Chào bạn, nhà hàng mình có món Vịt nướng chao rất ngon đấy ạ. Hiện quán còn các bàn trống A04, A09, B06 và T02, bạn vui lòng đặt bàn trên trang Đặt bàn giúp mình nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [
-     45
-    ],
-    "said": [
-     45
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 367,
-    "kind": "phan_hoi",
-    "text": "Đợi 40 phút chưa có món, tệ thật",
-    "reply": "Dạ, nhà hàng rất xin lỗi vì sự chậm trễ này và sẽ kiểm tra ngay với bếp để phục vụ anh/chị nhanh nhất ạ! Mong anh/chị thông cảm bỏ qua cho sự cố này nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 368,
-    "kind": "chao",
-    "text": "Xin chào nhà hàng",
-    "reply": "Dạ, chào bạn! Nhà hàng rất vui được đón tiếp bạn. Bạn cần hỗ trợ thông tin gì về món ăn hay cách đặt bàn không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 368,
-    "kind": "phan_hoi",
-    "text": "Nhân viên thái độ không tốt",
-    "reply": "Dạ, nhà hàng rất tiếc và xin lỗi vì trải nghiệm chưa tốt này với nhân viên của chúng tôi. Chúng tôi sẽ nhắc nhở bộ phận phục vụ để cải thiện chất lượng ngay lập tức. Mong bạn thông cảm và tiếp tục ủng hộ nhà hàng nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 370,
-    "kind": "chao",
-    "text": "Alo, cho mình hỏi chút",
-    "reply": "Mình gợi ý: Nem chua rán, Gỏi cuốn tôm thịt, Gỏi gà bắp cải.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     4,
-     1,
-     12
-    ],
-    "said": [
-     1,
-     4,
-     12
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 370,
-    "kind": "phan_hoi",
-    "text": "Mon ra cham qua, minh muon gop y",
-    "reply": "Cảm ơn bạn đã góp ý, nhà hàng đã ghi nhận và quản lý sẽ xử lý sớm.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 301,
-    "kind": "thong_tin",
-    "text": "Thanh toán bằng chuyển khoản được không?",
-    "reply": "Thanh toán\nThanh toán một lần sau khi ăn bằng tiền mặt, chuyển khoản (quét mã VietQR trên hóa đơn) hoặc thẻ. Giá đã gồm VAT 8% trên hóa đơn. Mỗi 10.000đ thanh toán được 1 điểm tích lũy, 1 điểm = 1.000đ khi dùng ở lần sau.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 301,
-    "kind": "thong_tin",
-    "text": "Mấy giờ nhà hàng đóng cửa vậy?",
-    "reply": "Giờ mở cửa\nNhà hàng mở cửa từ 10:00 đến 22:00 tất cả các ngày trong tuần, kể cả ngày lễ. Nhận khách lần cuối lúc 21:00. Bếp ngừng nhận món lúc 21:30.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 302,
-    "kind": "thong_tin",
-    "text": "Đặt bàn trước bao lâu thì được?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 302,
-    "kind": "thong_tin",
-    "text": "Có quẹt thẻ đc ko?",
-    "reply": "Dạ nhà hàng mình có hỗ trợ thanh toán bằng quẹt thẻ bạn nhé. Bạn cần thêm thông tin gì về nhà hàng không ạ?",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 303,
-    "kind": "thong_tin",
-    "text": "Nhà hàng giữ bàn bao lâu nếu mk đến trễ?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 303,
-    "kind": "thong_tin",
-    "text": "Thanh toán bằng chuyển khoản được không?",
-    "reply": "Thanh toán\nThanh toán một lần sau khi ăn bằng tiền mặt, chuyển khoản (quét mã VietQR trên hóa đơn) hoặc thẻ. Giá đã gồm VAT 8% trên hóa đơn. Mỗi 10.000đ thanh toán được 1 điểm tích lũy, 1 điểm = 1.000đ khi dùng ở lần sau.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 304,
-    "kind": "thong_tin",
-    "text": "Mang thú cưng theo được không?",
-    "reply": "Mình gợi ý: Trái cây theo mùa.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     92
-    ],
-    "said": [
-     92
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 304,
-    "kind": "thong_tin",
-    "text": "Thanh toán bằng chuyển khoản đc ko?",
-    "reply": "Thanh toán\nThanh toán một lần sau khi ăn bằng tiền mặt, chuyển khoản (quét mã VietQR trên hóa đơn) hoặc thẻ. Giá đã gồm VAT 8% trên hóa đơn. Mỗi 10.000đ thanh toán được 1 điểm tích lũy, 1 điểm = 1.000đ khi dùng ở lần sau.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 305,
-    "kind": "thong_tin",
-    "text": "Nhà hàng mở cửa mấy giờ?",
-    "reply": "Giờ mở cửa\nNhà hàng mở cửa từ 10:00 đến 22:00 tất cả các ngày trong tuần, kể cả ngày lễ. Nhận khách lần cuối lúc 21:00. Bếp ngừng nhận món lúc 21:30.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 305,
-    "kind": "thong_tin",
-    "text": "Mang thú cưng theo đc ko?",
-    "reply": "Mình gợi ý: Trái cây theo mùa.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     92
-    ],
-    "said": [
-     92
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 306,
-    "kind": "thong_tin",
-    "text": "Co duoc mang do uong tu ngoai vao khong?",
-    "reply": "Mình gợi ý: Chả giò hải sản, Gỏi cuốn tôm thịt, Chả giò thịt.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     2,
-     1,
-     3
-    ],
-    "said": [
-     1,
-     2,
-     3
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 306,
-    "kind": "thong_tin",
-    "text": "Có quẹt thẻ được không?",
-    "reply": "Dạ, nhà hàng mình có hỗ trợ thanh toán bằng thẻ ạ! Bạn có thể yên tâm ghé quán nhé.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 307,
-    "kind": "thong_tin",
-    "text": "Mấy giờ nhà hàng đóng cửa vậy?",
-    "reply": "Giờ mở cửa\nNhà hàng mở cửa từ 10:00 đến 22:00 tất cả các ngày trong tuần, kể cả ngày lễ. Nhận khách lần cuối lúc 21:00. Bếp ngừng nhận món lúc 21:30.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 307,
-    "kind": "thong_tin",
-    "text": "Thanh toán bằng chuyển khoản được không?",
-    "reply": "Chào bạn, nhà hàng có hỗ trợ thanh toán bằng chuyển khoản qua quét mã VietQR trên hóa đơn nhé. Giá món ăn đã bao gồm 8% VAT và bạn còn được tích điểm thành viên nữa ạ. Mời bạn ghé nhà hàng thưởng thức món ngon nhé!",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 308,
-    "kind": "thong_tin",
-    "text": "Có ghế cho trẻ em không?",
-    "reply": "Chào bạn, nhà hàng có chuẩn bị ghế ăn cho trẻ em nhé ạ! Bạn nhớ báo nhân viên khi đến nha.",
-    "llm": "gemini-3.5-flash-lite",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 308,
-    "kind": "thong_tin",
-    "text": "Nha hang mo cua may gio?",
-    "reply": "Cua rang me. Hải sản. Cua thịt rang sốt me chua ngọt. Thẻ: cua, hải sản, me, tỏi, Cay. Cay mức 1/3. Giá 395000 đồng. Hôm nay đang hết món.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [
-     55
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 310,
-    "kind": "thong_tin",
-    "text": "Mang thú cưng theo đc ko?",
-    "reply": "Mình gợi ý: Trái cây theo mùa.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [
-     92
-    ],
-    "said": [
-     92
-    ],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   },
-   {
-    "dialog": 310,
-    "kind": "thong_tin",
-    "text": "Nhà hàng có mấy tầng, phòng VIP ở đâu?",
-    "reply": "Hiện còn bàn: A04 (4 chỗ), A09 (6 chỗ), B06 (8 chỗ), T02 (4 chỗ). Bạn đặt bàn trên trang Đặt bàn nhé.",
-    "llm": "fallback (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your cu)",
-    "items": [],
-    "said": [],
-    "dropped_names": [],
-    "reply_forbidden": null,
-    "reply_says_sold_out": null
-   }
-  ]
- }
+ ]
 }

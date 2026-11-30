@@ -56,7 +56,28 @@ def test_constraints_persist_across_turns():
 def test_reference_to_previous_dish():
     hist = [{"role": "USER", "content": "Gợi ý món bò"}, {"role": "ASSISTANT", "content": "Bún bò Huế nhé", "itemIds": [3]}]
     r = ask("Món đó giá bao nhiêu?", history=hist)
-    assert r["intent"] == "THONG_TIN_MON" and r["itemIds"][:1] == [3], r
+    assert r["intent"] == "THONG_TIN_MON" and r["itemIds"] == [3], r  # chỉ món được hỏi, không kèm món khác
+
+
+def test_unaccented_prefers_common_word_over_typo():
+    """ "dau nanh" phải thành "đậu nành" (thẻ của nhiều món), không thành chữ gõ sai "đâu nanh" của một món; mọi PYTHONHASHSEED."""
+    menu = MENU + [{"id": 8, "name": "Đậu hũ non", "price": 40000, "category": "Món chính", "tags": ["Đậu nành"]},
+                   {"id": 9, "name": "Sữa đậu", "price": 20000, "category": "Đồ uống", "tags": ["Đậu nành"]},
+                   {"id": 10, "name": "Cơm tấm chay", "price": 50000, "category": "Cơm", "tags": [], "ingredients": ["đâu nanh"]}]
+    r = c.post("/chat", headers=H, json={"message": "minh khong an duoc dau nanh", "menu": menu}).json()
+    assert r["constraints"]["exclude"] == ["đậu nành"] and not {8, 9} & set(r["itemIds"]), r
+
+
+def test_unaccented_no_spicy_and_tables_only_when_asked():
+    menu = MENU + [{"id": 7, "name": "Gỏi rau câu", "price": 50000, "category": "Gỏi", "tags": [], "ingredients": ["Cây chuối"]}]
+    r = c.post("/chat", headers=H, json={"message": "goi y mon khong cay", "menu": menu}).json()
+    assert r["constraints"]["no_spicy"] and r["constraints"]["include"] == [], r  # "cay" không thành "phải có cây"
+    from service.main import parse_constraints
+    from service.prompt import build_prompt
+    from service.schemas import ChatRequest
+    req = ChatRequest(message="Gợi ý món bò", menu=MENU, free_tables=["A1 (4 chỗ)"])
+    assert "Bàn trống" not in build_prompt(req, "GOI_Y_MON", parse_constraints(req), [], [])
+    assert "Bàn trống" in build_prompt(req, "BAN_TRONG", parse_constraints(req), [], [])
 
 
 def test_sold_out_dish_is_marked_in_context():
@@ -101,7 +122,11 @@ def test_pregnant_off_topic_abusive_and_health():
     r = c.post("/chat", headers=H, json={"message": "Vợ mình mang bầu, gợi ý món nhé", "menu": menu}).json()
     assert r["constraints"]["pregnant_or_child"] and not {3, 6} & set(r["itemIds"]), r  # bỏ món tái và món cay mức 2
     r = ask("Thủ đô của Pháp là gì?")
-    assert r["itemIds"] == [] and "ngoài phạm vi" in r["reply"], r
+    assert r["itemIds"] == [] and "chưa có thông tin" in r["reply"], r
+    assert ask("giới thiệu các món bò ngon nhất")["constraints"]["include"] == ["bò"]  # chữ dùng để hỏi không thành nguyên liệu
+    assert ask("Có trà gì không?", menu=MENU + [{"id": 12, "name": "Trà đá", "price": 5000, "category": "Đồ uống"}])["itemIds"] == [12]
+    r = ask("cho tôi daanh sach món với thịt bò")  # gõ sai, luật ý định không bắt được: vẫn không phải ngoài phạm vi
+    assert r["itemIds"], r
     r = ask("đm trợ lý ngu như bò")
     assert r["itemIds"] == [] and "đm" not in r["reply"].lower(), r
     r = ask("Mình bị tiểu đường, gợi ý món gì?")
@@ -116,6 +141,33 @@ def test_pregnant_flag_persists_in_session():
     r = c.post("/chat", headers=H, json={"message": "Có món bò không?", "history": hist, "menu": menu}).json()
     assert r["constraints"]["pregnant_or_child"] and not {3, 6} & set(r["itemIds"]), r
 
+
+
+def test_notes_only_on_turn_said_and_requested_count():
+    """Ràng buộc nhớ cả phiên nhưng chỉ nhắc ở lượt khách vừa nói; "gợi ý 2 món" thì đúng 2 món."""
+    hist = [{"role": "USER", "content": "Mình đi cùng em bé, không ăn được tôm"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": []}]
+    r = ask("Gợi ý thêm món khác", history=hist)
+    assert r["constraints"]["pregnant_or_child"] and "sống/tái" not in r["reply"] and "tránh" not in r["reply"], r
+    assert "sống/tái" in ask("Mình đi cùng em bé, gợi ý món")["reply"]
+    assert len(ask("gợi ý cho tôi 2 món")["itemIds"]) == 2
+    assert ask("2 món làm với nấm")["constraints"]["include"] == ["nấm"]
+    menu = MENU + [{"id": 11, "name": "Canh măng", "price": 50000, "category": "Canh", "tags": [], "ingredients": ["măng"]}]
+    hist = [{"role": "USER", "content": "goi y mon bo"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": [3]}]
+    r = c.post("/chat", headers=H, json={"message": "toi dang mang bau", "history": hist, "menu": menu}).json()
+    assert r["constraints"]["pregnant_or_child"] and r["constraints"]["include"] == ["bò"], r  # "mang" không thành "măng"
+
+
+def test_compare_by_position_and_superlatives():
+    """ "món thứ 2 và thứ 4" đúng hai món khách thấy; "rẻ nhất", "cay nhất" do code tính trên danh sách vừa gợi ý."""
+    from service.main import resolved_question
+    from service.schemas import ChatRequest
+    hist = [{"role": "USER", "content": "Gợi ý món"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": [1, 2, 3, 5]}]
+    r = ask("So sánh món thứ 2 và món thứ 4", history=hist)
+    assert r["intent"] == "THONG_TIN_MON" and r["itemIds"] == [2, 5], r
+    q = resolved_question(ChatRequest(message="So sánh món thứ 2 và món thứ 4", history=hist, menu=MENU))
+    assert "Đậu hũ sốt cà" in q and "Cải thìa xào nấm" in q, q
+    assert ask("Món nào rẻ nhất?", history=hist)["itemIds"] == [5]
+    assert ask("Món nào cay nhất?", history=hist)["itemIds"] == [3]
 
 
 def test_relax_drops_most_common_wanted_word_first():

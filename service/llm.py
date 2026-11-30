@@ -40,18 +40,29 @@ def llm_status() -> str:
     return c.model or c.error
 
 
+_active: str | None = None  # model đang dùng; đổi sang model khác khi model này hết hạn mức
+
+
 def generate(prompt: str) -> tuple[str | None, str]:
-    """Trả (văn bản hoặc None, nhãn model đã dùng)."""
+    """Trả (văn bản hoặc None, nhãn model đã dùng). Hết hạn mức (429) thì thử lần lượt các model còn lại,
+    vì hạn mức gói miễn phí tính riêng cho từng model; mọi model đều hết thì trả None để dùng câu mẫu."""
+    global _active
     c = get_llm_client()
     if c.client is None:
         return None, f"fallback ({c.error})"
-    from crs.run_redial import llm_config
+    from crs.run_redial import GEMINI_ORDER, llm_config
 
-    try:
-        r = c.client.models.generate_content(model=c.model, contents=prompt, config=llm_config(c.model))
-        return (r.text or None), c.model
-    except Exception as e:  # noqa: BLE001
-        return None, f"fallback ({str(e)[:80]})"
+    err = ""
+    for model in dict.fromkeys([_active or c.model, c.model, *GEMINI_ORDER]):
+        try:
+            r = c.client.models.generate_content(model=model, contents=prompt, config=llm_config(model))
+            _active = model
+            return (r.text or None), model
+        except Exception as e:  # noqa: BLE001
+            err = str(e)[:80]
+            if "429" not in err and "RESOURCE_EXHAUSTED" not in err:
+                break  # lỗi khác (mạng, khóa sai): đổi model không giúp được
+    return None, f"fallback ({err})"
 
 
 def parse_reply(text: str) -> tuple[str, list[str]]:

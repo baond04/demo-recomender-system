@@ -76,8 +76,9 @@ def _money(value: str, unit: str | None) -> int:
 class ConstraintParser:
     def __init__(self, vocabulary: list[str]):
         """vocabulary: tên nguyên liệu (chữ thường) có trong danh mục; khớp từ dài nhất trước.
-        Thêm bản bỏ dấu của từ điển để đọc câu gõ không dấu ("di ung tom" -> tôm)."""
-        words = sorted({_norm(w) for w in vocabulary if len(w) > 1}, key=len, reverse=True)
+        Thêm bản bỏ dấu của từ điển để đọc câu gõ không dấu ("di ung tom" -> tôm). Hai từ trùng nhau khi bỏ dấu thì lấy từ
+        đứng trước trong vocabulary (người gọi xếp từ phổ biến trước); không dùng set để thứ tự không đổi giữa các lần chạy."""
+        words = sorted(dict.fromkeys(_norm(w) for w in vocabulary if len(w) > 1), key=len, reverse=True)
         alt = lambda ws: re.compile(r"(?<!\w)(" + "|".join(re.escape(w) for w in ws) + r")(?!\w)") if ws else None
         self.vocab = alt(words)
         self.plain_to_word = {}
@@ -132,11 +133,14 @@ def _has_word(word: str, phrases: set[str]) -> bool:
 def satisfies(item: dict, c: Constraints) -> bool:
     """item cần các khóa: ingredients (list[str]); tùy chọn: vegetarian, spicy, kcal, price, available, allergens."""
     ings = {_norm(i) for i in item.get("ingredients", [])} | {_norm(a) for a in item.get("allergens", [])}
+    # "phải có" so với "wanted" nếu có (hệ thống: thẻ món cho chữ là tên thẻ, để "món gà" không khớp "trứng gà" trong công thức);
+    # điều cấm luôn so với mọi thành phần
+    wanted = {_norm(i) for i in item["wanted"]} if "wanted" in item else ings
     if item.get("available") is False:
         return False
     if any(_has_word(x, ings) for x in c.exclude):
         return False
-    if c.include and not all(_has_word(x, ings) for x in c.include):
+    if c.include and not all(_has_word(x, wanted) for x in c.include):
         return False
     if c.vegetarian and not item.get("vegetarian", False):
         return False
