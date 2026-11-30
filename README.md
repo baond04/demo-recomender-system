@@ -85,6 +85,7 @@ run_all.bat              chạy lại toàn bộ thực nghiệm Food.com và Re
 | `tests/test_core.py` | Kiểm tra công thức bằng ví dụ tính tay (lan truyền, nhiễu, InfoNCE, metric) |
 | `tests/test_constraints.py`, `tests/test_intent.py` | Kiểm tra luật tiếng Việt |
 | `tests/test_service.py` | Kiểm tra AI service, không gọi Gemini |
+| `tests/e2e_chat_web.py` | Kiểm thử trợ lý qua giao diện web thật (Playwright, có Gemini): 50 lượt, đối chiếu từng món hiện ra với CSDL. Cần hệ thống Docker đang chạy và `pip install playwright`; kết quả `results/e2e_chat_web.json` |
 | `tests/bench_sparse.py` | Đo tốc độ nhân ma trận thưa trên GPU (phân tích độ phức tạp) |
 
 ## Dữ liệu
