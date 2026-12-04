@@ -197,14 +197,14 @@ def main() -> None:
 
         os.environ.pop("AI_DISABLE_LLM", None)
         import service.config
-        import service.llm
+        import service.llm_client
 
         importlib.reload(service.config)
-        importlib.reload(service.llm)
-        service.llm.get_llm_client.cache_clear()
+        importlib.reload(service.llm_client)
+        service.llm_client.get_llm_client.cache_clear()
         import service.main
 
-        service.main.generate = service.llm.generate
+        service.main.generate = service.llm_client.generate
         test = [d for d in data["dialogs"] if d["split"] == "test"]
         types = sorted({d["type"] for d in test})
         per = max(1, args.llm // len(types))  # lấy đều mỗi loại tình huống, không lấy n kịch bản đầu (bị dồn vào 1–2 loại)

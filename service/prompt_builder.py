@@ -1,4 +1,9 @@
-"""M8: prompt 5 khối (Bảng 2.4 của báo cáo) và câu mẫu dự phòng khi không gọi được LLM."""
+"""Bước (6) trên Hình 2.1: PROMPT, NGỮ CẢNH GỬI LLM (khối M8).
+
+Đầu vào: câu hỏi và lịch sử (bước 3), 3 đoạn ngữ cảnh (bước 4), món gợi ý đã lọc (bước 5).
+Xử lý  : đóng gói 5 khối: [1] vai trò và luật, [2] hội thoại gần đây + ý định + ràng buộc, [3] ngữ cảnh truy xuất,
+         [4] món gợi ý, [5] câu hỏi. Kèm câu mẫu dự phòng khi không gọi được LLM.
+Đầu ra : chuỗi prompt gửi bước (7)."""
 from __future__ import annotations
 
 import re

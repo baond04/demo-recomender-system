@@ -4,6 +4,9 @@ import sys
 from pathlib import Path
 
 os.environ["AI_DISABLE_LLM"] = "1"
+import tempfile
+
+os.environ["CHROMA_DIR"] = tempfile.mkdtemp(prefix="chroma_test_")  # Vector DB riêng cho test, không đụng service/data/chroma
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from fastapi.testclient import TestClient
@@ -73,7 +76,7 @@ def test_unaccented_no_spicy_and_tables_only_when_asked():
     r = c.post("/chat", headers=H, json={"message": "goi y mon khong cay", "menu": menu}).json()
     assert r["constraints"]["no_spicy"] and r["constraints"]["include"] == [], r  # "cay" không thành "phải có cây"
     from service.main import parse_constraints
-    from service.prompt import build_prompt
+    from service.prompt_builder import build_prompt
     from service.schemas import ChatRequest
     req = ChatRequest(message="Gợi ý món bò", menu=MENU, free_tables=["A1 (4 chỗ)"])
     assert "Bàn trống" not in build_prompt(req, "GOI_Y_MON", parse_constraints(req), [], [])
@@ -81,7 +84,7 @@ def test_unaccented_no_spicy_and_tables_only_when_asked():
 
 
 def test_sold_out_dish_is_marked_in_context():
-    from service.retrieval import item_to_text
+    from service.vector_index import item_to_text
     from service.schemas import MenuItem
 
     assert "đang hết" in item_to_text(MenuItem(**MENU[3]))
@@ -179,6 +182,46 @@ def test_relax_drops_most_common_wanted_word_first():
     hist = [{"role": "USER", "content": "mình không ăn được hành tây nhé"}, {"role": "ASSISTANT", "content": "Dạ"}]
     r = c.post("/chat", headers=H, json={"message": "gợi ý món mực xào", "history": hist, "menu": menu}).json()
     assert r["itemIds"] == [2], r
+
+
+
+def test_vector_db_chromadb_incremental_and_persistent():
+    """Bước (2): vector nằm trong ChromaDB trên đĩa; đổi một món thì chỉ nhúng lại món đó; mở lại thư mục thì không nhúng lại."""
+    from service.schemas import MenuItem
+    from service.vector_index import MenuIndex
+    path = tempfile.mkdtemp(prefix="chroma_unit_")
+    info = ["Giờ mở cửa\nNhà hàng mở cửa 10:00–22:00."]
+    menu = [MenuItem(**m) for m in MENU]
+    idx = MenuIndex(info, path)
+    idx.rebuild_if_changed(menu)
+    assert idx.ready and idx.last_encoded == 6 and idx.collection.count() == 6, idx.stats()
+    menu[2] = menu[2].model_copy(update={"price": 80000})            # đổi giá một món
+    idx.rebuild_if_changed(menu[:4] + menu[5:])                      # và bỏ món id 5
+    assert idx.last_encoded == 1 and idx.collection.count() == 5, idx.stats()
+    again = MenuIndex(info, path)                                    # "khởi động lại service"
+    again.rebuild_if_changed(menu[:4] + menu[5:])
+    assert again.last_encoded == 0 and again.collection.count() == 5
+    got = again.collection.get(ids=["item-3"], include=["metadatas"])["metadatas"][0]
+    assert got["price"] == 80000 and got["kind"] == "item" and got["spicy_level"] == 2, got
+    from service.semantic_retrieval import retrieve_context
+    ctx, order = retrieve_context(again, "món chay có nấm", 3)
+    assert len(ctx) == 3 and len(order) == 5 and order[0] in (3, 4), (ctx, order)   # Lẩu nấm chay hoặc Cải thìa xào nấm
+
+
+def test_restaurant_info_from_settings_overrides_file():
+    """Quản lý đổi giờ mở cửa, quy định ở trang Cài đặt: BE gửi restaurantInfo, trợ lý trả lời theo đó chứ không theo tệp cố định."""
+    info = {"name": "Nhà Hàng Cam", "address": "12 Trần Phú, Hà Đông", "phone": "0241234567", "openHours": "9:00–21:00 hằng ngày",
+            "policies": "Không hút thuốc trong nhà\nKhông mang đồ ăn bên ngoài vào"}
+    r = ask("Nhà hàng mở cửa mấy giờ?", restaurantInfo=info)
+    assert r["intent"] == "THONG_TIN_NHA_HANG" and "9:00–21:00" in r["reply"] and "22:00" not in r["reply"], r
+    assert "12 Trần Phú" in ask("Địa chỉ nhà hàng ở đâu?", restaurantInfo=info)["reply"]
+    from service.schemas import RestaurantInfo
+    from service.vector_index import restaurant_docs
+    static = ["Nội quy\nCũ.", "Thanh toán\nTiền mặt."]
+    assert restaurant_docs(static, None) == static                                # BE không gửi: giữ nguyên tệp
+    docs = restaurant_docs(static, RestaurantInfo(policies="- A\nB."))
+    assert "Nội quy\nA. B." in docs and "Thanh toán\nTiền mặt." in docs, docs
+    assert ask("Nhà hàng mở cửa mấy giờ?")["reply"].count("22:00") >= 1         # lượt sau không gửi: quay về tệp
 
 
 if __name__ == "__main__":

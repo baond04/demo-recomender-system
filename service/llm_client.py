@@ -1,12 +1,54 @@
-"""M9: gọi Gemini sinh câu trả lời. Không có khóa hoặc lỗi mạng thì trả None để dùng câu mẫu dự phòng."""
+"""Bước (7) trên Hình 2.1: LLM GEMINI + HẬU KIỂM (khối M9).
+
+Đầu vào: prompt của bước (6).
+Xử lý  : gọi Gemini (hết lượt thì thử model khác) -> tách REPLY và ITEMS -> hậu kiểm: chỉ giữ tên món có trong khối 4.
+Đầu ra : câu trả lời; không có khóa hoặc lỗi mạng thì trả None để main dùng câu mẫu dự phòng."""
 from __future__ import annotations
 
+import os
 import re
+import unicodedata
 from functools import lru_cache
+from pathlib import Path
 from typing import NamedTuple
 
-from crs.rag import load_api_key
 from service.config import GEMINI_MODEL, LLM_DISABLED
+
+GEMINI_ORDER = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.5-flash"]
+
+
+def load_api_key() -> str | None:
+    """Khóa Gemini: biến môi trường, hoặc file .env tìm từ thư mục code đi lên. Không bao giờ in giá trị."""
+    from dotenv import load_dotenv
+
+    root = Path(__file__).resolve().parent.parent
+    for p in [root, *root.parents]:
+        if (p / ".env").exists():
+            load_dotenv(p / ".env")
+            break
+    return os.environ.get("GOOGLE_API_KEY")
+
+
+def llm_config(model: str):
+    from google.genai import types
+
+    cfg = types.GenerateContentConfig(temperature=0.2, max_output_tokens=800)
+    # Tắt bớt suy luận nội bộ để token đầu ra dành cho câu trả lời; mức hỗ trợ khác nhau theo model
+    cfg.thinking_config = types.ThinkingConfig(thinking_level="minimal" if "3.5" in model else "low")
+    return cfg
+
+
+def choose_model(client, wanted: str | None) -> str:
+    """Danh sách của API có thể còn model đã ngừng phục vụ, nên phải gọi thử mới biết model dùng được."""
+    tried = {}
+    for name in [wanted] if wanted else GEMINI_ORDER:
+        try:
+            if client.models.generate_content(model=name, contents="Say OK.", config=llm_config(name)).text:
+                return name
+            tried[name] = "empty"
+        except Exception as e:  # noqa: BLE001 - chỉ để báo model nào không dùng được
+            tried[name] = str(e)[:100]
+    raise SystemExit(f"Không gọi được model Gemini nào: {tried}")
 
 
 class LlmClient(NamedTuple):
@@ -22,8 +64,6 @@ def get_llm_client() -> LlmClient:
         return LlmClient(None, None, "không có GOOGLE_API_KEY")
     from google import genai
     from google.genai import types
-
-    from crs.run_redial import choose_model
 
     try:
         client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=20000))
@@ -50,8 +90,6 @@ def generate(prompt: str) -> tuple[str | None, str]:
     c = get_llm_client()
     if c.client is None:
         return None, f"fallback ({c.error})"
-    from crs.run_redial import GEMINI_ORDER, llm_config
-
     err = ""
     for model in dict.fromkeys([_active or c.model, c.model, *GEMINI_ORDER]):
         try:
@@ -71,3 +109,16 @@ def parse_reply(text: str) -> tuple[str, list[str]]:
     names = re.search(r"ITEMS\s*:\s*(.*)$", text, flags=re.S | re.I)
     listed = names.group(1).split(";") if names else []
     return (reply.group(1).strip() if reply else text.strip()), [n.strip(" -*") for n in listed if n.strip(" -*")]
+
+
+def ground_items(mentioned: list[str], catalog: dict[str, int]) -> tuple[list[int], list[str]]:
+    """Hậu kiểm: chỉ giữ tên món có trong danh sách gợi ý (so khớp sau chuẩn hóa chữ thường, NFC, khoảng trắng).
+    catalog: tên đã chuẩn hóa -> id. Trả (id giữ lại theo thứ tự, tên bị bỏ vì ngoài danh sách)."""
+    kept, dropped = [], []
+    for name in mentioned:
+        key = " ".join(unicodedata.normalize("NFC", name).lower().split())
+        if key in catalog and catalog[key] not in kept:
+            kept.append(catalog[key])
+        elif key not in catalog:
+            dropped.append(name)
+    return kept, dropped

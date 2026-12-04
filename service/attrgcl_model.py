@@ -1,4 +1,6 @@
-"""Khối M2 + M3 + M7 trong hệ thống nhà hàng: mô hình gợi ý đề xuất AttrGCL (họ GNN+GCL) trên đồ thị khách–món–thuộc tính.
+"""Bước (1) trên Hình 2.1: MÔ HÌNH AttrGCL -> TOP-N MÓN CÁ NHÂN HÓA (khối M1–M3; rank() dùng ở bước 5).
+
+Mô hình gợi ý đề xuất AttrGCL (họ GNN+GCL) trên đồ thị khách–món–thuộc tính.
 
 AttrGCL xây trên SimGCL (lan truyền trên đồ thị, nhiễu vào vector, InfoNCE) với hai mở rộng của đồ án: (1) đồ thị có thêm
 nút thuộc tính món (loại món, thẻ, nguyên liệu) = phần "ngữ cảnh" của món; (2) hàm mất mát cross-entropy với nhiều mẫu âm.

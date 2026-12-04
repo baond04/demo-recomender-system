@@ -41,6 +41,8 @@ checkpoints/
 chroma_store/
 chroma_store_e5/
 chroma_db/
+service/data/chroma/
+notebooks/chroma_nha_hang/
 
 # Kết quả chạy thử, cache, bản cũ
 results/smoke/

@@ -30,6 +30,15 @@ class ChatTurn(Schema):
     item_ids: list[int] = []
 
 
+class RestaurantInfo(Schema):
+    """Thông tin nhà hàng quản lý sửa ở trang Cài đặt (bảng settings của BE, SettingsService.PublicInfo)."""
+    name: str = ""
+    address: str = ""
+    phone: str = ""
+    open_hours: str = ""
+    policies: str = ""  # quy định, mỗi dòng một ý
+
+
 class ChatRequest(Schema):
     message: str = Field(max_length=500)
     history: list[ChatTurn] = []
@@ -38,6 +47,7 @@ class ChatRequest(Schema):
     ordered_item_ids: list[int] = []  # món khách đã gọi trước đây
     free_tables: list[str] = []  # tóm tắt bàn trống hiện tại, BE tính sẵn
     menu: list[MenuItem]
+    restaurant_info: RestaurantInfo | None = None  # None: dùng service/data/restaurant_info.md
 
 
 class ChatResponse(Schema):

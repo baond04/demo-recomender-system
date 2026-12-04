@@ -70,12 +70,12 @@ run_all.bat              chạy lại toàn bộ thực nghiệm Food.com và Re
 |---|---|
 | `service/main.py` | FastAPI: `/chat` (luồng M5–M9), `/admin/retrain`, `/health` |
 | `service/schemas.py` | Định dạng JSON trao đổi với backend Spring Boot |
-| `service/recommender.py` | AttrGCL bản chạy CPU: học lại từ lịch sử gọi món và đánh giá, xếp hạng món cho từng khách |
-| `service/retrieval.py` | Chỉ mục thực đơn, truy xuất lai BM25 + E5 trộn RRF, chọn 3 đoạn bằng MMR |
-| `service/prompt.py` | Prompt 5 khối và câu trả lời dự phòng khi không gọi được LLM |
-| `service/llm.py` | Gọi Gemini; lỗi hoặc không có khóa thì trả về dự phòng |
+| `service/attrgcl_model.py` | AttrGCL bản chạy CPU: học lại từ lịch sử gọi món và đánh giá, xếp hạng món cho từng khách |
+| `service/vector_index.py` | Bước (2): nhúng thực đơn và thông tin quán bằng E5, lưu ChromaDB (`CHROMA_DIR`, chỉ nhúng lại đoạn đổi), dựng BM25 |
+| `service/prompt_builder.py` | Prompt 5 khối và câu trả lời dự phòng khi không gọi được LLM |
+| `service/llm_client.py` | Gọi Gemini; lỗi hoặc không có khóa thì trả về dự phòng |
 | `service/config.py` | Biến môi trường của service |
-| `service/data/restaurant_info.md` | Thông tin nhà hàng (giờ mở cửa, gửi xe…) đưa vào kho truy xuất |
+| `service/data/restaurant_info.md` | Thông tin nhà hàng (đặt bàn, gửi xe, thanh toán…) đưa vào kho truy xuất; giờ mở cửa, liên hệ, nội quy lấy theo trang Cài đặt khi BE gửi `restaurantInfo` |
 | `service/Dockerfile`, `service/requirements.txt` | Đóng gói service chạy CPU trong Docker |
 
 ### Kiểm thử (`tests/`)
