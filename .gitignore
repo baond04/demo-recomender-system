@@ -1,7 +1,4 @@
-# Repo chỉ chứa: code (crs/, service/, tests/), dữ liệu cần để chạy lại, kết quả JSON/biểu đồ/log.
-# Báo cáo, tài liệu học, sơ đồ, code cũ chỉ giữ trên máy.
-
-# Python, môi trường
+# Python & môi trường
 __pycache__/
 *.py[cod]
 .venv/
@@ -12,6 +9,7 @@ venv/
 
 # Công cụ, IDE, file tạm
 .claude/
+.playwright-mcp/
 .vscode/
 .idea/
 *.swp
@@ -19,39 +17,36 @@ venv/
 *.bak
 ~$*
 
-# Tài liệu và code cũ (không đưa lên)
+# Thư mục & file thực nghiệm cũ / tài liệu nội bộ (không đưa lên main)
+crs/
+results/
+"results/
+data_raw/
+data_processed/
+ViFoodRec_Dataset/
+ViRestaurant_Dataset/
+evidence/
 docs/
 archive/
-CLAUDE.md
-*.docx
-*.pdf
-
-# Dữ liệu gốc: Food.com Kaggle quá 100 MB/file, tải lại theo README.
-# ReDial chính thức thì nhỏ nên giữ (trừ file zip trùng nội dung).
-data_raw/*
-!data_raw/redial_official/
-data_raw/redial_official/*.zip
-
-# Dữ liệu đã xử lý: chỉ giữ file đầu vào nhỏ, bỏ embedding/checkpoint sinh lại được
-data_processed/*
-!data_processed/foodcom_k10.npz
-!data_processed/vi_*.json
-!data_processed/vifood_questions.json
 checkpoints/
 chroma_store/
 chroma_store_e5/
 chroma_db/
 service/data/chroma/
-notebooks/chroma_nha_hang/
+CLAUDE.md
+cô sửa lỗi.txt
+run_all.bat
+/requirements.txt
+*.docx
+*.pdf
 
-# Kết quả chạy thử, cache, bản cũ
-results/smoke/
-results/archive_v1_sample/
-results/redial/cache/
-results/redial_e5/cache/
-results/logs/*smoke*
-results/logs/*.err
-results/logs/*.out
+# Chỉ giữ notebooks/kaggle_chuan/ (trừ __pycache__)
+notebooks/*
+!notebooks/kaggle_chuan/
+notebooks/kaggle_chuan/__pycache__/
+!notebooks/kaggle_chuan/restaurant_dataset_csv/restaurant_info.pdf
 
-# ảnh chụp, nhật ký của Playwright MCP khi thử giao diện
-.playwright-mcp/
+# Chỉ giữ kiểm thử của AI service
+tests/*
+!tests/test_service.py
+!tests/e2e_chat_web.py

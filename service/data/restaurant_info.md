@@ -17,4 +17,4 @@ Khách chọn món trên trang Thực đơn và thêm vào giỏ, có thể ch�
 Không mang đồ ăn, đồ uống từ bên ngoài vào. Khu sân thượng cho phép hút thuốc, các khu khác không hút thuốc. Trẻ em đi cùng người lớn; có ghế ăn cho trẻ em, báo nhân viên khi cần. Thú cưng nhỏ được vào khu sân thượng.
 
 # Dị ứng và chế độ ăn
-Khách khai báo dị ứng trong trang Tài khoản; trợ lý và gợi ý tự bỏ món chứa thành phần đó. Món chay được đánh dấu "Chay"; món sống hoặc tái đánh dấu "Sống/tái"; món có rượu, bia đánh dấu "Có cồn". Người mang bầu, trẻ nhỏ nên tránh món sống/tái, có cồn và món cay nhiều. Có thể yêu cầu ít cay, không hành, không đậu phộng khi gọi món.
+Khách khai báo dị ứng trong trang Tài khoản; trợ lý và gợi ý tự bỏ món chứa thành phần đó. Món chay được đánh dấu "Chay"; món sống hoặc tái đánh dấu "Sống/tái"; món có rượu, bia đánh dấu "Có cồn". Có thể yêu cầu ít cay, không hành, không đậu phộng khi gọi món.

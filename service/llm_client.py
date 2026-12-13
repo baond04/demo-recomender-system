@@ -1,7 +1,7 @@
-"""Bước (7) trên Hình 2.1: LLM GEMINI + HẬU KIỂM (khối M9).
+"""Bước 9: LLM GEMINI + HẬU KIỂM (khối M9).
 
-Đầu vào: prompt của bước (6).
-Xử lý  : gọi Gemini (hết lượt thì thử model khác) -> tách REPLY và ITEMS -> hậu kiểm: chỉ giữ tên món có trong khối 4.
+Đầu vào: prompt 4 phần.
+Xử lý  : gọi Gemini (hết lượt thì thử model khác) -> tách REPLY và ITEMS -> hậu kiểm: chỉ giữ tên món có trong khối 3.
 Đầu ra : câu trả lời; không có khóa hoặc lỗi mạng thì trả None để main dùng câu mẫu dự phòng."""
 from __future__ import annotations
 

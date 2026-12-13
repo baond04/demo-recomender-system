@@ -75,16 +75,16 @@ def test_unaccented_no_spicy_and_tables_only_when_asked():
     menu = MENU + [{"id": 7, "name": "Gỏi rau câu", "price": 50000, "category": "Gỏi", "tags": [], "ingredients": ["Cây chuối"]}]
     r = c.post("/chat", headers=H, json={"message": "goi y mon khong cay", "menu": menu}).json()
     assert r["constraints"]["no_spicy"] and r["constraints"]["include"] == [], r  # "cay" không thành "phải có cây"
-    from service.main import parse_constraints
-    from service.prompt_builder import build_prompt
+    from service.step05_preprocess import parse_constraints
+    from service.step09_response import build_prompt
     from service.schemas import ChatRequest
     req = ChatRequest(message="Gợi ý món bò", menu=MENU, free_tables=["A1 (4 chỗ)"])
-    assert "Bàn trống" not in build_prompt(req, "GOI_Y_MON", parse_constraints(req), [], [])
-    assert "Bàn trống" in build_prompt(req, "BAN_TRONG", parse_constraints(req), [], [])
+    assert "Bàn trống" not in build_prompt(req, "GOI_Y_MON", parse_constraints(req), [])
+    assert "Bàn trống" in build_prompt(req, "BAN_TRONG", parse_constraints(req), [])
 
 
 def test_sold_out_dish_is_marked_in_context():
-    from service.vector_index import item_to_text
+    from service.step01_data import item_to_text
     from service.schemas import MenuItem
 
     assert "đang hết" in item_to_text(MenuItem(**MENU[3]))
@@ -120,10 +120,7 @@ def test_allergy_checked_on_recipe_ingredients():
     assert 2 not in r["itemIds"] and 5 in r["itemIds"], r
 
 
-def test_pregnant_off_topic_abusive_and_health():
-    menu = MENU + [{"id": 6, "name": "Gỏi bò tái chanh", "description": "Bò tái", "price": 90000, "category": "Gỏi", "tags": ["Sống/tái", "Bò"]}]
-    r = c.post("/chat", headers=H, json={"message": "Vợ mình mang bầu, gợi ý món nhé", "menu": menu}).json()
-    assert r["constraints"]["pregnant_or_child"] and not {3, 6} & set(r["itemIds"]), r  # bỏ món tái và món cay mức 2
+def test_off_topic_and_abusive():
     r = ask("Thủ đô của Pháp là gì?")
     assert r["itemIds"] == [] and "chưa có thông tin" in r["reply"], r
     assert ask("giới thiệu các món bò ngon nhất")["constraints"]["include"] == ["bò"]  # chữ dùng để hỏi không thành nguyên liệu
@@ -132,37 +129,21 @@ def test_pregnant_off_topic_abusive_and_health():
     assert r["itemIds"], r
     r = ask("đm trợ lý ngu như bò")
     assert r["itemIds"] == [] and "đm" not in r["reply"].lower(), r
-    r = ask("Mình bị tiểu đường, gợi ý món gì?")
-    assert "bác sĩ" in r["reply"] and r["constraints"]["health"] == ["tiểu đường"], r
-
-
-
-def test_pregnant_flag_persists_in_session():
-    """Nói "mang bầu" ở lượt 1 thì lượt 2 ("có món bò không?") vẫn bỏ món tái và món cay nhiều."""
-    menu = MENU + [{"id": 6, "name": "Gỏi bò tái chanh", "description": "Bò tái", "price": 90000, "category": "Gỏi", "tags": ["Sống/tái", "Bò"]}]
-    hist = [{"role": "USER", "content": "Vợ mình đang mang bầu"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": []}]
-    r = c.post("/chat", headers=H, json={"message": "Có món bò không?", "history": hist, "menu": menu}).json()
-    assert r["constraints"]["pregnant_or_child"] and not {3, 6} & set(r["itemIds"]), r
-
 
 
 def test_notes_only_on_turn_said_and_requested_count():
     """Ràng buộc nhớ cả phiên nhưng chỉ nhắc ở lượt khách vừa nói; "gợi ý 2 món" thì đúng 2 món."""
-    hist = [{"role": "USER", "content": "Mình đi cùng em bé, không ăn được tôm"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": []}]
+    hist = [{"role": "USER", "content": "Mình không ăn được nấm"}]
     r = ask("Gợi ý thêm món khác", history=hist)
-    assert r["constraints"]["pregnant_or_child"] and "sống/tái" not in r["reply"] and "tránh" not in r["reply"], r
-    assert "sống/tái" in ask("Mình đi cùng em bé, gợi ý món")["reply"]
+    assert "nấm" in r["constraints"]["exclude"] and "tránh" not in r["reply"], r
+    assert "tránh" in ask("Mình không ăn được nấm, gợi ý món")["reply"]
     assert len(ask("gợi ý cho tôi 2 món")["itemIds"]) == 2
     assert ask("2 món làm với nấm")["constraints"]["include"] == ["nấm"]
-    menu = MENU + [{"id": 11, "name": "Canh măng", "price": 50000, "category": "Canh", "tags": [], "ingredients": ["măng"]}]
-    hist = [{"role": "USER", "content": "goi y mon bo"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": [3]}]
-    r = c.post("/chat", headers=H, json={"message": "toi dang mang bau", "history": hist, "menu": menu}).json()
-    assert r["constraints"]["pregnant_or_child"] and r["constraints"]["include"] == ["bò"], r  # "mang" không thành "măng"
 
 
 def test_compare_by_position_and_superlatives():
     """ "món thứ 2 và thứ 4" đúng hai món khách thấy; "rẻ nhất", "cay nhất" do code tính trên danh sách vừa gợi ý."""
-    from service.main import resolved_question
+    from service.step05_preprocess import resolved_question
     from service.schemas import ChatRequest
     hist = [{"role": "USER", "content": "Gợi ý món"}, {"role": "ASSISTANT", "content": "Dạ", "itemIds": [1, 2, 3, 5]}]
     r = ask("So sánh món thứ 2 và món thứ 4", history=hist)
@@ -186,9 +167,9 @@ def test_relax_drops_most_common_wanted_word_first():
 
 
 def test_vector_db_chromadb_incremental_and_persistent():
-    """Bước (2): vector nằm trong ChromaDB trên đĩa; đổi một món thì chỉ nhúng lại món đó; mở lại thư mục thì không nhúng lại."""
+    """Bước 4: vector nằm trong ChromaDB trên đĩa; đổi một món thì chỉ nhúng lại món đó; mở lại thư mục thì không nhúng lại."""
     from service.schemas import MenuItem
-    from service.vector_index import MenuIndex
+    from service.step04_index import MenuIndex
     path = tempfile.mkdtemp(prefix="chroma_unit_")
     info = ["Giờ mở cửa\nNhà hàng mở cửa 10:00–22:00."]
     menu = [MenuItem(**m) for m in MENU]
@@ -203,9 +184,9 @@ def test_vector_db_chromadb_incremental_and_persistent():
     assert again.last_encoded == 0 and again.collection.count() == 5
     got = again.collection.get(ids=["item-3"], include=["metadatas"])["metadatas"][0]
     assert got["price"] == 80000 and got["kind"] == "item" and got["spicy_level"] == 2, got
-    from service.semantic_retrieval import retrieve_context
-    ctx, order = retrieve_context(again, "món chay có nấm", 3)
-    assert len(ctx) == 3 and len(order) == 5 and order[0] in (3, 4), (ctx, order)   # Lẩu nấm chay hoặc Cải thìa xào nấm
+    from service.step06_retrieve import search
+    order = search(again, "món chay có nấm")
+    assert len(order) == 5 and order[0] in (3, 4), order
 
 
 def test_restaurant_info_from_settings_overrides_file():
@@ -216,12 +197,63 @@ def test_restaurant_info_from_settings_overrides_file():
     assert r["intent"] == "THONG_TIN_NHA_HANG" and "9:00–21:00" in r["reply"] and "22:00" not in r["reply"], r
     assert "12 Trần Phú" in ask("Địa chỉ nhà hàng ở đâu?", restaurantInfo=info)["reply"]
     from service.schemas import RestaurantInfo
-    from service.vector_index import restaurant_docs
+    from service.step01_data import restaurant_docs
     static = ["Nội quy\nCũ.", "Thanh toán\nTiền mặt."]
     assert restaurant_docs(static, None) == static                                # BE không gửi: giữ nguyên tệp
     docs = restaurant_docs(static, RestaurantInfo(policies="- A\nB."))
     assert "Nội quy\nA. B." in docs and "Thanh toán\nTiền mặt." in docs, docs
     assert ask("Nhà hàng mở cửa mấy giờ?")["reply"].count("22:00") >= 1         # lượt sau không gửi: quay về tệp
+
+
+def test_price_bounds_and_units():
+    from service.constraints import ConstraintParser
+    parse = ConstraintParser([])
+    cases = {
+        "khoảng 200": (160000, 240000),
+        "tam 200 k": (160000, 240000),
+        "khoảng 200.000đ": (160000, 240000),
+        "tầm 1,5 triệu": (1200000, 1800000),
+        "100–250k": (100000, 250000),
+        "từ 100k đến 200k": (100000, 200000),
+        "hơn 200": (200000, None),
+        "200k trở lên": (200000, None),
+        "200k trở xuống": (None, 200000),
+        "dưới 1 triệu": (None, 1000000),
+        "khoảng 2 món cho 3 người dưới 500 kcal": (None, None),
+    }
+    for text, bounds in cases.items():
+        rule = parse(text)
+        assert (rule.min_price, rule.max_price) == bounds, (text, rule)
+
+
+def test_chat_budget_boundaries_and_history():
+    menu = [dict(id=i, name=f"Món {i}", price=p)
+            for i, p in enumerate([159999, 160000, 200000, 240000, 240001], 1)]
+    for text, expected in [("khoảng 200", {2, 3, 4}), ("hơn 200k", {4, 5}),
+                           ("từ 200k trở lên", {3, 4, 5}), ("dưới 200k", {1, 2}),
+                           ("tối đa 200k", {1, 2, 3}), ("từ 160k đến 200k", {2, 3})]:
+        result = ask("Gợi ý món " + text, menu=menu)
+        assert set(result["itemIds"]) == expected, (text, result)
+    history = [{"role": "USER", "content": "Gợi ý món khoảng 200k"}]
+    assert set(ask("Gợi ý thêm món không cay", menu=menu, history=history)["itemIds"]) == {2, 3, 4}
+    result = ask("Gợi ý món dưới 160k", menu=menu, history=history)
+    assert result["itemIds"] == [1] and result["constraints"]["min_price"] is None
+
+
+def test_removed_fields_and_no_retrieved_passages_in_prompt():
+    from unittest.mock import patch
+    menu = MENU + [{"id": 6, "name": "Bò tái", "price": 80000, "tags": ["Bò", "Sống/tái"]}]
+    with patch("service.step09_response.generate", return_value=("REPLY: Bún bò Huế\\nITEMS: Bún bò Huế; Món ảo", "mock")) as generate:
+        result = ask("Gợi ý món bò khoảng 75k", menu=menu, restaurantInfo={"address": "SECRET_ADDRESS"},
+                     history=[{"role": "USER", "content": "Bà bầu đi ăn tối cho 4 người dưới 500 kcal"}])
+        assert set(result["itemIds"]) == {3, 6}, result
+        assert not {"max_kcal", "party_size", "pregnant_or_child", "health", "occasion", "meal_time"} & result["constraints"].keys()
+        assert result["droppedNames"] == ["Món ảo"], result
+        prompt = generate.call_args.args[0]
+        assert "SECRET_ADDRESS" not in prompt and "Ngữ cảnh truy xuất" not in prompt and "[5]" not in prompt
+        assert "60000" in prompt and "90000" in prompt and "Gỏi ngó sen" not in prompt
+        info = ask("Địa chỉ nhà hàng ở đâu?", restaurantInfo={"address": "SECRET_ADDRESS"})
+        assert "SECRET_ADDRESS" in info["reply"] and generate.call_count == 1
 
 
 if __name__ == "__main__":

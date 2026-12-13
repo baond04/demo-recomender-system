@@ -6,7 +6,6 @@ COPY service/requirements.txt service/requirements.txt
 RUN pip install --no-cache-dir -r service/requirements.txt
 # Tải sẵn mô hình nhúng lúc build để container không cần mạng khi chạy (trừ gọi Gemini)
 RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('intfloat/multilingual-e5-small')"
-COPY crs/ crs/
 COPY service/ service/
 # /data: thư mục ChromaDB (Vector DB), gắn volume ở docker-compose để giữ vector khi dựng lại container
 RUN useradd --uid 10001 app && mkdir -p /data/chroma && chown -R app /data
