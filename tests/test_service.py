@@ -131,6 +131,17 @@ def test_off_topic_and_abusive():
     assert r["itemIds"] == [] and "đm" not in r["reply"].lower(), r
 
 
+def test_other_intent_does_not_recommend_even_with_previous_preferences():
+    hist = [{"role": "USER", "content": "Gợi ý món chay dưới 100k"},
+            {"role": "ASSISTANT", "content": "Đậu hũ sốt cà nhé", "itemIds": [2]}]
+    for question in ("hello", "xin chào", "ok", "Thủ đô của Pháp là gì?"):
+        result = ask(question, history=hist)
+        assert result["intent"] == "KHAC" and result["itemIds"] == [], result
+        assert result["ranking"] == "none", result
+    assert "Chào bạn" in ask("hello")["reply"]
+    assert ask("Có trà gì không?", menu=MENU + [{"id": 12, "name": "Trà đá", "price": 5000, "category": "Đồ uống"}])["intent"] == "GOI_Y_MON"
+
+
 def test_notes_only_on_turn_said_and_requested_count():
     """Ràng buộc nhớ cả phiên nhưng chỉ nhắc ở lượt khách vừa nói; "gợi ý 2 món" thì đúng 2 món."""
     hist = [{"role": "USER", "content": "Mình không ăn được nấm"}]

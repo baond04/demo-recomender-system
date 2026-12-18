@@ -27,7 +27,7 @@ def describe_constraints(req: ChatRequest, c: Constraints) -> str:
     return "; ".join(parts) or "không có"
 
 
-OFF_TOPIC = "Nếu khách hỏi ngoài chủ đề nhà hàng, nói rõ bạn không có thông tin và mời khách hỏi về thực đơn hoặc đặt bàn."
+OFF_TOPIC = "Nếu khách hỏi ngoài chủ đề nhà hàng, nói rõ bạn không có thông tin và mời khách hỏi về thực đơn hoặc đặt bàn. Không tự động gợi ý món hoặc nhắc lại danh sách món cũ. ITEMS để trống."
 
 
 def build_prompt(req: ChatRequest, intent: str, c: Constraints, items: list[MenuItem], sold_out: list[str] = (),
@@ -89,8 +89,8 @@ def fallback_reply(intent: str, mood: str, req: ChatRequest, items: list[MenuIte
     if kind == "off_topic":
         # chỉ dùng khi không gọi được LLM; có LLM thì câu trả lời do LLM viết theo OFF_TOPIC
         return "Mình chưa có thông tin về điều bạn hỏi nên không trả lời đoán. " + SCOPE
-    if kind == "greeting" and not items:
-        return "Chào bạn! " + SCOPE
+    if kind == "greeting":
+        return "Chào bạn! Mình có thể giúp gì cho bạn hôm nay?"
     if intent == "BAN_TRONG":
         free = ("Hiện còn bàn: " + ", ".join(req.free_tables[:6]) + ". ") if req.free_tables else "Hiện chưa còn bàn trống. "
         return free + "Bạn đặt bàn trên trang Đặt bàn nhé."
@@ -124,6 +124,8 @@ def respond(req: ChatRequest, intent: str, mood: str, c: Constraints, items: lis
             kind: str, hint: str, info: str | None) -> tuple[str, list[int], list[str], str]:
     if intent == "THONG_TIN_NHA_HANG":
         return restaurant_info_reply(req, info), [], [], "restaurant_info"
+    if intent == "KHAC" and kind in ("greeting", "abusive"):
+        return fallback_reply(intent, mood, req, [], kind=kind), [], [], "direct"
     mentioned = set(mentioned_dishes(req))
     sold_out = [i.name for i in req.menu if i.id in mentioned and not i.is_available]  # món khách hỏi mà đang hết
     # hỏi về món cụ thể: ghi rõ tên món khách trỏ tới ("món thứ 2" là món thứ 2 khách thấy, không phải thứ 2 ở khối 3 của prompt)

@@ -41,7 +41,9 @@ RULES = [  # (ý định, mẫu); mẫu viết trên câu đã chuẩn hóa ch�
     ("THONG_TIN_MON", r"bao nhiêu tiền|giá (bao nhiêu|thế nào)|giá bao nhiêu|bao nhiêu calo|có (cay|chay) không|làm từ|nguyên liệu|thành phần|còn món|hết (món|chưa)|còn (không|ko)\b|còn .{2,40}? không\b"),
     # "3 món làm với bò", "danh sách 10 món ngon nhất": xin danh sách món cũng là nhờ gợi ý (lỗi thấy khi chạy thử 01/12)
     ("GOI_Y_MON", r"gợi ý|tư vấn|nên (ăn|gọi|chọn)|món (gì|nào)|combo|ăn gì|muốn ăn|đề xuất|giới thiệu|"
-                  r"\d+ món|(vài|mấy|một số|những|các) món|danh sách|ngon nhất|bán chạy|đặc sản"),
+                  r"\d+ món|(vài|mấy|một số|những|các) món|danh sách|ngon nhất|bán chạy|đặc sản|"
+                  r"món khác|đổi món|(?:cho tôi|cho mình|cho em) .{0,40}\bmón\b|"
+                  r"(?:có|còn) (?:trà|cà phê|cafe|bia|rượu|sinh tố|nước ép|nước ngọt|đồ uống)\s+(?:gì|nào)"),
 ]
 POS = r"ngon|tuyệt|hài lòng|thích|nhanh|chu đáo|sạch|tốt|vui"
 NEG = r"dở|tệ|chậm|lâu quá|nguội|bẩn|thất vọng|khó chịu|mặn quá|nhạt|đắt quá|khiếu nại|phàn nàn"

@@ -52,7 +52,7 @@ def recommend_items(req: ChatRequest, c: Constraints, doc_order: list[int], inte
         re.sub(tag_words, " ", x.lower()) for x in [i.name, *i.ingredients]]
     meta = {i.id: {"wanted": wanted(i), "ingredients": [t.lower() for t in i.tags + i.ingredients] + [i.name.lower()] + category_terms(i), "vegetarian": "chay" in [t.lower() for t in i.tags],
                    "spicy": i.spicy_level, "price": i.price, "available": i.is_available} for i in req.menu}
-    asked = requested_count(req) if intent in ("GOI_Y_MON", "KHAC") else None
+    asked = requested_count(req) if intent == "GOI_Y_MON" else None
     n = asked or (5 if intent == "GOI_Y_MON" else max(3, len(pinned)))
     # hỏi thông tin một món ("món đó giá bao nhiêu"): chỉ giữ điều cấm, không đòi "phải có" (chữ "bao" trong "bao nhiêu"
     # trùng tên "Bánh bao" làm món đang hỏi bị loại; lỗi tìm thấy trên tập dev)

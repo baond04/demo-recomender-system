@@ -12,8 +12,8 @@ from __future__ import annotations
 import re
 from collections import Counter
 
-from service.constraints import ConstraintParser, Constraints
-from service.intent import classify, sentiment
+from service.constraints import ConstraintParser, Constraints, parse_price
+from service.intent import classify, is_abusive, is_greeting, sentiment
 from service.textnorm import is_unaccented, normalize, pattern_for, strip_accents
 from service.schemas import ChatRequest, MenuItem
 
@@ -166,4 +166,16 @@ def mentioned_dishes(req: ChatRequest) -> list[int]:
 
 def preprocess(req: ChatRequest) -> tuple[str, str, Constraints]:
     """Gom cả bước 5: ý định, cảm xúc của câu hiện tại và ràng buộc của cả phiên."""
-    return classify(req.message), sentiment(req.message), parse_constraints(req)
+    intent = classify(req.message)
+    if is_abusive(req.message):
+        intent = "KHAC"
+    elif intent == "KHAC" and not is_greeting(req.message):
+        # Câu chỉ nêu ngân sách ("khoảng 200k") là yêu cầu chọn món.
+        # Không lấy giá kế thừa từ lịch sử để đổi ý định câu xã giao.
+        current = Constraints()
+        parse_price(canonical(req.message), current)
+        if current.has_price():
+            intent = "GOI_Y_MON"
+        elif mentioned_dishes(req):
+            intent = "THONG_TIN_MON"
+    return intent, sentiment(req.message), parse_constraints(req)
